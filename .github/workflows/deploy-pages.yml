@@ -25,16 +25,16 @@ jobs:
           import subprocess
           from pathlib import Path
 
-          source = Path('Korean_Mastery_V3.html')
+          source = Path('index.html')
           scripts = re.findall(rb'<script>(.*?)</script>', source.read_bytes(), re.DOTALL)
           if not scripts:
-              raise SystemExit('Expected inline JavaScript in Korean_Mastery_V3.html')
+              raise SystemExit(f'Expected inline JavaScript in {source}')
           for script in scripts:
               subprocess.run(['node', '--check'], input=script, check=True)
 
           site = Path('_site')
           site.mkdir()
-          shutil.copyfile(source, site / 'index.html')
+          shutil.copyfile(source, site / source.name)
           PY
 
       - name: Configure GitHub Pages
