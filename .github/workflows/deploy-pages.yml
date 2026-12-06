@@ -16,29 +16,46 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
       - name: Check JavaScript syntax and prepare site
         run: |
           python3 - <<'PY'
-          import re
           import shutil
           import subprocess
+          from html.parser import HTMLParser
           from pathlib import Path
 
+          class SiteAssets(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.scripts = []
+                  self.styles = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == 'script' and attrs.get('src', '').startswith('./'):
+                      self.scripts.append(Path(attrs['src']))
+                  if tag == 'link' and 'stylesheet' in attrs.get('rel', '').split():
+                      if attrs.get('href', '').startswith('./'):
+                          self.styles.append(Path(attrs['href']))
+
           source = Path('index.html')
-          html = source.read_text(encoding='utf-8')
-          scripts = [Path(path) for path in re.findall(r'<script src="\./([^"]+)"></script>', html)]
-          styles = [Path(path) for path in re.findall(r'<link rel="stylesheet" href="\./([^"]+)"', html)]
-          if not scripts or not styles:
+          assets = SiteAssets()
+          assets.feed(source.read_text(encoding='utf-8'))
+          assets.close()
+          if not assets.scripts or not assets.styles:
               raise SystemExit(f'Expected local scripts and styles in {source}')
-          for script in scripts:
+          for script in assets.scripts:
               subprocess.run(['node', '--check', str(script)], check=True)
 
           site = Path('_site')
-          for asset in [source, *styles, *scripts]:
+          for asset in [source, *assets.styles, *assets.scripts]:
               destination = site / asset
               destination.parent.mkdir(parents=True, exist_ok=True)
               shutil.copyfile(asset, destination)
+          shutil.copytree('assets', site / 'assets')
           PY
 
       - name: Configure GitHub Pages
