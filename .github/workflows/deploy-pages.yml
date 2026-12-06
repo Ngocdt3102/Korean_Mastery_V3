@@ -26,15 +26,19 @@ jobs:
           from pathlib import Path
 
           source = Path('index.html')
-          scripts = re.findall(rb'<script>(.*?)</script>', source.read_bytes(), re.DOTALL)
-          if not scripts:
-              raise SystemExit(f'Expected inline JavaScript in {source}')
+          html = source.read_text(encoding='utf-8')
+          scripts = [Path(path) for path in re.findall(r'<script src="\./([^"]+)"></script>', html)]
+          styles = [Path(path) for path in re.findall(r'<link rel="stylesheet" href="\./([^"]+)"', html)]
+          if not scripts or not styles:
+              raise SystemExit(f'Expected local scripts and styles in {source}')
           for script in scripts:
-              subprocess.run(['node', '--check'], input=script, check=True)
+              subprocess.run(['node', '--check', str(script)], check=True)
 
           site = Path('_site')
-          site.mkdir()
-          shutil.copyfile(source, site / source.name)
+          for asset in [source, *styles, *scripts]:
+              destination = site / asset
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(asset, destination)
           PY
 
       - name: Configure GitHub Pages
