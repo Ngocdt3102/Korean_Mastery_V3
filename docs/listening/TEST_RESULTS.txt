@@ -1,0 +1,45 @@
+PASS lesson-01: 6 exercises; 34 responses; 23 images; 67 expected draft warnings
+PASS lesson-02: 7 exercises; 34 responses; 14 images; 57 expected draft warnings
+PASS lesson-03: 7 exercises; 31 responses; 20 images; 75 expected draft warnings
+PASS lesson-04: 8 exercises; 36 responses; 9 images; 83 expected draft warnings
+PASS lesson-05: 8 exercises; 35 responses; 9 images; 77 expected draft warnings
+PASS lesson-06: 7 exercises; 29 responses; 16 images; 69 expected draft warnings
+PASS lesson-07: 7 exercises; 24 responses; 18 images; 61 expected draft warnings
+PASS lesson-08: 6 exercises; 28 responses; 23 images; 84 expected draft warnings
+PASS lesson-09: 6 exercises; 20 responses; 7 images; 57 expected draft warnings
+PASS lesson-10: 7 exercises; 26 responses; 7 images; 71 expected draft warnings
+PASS lesson-11: 6 exercises; 21 responses; 10 images; 73 expected draft warnings
+PASS lesson-12: 8 exercises; 24 responses; 4 images; 66 expected draft warnings
+PASS lesson-13: 6 exercises; 26 responses; 5 images; 69 expected draft warnings
+PASS lesson-14: 7 exercises; 32 responses; 15 images; 80 expected draft warnings
+PASS lesson-15: 8 exercises; 25 responses; 14 images; 77 expected draft warnings
+PASS total 104 exercises, 425 responses, 194 planned images, 104 unique audio paths
+PASS lesson-01.json
+PASS lesson-02.json
+PASS lesson-03.json
+PASS lesson-04.json
+PASS lesson-05.json
+PASS lesson-06.json
+PASS lesson-07.json
+PASS lesson-08.json
+PASS lesson-09.json
+PASS lesson-10.json
+PASS lesson-11.json
+PASS lesson-12.json
+PASS lesson-13.json
+PASS lesson-14.json
+PASS lesson-15.json
+PASS structural validation: 15/15
+PASS draft passes and warns
+PASS missing answer blocks ready
+PASS duplicate response ID
+PASS unknown response reference
+PASS unknown option
+PASS false verified is not empty
+PASS matching distractor and one-to-many limits
+PASS three columns, unequal sizes, mixed content
+PASS multiple-choice in mixed exercise
+PASS CD paths distinct
+PASS normalize without dropping leading phone zero
+PASS all response IDs must appear exactly once
+12 tests passed

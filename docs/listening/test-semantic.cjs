@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');const V=require('./validate-semantic.js');const original=JSON.parse(fs.readFileSync(path.join(__dirname,'../../tools/listening-studio/templates/lesson-01.json'),'utf8'));const clone=()=>JSON.parse(JSON.stringify(original));const ex=(l,i)=>l.sections.flatMap(s=>s.exercises)[i];let tests=0;const test=(name,fn)=>{fn();console.log('PASS',name);tests++;};
+test('draft passes and warns',()=>{const r=V.validate(original);assert(r.valid);assert(r.warnings.length);assert.equal(r.assets.length,29)});
+test('missing answer blocks ready',()=>{let l=clone();l.status='ready';assert(!V.validate(l).valid)});
+test('duplicate response ID',()=>{let l=clone();ex(l,0).responses[1].id=ex(l,0).responses[0].id;assert(!V.validate(l).valid)});
+test('unknown response reference',()=>{let l=clone();ex(l,0).blocks[0].responseId='LE-01-01-01-R99';assert(!V.validate(l).valid)});
+test('unknown option',()=>{let l=clone();ex(l,1).responses[0].answer.correct='z';assert(!V.validate(l).valid)});
+test('false verified is not empty',()=>{let l=clone(),a=ex(l,2).responses[0].answer;a.status='verified';a.correct=false;a.evidence.page=346;assert(V.validate(l).valid)});
+test('matching distractor and one-to-many limits',()=>{let l=clone(),r=ex(l,3).responses[0];r.answer.correct=[{from:'L1',to:'a'},{from:'L2',to:'c'}];assert(V.validate(l).valid);r.answer.correct.push({from:'L1',to:'b'});assert(!V.validate(l).valid);r.limits[0].maxOutgoing=2;assert(V.validate(l).valid)});
+test('three columns, unequal sizes, mixed content',()=>{let l=clone(),r=ex(l,3).responses[0];r.columns.push({id:'C3',title:null,items:[1,2,3,4,5].map(i=>({id:'T'+i,content:[{type:'text',text:String(i)}]}))});r.limits.push({fromColumn:'C2',toColumn:'C3',maxOutgoing:1,maxIncoming:1});r.answer.correct=[{from:'L1',to:'a'},{from:'L2',to:'c'},{from:'a',to:'T2'},{from:'c',to:'T4'}];assert(V.validate(l).valid);r.answer.correct.push({from:'L1',to:'T5'});assert(!V.validate(l).valid)});
+test('multiple-choice in mixed exercise',()=>{let l=clone(),r=ex(l,5).responses[0];r.kind='multiple-choice';r.answer.correct=['a','c'];assert(V.validate(l).valid)});
+test('CD paths distinct',()=>{assert.notEqual(V.audioPath({disc:1,number:5}),V.audioPath({disc:2,number:5}));assert(V.audioPath({disc:2,number:5}).endsWith('/089.mp3'))});
+test('normalize without dropping leading phone zero',()=>{assert.equal(V.normalized('090-123-4567','phone'),'0901234567');assert.equal(V.normalized('8:30','time'),'08:30');assert.equal(V.normalized('25:30','time'),null);assert.equal(V.normalized('005','integer'),'5');assert.notEqual(V.normalized('한국 사람','text'),V.normalized('한국사람','text'));});
+test('all response IDs must appear exactly once',()=>{let l=clone();ex(l,4).blocks[0].lines.pop();assert(!V.validate(l).valid)});
+console.log(`${tests} tests passed`);

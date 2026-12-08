@@ -1,0 +1,6 @@
+PASS: node --check (listen-engine, listen-ui, listen-progress)
+PASS: original production test: 14 templates, 98 Tracks, 391 responses, transcript gate, 34/34 lesson 01 scoring, history reload
+PASS: progress test: 104 tracks, preserve existing records, reset track/lesson/all, stale reader refresh, leave legacy key unchanged, storage failure safety
+PASS: installer on index(3).html; original backup, second run no changes
+PASS: Chromium inline fixture based on actual index markup; 15 lesson cards, 104 rows, filters, deep link Track 028, blank submission, reset cancellation/track/lesson/all, simulated storage events, mobile 375px, no JS errors
+LIMIT: HTTP/file navigation blocked by test environment; browser tests use mocked legacy router, localStorage, fetch and storage events. Full live website and actual Windows/GitHub Pages not tested. No full per-attempt history or listening export/import in this release.

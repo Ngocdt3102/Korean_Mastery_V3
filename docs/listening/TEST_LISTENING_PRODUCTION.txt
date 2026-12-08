@@ -1,0 +1,10 @@
+PASS Node syntax checks: runtime JS and Studio JS.
+PASS 14 JSON templates + 14 JS drafts: 98 tracks, 391 responses, 279 translations, 98 transcript placeholders; structural/semantic valid in draft state; all original content preserved aside from two requested fields.
+PASS asset path generation for 14 templates.
+PASS ready-only rejection of draft and incorrect lesson/unverified answer.
+PASS grading 34/34 from supplied lesson 01 JSON (set ready in test only), blank score 0, 29 asset references.
+PASS local history persists/reloads, attempts, best and last ratio, isolated storage key.
+PASS gate: seek invalidation, 3 complete plays, reset, submit review.
+PASS Chromium (HTML/CSS/JS loaded inline; fetch served from supplied ready lesson 01 fixture; test MP3 via blob): all six tracks graded through actual UI controls, 5+6+4+2+15+2=34; 3 real sequential MP3 passes, seek excluded, reset, post-submit review, translation available immediately, history 6/104, missing lesson clears old UI and re-open works, width 375px, no uncaught page errors.
+PASS navigation installer on supplied index(3).html copy: only one nav anchor inserted; second run idempotent, backup present.
+LIMITS: no testing on user's Windows or deployed GitHub Pages; no original real asset collection available for every track; actual audio test uses short test MP3, not the 153 complete files. The other 14 lessons are templates, not ready or content-audited. No full manual UI run with 98 remaining real exercises. Progress is isolated to Listening.

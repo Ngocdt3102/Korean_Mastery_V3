@@ -1,0 +1,162 @@
+{
+  "status": "draft",
+  "semanticPassed": true,
+  "lessonCount": 15,
+  "exerciseCount": 104,
+  "responseCount": 425,
+  "imageCount": 194,
+  "uniqueAudio": 104,
+  "draftWarnings": 1066,
+  "lessons": [
+    {
+      "lessonId": 1,
+      "exerciseCount": 6,
+      "responseCount": 34,
+      "imageCount": 23,
+      "semanticErrors": 0,
+      "draftWarnings": 67,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 2,
+      "exerciseCount": 7,
+      "responseCount": 34,
+      "imageCount": 14,
+      "semanticErrors": 0,
+      "draftWarnings": 57,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 3,
+      "exerciseCount": 7,
+      "responseCount": 31,
+      "imageCount": 20,
+      "semanticErrors": 0,
+      "draftWarnings": 75,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 4,
+      "exerciseCount": 8,
+      "responseCount": 36,
+      "imageCount": 9,
+      "semanticErrors": 0,
+      "draftWarnings": 83,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 5,
+      "exerciseCount": 8,
+      "responseCount": 35,
+      "imageCount": 9,
+      "semanticErrors": 0,
+      "draftWarnings": 77,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 6,
+      "exerciseCount": 7,
+      "responseCount": 29,
+      "imageCount": 16,
+      "semanticErrors": 0,
+      "draftWarnings": 69,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 7,
+      "exerciseCount": 7,
+      "responseCount": 24,
+      "imageCount": 18,
+      "semanticErrors": 0,
+      "draftWarnings": 61,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 8,
+      "exerciseCount": 6,
+      "responseCount": 28,
+      "imageCount": 23,
+      "semanticErrors": 0,
+      "draftWarnings": 84,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 9,
+      "exerciseCount": 6,
+      "responseCount": 20,
+      "imageCount": 7,
+      "semanticErrors": 0,
+      "draftWarnings": 57,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 10,
+      "exerciseCount": 7,
+      "responseCount": 26,
+      "imageCount": 7,
+      "semanticErrors": 0,
+      "draftWarnings": 71,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 11,
+      "exerciseCount": 6,
+      "responseCount": 21,
+      "imageCount": 10,
+      "semanticErrors": 0,
+      "draftWarnings": 73,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 12,
+      "exerciseCount": 8,
+      "responseCount": 24,
+      "imageCount": 4,
+      "semanticErrors": 0,
+      "draftWarnings": 66,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 13,
+      "exerciseCount": 6,
+      "responseCount": 26,
+      "imageCount": 5,
+      "semanticErrors": 0,
+      "draftWarnings": 69,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 14,
+      "exerciseCount": 7,
+      "responseCount": 32,
+      "imageCount": 15,
+      "semanticErrors": 0,
+      "draftWarnings": 80,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    },
+    {
+      "lessonId": 15,
+      "exerciseCount": 8,
+      "responseCount": 25,
+      "imageCount": 14,
+      "semanticErrors": 0,
+      "draftWarnings": 77,
+      "jsJsonEqual": true,
+      "readyRejected": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Node.js: kiểm tra cú pháp hai JS thành công.
+Node.js: DATA bài 01 từ Listening_Lesson_01_Completed.json, 6 Track / 34 Response / 29 tài nguyên. 34 đáp án đúng và 34 bỏ trống, mapping CD2, chuẩn hóa số/giờ/điện thoại, O/X, matching, multi-choice, unverified, JS parser: PASS.
+Chromium headless: nạp HTML/CSS/JS bằng set_content và mock fetch cho DATA (môi trường chặn truy cập localhost/http). 6 Track được thao tác và chấm 5/5, 6/6, 4/4, 2/2, 15/15, 2/2. Sai đáp án, reset, chiều rộng 375px: PASS. Không phát hiện lỗi JS trong ca thử.
+Chưa kiểm tra tài nguyên ảnh/MP3 thực tế, HTTP server Windows hoặc tích hợp giao diện chính. Không bao gồm MP3/ảnh/JS DATA trong ZIP.

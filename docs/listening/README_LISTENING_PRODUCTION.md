@@ -1,0 +1,26 @@
+# Korean Mastery V3 — Listening Lab chính thức 1.0
+
+## Cài đặt
+1. Sao lưu dự án hoặc commit Git. Sao lưu `data/listening/workspace/` và `data/listening/lesson-*.js` hiện có.
+2. Giải nén gói ZIP vào thư mục gốc Korean_Mastery_V3, giữ nguyên cấu trúc và đồng ý ghi đè file trong gói. Không xóa thư mục cũ.
+3. Chạy `INSTALL_LISTENING.bat` ở thư mục gốc hoặc từ PowerShell chạy `python tools/install-listening-nav.py`. Script chỉ thêm `<a href="./listening.html">Luyện nghe</a>` trong `nav.mainnav` của index.html hiện tại, không thay file index bằng một phiên bản cũ. Script tạo `index.before-listening.html.bak` (hoặc tên đánh số nếu đã có), chạy lại không chèn trùng. Nếu không tìm thấy `nav.mainnav` thì dừng, tự thêm thẻ link vào thanh điều hướng. Không cần sửa study-ui, engine hoặc CSS chung. Nếu Python chưa có, dùng cách thêm link thủ công. Trang chính thức là trang riêng có header điều hướng thống nhất với web chính, không dùng iframe.
+4. Mở web bằng Live Server hoặc `python -m http.server 8770 --bind 127.0.0.1` ở thư mục gốc. Mở `http://127.0.0.1:8770/index.html` và chọn Luyện nghe. Trực tiếp: `http://127.0.0.1:8770/listening.html`. Không mở bằng `file://` vì cần fetch JS dữ liệu. Nếu có Live Server đang chạy, giữ nguyên cổng của nó. Ctrl+F5 nếu cache cũ.
+5. GitHub Pages: commit các file mới/cập nhật và index.html sau khi chạy script; không cần API, build, npm hay backend. Không commit file `.bak` nếu không muốn. Đảm bảo DATA ready, ảnh và MP3 có trong repo với đúng tên/case. Chỉ công bố nội dung bạn có quyền sử dụng.
+
+## DATA
+- Không ghi đè `data/listening/workspace/`, `data/listening/lesson-01.js` hoặc các JS ready đã xuất, không ghi đè tài nguyên. Giữ trang `listening-test.html` cũ để đối chiếu.
+- 14 khung JSON bài 02–15: `tools/listening-studio/templates/lesson-02.json` … `lesson-15.json`. 14 khung JS tương ứng `data/listening/drafts/lesson-02.js` … `lesson-15.js` chỉ làm khung, không phải bản đã xuất. 98 Track, 391 Response, 279 trường `translation`, 98 khung `transcript`. Không tự tạo câu tiếng Hàn, lời thoại, bản dịch hay đáp án chưa đối chiếu giáo trình.
+- Từng block có `translation: null` (có thể nhập tiếng Việt). Từng exercise có transcript unverified với một segment rỗng, sourcePages null; nhập thêm segment theo giáo trình và xác minh. Không nhập mốc thời gian nếu không có. Bản dịch câu điền khuyết phải giữ ô trống, không làm lộ đáp án. Khi bản dịch rỗng, nút dịch không xuất hiện; khi chưa có lời thoại tiếng Hàn, không xuất hiện nút xem transcript dù đã đủ lượt nghe.
+- DATA Studio 2.2.1 giữ Schema 2.0.0, hydrate bản nháp cũ: thêm translation nếu thiếu, tạo transcript rỗng cho bài 02–15 nếu null, không ghi đè nội dung. Các trường bổ trợ vẫn tùy chọn. Bài 01 giữ nguyên và nút nạp bản dịch mẫu còn dùng được. Bản nháp localStorage giữ nguyên key. Cập nhật từng bài: mở bản nháp trên đĩa (nếu có) / chọn khung; nhập nội dung, ảnh, đáp án, transcript, bản dịch; lưu nháp; quét tài nguyên, kiểm định; xuất JS chính thức.
+- Trang listening.html chỉ tìm `data/listening/lesson-NN.js`, kiểm tra trạng thái ready, Schema, semantic, danh mục Track và đáp án verified. Không dùng draft thay cho ready, không chạy eval. Bài chưa có file ready sẽ báo chưa sẵn sàng và xóa giao diện của bài cũ. Không cần sửa mã nguồn khi xuất thêm bài.
+- Audio CD1 = số Track, CD2 = số Track + 84. 153 file audio tại `assets/audio/listening/beginner-01/001.mp3` … `153.mp3`; ảnh tại `assets/images/listening/lesson-NN/`.
+
+## Tính năng và quy tắc
+- Chọn bài/Track theo mục, phát MP3, tốc độ 0.75/1/1.25/1.5, điều hướng, kiểm tra tài nguyên HTTP. Hiển thị content/example/group/question/inline/table; text-input, single/multiple-choice, true-false, matching nhiều cột. Matching chọn hai phần tử ở cột liên tiếp, bấm chip để bỏ liên kết. Chấm điểm theo Response, hỗ trợ biến thể accepted, integer/phone/time/text, matching exact hoặc edge-partial theo DATA.
+- Đếm lượt hoàn thành tuần tự từ đầu đến cuối bằng các sự kiện media, chống tua. Tạm dừng/tiếp tục và đổi tốc độ hợp lệ. Trước khi nộp cần 3 lượt hoàn chỉnh; sau nộp lời thoại xem được để ôn (giữ chính sách thử nghiệm). Chuyển bài/Track, tải lại hoặc làm lại reset bộ đếm; có xác nhận nếu đang làm. Bản dịch có thể mở ngay, không phụ thuộc lượt nghe. Không có API, không kiểm tra người học có thực sự nghe; dữ liệu JS tĩnh có thể xem qua DevTools, không phải hệ chống gian lận bảo mật.
+- Nộp thiếu câu có xác nhận. Khóa câu trả lời sau nộp, hiện đáp án, điểm và phân loại đúng/sai/partial/blank. Tiến độ tự tính theo lần nộp, 104 Track trong catalog, số lần làm và trung bình tỷ lệ điểm tốt nhất trên các Track đã nộp. Lưu tóm tắt cục bộ `km-listening-history-v1`; không đồng bộ tài khoản và chưa hợp nhất Dashboard, xuất/nhập, reset của phần học cũ. Không lưu đáp án chưa nộp; lịch sử có thể mất khi xóa dữ liệu trình duyệt; điểm lịch sử cũ chưa tự vô hiệu nếu DATA sửa đáp án.
+
+## Kiểm thử
+`node docs/listening/test-production.cjs` (khung + engine + gate)
+`node docs/listening/test-production.cjs data/listening/lesson-01.js` (thêm kiểm thử bài 01; mong đợi 34 Response, 29 tài nguyên đúng cấu trúc gốc)
+Xem `TEST_LISTENING_PRODUCTION.txt` để biết phạm vi kiểm thử. Dùng kiểm tra tài nguyên trên trang web và phát file thực tế để nghiệm thu trên máy của bạn.

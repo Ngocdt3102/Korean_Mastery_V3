@@ -1,0 +1,6 @@
+PASS — Node: logic chấm điểm gốc 34 Response bài 01, mapping, normalization, matching, multiple choice, O/X, JS parser.
+PASS — JSON Schema Draft 2020-12: 15 khung cũ + 15 khung thêm translation:null, DATA bài 01 trước/sau bổ sung bản dịch.
+PASS — Node: 3 lượt trọn vẹn, pause/resume, đổi tốc độ, tua, duplicate ended, reset, submit.
+PASS — Chromium (MP3 mẫu ngắn qua Blob URL): tua gần cuối không tính; nghe 3 lần thực tế (1 lần pause/resume) mở khóa đúng lượt 3; làm lại reset; lời thoại sau nộp; bản dịch có ngay khi chưa nghe.
+PASS — Chromium Studio (fetch/storage mô phỏng): nạp 8 bản dịch mẫu, giữ nguyên toàn bộ 34 Response và transcript, nạp lại không ghi đè, preview hiện 4 bản dịch Track 007. Không có pageerror trong các luồng thử.
+LIMIT — HTTP navigation bị chặn bởi môi trường, quyền ghi Windows và MP3/ảnh thật chưa kiểm thử trong đợt này. Không kiểm định học thuật lại nội dung DATA gốc.
