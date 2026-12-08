@@ -1,10428 +1,2568 @@
+// Korean Mastery V3 | Compact Vocabulary | Bài 08
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_08 = [
   {
-    id: "VL-08-001",
-    lesson: 8,
-    lessons: [8],
-    order: 1,
-    level: "beginner-1",
-    word: "가지",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cà tím"],
-    summary: "Cà tím; khác 가지 chỉ loại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["가지"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 7,
-        meaning: "cà tím",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cà tím; khác 가지 chỉ loại."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가지를 볶습니다.",
-        vietnamese: "Tôi xào cà tím.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가지 요리",
-        vietnamese: "món cà tím",
-      },
-      {
-        korean: "가지볶음",
-        vietnamese: "cà tím xào",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cà tím; khác 가지 chỉ loại.",
-      },
-    ],
-    keyTakeaways: ["Cà tím; khác 가지 chỉ loại."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가지를 볶습니다. — Tôi xào cà tím.",
-      },
-    ],
-    searchKeywords: ["가지", "cà tím"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cà tím",
-        explanation: "Cà tím; khác 가지 chỉ loại.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-002",
-    lesson: 8,
-    lessons: [8],
-    order: 2,
-    level: "beginner-1",
-    word: "갈비",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sườn"],
-    summary: "Xương sườn hoặc thịt sườn, không nhất thiết đã nướng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["갈비"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 8,
-        meaning: "sườn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-06-002"],
-    description: ["Xương sườn hoặc thịt sườn, không nhất thiết đã nướng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "갈비를 구워 먹습니다.",
-        vietnamese: "Tôi nướng sườn ăn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "갈비를 굽다",
-        vietnamese: "nướng sườn",
-      },
-      {
-        korean: "돼지갈비",
-        vietnamese: "sườn lợn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Xương sườn hoặc thịt sườn, không nhất thiết đã nướng.",
-      },
-    ],
-    keyTakeaways: ["Xương sườn hoặc thịt sườn, không nhất thiết đã nướng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "갈비를 구워 먹습니다. — Tôi nướng sườn ăn.",
-      },
-    ],
-    searchKeywords: ["갈비", "sườn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sườn",
-        explanation: "Xương sườn hoặc thịt sườn, không nhất thiết đã nướng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-003",
-    lesson: 8,
-    lessons: [8],
-    order: 3,
-    level: "beginner-1",
-    word: "갈비탕",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["canh sườn bò"],
-    summary: "Canh nấu từ sườn bò.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["갈비탕"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 9,
-        meaning: "canh sườn bò",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Canh nấu từ sườn bò."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "갈비탕 한 그릇 주세요.",
-        vietnamese: "Cho tôi một bát canh sườn bò.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "갈비탕을 먹다",
-        vietnamese: "ăn canh sườn",
-      },
-      {
-        korean: "갈비탕 한 그릇",
-        vietnamese: "một bát canh sườn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Canh nấu từ sườn bò.",
-      },
-    ],
-    keyTakeaways: ["Canh nấu từ sườn bò."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "갈비탕 한 그릇 주세요. — Cho tôi một bát canh sườn bò.",
-      },
-    ],
-    searchKeywords: ["갈비탕", "canh sườn bò"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "canh sườn bò",
-        explanation: "Canh nấu từ sườn bò.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-004",
-    lesson: 8,
-    lessons: [8],
-    order: 4,
-    level: "beginner-1",
-    word: "계산서",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phiếu tính tiền"],
-    summary: "Phiếu kê số tiền phải trả; khác 영수증 xác nhận đã thanh toán.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["계산서"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 10,
-        meaning: "phiếu tính tiền",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phiếu kê số tiền phải trả; khác 영수증 xác nhận đã thanh toán."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "계산서 좀 주세요.",
-        vietnamese: "Cho tôi xin hóa đơn tính tiền.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "계산서를 받다",
-        vietnamese: "nhận phiếu tính tiền",
-      },
-      {
-        korean: "계산서를 확인하다",
-        vietnamese: "kiểm tra hóa đơn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phiếu kê số tiền phải trả; khác 영수증 xác nhận đã thanh toán.",
-      },
-    ],
-    keyTakeaways: ["Phiếu kê số tiền phải trả; khác 영수증 xác nhận đã thanh toán."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "계산서 좀 주세요. — Cho tôi xin hóa đơn tính tiền.",
-      },
-    ],
-    searchKeywords: ["계산서", "phiếu tính tiền"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phiếu tính tiền",
-        explanation: "Phiếu kê số tiền phải trả; khác 영수증 xác nhận đã thanh toán.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-005",
-    lesson: 8,
-    lessons: [8],
-    order: 5,
-    level: "beginner-1",
-    word: "고기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thịt"],
-    summary: "Thịt nói chung; tùy ngữ cảnh có thể chỉ thịt cá.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["고기"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 11,
-        meaning: "thịt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thịt nói chung; tùy ngữ cảnh có thể chỉ thịt cá."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 고기를 좋아합니다.",
-        vietnamese: "Tôi thích thịt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "고기를 굽다",
-        vietnamese: "nướng thịt",
-      },
-      {
-        korean: "고기 요리",
-        vietnamese: "món thịt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thịt nói chung; tùy ngữ cảnh có thể chỉ thịt cá.",
-      },
-    ],
-    keyTakeaways: ["Thịt nói chung; tùy ngữ cảnh có thể chỉ thịt cá."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 고기를 좋아합니다. — Tôi thích thịt.",
-      },
-    ],
-    searchKeywords: ["고기", "thịt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thịt",
-        explanation: "Thịt nói chung; tùy ngữ cảnh có thể chỉ thịt cá.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-006",
-    lesson: 8,
-    lessons: [8],
-    order: 6,
-    level: "beginner-1",
-    word: "고추",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ớt"],
-    summary: "Quả ớt, không đồng nhất với 고춧가루 là bột ớt.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["고추"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 12,
-        meaning: "ớt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Quả ớt, không đồng nhất với 고춧가루 là bột ớt."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "고추가 아주 맵습니다.",
-        vietnamese: "Ớt rất cay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "고추를 넣다",
-        vietnamese: "cho ớt vào",
-      },
-      {
-        korean: "고추를 썰다",
-        vietnamese: "thái ớt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Quả ớt, không đồng nhất với 고춧가루 là bột ớt.",
-      },
-    ],
-    keyTakeaways: ["Quả ớt, không đồng nhất với 고춧가루 là bột ớt."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "고추가 아주 맵습니다. — Ớt rất cay.",
-      },
-    ],
-    searchKeywords: ["고추", "ớt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ớt",
-        explanation: "Quả ớt, không đồng nhất với 고춧가루 là bột ớt.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-007",
-    lesson: 8,
-    lessons: [8],
-    order: 7,
-    level: "beginner-1",
-    word: "국",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["canh"],
-    summary: "Món canh có nước dùng; 찌개 thường đậm và nhiều nguyên liệu hơn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["국"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 14,
-        meaning: "canh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Món canh có nước dùng; 찌개 thường đậm và nhiều nguyên liệu hơn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "국이 뜨겁습니다.",
-        vietnamese: "Canh nóng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국을 끓이다",
-        vietnamese: "nấu canh",
-      },
-      {
-        korean: "국 한 그릇",
-        vietnamese: "một bát canh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Món canh có nước dùng; 찌개 thường đậm và nhiều nguyên liệu hơn.",
-      },
-    ],
-    keyTakeaways: ["Món canh có nước dùng; 찌개 thường đậm và nhiều nguyên liệu hơn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "국이 뜨겁습니다. — Canh nóng.",
-      },
-    ],
-    searchKeywords: ["국", "canh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "canh",
-        explanation: "Món canh có nước dùng; 찌개 thường đậm và nhiều nguyên liệu hơn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-008",
-    lesson: 8,
-    lessons: [8],
-    order: 8,
-    level: "beginner-1",
-    word: "국수",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mì, bún"],
-    summary: "Mì sợi hoặc món mì; không nhất thiết là bún gạo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["국수"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 15,
-        meaning: "mì, bún",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mì sợi hoặc món mì; không nhất thiết là bún gạo."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "점심에 국수를 먹습니다.",
-        vietnamese: "Tôi ăn mì vào bữa trưa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국수를 삶다",
-        vietnamese: "luộc mì",
-      },
-      {
-        korean: "국수 한 그릇",
-        vietnamese: "một bát mì",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mì sợi hoặc món mì; không nhất thiết là bún gạo.",
-      },
-    ],
-    keyTakeaways: ["Mì sợi hoặc món mì; không nhất thiết là bún gạo."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "점심에 국수를 먹습니다. — Tôi ăn mì vào bữa trưa.",
-      },
-    ],
-    searchKeywords: ["국수", "mì, bún"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mì, bún",
-        explanation: "Mì sợi hoặc món mì; không nhất thiết là bún gạo.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-009",
-    lesson: 8,
-    lessons: [8],
-    order: 9,
-    level: "beginner-1",
-    word: "금연석",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["chỗ cấm hút thuốc"],
-    summary: "Chỗ ngồi dành cho khu vực không hút thuốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["금연석"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 16,
-        meaning: "chỗ cấm hút thuốc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chỗ ngồi dành cho khu vực không hút thuốc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "금연석이 있습니까?",
-        vietnamese: "Có chỗ không hút thuốc không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "금연석을 예약하다",
-        vietnamese: "đặt chỗ không hút thuốc",
-      },
-      {
-        korean: "금연석에 앉다",
-        vietnamese: "ngồi chỗ không hút thuốc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỗ ngồi dành cho khu vực không hút thuốc.",
-      },
-    ],
-    keyTakeaways: ["Chỗ ngồi dành cho khu vực không hút thuốc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "금연석이 있습니까? — Có chỗ không hút thuốc không?",
-      },
-    ],
-    searchKeywords: ["금연석", "chỗ cấm hút thuốc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chỗ cấm hút thuốc",
-        explanation: "Chỗ ngồi dành cho khu vực không hút thuốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-010",
-    lesson: 8,
-    lessons: [8],
-    order: 10,
-    level: "beginner-1",
-    word: "김치",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["kim chi"],
-    summary: "Rau củ muối lên men kiểu Hàn, không chỉ cải thảo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["김치"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 17,
-        meaning: "kim chi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Rau củ muối lên men kiểu Hàn, không chỉ cải thảo."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "김치를 조금 먹습니다.",
-        vietnamese: "Tôi ăn một ít kim chi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "김치를 담그다",
-        vietnamese: "muối kim chi",
-      },
-      {
-        korean: "배추김치",
-        vietnamese: "kim chi cải thảo",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Rau củ muối lên men kiểu Hàn, không chỉ cải thảo.",
-      },
-    ],
-    keyTakeaways: ["Rau củ muối lên men kiểu Hàn, không chỉ cải thảo."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "김치를 조금 먹습니다. — Tôi ăn một ít kim chi.",
-      },
-    ],
-    searchKeywords: ["김치", "kim chi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kim chi",
-        explanation: "Rau củ muối lên men kiểu Hàn, không chỉ cải thảo.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-011",
-    lesson: 8,
-    lessons: [8],
-    order: 11,
-    level: "beginner-1",
-    word: "김치찌개",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["canh kim chi"],
-    summary: "Món hầm kim chi, thường có vị đậm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["김치찌개"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 18,
-        meaning: "canh kim chi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Món hầm kim chi, thường có vị đậm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "김치찌개를 주문합니다.",
-        vietnamese: "Tôi gọi món canh kim chi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "김치찌개를 끓이다",
-        vietnamese: "nấu canh kim chi",
-      },
-      {
-        korean: "김치찌개 한 그릇",
-        vietnamese: "một bát canh kim chi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Món hầm kim chi, thường có vị đậm.",
-      },
-    ],
-    keyTakeaways: ["Món hầm kim chi, thường có vị đậm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "김치찌개를 주문합니다. — Tôi gọi món canh kim chi.",
-      },
-    ],
-    searchKeywords: ["김치찌개", "canh kim chi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "canh kim chi",
-        explanation: "Món hầm kim chi, thường có vị đậm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-012",
-    lesson: 8,
-    lessons: [8, 10],
-    order: 12,
-    level: "beginner-1",
-    word: "남편",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["chồng"],
-    summary: "Chồng; không phải cách gọi chung mọi người đàn ông.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["남편"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 19,
-        meaning: "chồng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-      {
-        sheet: "10 Gia đình",
-        row: 22,
-        meaning: "chồng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/10",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chồng; không phải cách gọi chung mọi người đàn ông."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "남편은 요리를 잘합니다.",
-        vietnamese: "Chồng tôi nấu ăn giỏi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "제 남편",
-        vietnamese: "chồng tôi",
-      },
-      {
-        korean: "남편과 같이",
-        vietnamese: "cùng chồng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chồng; không phải cách gọi chung mọi người đàn ông.",
-      },
-    ],
-    keyTakeaways: ["Chồng; không phải cách gọi chung mọi người đàn ông."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "남편은 요리를 잘합니다. — Chồng tôi nấu ăn giỏi.",
-      },
-    ],
-    searchKeywords: ["남편", "chồng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chồng",
-        explanation: "Chồng; không phải cách gọi chung mọi người đàn ông.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-013",
-    lesson: 8,
-    lessons: [8],
-    order: 13,
-    level: "beginner-1",
-    word: "냉면",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mì lạnh"],
-    summary: "Mì lạnh, gồm các kiểu có nước hoặc trộn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["냉면"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 20,
-        meaning: "mì lạnh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mì lạnh, gồm các kiểu có nước hoặc trộn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여름에 냉면을 자주 먹습니다.",
-        vietnamese: "Mùa hè tôi thường ăn mì lạnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "물냉면",
-        vietnamese: "mì lạnh nước",
-      },
-      {
-        korean: "비빔냉면",
-        vietnamese: "mì lạnh trộn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mì lạnh, gồm các kiểu có nước hoặc trộn.",
-      },
-    ],
-    keyTakeaways: ["Mì lạnh, gồm các kiểu có nước hoặc trộn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여름에 냉면을 자주 먹습니다. — Mùa hè tôi thường ăn mì lạnh.",
-      },
-    ],
-    searchKeywords: ["냉면", "mì lạnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mì lạnh",
-        explanation: "Mì lạnh, gồm các kiểu có nước hoặc trộn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-014",
-    lesson: 8,
-    lessons: [8],
-    order: 14,
-    level: "beginner-1",
-    word: "녹차",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["trà xanh"],
-    summary: "Trà xanh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["녹차"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 21,
-        meaning: "trà xanh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trà xanh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "녹차를 마십니다.",
-        vietnamese: "Tôi uống trà xanh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "녹차 한 잔",
-        vietnamese: "một tách trà xanh",
-      },
-      {
-        korean: "따뜻한 녹차",
-        vietnamese: "trà xanh ấm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trà xanh.",
-      },
-    ],
-    keyTakeaways: ["Trà xanh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "녹차를 마십니다. — Tôi uống trà xanh.",
-      },
-    ],
-    searchKeywords: ["녹차", "trà xanh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trà xanh",
-        explanation: "Trà xanh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-015",
-    lesson: 8,
-    lessons: [8],
-    order: 15,
-    level: "beginner-1",
-    word: "닭고기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thịt gà"],
-    summary: "Thịt gà, phân biệt 닭 là con gà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["닭고기"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 22,
-        meaning: "thịt gà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thịt gà, phân biệt 닭 là con gà."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "닭고기를 넣습니다.",
-        vietnamese: "Tôi cho thịt gà vào.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "닭고기 요리",
-        vietnamese: "món thịt gà",
-      },
-      {
-        korean: "닭고기를 굽다",
-        vietnamese: "nướng thịt gà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thịt gà, phân biệt 닭 là con gà.",
-      },
-    ],
-    keyTakeaways: ["Thịt gà, phân biệt 닭 là con gà."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "닭고기를 넣습니다. — Tôi cho thịt gà vào.",
-      },
-    ],
-    searchKeywords: ["닭고기", "thịt gà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thịt gà",
-        explanation: "Thịt gà, phân biệt 닭 là con gà.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-016",
-    lesson: 8,
-    lessons: [8],
-    order: 16,
-    level: "beginner-1",
-    word: "돼지고기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thịt lợn"],
-    summary: "Thịt lợn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["돼지고기"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 23,
-        meaning: "thịt lợn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thịt lợn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "돼지고기를 좋아합니다.",
-        vietnamese: "Tôi thích thịt lợn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "돼지고기를 사다",
-        vietnamese: "mua thịt lợn",
-      },
-      {
-        korean: "돼지고기 요리",
-        vietnamese: "món thịt lợn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thịt lợn.",
-      },
-    ],
-    keyTakeaways: ["Thịt lợn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "돼지고기를 좋아합니다. — Tôi thích thịt lợn.",
-      },
-    ],
-    searchKeywords: ["돼지고기", "thịt lợn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thịt lợn",
-        explanation: "Thịt lợn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-017",
-    lesson: 8,
-    lessons: [8],
-    order: 17,
-    level: "beginner-1",
-    word: "된장찌개",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["canh tương đậu"],
-    summary: "Món hầm nấu với tương đậu 된장.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["된장찌개"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 24,
-        meaning: "canh tương đậu",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Món hầm nấu với tương đậu 된장."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "된장찌개가 맛있습니다.",
-        vietnamese: "Canh tương đậu ngon.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "된장찌개를 끓이다",
-        vietnamese: "nấu canh tương đậu",
-      },
-      {
-        korean: "된장찌개를 주문하다",
-        vietnamese: "gọi canh tương đậu",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Món hầm nấu với tương đậu 된장.",
-      },
-    ],
-    keyTakeaways: ["Món hầm nấu với tương đậu 된장."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "된장찌개가 맛있습니다. — Canh tương đậu ngon.",
-      },
-    ],
-    searchKeywords: ["된장찌개", "canh tương đậu"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "canh tương đậu",
-        explanation: "Món hầm nấu với tương đậu 된장.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-018",
-    lesson: 8,
-    lessons: [8],
-    order: 18,
-    level: "beginner-1",
-    word: "떡",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bánh gạo"],
-    summary: "Bánh làm từ gạo hoặc bột ngũ cốc kiểu Hàn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["떡"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 25,
-        meaning: "bánh gạo",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bánh làm từ gạo hoặc bột ngũ cốc kiểu Hàn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "생일에 떡을 먹습니다.",
-        vietnamese: "Tôi ăn bánh gạo vào sinh nhật.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "떡을 만들다",
-        vietnamese: "làm bánh gạo",
-      },
-      {
-        korean: "떡 한 조각",
-        vietnamese: "một miếng bánh gạo",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bánh làm từ gạo hoặc bột ngũ cốc kiểu Hàn.",
-      },
-    ],
-    keyTakeaways: ["Bánh làm từ gạo hoặc bột ngũ cốc kiểu Hàn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "생일에 떡을 먹습니다. — Tôi ăn bánh gạo vào sinh nhật.",
-      },
-    ],
-    searchKeywords: ["떡", "bánh gạo"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bánh gạo",
-        explanation: "Bánh làm từ gạo hoặc bột ngũ cốc kiểu Hàn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-019",
-    lesson: 8,
-    lessons: [8],
-    order: 19,
-    level: "beginner-1",
-    word: "라면",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mì ăn liền"],
-    summary: "Mì ăn liền kiểu Hàn trong ngữ cảnh thông thường.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["라면"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 26,
-        meaning: "mì ăn liền",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mì ăn liền kiểu Hàn trong ngữ cảnh thông thường."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "라면을 끓입니다.",
-        vietnamese: "Tôi nấu mì ăn liền.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "라면 한 봉지",
-        vietnamese: "một gói mì",
-      },
-      {
-        korean: "라면을 먹다",
-        vietnamese: "ăn mì",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mì ăn liền kiểu Hàn trong ngữ cảnh thông thường.",
-      },
-    ],
-    keyTakeaways: ["Mì ăn liền kiểu Hàn trong ngữ cảnh thông thường."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "라면을 끓입니다. — Tôi nấu mì ăn liền.",
-      },
-    ],
-    searchKeywords: ["라면", "mì ăn liền"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mì ăn liền",
-        explanation: "Mì ăn liền kiểu Hàn trong ngữ cảnh thông thường.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-020",
-    lesson: 8,
-    lessons: [8],
-    order: 20,
-    level: "beginner-1",
-    word: "레몬",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["chanh vàng"],
-    summary: "Chanh vàng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["레몬"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 27,
-        meaning: "chanh vàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chanh vàng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "레몬은 아주 십니다.",
-        vietnamese: "Chanh vàng rất chua.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "레몬즙",
-        vietnamese: "nước cốt chanh",
-      },
-      {
-        korean: "레몬을 넣다",
-        vietnamese: "cho chanh vào",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chanh vàng.",
-      },
-    ],
-    keyTakeaways: ["Chanh vàng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "레몬은 아주 십니다. — Chanh vàng rất chua.",
-      },
-    ],
-    searchKeywords: ["레몬", "chanh vàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chanh vàng",
-        explanation: "Chanh vàng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-021",
-    lesson: 8,
-    lessons: [8],
-    order: 21,
-    level: "beginner-1",
-    word: "맛",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["vị"],
-    summary: "Vị, hương vị của thức ăn; còn có nghĩa bóng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=66228",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 28,
-        meaning: "vị",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Vị, hương vị của thức ăn; còn có nghĩa bóng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 음식은 맛이 좋습니다.",
-        vietnamese: "Món này có vị ngon.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맛을 보다",
-        vietnamese: "nếm thử",
-      },
-      {
-        korean: "맛이 나다",
-        vietnamese: "có vị",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Vị, hương vị của thức ăn; còn có nghĩa bóng.",
-      },
-    ],
-    keyTakeaways: ["Vị, hương vị của thức ăn; còn có nghĩa bóng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 음식은 맛이 좋습니다. — Món này có vị ngon.",
-      },
-    ],
-    searchKeywords: ["맛", "vị"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vị",
-        explanation: "Vị, hương vị của thức ăn; còn có nghĩa bóng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-022",
-    lesson: 8,
-    lessons: [8],
-    order: 22,
-    level: "beginner-1",
-    word: "맥주",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bia"],
-    summary: "Bia.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["맥주"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 29,
-        meaning: "bia",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bia."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "맥주 두 잔을 주문했습니다.",
-        vietnamese: "Tôi đã gọi hai ly bia.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맥주 한 병",
-        vietnamese: "một chai bia",
-      },
-      {
-        korean: "맥주를 마시다",
-        vietnamese: "uống bia",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bia.",
-      },
-    ],
-    keyTakeaways: ["Bia."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "맥주 두 잔을 주문했습니다. — Tôi đã gọi hai ly bia.",
-      },
-    ],
-    searchKeywords: ["맥주", "bia"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bia",
-        explanation: "Bia.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-023",
-    lesson: 8,
-    lessons: [8],
-    order: 23,
-    level: "beginner-1",
-    word: "메뉴",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thực đơn"],
-    summary: "Thực đơn hoặc món lựa chọn trong thực đơn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["메뉴"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 30,
-        meaning: "thực đơn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thực đơn hoặc món lựa chọn trong thực đơn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "메뉴 좀 보여 주세요.",
-        vietnamese: "Cho tôi xem thực đơn.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "메뉴를 고르다",
-        vietnamese: "chọn món",
-      },
-      {
-        korean: "오늘의 메뉴",
-        vietnamese: "thực đơn hôm nay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thực đơn hoặc món lựa chọn trong thực đơn.",
-      },
-    ],
-    keyTakeaways: ["Thực đơn hoặc món lựa chọn trong thực đơn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "메뉴 좀 보여 주세요. — Cho tôi xem thực đơn.",
-      },
-    ],
-    searchKeywords: ["메뉴", "thực đơn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thực đơn",
-        explanation: "Thực đơn hoặc món lựa chọn trong thực đơn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-024",
-    lesson: 8,
-    lessons: [8],
-    order: 24,
-    level: "beginner-1",
-    word: "물",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nước"],
-    summary: "Nước.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["물"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 31,
-        meaning: "nước",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nước."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "물 한 잔 주세요.",
-        vietnamese: "Cho tôi một ly nước.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "물을 마시다",
-        vietnamese: "uống nước",
-      },
-      {
-        korean: "찬물",
-        vietnamese: "nước lạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nước.",
-      },
-    ],
-    keyTakeaways: ["Nước."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "물 한 잔 주세요. — Cho tôi một ly nước.",
-      },
-    ],
-    searchKeywords: ["물", "nước"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nước",
-        explanation: "Nước.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-025",
-    lesson: 8,
-    lessons: [8],
-    order: 25,
-    level: "beginner-1",
-    word: "물냉면",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mì lạnh nước"],
-    summary: "Mì lạnh có nước dùng lạnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["물냉면"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 32,
-        meaning: "mì lạnh nước",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mì lạnh có nước dùng lạnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "물냉면을 먹고 싶습니다.",
-        vietnamese: "Tôi muốn ăn mì lạnh nước.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "물냉면을 주문하다",
-        vietnamese: "gọi mì lạnh nước",
-      },
-      {
-        korean: "시원한 물냉면",
-        vietnamese: "mì lạnh nước mát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mì lạnh có nước dùng lạnh.",
-      },
-    ],
-    keyTakeaways: ["Mì lạnh có nước dùng lạnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "물냉면을 먹고 싶습니다. — Tôi muốn ăn mì lạnh nước.",
-      },
-    ],
-    searchKeywords: ["물냉면", "mì lạnh nước"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mì lạnh nước",
-        explanation: "Mì lạnh có nước dùng lạnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-026",
-    lesson: 8,
-    lessons: [8],
-    order: 26,
-    level: "beginner-1",
-    word: "반찬",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["món ăn kèm"],
-    summary: "Món ăn kèm cơm; không nhất thiết là món khai vị.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["반찬"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 33,
-        meaning: "món ăn kèm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Món ăn kèm cơm; không nhất thiết là món khai vị."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "반찬이 여러 가지 있습니다.",
-        vietnamese: "Có nhiều loại món ăn kèm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "반찬을 만들다",
-        vietnamese: "làm món ăn kèm",
-      },
-      {
-        korean: "반찬을 더 주다",
-        vietnamese: "cho thêm món ăn kèm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Món ăn kèm cơm; không nhất thiết là món khai vị.",
-      },
-    ],
-    keyTakeaways: ["Món ăn kèm cơm; không nhất thiết là món khai vị."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "반찬이 여러 가지 있습니다. — Có nhiều loại món ăn kèm.",
-      },
-    ],
-    searchKeywords: ["반찬", "món ăn kèm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "món ăn kèm",
-        explanation: "Món ăn kèm cơm; không nhất thiết là món khai vị.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-027",
-    lesson: 8,
-    lessons: [8],
-    order: 27,
-    level: "beginner-1",
-    word: "밥",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cơm"],
-    summary: "Cơm đã nấu; cũng có thể chỉ bữa ăn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["밥"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 34,
-        meaning: "cơm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-05-010"],
-    description: ["Cơm đã nấu; cũng có thể chỉ bữa ăn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "같이 밥을 먹읍시다.",
-        vietnamese: "Chúng ta cùng ăn cơm nhé.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "밥을 짓다",
-        vietnamese: "nấu cơm",
-      },
-      {
-        korean: "밥 한 공기",
-        vietnamese: "một bát cơm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cơm đã nấu; cũng có thể chỉ bữa ăn.",
-      },
-    ],
-    keyTakeaways: ["Cơm đã nấu; cũng có thể chỉ bữa ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "같이 밥을 먹읍시다. — Chúng ta cùng ăn cơm nhé.",
-      },
-    ],
-    searchKeywords: ["밥", "cơm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cơm",
-        explanation: "Cơm đã nấu; cũng có thể chỉ bữa ăn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-028",
-    lesson: 8,
-    lessons: [8],
-    order: 28,
-    level: "beginner-1",
-    word: "볶음밥",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cơm chiên"],
-    summary: "Cơm rang hoặc cơm chiên.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["볶음밥"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 35,
-        meaning: "cơm chiên",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cơm rang hoặc cơm chiên."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "볶음밥을 주문했습니다.",
-        vietnamese: "Tôi đã gọi cơm chiên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "김치볶음밥",
-        vietnamese: "cơm chiên kim chi",
-      },
-      {
-        korean: "볶음밥을 만들다",
-        vietnamese: "làm cơm chiên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cơm rang hoặc cơm chiên.",
-      },
-    ],
-    keyTakeaways: ["Cơm rang hoặc cơm chiên."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "볶음밥을 주문했습니다. — Tôi đã gọi cơm chiên.",
-      },
-    ],
-    searchKeywords: ["볶음밥", "cơm chiên"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cơm chiên",
-        explanation: "Cơm rang hoặc cơm chiên.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-029",
-    lesson: 8,
-    lessons: [8],
-    order: 29,
-    level: "beginner-1",
-    word: "불고기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thịt bò ướp nướng"],
-    summary: "Thịt tẩm ướp chế biến kiểu bulgogi, thường là thịt bò.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["불고기"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 36,
-        meaning: "thịt bò ướp nướng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thịt tẩm ướp chế biến kiểu bulgogi, thường là thịt bò."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "불고기를 먹고 싶습니다.",
-        vietnamese: "Tôi muốn ăn bulgogi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "소불고기",
-        vietnamese: "bulgogi bò",
-      },
-      {
-        korean: "불고기를 굽다",
-        vietnamese: "nướng bulgogi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thịt tẩm ướp chế biến kiểu bulgogi, thường là thịt bò.",
-      },
-    ],
-    keyTakeaways: ["Thịt tẩm ướp chế biến kiểu bulgogi, thường là thịt bò."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "불고기를 먹고 싶습니다. — Tôi muốn ăn bulgogi.",
-      },
-    ],
-    searchKeywords: ["불고기", "thịt bò ướp nướng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thịt bò ướp nướng",
-        explanation: "Thịt tẩm ướp chế biến kiểu bulgogi, thường là thịt bò.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-030",
-    lesson: 8,
-    lessons: [8],
-    order: 30,
-    level: "beginner-1",
-    word: "비빔밥",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cơm trộn"],
-    summary: "Cơm trộn với rau và các nguyên liệu khác.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["비빔밥"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 37,
-        meaning: "cơm trộn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cơm trộn với rau và các nguyên liệu khác."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "비빔밥에 고추장을 넣습니다.",
-        vietnamese: "Tôi cho tương ớt vào cơm trộn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "비빔밥을 비비다",
-        vietnamese: "trộn cơm",
-      },
-      {
-        korean: "비빔밥 한 그릇",
-        vietnamese: "một bát cơm trộn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cơm trộn với rau và các nguyên liệu khác.",
-      },
-    ],
-    keyTakeaways: ["Cơm trộn với rau và các nguyên liệu khác."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "비빔밥에 고추장을 넣습니다. — Tôi cho tương ớt vào cơm trộn.",
-      },
-    ],
-    searchKeywords: ["비빔밥", "cơm trộn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cơm trộn",
-        explanation: "Cơm trộn với rau và các nguyên liệu khác.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-031",
-    lesson: 8,
-    lessons: [8],
-    order: 31,
-    level: "beginner-1",
-    word: "삼겹살",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thịt ba chỉ"],
-    summary: "Thịt ba chỉ lợn, thường dùng để nướng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["삼겹살"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 39,
-        meaning: "thịt ba chỉ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thịt ba chỉ lợn, thường dùng để nướng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구와 삼겹살을 먹습니다.",
-        vietnamese: "Tôi ăn thịt ba chỉ cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "삼겹살을 굽다",
-        vietnamese: "nướng ba chỉ",
-      },
-      {
-        korean: "삼겹살 구이",
-        vietnamese: "ba chỉ nướng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thịt ba chỉ lợn, thường dùng để nướng.",
-      },
-    ],
-    keyTakeaways: ["Thịt ba chỉ lợn, thường dùng để nướng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구와 삼겹살을 먹습니다. — Tôi ăn thịt ba chỉ cùng bạn.",
-      },
-    ],
-    searchKeywords: ["삼겹살", "thịt ba chỉ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thịt ba chỉ",
-        explanation: "Thịt ba chỉ lợn, thường dùng để nướng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-032",
-    lesson: 8,
-    lessons: [8],
-    order: 32,
-    level: "beginner-1",
-    word: "삼계탕",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["gà hầm sâm"],
-    summary: "Canh gà hầm với nhân sâm và các nguyên liệu khác.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["삼계탕"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 40,
-        meaning: "gà hầm sâm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Canh gà hầm với nhân sâm và các nguyên liệu khác."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여름에 삼계탕을 먹습니다.",
-        vietnamese: "Tôi ăn gà hầm sâm vào mùa hè.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "삼계탕을 끓이다",
-        vietnamese: "nấu gà hầm sâm",
-      },
-      {
-        korean: "삼계탕 한 그릇",
-        vietnamese: "một bát gà hầm sâm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Canh gà hầm với nhân sâm và các nguyên liệu khác.",
-      },
-    ],
-    keyTakeaways: ["Canh gà hầm với nhân sâm và các nguyên liệu khác."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여름에 삼계탕을 먹습니다. — Tôi ăn gà hầm sâm vào mùa hè.",
-      },
-    ],
-    searchKeywords: ["삼계탕", "gà hầm sâm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gà hầm sâm",
-        explanation: "Canh gà hầm với nhân sâm và các nguyên liệu khác.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-033",
-    lesson: 8,
-    lessons: [8],
-    order: 33,
-    level: "beginner-1",
-    word: "설탕",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["đường"],
-    summary: "Đường dùng làm gia vị.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["설탕"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 42,
-        meaning: "đường",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đường dùng làm gia vị."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "커피에 설탕을 넣습니다.",
-        vietnamese: "Tôi cho đường vào cà phê.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "설탕 한 숟가락",
-        vietnamese: "một thìa đường",
-      },
-      {
-        korean: "설탕을 빼다",
-        vietnamese: "bỏ đường",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đường dùng làm gia vị.",
-      },
-    ],
-    keyTakeaways: ["Đường dùng làm gia vị."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "커피에 설탕을 넣습니다. — Tôi cho đường vào cà phê.",
-      },
-    ],
-    searchKeywords: ["설탕", "đường"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đường",
-        explanation: "Đường dùng làm gia vị.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-034",
-    lesson: 8,
-    lessons: [8],
-    order: 34,
-    level: "beginner-1",
-    word: "소고기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thịt bò"],
-    summary: "Thịt bò; 쇠고기 cũng là cách gọi chuẩn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["소고기"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 43,
-        meaning: "thịt bò",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thịt bò; 쇠고기 cũng là cách gọi chuẩn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "소고기를 조금 샀습니다.",
-        vietnamese: "Tôi đã mua một ít thịt bò.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "소고기를 굽다",
-        vietnamese: "nướng thịt bò",
-      },
-      {
-        korean: "소고기 국",
-        vietnamese: "canh thịt bò",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thịt bò; 쇠고기 cũng là cách gọi chuẩn.",
-      },
-    ],
-    keyTakeaways: ["Thịt bò; 쇠고기 cũng là cách gọi chuẩn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "소고기를 조금 샀습니다. — Tôi đã mua một ít thịt bò.",
-      },
-    ],
-    searchKeywords: ["소고기", "thịt bò"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thịt bò",
-        explanation: "Thịt bò; 쇠고기 cũng là cách gọi chuẩn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-035",
-    lesson: 8,
-    lessons: [8],
-    order: 35,
-    level: "beginner-1",
-    word: "소금",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["muối"],
-    summary: "Muối ăn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["소금"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 44,
-        meaning: "muối",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Muối ăn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "국에 소금을 조금 넣습니다.",
-        vietnamese: "Tôi cho một ít muối vào canh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "소금을 넣다",
-        vietnamese: "cho muối",
-      },
-      {
-        korean: "소금 한 꼬집",
-        vietnamese: "một nhúm muối",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Muối ăn.",
-      },
-    ],
-    keyTakeaways: ["Muối ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "국에 소금을 조금 넣습니다. — Tôi cho một ít muối vào canh.",
-      },
-    ],
-    searchKeywords: ["소금", "muối"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "muối",
-        explanation: "Muối ăn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-036",
-    lesson: 8,
-    lessons: [8],
-    order: 36,
-    level: "beginner-1",
-    word: "수저",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thìa và đũa"],
-    summary: "Bộ thìa và đũa; cũng có thể chỉ thìa tùy nghĩa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["수저"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 46,
-        meaning: "thìa và đũa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bộ thìa và đũa; cũng có thể chỉ thìa tùy nghĩa."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "수저 좀 주세요.",
-        vietnamese: "Cho tôi xin thìa đũa.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수저를 놓다",
-        vietnamese: "đặt thìa đũa",
-      },
-      {
-        korean: "수저 한 벌",
-        vietnamese: "một bộ thìa đũa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bộ thìa và đũa; cũng có thể chỉ thìa tùy nghĩa.",
-      },
-    ],
-    keyTakeaways: ["Bộ thìa và đũa; cũng có thể chỉ thìa tùy nghĩa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수저 좀 주세요. — Cho tôi xin thìa đũa.",
-      },
-    ],
-    searchKeywords: ["수저", "thìa và đũa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thìa và đũa",
-        explanation: "Bộ thìa và đũa; cũng có thể chỉ thìa tùy nghĩa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-037",
-    lesson: 8,
-    lessons: [8],
-    order: 37,
-    level: "beginner-1",
-    word: "숟가락",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thìa, muỗng"],
-    summary: "Thìa, muỗng; cũng dùng đếm lượng chứa trong thìa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["숟가락"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 47,
-        meaning: "thìa, muỗng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thìa, muỗng; cũng dùng đếm lượng chứa trong thìa."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "숟가락으로 국을 먹습니다.",
-        vietnamese: "Tôi ăn canh bằng thìa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "숟가락을 들다",
-        vietnamese: "cầm thìa",
-      },
-      {
-        korean: "설탕 한 숟가락",
-        vietnamese: "một thìa đường",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thìa, muỗng; cũng dùng đếm lượng chứa trong thìa.",
-      },
-    ],
-    keyTakeaways: ["Thìa, muỗng; cũng dùng đếm lượng chứa trong thìa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "숟가락으로 국을 먹습니다. — Tôi ăn canh bằng thìa.",
-      },
-    ],
-    searchKeywords: ["숟가락", "thìa, muỗng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thìa, muỗng",
-        explanation: "Thìa, muỗng; cũng dùng đếm lượng chứa trong thìa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-038",
-    lesson: 8,
-    lessons: [8],
-    order: 38,
-    level: "beginner-1",
-    word: "식당",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà hàng"],
-    summary: "Nhà hàng, quán ăn hoặc phòng ăn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["식당"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 48,
-        meaning: "nhà hàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-02-024"],
-    description: ["Nhà hàng, quán ăn hoặc phòng ăn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학교 식당에서 점심을 먹습니다.",
-        vietnamese: "Tôi ăn trưa ở nhà ăn trường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "식당에 가다",
-        vietnamese: "đi quán ăn",
-      },
-      {
-        korean: "식당에서 먹다",
-        vietnamese: "ăn tại quán",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà hàng, quán ăn hoặc phòng ăn.",
-      },
-    ],
-    keyTakeaways: ["Nhà hàng, quán ăn hoặc phòng ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학교 식당에서 점심을 먹습니다. — Tôi ăn trưa ở nhà ăn trường.",
-      },
-    ],
-    searchKeywords: ["식당", "nhà hàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà hàng",
-        explanation: "Nhà hàng, quán ăn hoặc phòng ăn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-039",
-    lesson: 8,
-    lessons: [8, 10],
-    order: 39,
-    level: "beginner-1",
-    word: "아내",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["vợ"],
-    summary: "Vợ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아내"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 49,
-        meaning: "vợ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-      {
-        sheet: "10 Gia đình",
-        row: 42,
-        meaning: "vợ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/10",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Vợ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아내와 같이 저녁을 먹습니다.",
-        vietnamese: "Tôi ăn tối cùng vợ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "제 아내",
-        vietnamese: "vợ tôi",
-      },
-      {
-        korean: "아내와 함께",
-        vietnamese: "cùng vợ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Vợ.",
-      },
-    ],
-    keyTakeaways: ["Vợ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아내와 같이 저녁을 먹습니다. — Tôi ăn tối cùng vợ.",
-      },
-    ],
-    searchKeywords: ["아내", "vợ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vợ",
-        explanation: "Vợ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-040",
-    lesson: 8,
-    lessons: [8],
-    order: 40,
-    level: "beginner-1",
-    word: "아침",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bữa sáng"],
-    summary: "Buổi sáng hoặc bữa sáng tùy ngữ cảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아침"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 50,
-        meaning: "bữa sáng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-05-016"],
-    description: ["Buổi sáng hoặc bữa sáng tùy ngữ cảnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침을 먹습니다.",
-        vietnamese: "Tôi ăn sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아침 식사",
-        vietnamese: "bữa sáng",
-      },
-      {
-        korean: "아침에 일어나다",
-        vietnamese: "thức dậy buổi sáng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Buổi sáng hoặc bữa sáng tùy ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: ["Buổi sáng hoặc bữa sáng tùy ngữ cảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침을 먹습니다. — Tôi ăn sáng.",
-      },
-    ],
-    searchKeywords: ["아침", "bữa sáng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bữa sáng",
-        explanation: "Buổi sáng hoặc bữa sáng tùy ngữ cảnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-041",
-    lesson: 8,
-    lessons: [8],
-    order: 41,
-    level: "beginner-1",
-    word: "영수증",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["biên lai"],
-    summary: "Biên lai xác nhận đã nhận tiền; khác 계산서.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["영수증"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 51,
-        meaning: "biên lai",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Biên lai xác nhận đã nhận tiền; khác 계산서."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "영수증을 주세요.",
-        vietnamese: "Cho tôi xin biên lai.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "영수증을 받다",
-        vietnamese: "nhận biên lai",
-      },
-      {
-        korean: "영수증을 보관하다",
-        vietnamese: "giữ biên lai",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Biên lai xác nhận đã nhận tiền; khác 계산서.",
-      },
-    ],
-    keyTakeaways: ["Biên lai xác nhận đã nhận tiền; khác 계산서."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "영수증을 주세요. — Cho tôi xin biên lai.",
-      },
-    ],
-    searchKeywords: ["영수증", "biên lai"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "biên lai",
-        explanation: "Biên lai xác nhận đã nhận tiền; khác 계산서.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-042",
-    lesson: 8,
-    lessons: [8],
-    order: 42,
-    level: "beginner-1",
-    word: "음식",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thức ăn"],
-    summary: "Thức ăn, món ăn nói chung.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["음식"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 53,
-        meaning: "thức ăn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thức ăn, món ăn nói chung."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국 음식을 좋아합니다.",
-        vietnamese: "Tôi thích món Hàn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "음식을 만들다",
-        vietnamese: "làm thức ăn",
-      },
-      {
-        korean: "음식을 주문하다",
-        vietnamese: "gọi món",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thức ăn, món ăn nói chung.",
-      },
-    ],
-    keyTakeaways: ["Thức ăn, món ăn nói chung."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국 음식을 좋아합니다. — Tôi thích món Hàn.",
-      },
-    ],
-    searchKeywords: ["음식", "thức ăn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thức ăn",
-        explanation: "Thức ăn, món ăn nói chung.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-043",
-    lesson: 8,
-    lessons: [8],
-    order: 43,
-    level: "beginner-1",
-    word: "인삼차",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["trà sâm"],
-    summary: "Trà nhân sâm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["인삼차"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 54,
-        meaning: "trà sâm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trà nhân sâm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "인삼차를 마십니다.",
-        vietnamese: "Tôi uống trà sâm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "인삼차 한 잔",
-        vietnamese: "một tách trà sâm",
-      },
-      {
-        korean: "따뜻한 인삼차",
-        vietnamese: "trà sâm ấm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trà nhân sâm.",
-      },
-    ],
-    keyTakeaways: ["Trà nhân sâm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "인삼차를 마십니다. — Tôi uống trà sâm.",
-      },
-    ],
-    searchKeywords: ["인삼차", "trà sâm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trà sâm",
-        explanation: "Trà nhân sâm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-044",
-    lesson: 8,
-    lessons: [8],
-    order: 44,
-    level: "beginner-1",
-    word: "저녁",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bữa tối"],
-    summary: "Buổi tối hoặc bữa tối.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["저녁"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 55,
-        meaning: "bữa tối",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-05-022"],
-    description: ["Buổi tối hoặc bữa tối."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저녁을 먹고 집에 갑니다.",
-        vietnamese: "Tôi ăn tối rồi về nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "저녁 식사",
-        vietnamese: "bữa tối",
-      },
-      {
-        korean: "저녁에 만나다",
-        vietnamese: "gặp buổi tối",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Buổi tối hoặc bữa tối.",
-      },
-    ],
-    keyTakeaways: ["Buổi tối hoặc bữa tối."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저녁을 먹고 집에 갑니다. — Tôi ăn tối rồi về nhà.",
-      },
-    ],
-    searchKeywords: ["저녁", "bữa tối"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bữa tối",
-        explanation: "Buổi tối hoặc bữa tối.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-045",
-    lesson: 8,
-    lessons: [8],
-    order: 45,
-    level: "beginner-1",
-    word: "점심",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bữa trưa"],
-    summary: "Bữa trưa, cũng chỉ thời điểm ăn trưa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["점심"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 56,
-        meaning: "bữa trưa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-05-023"],
-    description: ["Bữa trưa, cũng chỉ thời điểm ăn trưa."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "점심을 먹었습니까?",
-        vietnamese: "Bạn ăn trưa chưa?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "점심시간",
-        vietnamese: "giờ ăn trưa",
-      },
-      {
-        korean: "점심 식사",
-        vietnamese: "bữa trưa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bữa trưa, cũng chỉ thời điểm ăn trưa.",
-      },
-    ],
-    keyTakeaways: ["Bữa trưa, cũng chỉ thời điểm ăn trưa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "점심을 먹었습니까? — Bạn ăn trưa chưa?",
-      },
-    ],
-    searchKeywords: ["점심", "bữa trưa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bữa trưa",
-        explanation: "Bữa trưa, cũng chỉ thời điểm ăn trưa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-046",
-    lesson: 8,
-    lessons: [8],
-    order: 46,
-    level: "beginner-1",
-    word: "젓가락",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["đũa"],
-    summary: "Đũa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["젓가락"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 57,
-        meaning: "đũa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đũa."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "젓가락으로 먹습니다.",
-        vietnamese: "Tôi ăn bằng đũa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "젓가락 한 벌",
-        vietnamese: "một đôi đũa",
-      },
-      {
-        korean: "젓가락을 사용하다",
-        vietnamese: "dùng đũa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đũa.",
-      },
-    ],
-    keyTakeaways: ["Đũa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "젓가락으로 먹습니다. — Tôi ăn bằng đũa.",
-      },
-    ],
-    searchKeywords: ["젓가락", "đũa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đũa",
-        explanation: "Đũa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-047",
-    lesson: 8,
-    lessons: [8],
-    order: 47,
-    level: "beginner-1",
-    word: "종업원",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhân viên phục vụ"],
-    summary: "Nhân viên làm việc tại cơ sở kinh doanh, không chỉ nhà hàng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["종업원"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 58,
-        meaning: "nhân viên phục vụ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhân viên làm việc tại cơ sở kinh doanh, không chỉ nhà hàng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "종업원에게 메뉴를 받았습니다.",
-        vietnamese: "Tôi đã nhận thực đơn từ nhân viên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "식당 종업원",
-        vietnamese: "nhân viên quán ăn",
-      },
-      {
-        korean: "종업원을 부르다",
-        vietnamese: "gọi nhân viên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhân viên làm việc tại cơ sở kinh doanh, không chỉ nhà hàng.",
-      },
-    ],
-    keyTakeaways: ["Nhân viên làm việc tại cơ sở kinh doanh, không chỉ nhà hàng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "종업원에게 메뉴를 받았습니다. — Tôi đã nhận thực đơn từ nhân viên.",
-      },
-    ],
-    searchKeywords: ["종업원", "nhân viên phục vụ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhân viên phục vụ",
-        explanation: "Nhân viên làm việc tại cơ sở kinh doanh, không chỉ nhà hàng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-048",
-    lesson: 8,
-    lessons: [8],
-    order: 48,
-    level: "beginner-1",
-    word: "컵",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cốc"],
-    summary: "Cốc, vật chứa; khác 잔 có thể là đơn vị đếm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["컵"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 63,
-        meaning: "cốc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cốc, vật chứa; khác 잔 có thể là đơn vị đếm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "컵에 물을 따릅니다.",
-        vietnamese: "Tôi rót nước vào cốc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "종이컵",
-        vietnamese: "cốc giấy",
-      },
-      {
-        korean: "컵을 씻다",
-        vietnamese: "rửa cốc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cốc, vật chứa; khác 잔 có thể là đơn vị đếm.",
-      },
-    ],
-    keyTakeaways: ["Cốc, vật chứa; khác 잔 có thể là đơn vị đếm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "컵에 물을 따릅니다. — Tôi rót nước vào cốc.",
-      },
-    ],
-    searchKeywords: ["컵", "cốc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cốc",
-        explanation: "Cốc, vật chứa; khác 잔 có thể là đơn vị đếm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-049",
-    lesson: 8,
-    lessons: [8, 13],
-    order: 49,
-    level: "beginner-1",
-    word: "케이크",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bánh kem"],
-    summary: "Bánh cake, không nhất thiết có kem.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["케이크"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 64,
-        meaning: "bánh kem",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 41,
-        meaning: "bánh kem",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bánh cake, không nhất thiết có kem."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "생일 케이크를 샀습니다.",
-        vietnamese: "Tôi đã mua bánh sinh nhật.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "케이크 한 조각",
-        vietnamese: "một miếng bánh",
-      },
-      {
-        korean: "케이크를 자르다",
-        vietnamese: "cắt bánh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bánh cake, không nhất thiết có kem.",
-      },
-    ],
-    keyTakeaways: ["Bánh cake, không nhất thiết có kem."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "생일 케이크를 샀습니다. — Tôi đã mua bánh sinh nhật.",
-      },
-    ],
-    searchKeywords: ["케이크", "bánh kem"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bánh kem",
-        explanation: "Bánh cake, không nhất thiết có kem.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-050",
-    lesson: 8,
-    lessons: [8],
-    order: 50,
-    level: "beginner-1",
-    word: "콜라",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cola"],
-    summary: "Nước ngọt cola.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["콜라"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 65,
-        meaning: "cola",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nước ngọt cola."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "콜라 한 잔 주세요.",
-        vietnamese: "Cho tôi một ly cola.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "콜라 한 병",
-        vietnamese: "một chai cola",
-      },
-      {
-        korean: "콜라를 마시다",
-        vietnamese: "uống cola",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nước ngọt cola.",
-      },
-    ],
-    keyTakeaways: ["Nước ngọt cola."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "콜라 한 잔 주세요. — Cho tôi một ly cola.",
-      },
-    ],
-    searchKeywords: ["콜라", "cola"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cola",
-        explanation: "Nước ngọt cola.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-051",
-    lesson: 8,
-    lessons: [8],
-    order: 51,
-    level: "beginner-1",
-    word: "테이블",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bàn"],
-    summary: "Bàn, thường ở quán ăn hoặc nơi làm việc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["테이블"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 66,
-        meaning: "bàn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bàn, thường ở quán ăn hoặc nơi làm việc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "테이블 위에 메뉴가 있습니다.",
-        vietnamese: "Trên bàn có thực đơn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "테이블을 닦다",
-        vietnamese: "lau bàn",
-      },
-      {
-        korean: "빈 테이블",
-        vietnamese: "bàn trống",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bàn, thường ở quán ăn hoặc nơi làm việc.",
-      },
-    ],
-    keyTakeaways: ["Bàn, thường ở quán ăn hoặc nơi làm việc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "테이블 위에 메뉴가 있습니다. — Trên bàn có thực đơn.",
-      },
-    ],
-    searchKeywords: ["테이블", "bàn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bàn",
-        explanation: "Bàn, thường ở quán ăn hoặc nơi làm việc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-052",
-    lesson: 8,
-    lessons: [8],
-    order: 52,
-    level: "beginner-1",
-    word: "튀김",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["món chiên"],
-    summary: "Món chiên ngập dầu, thường có lớp bột.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["튀김"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 67,
-        meaning: "món chiên",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Món chiên ngập dầu, thường có lớp bột."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "새우튀김을 먹습니다.",
-        vietnamese: "Tôi ăn tôm chiên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "튀김 요리",
-        vietnamese: "món chiên",
-      },
-      {
-        korean: "튀김을 만들다",
-        vietnamese: "làm món chiên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Món chiên ngập dầu, thường có lớp bột.",
-      },
-    ],
-    keyTakeaways: ["Món chiên ngập dầu, thường có lớp bột."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "새우튀김을 먹습니다. — Tôi ăn tôm chiên.",
-      },
-    ],
-    searchKeywords: ["튀김", "món chiên"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "món chiên",
-        explanation: "Món chiên ngập dầu, thường có lớp bột.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-053",
-    lesson: 8,
-    lessons: [8],
-    order: 53,
-    level: "beginner-1",
-    word: "흡연석",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["chỗ được hút thuốc"],
-    summary: "Chỗ ngồi dành cho khu vực được phép hút thuốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["흡연석"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 68,
-        meaning: "chỗ được hút thuốc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chỗ ngồi dành cho khu vực được phép hút thuốc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "흡연석은 어디에 있습니까?",
-        vietnamese: "Chỗ hút thuốc ở đâu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "흡연석에 앉다",
-        vietnamese: "ngồi chỗ hút thuốc",
-      },
-      {
-        korean: "흡연석을 찾다",
-        vietnamese: "tìm chỗ hút thuốc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỗ ngồi dành cho khu vực được phép hút thuốc.",
-      },
-    ],
-    keyTakeaways: ["Chỗ ngồi dành cho khu vực được phép hút thuốc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "흡연석은 어디에 있습니까? — Chỗ hút thuốc ở đâu?",
-      },
-    ],
-    searchKeywords: ["흡연석", "chỗ được hút thuốc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chỗ được hút thuốc",
-        explanation: "Chỗ ngồi dành cho khu vực được phép hút thuốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-054",
-    lesson: 8,
-    lessons: [8],
-    order: 54,
-    level: "beginner-1",
-    word: "여기",
-    type: "pronoun",
-    typeLabel: "Đại từ",
-    meaning: ["ở đây"],
-    summary: "Đại từ chỉ nơi gần người nói; kết hợp 에, 에서 tùy chức năng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여기"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 69,
-        meaning: "ở đây",
-        type: "Đại từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-02-053"],
-    description: ["Đại từ chỉ nơi gần người nói; kết hợp 에, 에서 tùy chức năng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여기에 앉으세요.",
-        vietnamese: "Mời ngồi ở đây.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여기에",
-        vietnamese: "ở/đến đây",
-      },
-      {
-        korean: "여기에서",
-        vietnamese: "tại đây (hành động)",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đại từ chỉ nơi gần người nói; kết hợp 에, 에서 tùy chức năng.",
-      },
-    ],
-    keyTakeaways: ["Đại từ chỉ nơi gần người nói; kết hợp 에, 에서 tùy chức năng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여기에 앉으세요. — Mời ngồi ở đây.",
-      },
-    ],
-    searchKeywords: ["여기", "ở đây"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ở đây",
-        explanation: "Đại từ chỉ nơi gần người nói; kết hợp 에, 에서 tùy chức năng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-055",
-    lesson: 8,
-    lessons: [8],
-    order: 55,
-    level: "beginner-1",
-    word: "여러",
-    type: "determiner",
-    typeLabel: "Định từ",
-    meaning: ["nhiều"],
-    summary: "Định từ chỉ nhiều hoặc một số, đứng trước danh từ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여러"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 70,
-        meaning: "nhiều",
-        type: "Định từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-07-037"],
-    description: ["Định từ chỉ nhiều hoặc một số, đứng trước danh từ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여러 사람이 식당에 있습니다.",
-        vietnamese: "Có nhiều người trong quán ăn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여러 가지",
-        vietnamese: "nhiều loại",
-      },
-      {
-        korean: "여러 나라",
-        vietnamese: "nhiều nước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Định từ chỉ nhiều hoặc một số, đứng trước danh từ.",
-      },
-    ],
-    keyTakeaways: ["Định từ chỉ nhiều hoặc một số, đứng trước danh từ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여러 사람이 식당에 있습니다. — Có nhiều người trong quán ăn.",
-      },
-    ],
-    searchKeywords: ["여러", "nhiều"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhiều",
-        explanation: "Định từ chỉ nhiều hoặc một số, đứng trước danh từ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-056",
-    lesson: 8,
-    lessons: [8],
-    order: 56,
-    level: "beginner-1",
-    word: "잔",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["ly"],
-    summary: "Đơn vị đếm cốc hoặc ly đồ uống; dùng số thuần Hàn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["잔"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 72,
-        meaning: "ly",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-07-046"],
-    description: ["Đơn vị đếm cốc hoặc ly đồ uống; dùng số thuần Hàn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "커피 두 잔 주세요.",
-        vietnamese: "Cho tôi hai ly cà phê.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "물 한 잔",
-        vietnamese: "một ly nước",
-      },
-      {
-        korean: "차 세 잔",
-        vietnamese: "ba tách trà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đơn vị đếm cốc hoặc ly đồ uống; dùng số thuần Hàn.",
-      },
-    ],
-    keyTakeaways: ["Đơn vị đếm cốc hoặc ly đồ uống; dùng số thuần Hàn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "커피 두 잔 주세요. — Cho tôi hai ly cà phê.",
-      },
-    ],
-    searchKeywords: ["잔", "ly"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ly",
-        explanation: "Đơn vị đếm cốc hoặc ly đồ uống; dùng số thuần Hàn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-057",
-    lesson: 8,
-    lessons: [8],
-    order: 57,
-    level: "beginner-1",
-    word: "계산하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["tính tiền"],
-    summary: "Tính toán; trong quán ăn thường chỉ thanh toán.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["계산하다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 73,
-        meaning: "tính tiền",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tính toán; trong quán ăn thường chỉ thanh toán."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여기에서 계산합니까?",
-        vietnamese: "Thanh toán ở đây phải không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "돈을 계산하다",
-        vietnamese: "tính tiền",
-      },
-      {
-        korean: "카드로 계산하다",
-        vietnamese: "thanh toán bằng thẻ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tính toán; trong quán ăn thường chỉ thanh toán.",
-      },
-    ],
-    keyTakeaways: ["Tính toán; trong quán ăn thường chỉ thanh toán."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여기에서 계산합니까? — Thanh toán ở đây phải không?",
-      },
-    ],
-    searchKeywords: ["계산하다", "tính tiền"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tính tiền",
-        explanation: "Tính toán; trong quán ăn thường chỉ thanh toán.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "계산합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "계산해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "계산했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "계산하는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "계산할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "계산하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-058",
-    lesson: 8,
-    lessons: [8],
-    order: 58,
-    level: "beginner-1",
-    word: "기다리다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đợi"],
-    summary: "Chờ người hoặc sự việc; đối tượng thường đi với 을/를.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["기다리다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 74,
-        meaning: "đợi",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-03-027"],
-    description: ["Chờ người hoặc sự việc; đối tượng thường đi với 을/를."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구를 기다립니다.",
-        vietnamese: "Tôi chờ bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "버스를 기다리다",
-        vietnamese: "chờ xe buýt",
-      },
-      {
-        korean: "잠깐 기다리다",
-        vietnamese: "chờ một lát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chờ người hoặc sự việc; đối tượng thường đi với 을/를.",
-      },
-    ],
-    keyTakeaways: ["Chờ người hoặc sự việc; đối tượng thường đi với 을/를."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구를 기다립니다. — Tôi chờ bạn.",
-      },
-    ],
-    searchKeywords: ["기다리다", "đợi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đợi",
-        explanation: "Chờ người hoặc sự việc; đối tượng thường đi với 을/를.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "기다립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "기다려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "기다렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "기다리는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "기다릴",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "기다리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-059",
-    lesson: 8,
-    lessons: [8, 10],
-    order: 59,
-    level: "beginner-1",
-    word: "드시다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["ăn, uống (kính ngữ)"],
-    summary: "Động từ kính ngữ của ăn hoặc uống trong ngữ cảnh bữa ăn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["드시다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 75,
-        meaning: "ăn, uống (kính ngữ)",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-      {
-        sheet: "10 Gia đình",
-        row: 82,
-        meaning: "ăn, uống (kính ngữ)",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/10",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ kính ngữ của ăn hoặc uống trong ngữ cảnh bữa ăn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "할머니께서 차를 드십니다.",
-        vietnamese: "Bà uống trà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "식사를 드시다",
-        vietnamese: "dùng bữa",
-      },
-      {
-        korean: "물을 드시다",
-        vietnamese: "uống nước (kính ngữ)",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Động từ kính ngữ của ăn hoặc uống trong ngữ cảnh bữa ăn.",
-      },
-    ],
-    keyTakeaways: ["Động từ kính ngữ của ăn hoặc uống trong ngữ cảnh bữa ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "할머니께서 차를 드십니다. — Bà uống trà.",
-      },
-    ],
-    searchKeywords: ["드시다", "ăn, uống (kính ngữ)"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ăn, uống (kính ngữ)",
-        explanation: "Động từ kính ngữ của ăn hoặc uống trong ngữ cảnh bữa ăn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "드십니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "드세요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "드셨습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "드시는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "드실",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "드시",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-060",
-    lesson: 8,
-    lessons: [8],
-    order: 60,
-    level: "beginner-1",
-    word: "만들다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["làm, chế biến"],
-    summary: "Làm, tạo ra, chế biến; giản lược ㄹ trước một số đuôi.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["만들다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 77,
-        meaning: "làm, chế biến",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Làm, tạo ra, chế biến; giản lược ㄹ trước một số đuôi."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 김치를 만듭니다.",
-        vietnamese: "Tôi làm kim chi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "음식을 만들다",
-        vietnamese: "làm thức ăn",
-      },
-      {
-        korean: "케이크를 만들다",
-        vietnamese: "làm bánh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Làm, tạo ra, chế biến; giản lược ㄹ trước một số đuôi.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Bỏ ㄹ trước ㅂ니다.",
-      },
-    ],
-    keyTakeaways: ["Làm, tạo ra, chế biến; giản lược ㄹ trước một số đuôi."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 김치를 만듭니다. — Tôi làm kim chi.",
-      },
-    ],
-    searchKeywords: ["만들다", "làm, chế biến"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "làm, chế biến",
-        explanation: "Làm, tạo ra, chế biến; giản lược ㄹ trước một số đuôi.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "만듭니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "만들어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "만들었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "만드는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "만들",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "만들습니다",
-        correct: "만듭니다",
-        reason: "Bỏ ㄹ trước ㅂ니다.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "만들",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-061",
-    lesson: 8,
-    lessons: [8],
-    order: 61,
-    level: "beginner-1",
-    word: "앉다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["ngồi"],
-    summary: "Ngồi; đích hoặc vị trí ngồi thường dùng 에.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["앉다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 79,
-        meaning: "ngồi",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ngồi; đích hoặc vị trí ngồi thường dùng 에."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "의자에 앉습니다.",
-        vietnamese: "Tôi ngồi lên ghế.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "자리에 앉다",
-        vietnamese: "ngồi vào chỗ",
-      },
-      {
-        korean: "여기에 앉다",
-        vietnamese: "ngồi ở đây",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ngồi; đích hoặc vị trí ngồi thường dùng 에.",
-      },
-    ],
-    keyTakeaways: ["Ngồi; đích hoặc vị trí ngồi thường dùng 에."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "의자에 앉습니다. — Tôi ngồi lên ghế.",
-      },
-    ],
-    searchKeywords: ["앉다", "ngồi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngồi",
-        explanation: "Ngồi; đích hoặc vị trí ngồi thường dùng 에.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "앉습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "앉아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "앉았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "앉는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "앉을",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "앉",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-062",
-    lesson: 8,
-    lessons: [8],
-    order: 62,
-    level: "beginner-1",
-    word: "요리하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["nấu ăn"],
-    summary: "Nấu nướng, chế biến món ăn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["요리하다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 80,
-        meaning: "nấu ăn",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nấu nướng, chế biến món ăn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에서 요리합니다.",
-        vietnamese: "Tôi nấu ăn ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "고기를 요리하다",
-        vietnamese: "chế biến thịt",
-      },
-      {
-        korean: "요리를 하다",
-        vietnamese: "nấu ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nấu nướng, chế biến món ăn.",
-      },
-    ],
-    keyTakeaways: ["Nấu nướng, chế biến món ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에서 요리합니다. — Tôi nấu ăn ở nhà.",
-      },
-    ],
-    searchKeywords: ["요리하다", "nấu ăn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nấu ăn",
-        explanation: "Nấu nướng, chế biến món ăn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "요리합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "요리해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "요리했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "요리하는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "요리할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "요리하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-063",
-    lesson: 8,
-    lessons: [8],
-    order: 63,
-    level: "beginner-1",
-    word: "주문하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["gọi món, đặt hàng"],
-    summary: "Gọi món hoặc đặt mua hàng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["주문하다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 82,
-        meaning: "gọi món, đặt hàng",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gọi món hoặc đặt mua hàng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "비빔밥을 주문합니다.",
-        vietnamese: "Tôi gọi cơm trộn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "음식을 주문하다",
-        vietnamese: "gọi món",
-      },
-      {
-        korean: "인터넷으로 주문하다",
-        vietnamese: "đặt hàng qua mạng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gọi món hoặc đặt mua hàng.",
-      },
-    ],
-    keyTakeaways: ["Gọi món hoặc đặt mua hàng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "비빔밥을 주문합니다. — Tôi gọi cơm trộn.",
-      },
-    ],
-    searchKeywords: ["주문하다", "gọi món, đặt hàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gọi món, đặt hàng",
-        explanation: "Gọi món hoặc đặt mua hàng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "주문합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "주문해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "주문했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "주문하는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "주문할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "주문하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-064",
-    lesson: 8,
-    lessons: [8],
-    order: 64,
-    level: "beginner-1",
-    word: "느끼하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ngấy"],
-    summary: "Ngấy do vị béo; cũng có nghĩa bóng tùy ngữ cảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["느끼하다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 83,
-        meaning: "ngấy",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ngấy do vị béo; cũng có nghĩa bóng tùy ngữ cảnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 음식은 조금 느끼합니다.",
-        vietnamese: "Món này hơi ngấy.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "느끼한 음식",
-        vietnamese: "món ăn ngấy",
-      },
-      {
-        korean: "맛이 느끼하다",
-        vietnamese: "vị ngấy",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ngấy do vị béo; cũng có nghĩa bóng tùy ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: ["Ngấy do vị béo; cũng có nghĩa bóng tùy ngữ cảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 음식은 조금 느끼합니다. — Món này hơi ngấy.",
-      },
-    ],
-    searchKeywords: ["느끼하다", "ngấy"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngấy",
-        explanation: "Ngấy do vị béo; cũng có nghĩa bóng tùy ngữ cảnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "느끼합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "느끼해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "느끼했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "느끼한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "느끼할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "느끼하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-065",
-    lesson: 8,
-    lessons: [8],
-    order: 65,
-    level: "beginner-1",
-    word: "달다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ngọt"],
-    summary: "Ngọt; phân biệt động từ đồng âm chỉ treo, gắn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["달다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 84,
-        meaning: "ngọt",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ngọt; phân biệt động từ đồng âm chỉ treo, gắn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 케이크는 너무 답니다.",
-        vietnamese: "Bánh này quá ngọt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "단 음식",
-        vietnamese: "đồ ăn ngọt",
-      },
-      {
-        korean: "맛이 달다",
-        vietnamese: "có vị ngọt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ngọt; phân biệt động từ đồng âm chỉ treo, gắn.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Bỏ ㄹ trước ㅂ니다.",
-      },
-    ],
-    keyTakeaways: ["Ngọt; phân biệt động từ đồng âm chỉ treo, gắn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 케이크는 너무 답니다. — Bánh này quá ngọt.",
-      },
-    ],
-    searchKeywords: ["달다", "ngọt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngọt",
-        explanation: "Ngọt; phân biệt động từ đồng âm chỉ treo, gắn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "답니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "달아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "달았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "단",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "달",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "달습니다",
-        correct: "답니다",
-        reason: "Bỏ ㄹ trước ㅂ니다.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "달",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-066",
-    lesson: 8,
-    lessons: [8],
-    order: 66,
-    level: "beginner-1",
-    word: "맛없다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["không ngon"],
-    summary: "Không ngon, viết liền; định ngữ 맛없는.",
-    pronunciation: "마덥따",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29721",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-      {
-        organization: "국립국어원",
-        resource: "표준 발음법 제15항",
-        url: "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002",
-        scope: "Phát âm chuẩn",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 85,
-        meaning: "không ngon",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Không ngon, viết liền; định ngữ 맛없는."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 음식은 맛없습니다.",
-        vietnamese: "Món này không ngon.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맛없는 음식",
-        vietnamese: "món không ngon",
-      },
-      {
-        korean: "맛이 없다",
-        vietnamese: "không ngon",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không ngon, viết liền; định ngữ 맛없는.",
-      },
-    ],
-    keyTakeaways: ["Không ngon, viết liền; định ngữ 맛없는."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 음식은 맛없습니다. — Món này không ngon.",
-      },
-    ],
-    searchKeywords: ["맛없다", "không ngon"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "không ngon",
-        explanation: "Không ngon, viết liền; định ngữ 맛없는.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "맛없습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "맛없어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "맛없었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "맛없는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "맛없을",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "맛있다",
-        meaning: "ngon",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "맛없",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-067",
-    lesson: 8,
-    lessons: [8],
-    order: 67,
-    level: "beginner-1",
-    word: "맛있다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ngon"],
-    summary: "Ngon, viết liền; định ngữ 맛있는.",
-    pronunciation: "마딛따 / 마싣따",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70811",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-      {
-        organization: "국립국어원",
-        resource: "표준 발음법 제15항",
-        url: "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002",
-        scope: "Phát âm chuẩn",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 86,
-        meaning: "ngon",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Ngon, viết liền; định ngữ 맛있는."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "비빔밥이 맛있습니다.",
-        vietnamese: "Cơm trộn ngon.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맛있는 음식",
-        vietnamese: "món ngon",
-      },
-      {
-        korean: "맛있게 먹다",
-        vietnamese: "ăn ngon miệng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ngon, viết liền; định ngữ 맛있는.",
-      },
-    ],
-    keyTakeaways: ["Ngon, viết liền; định ngữ 맛있는."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "비빔밥이 맛있습니다. — Cơm trộn ngon.",
-      },
-    ],
-    searchKeywords: ["맛있다", "ngon"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngon",
-        explanation: "Ngon, viết liền; định ngữ 맛있는.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "맛있습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "맛있어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "맛있었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "맛있는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "맛있을",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "맛없다",
-        meaning: "không ngon",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "맛있",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-068",
-    lesson: 8,
-    lessons: [8],
-    order: 68,
-    level: "beginner-1",
-    word: "맵다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["cay"],
-    summary: "Cay, bất quy tắc ㅂ khi kết hợp với một số đuôi nguyên âm.",
-    pronunciation: "맵따",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74131",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 87,
-        meaning: "cay",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Cay, bất quy tắc ㅂ khi kết hợp với một số đuôi nguyên âm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "김치가 맵습니다.",
-        vietnamese: "Kim chi cay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "매운 음식",
-        vietnamese: "món cay",
-      },
-      {
-        korean: "너무 맵다",
-        vietnamese: "quá cay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cay, bất quy tắc ㅂ khi kết hợp với một số đuôi nguyên âm.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "ㅂ đổi thành 우 trước -어 trong trường hợp này.",
-      },
-    ],
-    keyTakeaways: ["Cay, bất quy tắc ㅂ khi kết hợp với một số đuôi nguyên âm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "김치가 맵습니다. — Kim chi cay.",
-      },
-    ],
-    searchKeywords: ["맵다", "cay"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cay",
-        explanation: "Cay, bất quy tắc ㅂ khi kết hợp với một số đuôi nguyên âm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "맵습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "매워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "매웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "매운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "매울",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "맵어요",
-        correct: "매워요",
-        reason: "ㅂ đổi thành 우 trước -어 trong trường hợp này.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "맵",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-069",
-    lesson: 8,
-    lessons: [8],
-    order: 69,
-    level: "beginner-1",
-    word: "목마르다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["khát nước"],
-    summary: "Khát nước; bất quy tắc 르; cũng nói 목이 마르다.",
-    pronunciation: "몽마르다",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=55860",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 88,
-        meaning: "khát nước",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Khát nước; bất quy tắc 르; cũng nói 목이 마르다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "목말라요.",
-        vietnamese: "Tôi khát nước.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "목이 마르다",
-        vietnamese: "khát nước",
-      },
-      {
-        korean: "목말라서 물을 마시다",
-        vietnamese: "uống nước vì khát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khát nước; bất quy tắc 르; cũng nói 목이 마르다.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Thêm ㄹ vào âm tiết 마, 르 thành 라.",
-      },
-    ],
-    keyTakeaways: ["Khát nước; bất quy tắc 르; cũng nói 목이 마르다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "목말라요. — Tôi khát nước.",
-      },
-    ],
-    searchKeywords: ["목마르다", "khát nước"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khát nước",
-        explanation: "Khát nước; bất quy tắc 르; cũng nói 목이 마르다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "목마릅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "목말라요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "목말랐습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "목마른",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "목마를",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "목마러요",
-        correct: "목말라요",
-        reason: "Thêm ㄹ vào âm tiết 마, 르 thành 라.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "목마르",
-      batchim: false,
-      irregularType: "르",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-070",
-    lesson: 8,
-    lessons: [8],
-    order: 70,
-    level: "beginner-1",
-    word: "배고프다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["đói bụng"],
-    summary: "Đói bụng; giản lược ㅡ trước -아/어.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["배고프다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 89,
-        meaning: "đói bụng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đói bụng; giản lược ㅡ trước -아/어."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 배고픕니다.",
-        vietnamese: "Tôi đói bụng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "배가 고프다",
-        vietnamese: "đói bụng",
-      },
-      {
-        korean: "배고픈 사람",
-        vietnamese: "người đang đói",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đói bụng; giản lược ㅡ trước -아/어.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Bỏ ㅡ, chọn 아 theo nguyên âm ㅗ ở âm tiết trước.",
-      },
-    ],
-    keyTakeaways: ["Đói bụng; giản lược ㅡ trước -아/어."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 배고픕니다. — Tôi đói bụng.",
-      },
-    ],
-    searchKeywords: ["배고프다", "đói bụng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đói bụng",
-        explanation: "Đói bụng; giản lược ㅡ trước -아/어.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "배고픕니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "배고파요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "배고팠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "배고픈",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "배고플",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "배부르다",
-        meaning: "no bụng",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "배고프어요",
-        correct: "배고파요",
-        reason: "Bỏ ㅡ, chọn 아 theo nguyên âm ㅗ ở âm tiết trước.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "배고프",
-      batchim: false,
-      irregularType: "ㅡ",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-071",
-    lesson: 8,
-    lessons: [8],
-    order: 71,
-    level: "beginner-1",
-    word: "배부르다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["no bụng"],
-    summary: "No bụng; bất quy tắc 르.",
-    pronunciation: "배부르다",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58913",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 90,
-        meaning: "no bụng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["No bụng; bất quy tắc 르."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "많이 먹어서 배부릅니다.",
-        vietnamese: "Tôi no vì ăn nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "배가 부르다",
-        vietnamese: "no bụng",
-      },
-      {
-        korean: "배부른 사람",
-        vietnamese: "người đã no",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "No bụng; bất quy tắc 르.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Thêm ㄹ vào âm tiết 부, 르 thành 러.",
-      },
-    ],
-    keyTakeaways: ["No bụng; bất quy tắc 르."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "많이 먹어서 배부릅니다. — Tôi no vì ăn nhiều.",
-      },
-    ],
-    searchKeywords: ["배부르다", "no bụng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "no bụng",
-        explanation: "No bụng; bất quy tắc 르.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "배부릅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "배불러요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "배불렀습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "배부른",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "배부를",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "배고프다",
-        meaning: "đói bụng",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "배부러요",
-        correct: "배불러요",
-        reason: "Thêm ㄹ vào âm tiết 부, 르 thành 러.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "배부르",
-      batchim: false,
-      irregularType: "르",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-072",
-    lesson: 8,
-    lessons: [8],
-    order: 72,
-    level: "beginner-1",
-    word: "시다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["chua"],
-    summary: "Có vị chua; không nhầm với hậu tố kính ngữ -(으)시-.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 91,
-        meaning: "chua",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Có vị chua; không nhầm với hậu tố kính ngữ -(으)시-."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "레몬이 십니다.",
-        vietnamese: "Chanh vàng chua.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "신 과일",
-        vietnamese: "trái cây chua",
-      },
-      {
-        korean: "맛이 시다",
-        vietnamese: "có vị chua",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có vị chua; không nhầm với hậu tố kính ngữ -(으)시-.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "시어요 rút gọn thành 셔요.",
-      },
-    ],
-    keyTakeaways: ["Có vị chua; không nhầm với hậu tố kính ngữ -(으)시-."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "레몬이 십니다. — Chanh vàng chua.",
-      },
-    ],
-    searchKeywords: ["시다", "chua"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chua",
-        explanation: "Có vị chua; không nhầm với hậu tố kính ngữ -(으)시-.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "십니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "셔요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "셨습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "신",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "실",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "시",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-073",
-    lesson: 8,
-    lessons: [8],
-    order: 73,
-    level: "beginner-1",
-    word: "싱겁다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["nhạt"],
-    summary: "Nhạt, thiếu vị mặn; cũng có nghĩa bóng; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16472",
-        scope: "Đối chiếu chọn lọc nghĩa hoặc dạng biến đổi; không xác nhận mọi ví dụ.",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 92,
-        meaning: "nhạt",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhạt, thiếu vị mặn; cũng có nghĩa bóng; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "국이 조금 싱겁습니다.",
-        vietnamese: "Canh hơi nhạt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "싱거운 국",
-        vietnamese: "canh nhạt",
-      },
-      {
-        korean: "맛이 싱겁다",
-        vietnamese: "vị nhạt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhạt, thiếu vị mặn; cũng có nghĩa bóng; bất quy tắc ㅂ.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "ㅂ đổi thành 우 trước -어.",
-      },
-    ],
-    keyTakeaways: ["Nhạt, thiếu vị mặn; cũng có nghĩa bóng; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "국이 조금 싱겁습니다. — Canh hơi nhạt.",
-      },
-    ],
-    searchKeywords: ["싱겁다", "nhạt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhạt",
-        explanation: "Nhạt, thiếu vị mặn; cũng có nghĩa bóng; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "싱겁습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "싱거워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "싱거웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "싱거운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "싱거울",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "짜다",
-        meaning: "mặn",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "싱겁어요",
-        correct: "싱거워요",
-        reason: "ㅂ đổi thành 우 trước -어.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "싱겁",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-074",
-    lesson: 8,
-    lessons: [8],
-    order: 74,
-    level: "beginner-1",
-    word: "쓰다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["đắng"],
-    summary: "Đắng; phân biệt động từ 쓰다 nghĩa viết, dùng, đội.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["쓰다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 93,
-        meaning: "đắng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-03-038"],
-    description: ["Đắng; phân biệt động từ 쓰다 nghĩa viết, dùng, đội."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 약은 씁니다.",
-        vietnamese: "Thuốc này đắng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "쓴 약",
-        vietnamese: "thuốc đắng",
-      },
-      {
-        korean: "맛이 쓰다",
-        vietnamese: "có vị đắng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đắng; phân biệt động từ 쓰다 nghĩa viết, dùng, đội.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Bỏ ㅡ, dùng 어.",
-      },
-    ],
-    keyTakeaways: ["Đắng; phân biệt động từ 쓰다 nghĩa viết, dùng, đội."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 약은 씁니다. — Thuốc này đắng.",
-      },
-    ],
-    searchKeywords: ["쓰다", "đắng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đắng",
-        explanation: "Đắng; phân biệt động từ 쓰다 nghĩa viết, dùng, đội.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "씁니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "써요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "썼습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "쓴",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "쓸",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "쓰어요",
-        correct: "써요",
-        reason: "Bỏ ㅡ, dùng 어.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "쓰",
-      batchim: false,
-      irregularType: "ㅡ",
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-075",
-    lesson: 8,
-    lessons: [8],
-    order: 75,
-    level: "beginner-1",
-    word: "짜다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["mặn"],
-    summary: "Mặn; phân biệt động từ đồng âm nghĩa vắt, dệt, lập kế hoạch.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["짜다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 94,
-        meaning: "mặn",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mặn; phân biệt động từ đồng âm nghĩa vắt, dệt, lập kế hoạch."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 국은 너무 짭니다.",
-        vietnamese: "Canh này quá mặn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "짠 음식",
-        vietnamese: "món mặn",
-      },
-      {
-        korean: "맛이 짜다",
-        vietnamese: "có vị mặn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mặn; phân biệt động từ đồng âm nghĩa vắt, dệt, lập kế hoạch.",
-      },
-    ],
-    keyTakeaways: ["Mặn; phân biệt động từ đồng âm nghĩa vắt, dệt, lập kế hoạch."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 국은 너무 짭니다. — Canh này quá mặn.",
-      },
-    ],
-    searchKeywords: ["짜다", "mặn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mặn",
-        explanation: "Mặn; phân biệt động từ đồng âm nghĩa vắt, dệt, lập kế hoạch.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "짭니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "짜요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "짰습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "짠",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "짤",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "싱겁다",
-        meaning: "nhạt",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "짜",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-076",
-    lesson: 8,
-    lessons: [8],
-    order: 76,
-    level: "beginner-1",
-    word: "더",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["thêm"],
-    summary: "Thêm, hơn; đứng trước thành phần được bổ nghĩa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["더"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 95,
-        meaning: "thêm",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thêm, hơn; đứng trước thành phần được bổ nghĩa."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "물 좀 더 주세요.",
-        vietnamese: "Cho tôi thêm chút nước.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "더 먹다",
-        vietnamese: "ăn thêm",
-      },
-      {
-        korean: "더 맛있다",
-        vietnamese: "ngon hơn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thêm, hơn; đứng trước thành phần được bổ nghĩa.",
-      },
-    ],
-    keyTakeaways: ["Thêm, hơn; đứng trước thành phần được bổ nghĩa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "물 좀 더 주세요. — Cho tôi thêm chút nước.",
-      },
-    ],
-    searchKeywords: ["더", "thêm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thêm",
-        explanation: "Thêm, hơn; đứng trước thành phần được bổ nghĩa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-077",
-    lesson: 8,
-    lessons: [8],
-    order: 77,
-    level: "beginner-1",
-    word: "맛있게",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["một cách ngon miệng"],
-    summary: "Dạng trạng từ từ 맛있다 + -게, chỉ cách ăn ngon miệng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["맛있게"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 96,
-        meaning: "một cách ngon miệng",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Dạng trạng từ từ 맛있다 + -게, chỉ cách ăn ngon miệng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구와 맛있게 먹었습니다.",
-        vietnamese: "Tôi đã ăn ngon miệng cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맛있게 먹다",
-        vietnamese: "ăn ngon miệng",
-      },
-      {
-        korean: "맛있게 드세요",
-        vietnamese: "chúc ăn ngon",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dạng trạng từ từ 맛있다 + -게, chỉ cách ăn ngon miệng.",
-      },
-    ],
-    keyTakeaways: ["Dạng trạng từ từ 맛있다 + -게, chỉ cách ăn ngon miệng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구와 맛있게 먹었습니다. — Tôi đã ăn ngon miệng cùng bạn.",
-      },
-    ],
-    searchKeywords: ["맛있게", "một cách ngon miệng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một cách ngon miệng",
-        explanation: "Dạng trạng từ từ 맛있다 + -게, chỉ cách ăn ngon miệng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-078",
-    lesson: 8,
-    lessons: [8],
-    order: 78,
-    level: "beginner-1",
-    word: "보통",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["thường, thông thường"],
-    summary: "Thường, thông thường; cũng có thể là danh từ nghĩa mức bình thường.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["보통"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 97,
-        meaning: "thường, thông thường",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thường, thông thường; cũng có thể là danh từ nghĩa mức bình thường."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 보통 집에서 먹습니다.",
-        vietnamese: "Tôi thường ăn ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "보통 먹다",
-        vietnamese: "thường ăn",
-      },
-      {
-        korean: "보통 때",
-        vietnamese: "lúc bình thường",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thường, thông thường; cũng có thể là danh từ nghĩa mức bình thường.",
-      },
-    ],
-    keyTakeaways: ["Thường, thông thường; cũng có thể là danh từ nghĩa mức bình thường."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 보통 집에서 먹습니다. — Tôi thường ăn ở nhà.",
-      },
-    ],
-    searchKeywords: ["보통", "thường, thông thường"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thường, thông thường",
-        explanation: "Thường, thông thường; cũng có thể là danh từ nghĩa mức bình thường.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-079",
-    lesson: 8,
-    lessons: [8],
-    order: 79,
-    level: "beginner-1",
-    word: "어서",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["mau, nhanh"],
-    summary: "Mau lên; thường dùng trong lời mời như 어서 오세요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["어서"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 98,
-        meaning: "mau, nhanh",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mau lên; thường dùng trong lời mời như 어서 오세요."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "어서 들어오세요.",
-        vietnamese: "Mời vào ngay ạ.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "어서 오세요",
-        vietnamese: "xin mời vào",
-      },
-      {
-        korean: "어서 먹다",
-        vietnamese: "ăn mau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mau lên; thường dùng trong lời mời như 어서 오세요.",
-      },
-    ],
-    keyTakeaways: ["Mau lên; thường dùng trong lời mời như 어서 오세요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어서 들어오세요. — Mời vào ngay ạ.",
-      },
-    ],
-    searchKeywords: ["어서", "mau, nhanh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mau, nhanh",
-        explanation: "Mau lên; thường dùng trong lời mời như 어서 오세요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-080",
-    lesson: 8,
-    lessons: [8],
-    order: 80,
-    level: "beginner-1",
-    word: "잠깐만",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["chờ một lát"],
-    summary: "Chỉ một lát; lời nói rút gọn khi yêu cầu chờ, thêm 요 cho lịch sự.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["잠깐만"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 99,
-        meaning: "chờ một lát",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-12-047"],
-    description: ["Chỉ một lát; lời nói rút gọn khi yêu cầu chờ, thêm 요 cho lịch sự."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "잠깐만 기다려 주세요.",
-        vietnamese: "Xin chờ một lát.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잠깐만요",
-        vietnamese: "xin chờ một chút",
-      },
-      {
-        korean: "잠깐만 기다리다",
-        vietnamese: "chờ một lát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỉ một lát; lời nói rút gọn khi yêu cầu chờ, thêm 요 cho lịch sự.",
-      },
-    ],
-    keyTakeaways: ["Chỉ một lát; lời nói rút gọn khi yêu cầu chờ, thêm 요 cho lịch sự."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "잠깐만 기다려 주세요. — Xin chờ một lát.",
-      },
-    ],
-    searchKeywords: ["잠깐만", "chờ một lát"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chờ một lát",
-        explanation: "Chỉ một lát; lời nói rút gọn khi yêu cầu chờ, thêm 요 cho lịch sự.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-081",
-    lesson: 8,
-    lessons: [8],
-    order: 81,
-    level: "beginner-1",
-    word: "좀",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["một chút"],
-    summary: "Một chút, dạng rút gọn của 조금; còn làm mềm lời yêu cầu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["좀"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 100,
-        meaning: "một chút",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Một chút, dạng rút gọn của 조금; còn làm mềm lời yêu cầu."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "메뉴 좀 주세요.",
-        vietnamese: "Cho tôi xin thực đơn.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "좀 더",
-        vietnamese: "thêm chút nữa",
-      },
-      {
-        korean: "좀 기다리다",
-        vietnamese: "chờ chút",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Một chút, dạng rút gọn của 조금; còn làm mềm lời yêu cầu.",
-      },
-    ],
-    keyTakeaways: ["Một chút, dạng rút gọn của 조금; còn làm mềm lời yêu cầu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "메뉴 좀 주세요. — Cho tôi xin thực đơn.",
-      },
-    ],
-    searchKeywords: ["좀", "một chút"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một chút",
-        explanation: "Một chút, dạng rút gọn của 조금; còn làm mềm lời yêu cầu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-082",
-    lesson: 8,
-    lessons: [8],
-    order: 82,
-    level: "beginner-1",
-    word: "특히",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["đặc biệt"],
-    summary: "Đặc biệt, nhất là; nhấn mạnh một đối tượng trong nhóm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["특히"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 101,
-        meaning: "đặc biệt",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đặc biệt, nhất là; nhấn mạnh một đối tượng trong nhóm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 특히 김치를 좋아합니다.",
-        vietnamese: "Tôi đặc biệt thích kim chi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "특히 좋아하다",
-        vietnamese: "đặc biệt thích",
-      },
-      {
-        korean: "특히 맛있다",
-        vietnamese: "đặc biệt ngon",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đặc biệt, nhất là; nhấn mạnh một đối tượng trong nhóm.",
-      },
-    ],
-    keyTakeaways: ["Đặc biệt, nhất là; nhấn mạnh một đối tượng trong nhóm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 특히 김치를 좋아합니다. — Tôi đặc biệt thích kim chi.",
-      },
-    ],
-    searchKeywords: ["특히", "đặc biệt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đặc biệt",
-        explanation: "Đặc biệt, nhất là; nhấn mạnh một đối tượng trong nhóm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-083",
-    lesson: 8,
-    lessons: [8, 14],
-    order: 83,
-    level: "beginner-1",
-    word: "항상",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["luôn"],
-    summary: "Luôn luôn, thường đặt trước vị ngữ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["항상"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 102,
-        meaning: "luôn",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 92,
-        meaning: "luôn",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Luôn luôn, thường đặt trước vị ngữ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 항상 아침을 먹습니다.",
-        vietnamese: "Tôi luôn ăn sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "항상 웃다",
-        vietnamese: "luôn cười",
-      },
-      {
-        korean: "항상 함께",
-        vietnamese: "luôn cùng nhau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Luôn luôn, thường đặt trước vị ngữ.",
-      },
-    ],
-    keyTakeaways: ["Luôn luôn, thường đặt trước vị ngữ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 항상 아침을 먹습니다. — Tôi luôn ăn sáng.",
-      },
-    ],
-    searchKeywords: ["항상", "luôn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "luôn",
-        explanation: "Luôn luôn, thường đặt trước vị ngữ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-084",
-    lesson: 8,
-    lessons: [8],
-    order: 84,
-    level: "beginner-1",
-    word: "그래서",
-    type: "adverb",
-    typeLabel: "Trạng từ nối",
-    meaning: ["vì vậy"],
-    summary: "Trạng từ nối biểu thị kết quả của nội dung trước; không phải đuôi liên kết.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["그래서"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 103,
-        meaning: "vì vậy",
-        type: "Liên từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trạng từ nối biểu thị kết quả của nội dung trước; không phải đuôi liên kết."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "배가 고픕니다. 그래서 밥을 먹습니다.",
-        vietnamese: "Tôi đói. Vì vậy tôi ăn cơm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "그래서 갔습니다",
-        vietnamese: "vì vậy đã đi",
-      },
-      {
-        korean: "그래서 먹었습니다",
-        vietnamese: "vì vậy đã ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trạng từ nối biểu thị kết quả của nội dung trước; không phải đuôi liên kết.",
-      },
-    ],
-    keyTakeaways: ["Trạng từ nối biểu thị kết quả của nội dung trước; không phải đuôi liên kết."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "배가 고픕니다. 그래서 밥을 먹습니다. — Tôi đói. Vì vậy tôi ăn cơm.",
-      },
-    ],
-    searchKeywords: ["그래서", "vì vậy"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vì vậy",
-        explanation: "Trạng từ nối biểu thị kết quả của nội dung trước; không phải đuôi liên kết.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-085",
-    lesson: 8,
-    lessons: [8],
-    order: 85,
-    level: "beginner-1",
-    word: "맛있게 드세요",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["chúc ăn ngon"],
-    summary: "Lời chúc hoặc mời người khác ăn ngon; 드세요 là dạng kính ngữ lịch sự.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["맛있게 드세요"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 104,
-        meaning: "chúc ăn ngon",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời chúc hoặc mời người khác ăn ngon; 드세요 là dạng kính ngữ lịch sự."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "음식이 나왔습니다. 맛있게 드세요.",
-        vietnamese: "Món ăn đã được mang ra. Chúc quý khách ăn ngon.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맛있게 먹다",
-        vietnamese: "ăn ngon miệng",
-      },
-      {
-        korean: "많이 드세요",
-        vietnamese: "mời ăn nhiều",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời chúc hoặc mời người khác ăn ngon; 드세요 là dạng kính ngữ lịch sự.",
-      },
-    ],
-    keyTakeaways: ["Lời chúc hoặc mời người khác ăn ngon; 드세요 là dạng kính ngữ lịch sự."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "음식이 나왔습니다. 맛있게 드세요. — Món ăn đã được mang ra. Chúc quý khách ăn ngon.",
-      },
-    ],
-    searchKeywords: ["맛있게 드세요", "chúc ăn ngon"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chúc ăn ngon",
-        explanation: "Lời chúc hoặc mời người khác ăn ngon; 드세요 là dạng kính ngữ lịch sự.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-086",
-    lesson: 8,
-    lessons: [8],
-    order: 86,
-    level: "beginner-1",
-    word: "잘 먹겠습니다",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["Xin phép dùng bữa; lời cảm ơn trước bữa ăn"],
-    summary: "Lời cảm ơn hoặc biểu thị sự trân trọng trước bữa ăn; không dịch máy móc theo từng từ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["잘 먹겠습니다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 105,
-        meaning: "xin phép ăn ngon miệng",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Lời cảm ơn hoặc biểu thị sự trân trọng trước bữa ăn; không dịch máy móc theo từng từ.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "음식을 주셔서 감사합니다. 잘 먹겠습니다.",
-        vietnamese: "Cảm ơn đã cho tôi thức ăn. Tôi xin phép dùng bữa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잘 먹을게요",
-        vietnamese: "tôi sẽ ăn ngon miệng (thân thiện)",
-      },
-      {
-        korean: "식사 전에",
-        vietnamese: "trước bữa ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời cảm ơn hoặc biểu thị sự trân trọng trước bữa ăn; không dịch máy móc theo từng từ.",
-      },
-    ],
-    keyTakeaways: [
-      "Lời cảm ơn hoặc biểu thị sự trân trọng trước bữa ăn; không dịch máy móc theo từng từ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "음식을 주셔서 감사합니다. 잘 먹겠습니다. — Cảm ơn đã cho tôi thức ăn. Tôi xin phép dùng bữa.",
-      },
-    ],
-    searchKeywords: ["잘 먹겠습니다", "xin phép ăn ngon miệng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xin phép ăn ngon miệng",
-        explanation: "Lời cảm ơn hoặc biểu thị sự trân trọng trước bữa ăn; không dịch máy móc theo từng từ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-08-087",
-    lesson: 8,
-    lessons: [8],
-    order: 87,
-    level: "beginner-1",
-    word: "잘 먹었습니다",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["cảm ơn vì bữa ăn"],
-    summary: "Lời cảm ơn sau khi ăn, cũng biểu thị đã ăn ngon miệng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["잘 먹었습니다"],
-        verification: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "08 Thức ăn",
-        row: 106,
-        meaning: "cảm ơn vì bữa ăn",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời cảm ơn sau khi ăn, cũng biểu thị đã ăn ngon miệng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "잘 먹었습니다. 감사합니다.",
-        vietnamese: "Tôi đã ăn rất ngon. Xin cảm ơn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잘 먹었어요",
-        vietnamese: "cảm ơn vì bữa ăn (lịch sự)",
-      },
-      {
-        korean: "식사 후에",
-        vietnamese: "sau bữa ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời cảm ơn sau khi ăn, cũng biểu thị đã ăn ngon miệng.",
-      },
-    ],
-    keyTakeaways: ["Lời cảm ơn sau khi ăn, cũng biểu thị đã ăn ngon miệng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "잘 먹었습니다. 감사합니다. — Tôi đã ăn rất ngon. Xin cảm ơn.",
-      },
-    ],
-    searchKeywords: ["잘 먹었습니다", "cảm ơn vì bữa ăn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cảm ơn vì bữa ăn",
-        explanation: "Lời cảm ơn sau khi ăn, cũng biểu thị đã ăn ngon miệng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thức ăn"],
-    practiceRefs: {
-      lesson: 8,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "id": "VL-08-001",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 1,
+    "word": "가지",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cà tím"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가지를 볶습니다.",
+        "vietnamese": "Tôi xào cà tím."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-002",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 2,
+    "word": "갈비",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sườn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "갈비를 구워 먹습니다.",
+        "vietnamese": "Tôi nướng sườn ăn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-06-002"
+    ]
+  },
+  {
+    "id": "VL-08-003",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 3,
+    "word": "갈비탕",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "canh sườn bò"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "갈비탕 한 그릇 주세요.",
+        "vietnamese": "Cho tôi một bát canh sườn bò."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-004",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 4,
+    "word": "계산서",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phiếu tính tiền"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "계산서 좀 주세요.",
+        "vietnamese": "Cho tôi xin hóa đơn tính tiền."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-005",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 5,
+    "word": "고기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thịt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 고기를 좋아합니다.",
+        "vietnamese": "Tôi thích thịt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-006",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 6,
+    "word": "고추",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ớt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "고추가 아주 맵습니다.",
+        "vietnamese": "Ớt rất cay."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-007",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 7,
+    "word": "국",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "canh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "국이 뜨겁습니다.",
+        "vietnamese": "Canh nóng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-008",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 8,
+    "word": "국수",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mì, bún"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "점심에 국수를 먹습니다.",
+        "vietnamese": "Tôi ăn mì vào bữa trưa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-009",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 9,
+    "word": "금연석",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "chỗ cấm hút thuốc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "금연석이 있습니까?",
+        "vietnamese": "Có chỗ không hút thuốc không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-010",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 10,
+    "word": "김치",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "kim chi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "김치를 조금 먹습니다.",
+        "vietnamese": "Tôi ăn một ít kim chi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-011",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 11,
+    "word": "김치찌개",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "canh kim chi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "김치찌개를 주문합니다.",
+        "vietnamese": "Tôi gọi món canh kim chi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-012",
+    "lesson": 8,
+    "lessons": [
+      8,
+      10
+    ],
+    "order": 12,
+    "word": "남편",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "chồng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "남편은 요리를 잘합니다.",
+        "vietnamese": "Chồng tôi nấu ăn giỏi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-013",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 13,
+    "word": "냉면",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mì lạnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여름에 냉면을 자주 먹습니다.",
+        "vietnamese": "Mùa hè tôi thường ăn mì lạnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-014",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 14,
+    "word": "녹차",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "trà xanh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "녹차를 마십니다.",
+        "vietnamese": "Tôi uống trà xanh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-015",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 15,
+    "word": "닭고기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thịt gà"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "닭고기를 넣습니다.",
+        "vietnamese": "Tôi cho thịt gà vào."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-016",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 16,
+    "word": "돼지고기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thịt lợn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "돼지고기를 좋아합니다.",
+        "vietnamese": "Tôi thích thịt lợn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-017",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 17,
+    "word": "된장찌개",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "canh tương đậu"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "된장찌개가 맛있습니다.",
+        "vietnamese": "Canh tương đậu ngon."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-018",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 18,
+    "word": "떡",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bánh gạo"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "생일에 떡을 먹습니다.",
+        "vietnamese": "Tôi ăn bánh gạo vào sinh nhật."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-019",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 19,
+    "word": "라면",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mì ăn liền"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "라면을 끓입니다.",
+        "vietnamese": "Tôi nấu mì ăn liền."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-020",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 20,
+    "word": "레몬",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "chanh vàng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "레몬은 아주 십니다.",
+        "vietnamese": "Chanh vàng rất chua."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-021",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 21,
+    "word": "맛",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "vị"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 음식은 맛이 좋습니다.",
+        "vietnamese": "Món này có vị ngon."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-022",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 22,
+    "word": "맥주",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bia"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "맥주 두 잔을 주문했습니다.",
+        "vietnamese": "Tôi đã gọi hai ly bia."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-023",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 23,
+    "word": "메뉴",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thực đơn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "메뉴 좀 보여 주세요.",
+        "vietnamese": "Cho tôi xem thực đơn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-024",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 24,
+    "word": "물",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nước"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "물 한 잔 주세요.",
+        "vietnamese": "Cho tôi một ly nước."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-025",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 25,
+    "word": "물냉면",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mì lạnh nước"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "물냉면을 먹고 싶습니다.",
+        "vietnamese": "Tôi muốn ăn mì lạnh nước."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-026",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 26,
+    "word": "반찬",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "món ăn kèm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "반찬이 여러 가지 있습니다.",
+        "vietnamese": "Có nhiều loại món ăn kèm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-027",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 27,
+    "word": "밥",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cơm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "같이 밥을 먹읍시다.",
+        "vietnamese": "Chúng ta cùng ăn cơm nhé."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-05-010"
+    ]
+  },
+  {
+    "id": "VL-08-028",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 28,
+    "word": "볶음밥",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cơm chiên"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "볶음밥을 주문했습니다.",
+        "vietnamese": "Tôi đã gọi cơm chiên."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-029",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 29,
+    "word": "불고기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thịt bò ướp nướng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "불고기를 먹고 싶습니다.",
+        "vietnamese": "Tôi muốn ăn bulgogi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-030",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 30,
+    "word": "비빔밥",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cơm trộn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "비빔밥에 고추장을 넣습니다.",
+        "vietnamese": "Tôi cho tương ớt vào cơm trộn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-031",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 31,
+    "word": "삼겹살",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thịt ba chỉ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구와 삼겹살을 먹습니다.",
+        "vietnamese": "Tôi ăn thịt ba chỉ cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-032",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 32,
+    "word": "삼계탕",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "gà hầm sâm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여름에 삼계탕을 먹습니다.",
+        "vietnamese": "Tôi ăn gà hầm sâm vào mùa hè."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-033",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 33,
+    "word": "설탕",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "đường"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "커피에 설탕을 넣습니다.",
+        "vietnamese": "Tôi cho đường vào cà phê."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-034",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 34,
+    "word": "소고기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thịt bò"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "소고기를 조금 샀습니다.",
+        "vietnamese": "Tôi đã mua một ít thịt bò."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-035",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 35,
+    "word": "소금",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "muối"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "국에 소금을 조금 넣습니다.",
+        "vietnamese": "Tôi cho một ít muối vào canh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-036",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 36,
+    "word": "수저",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thìa và đũa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "수저 좀 주세요.",
+        "vietnamese": "Cho tôi xin thìa đũa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-037",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 37,
+    "word": "숟가락",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thìa, muỗng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "숟가락으로 국을 먹습니다.",
+        "vietnamese": "Tôi ăn canh bằng thìa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-038",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 38,
+    "word": "식당",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà hàng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학교 식당에서 점심을 먹습니다.",
+        "vietnamese": "Tôi ăn trưa ở nhà ăn trường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-02-024"
+    ]
+  },
+  {
+    "id": "VL-08-039",
+    "lesson": 8,
+    "lessons": [
+      8,
+      10
+    ],
+    "order": 39,
+    "word": "아내",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "vợ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아내와 같이 저녁을 먹습니다.",
+        "vietnamese": "Tôi ăn tối cùng vợ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-040",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 40,
+    "word": "아침",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bữa sáng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침을 먹습니다.",
+        "vietnamese": "Tôi ăn sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-05-016"
+    ]
+  },
+  {
+    "id": "VL-08-041",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 41,
+    "word": "영수증",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "biên lai"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "영수증을 주세요.",
+        "vietnamese": "Cho tôi xin biên lai."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-042",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 42,
+    "word": "음식",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thức ăn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국 음식을 좋아합니다.",
+        "vietnamese": "Tôi thích món Hàn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-043",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 43,
+    "word": "인삼차",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "trà sâm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "인삼차를 마십니다.",
+        "vietnamese": "Tôi uống trà sâm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-044",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 44,
+    "word": "저녁",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bữa tối"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저녁을 먹고 집에 갑니다.",
+        "vietnamese": "Tôi ăn tối rồi về nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-05-022"
+    ]
+  },
+  {
+    "id": "VL-08-045",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 45,
+    "word": "점심",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bữa trưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "점심을 먹었습니까?",
+        "vietnamese": "Bạn ăn trưa chưa?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-05-023"
+    ]
+  },
+  {
+    "id": "VL-08-046",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 46,
+    "word": "젓가락",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "đũa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "젓가락으로 먹습니다.",
+        "vietnamese": "Tôi ăn bằng đũa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-047",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 47,
+    "word": "종업원",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhân viên phục vụ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "종업원에게 메뉴를 받았습니다.",
+        "vietnamese": "Tôi đã nhận thực đơn từ nhân viên."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-048",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 48,
+    "word": "컵",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cốc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "컵에 물을 따릅니다.",
+        "vietnamese": "Tôi rót nước vào cốc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-049",
+    "lesson": 8,
+    "lessons": [
+      8,
+      13
+    ],
+    "order": 49,
+    "word": "케이크",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bánh kem"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "생일 케이크를 샀습니다.",
+        "vietnamese": "Tôi đã mua bánh sinh nhật."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-050",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 50,
+    "word": "콜라",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cola"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "콜라 한 잔 주세요.",
+        "vietnamese": "Cho tôi một ly cola."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-051",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 51,
+    "word": "테이블",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bàn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "테이블 위에 메뉴가 있습니다.",
+        "vietnamese": "Trên bàn có thực đơn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-052",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 52,
+    "word": "튀김",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "món chiên"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "새우튀김을 먹습니다.",
+        "vietnamese": "Tôi ăn tôm chiên."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-053",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 53,
+    "word": "흡연석",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "chỗ được hút thuốc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "흡연석은 어디에 있습니까?",
+        "vietnamese": "Chỗ hút thuốc ở đâu?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-054",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 54,
+    "word": "여기",
+    "type": "pronoun",
+    "typeLabel": "Đại từ",
+    "meaning": [
+      "ở đây"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여기에 앉으세요.",
+        "vietnamese": "Mời ngồi ở đây."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-02-053"
+    ]
+  },
+  {
+    "id": "VL-08-055",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 55,
+    "word": "여러",
+    "type": "determiner",
+    "typeLabel": "Định từ",
+    "meaning": [
+      "nhiều"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여러 사람이 식당에 있습니다.",
+        "vietnamese": "Có nhiều người trong quán ăn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-07-037"
+    ]
+  },
+  {
+    "id": "VL-08-056",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 56,
+    "word": "잔",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "ly"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "커피 두 잔 주세요.",
+        "vietnamese": "Cho tôi hai ly cà phê."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-07-046"
+    ]
+  },
+  {
+    "id": "VL-08-057",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 57,
+    "word": "계산하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "tính tiền"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여기에서 계산합니까?",
+        "vietnamese": "Thanh toán ở đây phải không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-058",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 58,
+    "word": "기다리다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đợi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구를 기다립니다.",
+        "vietnamese": "Tôi chờ bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-03-027"
+    ]
+  },
+  {
+    "id": "VL-08-059",
+    "lesson": 8,
+    "lessons": [
+      8,
+      10
+    ],
+    "order": 59,
+    "word": "드시다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "ăn, uống (kính ngữ)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "할머니께서 차를 드십니다.",
+        "vietnamese": "Bà uống trà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-060",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 60,
+    "word": "만들다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "làm, chế biến"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 김치를 만듭니다.",
+        "vietnamese": "Tôi làm kim chi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-061",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 61,
+    "word": "앉다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "ngồi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "의자에 앉습니다.",
+        "vietnamese": "Tôi ngồi lên ghế."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-062",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 62,
+    "word": "요리하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "nấu ăn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에서 요리합니다.",
+        "vietnamese": "Tôi nấu ăn ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-063",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 63,
+    "word": "주문하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "gọi món, đặt hàng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "비빔밥을 주문합니다.",
+        "vietnamese": "Tôi gọi cơm trộn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-064",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 64,
+    "word": "느끼하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ngấy"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 음식은 조금 느끼합니다.",
+        "vietnamese": "Món này hơi ngấy."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-065",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 65,
+    "word": "달다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ngọt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 케이크는 너무 답니다.",
+        "vietnamese": "Bánh này quá ngọt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-066",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 66,
+    "word": "맛없다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "không ngon"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 음식은 맛없습니다.",
+        "vietnamese": "Món này không ngon."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-067",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 67,
+    "word": "맛있다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ngon"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "비빔밥이 맛있습니다.",
+        "vietnamese": "Cơm trộn ngon."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-068",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 68,
+    "word": "맵다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "cay"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "김치가 맵습니다.",
+        "vietnamese": "Kim chi cay."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-069",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 69,
+    "word": "목마르다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "khát nước"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "목말라요.",
+        "vietnamese": "Tôi khát nước."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-070",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 70,
+    "word": "배고프다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "đói bụng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 배고픕니다.",
+        "vietnamese": "Tôi đói bụng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-071",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 71,
+    "word": "배부르다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "no bụng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "많이 먹어서 배부릅니다.",
+        "vietnamese": "Tôi no vì ăn nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-072",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 72,
+    "word": "시다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "chua"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "레몬이 십니다.",
+        "vietnamese": "Chanh vàng chua."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-073",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 73,
+    "word": "싱겁다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "nhạt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "국이 조금 싱겁습니다.",
+        "vietnamese": "Canh hơi nhạt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-074",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 74,
+    "word": "쓰다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "đắng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 약은 씁니다.",
+        "vietnamese": "Thuốc này đắng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-03-038"
+    ]
+  },
+  {
+    "id": "VL-08-075",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 75,
+    "word": "짜다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "mặn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 국은 너무 짭니다.",
+        "vietnamese": "Canh này quá mặn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-076",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 76,
+    "word": "더",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "thêm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "물 좀 더 주세요.",
+        "vietnamese": "Cho tôi thêm chút nước."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-077",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 77,
+    "word": "맛있게",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "một cách ngon miệng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구와 맛있게 먹었습니다.",
+        "vietnamese": "Tôi đã ăn ngon miệng cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-078",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 78,
+    "word": "보통",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "thường, thông thường"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 보통 집에서 먹습니다.",
+        "vietnamese": "Tôi thường ăn ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-079",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 79,
+    "word": "어서",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "mau, nhanh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "어서 들어오세요.",
+        "vietnamese": "Mời vào ngay ạ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-080",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 80,
+    "word": "잠깐만",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "chờ một lát"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "잠깐만 기다려 주세요.",
+        "vietnamese": "Xin chờ một lát."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-12-047"
+    ]
+  },
+  {
+    "id": "VL-08-081",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 81,
+    "word": "좀",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "một chút"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "메뉴 좀 주세요.",
+        "vietnamese": "Cho tôi xin thực đơn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-082",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 82,
+    "word": "특히",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "đặc biệt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 특히 김치를 좋아합니다.",
+        "vietnamese": "Tôi đặc biệt thích kim chi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-083",
+    "lesson": 8,
+    "lessons": [
+      8,
+      14
+    ],
+    "order": 83,
+    "word": "항상",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "luôn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 항상 아침을 먹습니다.",
+        "vietnamese": "Tôi luôn ăn sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-084",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 84,
+    "word": "그래서",
+    "type": "adverb",
+    "typeLabel": "Trạng từ nối",
+    "meaning": [
+      "vì vậy"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "배가 고픕니다. 그래서 밥을 먹습니다.",
+        "vietnamese": "Tôi đói. Vì vậy tôi ăn cơm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-085",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 85,
+    "word": "맛있게 드세요",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "chúc ăn ngon"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "음식이 나왔습니다. 맛있게 드세요.",
+        "vietnamese": "Món ăn đã được mang ra. Chúc quý khách ăn ngon."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-086",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 86,
+    "word": "잘 먹겠습니다",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "Xin phép dùng bữa; lời cảm ơn trước bữa ăn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "음식을 주셔서 감사합니다. 잘 먹겠습니다.",
+        "vietnamese": "Cảm ơn đã cho tôi thức ăn. Tôi xin phép dùng bữa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-08-087",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "order": 87,
+    "word": "잘 먹었습니다",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "cảm ơn vì bữa ăn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "잘 먹었습니다. 감사합니다.",
+        "vietnamese": "Tôi đã ăn rất ngon. Xin cảm ơn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 8,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  }
 ];

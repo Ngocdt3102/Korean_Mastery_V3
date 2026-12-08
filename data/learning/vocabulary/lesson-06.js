@@ -1,7650 +1,1821 @@
+// Korean Mastery V3 | Compact Vocabulary | Bài 06
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_06 = [
   {
-    id: "VL-06-001",
-    lesson: 6,
-    lessons: [6],
-    order: 1,
-    level: "beginner-1",
-    word: "가수",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ca sĩ"],
-    summary: "Ca sĩ, người biểu diễn ca hát chuyên nghiệp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["가수"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-001",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 7,
-        meaning: "ca sĩ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 1,
+    "word": "가수",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ca sĩ"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ca sĩ, người biểu diễn ca hát chuyên nghiệp.",
-      "Phân biệt 가수 (ca sĩ) với 배우 (diễn viên).",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "가수가 노래를 부릅니다.",
-        vietnamese: "Ca sĩ hát.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "가수가 노래를 부릅니다.",
+        "vietnamese": "Ca sĩ hát."
       },
       {
-        id: "EX-02",
-        korean: "저는 그 가수를 좋아합니다.",
-        vietnamese: "Tôi thích ca sĩ đó.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "저는 그 가수를 좋아합니다.",
+        "vietnamese": "Tôi thích ca sĩ đó."
+      }
     ],
-    collocations: [
-      {
-        korean: "유명한 가수",
-        vietnamese: "ca sĩ nổi tiếng",
-      },
-      {
-        korean: "가수의 노래",
-        vietnamese: "bài hát của ca sĩ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 가수 (ca sĩ) với 배우 (diễn viên).",
-      },
-    ],
-    keyTakeaways: [
-      "Ca sĩ, người biểu diễn ca hát chuyên nghiệp.",
-      "Phân biệt 가수 (ca sĩ) với 배우 (diễn viên).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가수가 노래를 부릅니다.",
-      },
-    ],
-    searchKeywords: ["가수", "ca sĩ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ca sĩ",
-        explanation: "Ca sĩ, người biểu diễn ca hát chuyên nghiệp.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "유명한 가수",
-        description: "ca sĩ nổi tiếng",
-        example: {
-          korean: "가수가 노래를 부릅니다.",
-          vietnamese: "Ca sĩ hát.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-002",
-    lesson: 6,
-    lessons: [6],
-    order: 2,
-    level: "beginner-1",
-    word: "갈비",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sườn, thịt sườn", "món sườn (trong thực đơn)"],
-    summary: "Xương sườn và thịt sườn; trong thực đơn có thể chỉ món sườn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57275",
-        lookup: ["갈비"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-002",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 8,
-        meaning: "sườn nướng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 2,
+    "word": "갈비",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sườn, thịt sườn",
+      "món sườn (trong thực đơn)"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 갈비를 먹었습니다.",
+        "vietnamese": "Tôi đã ăn sườn."
       },
+      {
+        "id": "EX-02",
+        "korean": "갈비를 주문합시다.",
+        "vietnamese": "Chúng ta gọi món sườn nhé."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-08-002"],
-    description: [
-      "Xương sườn và thịt sườn; trong thực đơn có thể chỉ món sườn.",
-      "갈비 không nhất thiết đã được nướng; 갈비구이 chỉ món sườn nướng.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 갈비를 먹었습니다.",
-        vietnamese: "Tôi đã ăn sườn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "갈비를 주문합시다.",
-        vietnamese: "Chúng ta gọi món sườn nhé.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "소갈비",
-        vietnamese: "sườn bò",
-      },
-      {
-        korean: "갈비를 굽다",
-        vietnamese: "nướng sườn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "갈비 không nhất thiết đã được nướng; 갈비구이 chỉ món sườn nướng.",
-      },
-    ],
-    keyTakeaways: [
-      "Xương sườn và thịt sườn; trong thực đơn có thể chỉ món sườn.",
-      "갈비 không nhất thiết đã được nướng; 갈비구이 chỉ món sườn nướng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 갈비를 먹었습니다.",
-      },
-    ],
-    searchKeywords: ["갈비", "sườn nướng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sườn, thịt sườn",
-        explanation: "Xương sườn và thịt sườn; trong thực đơn có thể chỉ món sườn.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "소갈비",
-        description: "sườn bò",
-        example: {
-          korean: "저는 갈비를 먹었습니다.",
-          vietnamese: "Tôi đã ăn sườn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-08-002"
+    ]
   },
   {
-    id: "VL-06-003",
-    lesson: 6,
-    lessons: [6],
-    order: 3,
-    level: "beginner-1",
-    word: "개",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["chó"],
-    summary: "Chó, động vật nuôi.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["개"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-003",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 9,
-        meaning: "chó",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 3,
+    "word": "개",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "chó"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에 개가 있습니다.",
+        "vietnamese": "Ở nhà có một con chó."
       },
+      {
+        "id": "EX-02",
+        "korean": "친구는 개를 좋아합니다.",
+        "vietnamese": "Bạn tôi thích chó."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-07-038"],
-    description: ["Chó, động vật nuôi.", "Phân biệt 개 nghĩa chó với 개 là đơn vị đếm đồ vật."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에 개가 있습니다.",
-        vietnamese: "Ở nhà có một con chó.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구는 개를 좋아합니다.",
-        vietnamese: "Bạn tôi thích chó.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "개를 키우다",
-        vietnamese: "nuôi chó",
-      },
-      {
-        korean: "큰 개",
-        vietnamese: "chó lớn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 개 nghĩa chó với 개 là đơn vị đếm đồ vật.",
-      },
-    ],
-    keyTakeaways: ["Chó, động vật nuôi.", "Phân biệt 개 nghĩa chó với 개 là đơn vị đếm đồ vật."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에 개가 있습니다.",
-      },
-    ],
-    searchKeywords: ["개", "chó"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chó",
-        explanation: "Chó, động vật nuôi.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "개를 키우다",
-        description: "nuôi chó",
-        example: {
-          korean: "집에 개가 있습니다.",
-          vietnamese: "Ở nhà có một con chó.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-07-038"
+    ]
   },
   {
-    id: "VL-06-004",
-    lesson: 6,
-    lessons: [6, 10],
-    order: 4,
-    level: "beginner-1",
-    word: "고양이",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mèo"],
-    summary: "Mèo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["고양이"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-004",
+    "lesson": 6,
+    "lessons": [
+      6,
+      10
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 10,
-        meaning: "mèo",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "10 Gia đình",
-        row: 13,
-        meaning: "mèo",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/10",
-      },
+    "order": 4,
+    "word": "고양이",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mèo"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mèo.", "Đếm mèo bằng 마리: 고양이 두 마리."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "고양이가 잡니다.",
-        vietnamese: "Con mèo ngủ.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "고양이가 잡니다.",
+        "vietnamese": "Con mèo ngủ."
       },
       {
-        id: "EX-02",
-        korean: "저는 고양이를 좋아합니다.",
-        vietnamese: "Tôi thích mèo.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "저는 고양이를 좋아합니다.",
+        "vietnamese": "Tôi thích mèo."
+      }
     ],
-    collocations: [
-      {
-        korean: "고양이를 키우다",
-        vietnamese: "nuôi mèo",
-      },
-      {
-        korean: "작은 고양이",
-        vietnamese: "mèo nhỏ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đếm mèo bằng 마리: 고양이 두 마리.",
-      },
-    ],
-    keyTakeaways: ["Mèo.", "Đếm mèo bằng 마리: 고양이 두 마리."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "고양이가 잡니다.",
-      },
-    ],
-    searchKeywords: ["고양이", "mèo"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mèo",
-        explanation: "Mèo.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "고양이를 키우다",
-        description: "nuôi mèo",
-        example: {
-          korean: "고양이가 잡니다.",
-          vietnamese: "Con mèo ngủ.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-005",
-    lesson: 6,
-    lessons: [6, 14],
-    order: 5,
-    level: "beginner-1",
-    word: "골프",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["golf"],
-    summary: "Môn thể thao golf.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["골프"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-005",
+    "lesson": 6,
+    "lessons": [
+      6,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 11,
-        meaning: "golf",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 14,
-        meaning: "golf",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 5,
+    "word": "골프",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "golf"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Môn thể thao golf.", "Cụm thông dụng là 골프를 치다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "아버지는 골프를 칩니다.",
-        vietnamese: "Bố chơi golf.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "아버지는 골프를 칩니다.",
+        "vietnamese": "Bố chơi golf."
       },
       {
-        id: "EX-02",
-        korean: "주말에 골프를 쳤습니다.",
-        vietnamese: "Cuối tuần tôi đã chơi golf.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "주말에 골프를 쳤습니다.",
+        "vietnamese": "Cuối tuần tôi đã chơi golf."
+      }
     ],
-    collocations: [
-      {
-        korean: "골프를 치다",
-        vietnamese: "chơi golf",
-      },
-      {
-        korean: "골프 선수",
-        vietnamese: "vận động viên golf",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cụm thông dụng là 골프를 치다.",
-      },
-    ],
-    keyTakeaways: ["Môn thể thao golf.", "Cụm thông dụng là 골프를 치다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아버지는 골프를 칩니다.",
-      },
-    ],
-    searchKeywords: ["골프", "golf"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "golf",
-        explanation: "Môn thể thao golf.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "골프를 치다",
-        description: "chơi golf",
-        example: {
-          korean: "아버지는 골프를 칩니다.",
-          vietnamese: "Bố chơi golf.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-006",
-    lesson: 6,
-    lessons: [6],
-    order: 6,
-    level: "beginner-1",
-    word: "공포 영화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phim kinh dị"],
-    summary: "Phim thuộc thể loại kinh dị.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["공포 영화"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-006",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 13,
-        meaning: "phim kinh dị",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 6,
+    "word": "공포 영화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phim kinh dị"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phim thuộc thể loại kinh dị.", "편 dùng để đếm tác phẩm như phim."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "어제 공포 영화를 봤습니다.",
-        vietnamese: "Hôm qua tôi xem phim kinh dị.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "어제 공포 영화를 봤습니다.",
+        "vietnamese": "Hôm qua tôi xem phim kinh dị."
       },
       {
-        id: "EX-02",
-        korean: "공포 영화를 좋아합니까?",
-        vietnamese: "Bạn thích phim kinh dị không?",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "공포 영화를 좋아합니까?",
+        "vietnamese": "Bạn thích phim kinh dị không?"
+      }
     ],
-    collocations: [
-      {
-        korean: "공포 영화를 보다",
-        vietnamese: "xem phim kinh dị",
-      },
-      {
-        korean: "공포 영화 한 편",
-        vietnamese: "một bộ phim kinh dị",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "편 dùng để đếm tác phẩm như phim.",
-      },
-    ],
-    keyTakeaways: ["Phim thuộc thể loại kinh dị.", "편 dùng để đếm tác phẩm như phim."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어제 공포 영화를 봤습니다.",
-      },
-    ],
-    searchKeywords: ["공포 영화", "phim kinh dị"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phim kinh dị",
-        explanation: "Phim thuộc thể loại kinh dị.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "공포 영화를 보다",
-        description: "xem phim kinh dị",
-        example: {
-          korean: "어제 공포 영화를 봤습니다.",
-          vietnamese: "Hôm qua tôi xem phim kinh dị.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-007",
-    lesson: 6,
-    lessons: [6],
-    order: 7,
-    level: "beginner-1",
-    word: "김밥",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cơm cuộn rong biển"],
-    summary: "Cơm cuộn trong rong biển với nhân.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["김밥"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-007",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 14,
-        meaning: "cơm cuộn rong biển",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 7,
+    "word": "김밥",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cơm cuộn rong biển"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cơm cuộn trong rong biển với nhân.", "줄 thường dùng để đếm cuộn 김밥 nguyên."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "점심에 김밥을 먹었습니다.",
-        vietnamese: "Buổi trưa tôi ăn cơm cuộn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "점심에 김밥을 먹었습니다.",
+        "vietnamese": "Buổi trưa tôi ăn cơm cuộn."
       },
       {
-        id: "EX-02",
-        korean: "김밥을 만듭니다.",
-        vietnamese: "Tôi làm cơm cuộn.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "김밥을 만듭니다.",
+        "vietnamese": "Tôi làm cơm cuộn."
+      }
     ],
-    collocations: [
-      {
-        korean: "김밥 한 줄",
-        vietnamese: "một cuộn kimbap",
-      },
-      {
-        korean: "김밥을 사다",
-        vietnamese: "mua kimbap",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "줄 thường dùng để đếm cuộn 김밥 nguyên.",
-      },
-    ],
-    keyTakeaways: ["Cơm cuộn trong rong biển với nhân.", "줄 thường dùng để đếm cuộn 김밥 nguyên."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "점심에 김밥을 먹었습니다.",
-      },
-    ],
-    searchKeywords: ["김밥", "cơm cuộn rong biển"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cơm cuộn rong biển",
-        explanation: "Cơm cuộn trong rong biển với nhân.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "김밥 한 줄",
-        description: "một cuộn kimbap",
-        example: {
-          korean: "점심에 김밥을 먹었습니다.",
-          vietnamese: "Buổi trưa tôi ăn cơm cuộn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-008",
-    lesson: 6,
-    lessons: [6],
-    order: 8,
-    level: "beginner-1",
-    word: "나무",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cây"],
-    summary: "Cây; cũng có thể chỉ gỗ tùy ngữ cảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["나무"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-008",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 15,
-        meaning: "cây",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 8,
+    "word": "나무",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cây"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cây; cũng có thể chỉ gỗ tùy ngữ cảnh.", "그루 là đơn vị đếm cây."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "공원에 나무가 많습니다.",
-        vietnamese: "Trong công viên có nhiều cây.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "공원에 나무가 많습니다.",
+        "vietnamese": "Trong công viên có nhiều cây."
       },
       {
-        id: "EX-02",
-        korean: "나무 아래에서 쉽니다.",
-        vietnamese: "Tôi nghỉ dưới gốc cây.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "나무 아래에서 쉽니다.",
+        "vietnamese": "Tôi nghỉ dưới gốc cây."
+      }
     ],
-    collocations: [
-      {
-        korean: "큰 나무",
-        vietnamese: "cây lớn",
-      },
-      {
-        korean: "나무를 심다",
-        vietnamese: "trồng cây",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "그루 là đơn vị đếm cây.",
-      },
-    ],
-    keyTakeaways: ["Cây; cũng có thể chỉ gỗ tùy ngữ cảnh.", "그루 là đơn vị đếm cây."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "공원에 나무가 많습니다.",
-      },
-    ],
-    searchKeywords: ["나무", "cây"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cây",
-        explanation: "Cây; cũng có thể chỉ gỗ tùy ngữ cảnh.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "큰 나무",
-        description: "cây lớn",
-        example: {
-          korean: "공원에 나무가 많습니다.",
-          vietnamese: "Trong công viên có nhiều cây.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-009",
-    lesson: 6,
-    lessons: [6],
-    order: 9,
-    level: "beginner-1",
-    word: "낚시",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["câu cá"],
-    summary: "Hoạt động câu cá bằng dụng cụ câu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["낚시"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-009",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 16,
-        meaning: "câu cá",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 9,
+    "word": "낚시",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "câu cá"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hoạt động câu cá bằng dụng cụ câu.", "낚시 là danh từ; 낚시하다 là động từ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "주말에 낚시를 했습니다.",
-        vietnamese: "Cuối tuần tôi đã câu cá.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "주말에 낚시를 했습니다.",
+        "vietnamese": "Cuối tuần tôi đã câu cá."
       },
       {
-        id: "EX-02",
-        korean: "같이 낚시를 갑시다.",
-        vietnamese: "Chúng ta đi câu cá cùng nhau nhé.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "같이 낚시를 갑시다.",
+        "vietnamese": "Chúng ta đi câu cá cùng nhau nhé."
+      }
     ],
-    collocations: [
-      {
-        korean: "낚시를 하다",
-        vietnamese: "câu cá",
-      },
-      {
-        korean: "낚시를 가다",
-        vietnamese: "đi câu cá",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "낚시 là danh từ; 낚시하다 là động từ.",
-      },
-    ],
-    keyTakeaways: ["Hoạt động câu cá bằng dụng cụ câu.", "낚시 là danh từ; 낚시하다 là động từ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 낚시를 했습니다.",
-      },
-    ],
-    searchKeywords: ["낚시", "câu cá"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "câu cá",
-        explanation: "Hoạt động câu cá bằng dụng cụ câu.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "낚시를 하다",
-        description: "câu cá",
-        example: {
-          korean: "주말에 낚시를 했습니다.",
-          vietnamese: "Cuối tuần tôi đã câu cá.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-010",
-    lesson: 6,
-    lessons: [6],
-    order: 10,
-    level: "beginner-1",
-    word: "놀이공원",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["công viên giải trí"],
-    summary: "Công viên giải trí có các trò chơi.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["놀이공원"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-010",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 17,
-        meaning: "công viên giải trí",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 10,
+    "word": "놀이공원",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "công viên giải trí"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Công viên giải trí có các trò chơi.",
-      "에 chỉ đích đến, 에서 chỉ nơi diễn ra hoạt động.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "놀이공원에 갔습니다.",
-        vietnamese: "Tôi đã đi công viên giải trí.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "놀이공원에 갔습니다.",
+        "vietnamese": "Tôi đã đi công viên giải trí."
       },
       {
-        id: "EX-02",
-        korean: "놀이공원에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn tại công viên giải trí.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "놀이공원에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn tại công viên giải trí."
+      }
     ],
-    collocations: [
-      {
-        korean: "놀이공원에 가다",
-        vietnamese: "đi công viên giải trí",
-      },
-      {
-        korean: "놀이공원에서 놀다",
-        vietnamese: "chơi ở công viên giải trí",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "에 chỉ đích đến, 에서 chỉ nơi diễn ra hoạt động.",
-      },
-    ],
-    keyTakeaways: [
-      "Công viên giải trí có các trò chơi.",
-      "에 chỉ đích đến, 에서 chỉ nơi diễn ra hoạt động.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "놀이공원에 갔습니다.",
-      },
-    ],
-    searchKeywords: ["놀이공원", "công viên giải trí"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "công viên giải trí",
-        explanation: "Công viên giải trí có các trò chơi.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "놀이공원에 가다",
-        description: "đi công viên giải trí",
-        example: {
-          korean: "놀이공원에 갔습니다.",
-          vietnamese: "Tôi đã đi công viên giải trí.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-011",
-    lesson: 6,
-    lessons: [6, 14],
-    order: 11,
-    level: "beginner-1",
-    word: "농구",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bóng rổ"],
-    summary: "Môn bóng rổ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["농구"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-011",
+    "lesson": 6,
+    "lessons": [
+      6,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 18,
-        meaning: "bóng rổ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 19,
-        meaning: "bóng rổ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 11,
+    "word": "농구",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bóng rổ"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Môn bóng rổ.", "Dùng 하다 khi nói chơi môn này."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구하고 농구를 합니다.",
-        vietnamese: "Tôi chơi bóng rổ cùng bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구하고 농구를 합니다.",
+        "vietnamese": "Tôi chơi bóng rổ cùng bạn."
       },
       {
-        id: "EX-02",
-        korean: "농구 경기를 봤습니다.",
-        vietnamese: "Tôi đã xem trận bóng rổ.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "농구 경기를 봤습니다.",
+        "vietnamese": "Tôi đã xem trận bóng rổ."
+      }
     ],
-    collocations: [
-      {
-        korean: "농구를 하다",
-        vietnamese: "chơi bóng rổ",
-      },
-      {
-        korean: "농구 경기",
-        vietnamese: "trận bóng rổ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dùng 하다 khi nói chơi môn này.",
-      },
-    ],
-    keyTakeaways: ["Môn bóng rổ.", "Dùng 하다 khi nói chơi môn này."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구하고 농구를 합니다.",
-      },
-    ],
-    searchKeywords: ["농구", "bóng rổ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bóng rổ",
-        explanation: "Môn bóng rổ.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "농구를 하다",
-        description: "chơi bóng rổ",
-        example: {
-          korean: "친구하고 농구를 합니다.",
-          vietnamese: "Tôi chơi bóng rổ cùng bạn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-012",
-    lesson: 6,
-    lessons: [6],
-    order: 12,
-    level: "beginner-1",
-    word: "동물",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["động vật"],
-    summary: "Động vật.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["동물"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-012",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 19,
-        meaning: "động vật",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 12,
+    "word": "동물",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "động vật"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động vật.", "마리 dùng để đếm nhiều loại động vật."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "저는 동물을 좋아합니다.",
-        vietnamese: "Tôi thích động vật.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "저는 동물을 좋아합니다.",
+        "vietnamese": "Tôi thích động vật."
       },
       {
-        id: "EX-02",
-        korean: "동물원에 동물이 많습니다.",
-        vietnamese: "Sở thú có nhiều động vật.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "동물원에 동물이 많습니다.",
+        "vietnamese": "Sở thú có nhiều động vật."
+      }
     ],
-    collocations: [
-      {
-        korean: "작은 동물",
-        vietnamese: "động vật nhỏ",
-      },
-      {
-        korean: "동물을 키우다",
-        vietnamese: "nuôi động vật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "마리 dùng để đếm nhiều loại động vật.",
-      },
-    ],
-    keyTakeaways: ["Động vật.", "마리 dùng để đếm nhiều loại động vật."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 동물을 좋아합니다.",
-      },
-    ],
-    searchKeywords: ["동물", "động vật"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "động vật",
-        explanation: "Động vật.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "작은 동물",
-        description: "động vật nhỏ",
-        example: {
-          korean: "저는 동물을 좋아합니다.",
-          vietnamese: "Tôi thích động vật.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-013",
-    lesson: 6,
-    lessons: [6],
-    order: 13,
-    level: "beginner-1",
-    word: "미술관",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bảo tàng mỹ thuật"],
-    summary: "Nơi trưng bày tác phẩm mỹ thuật.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["미술관"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-013",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 20,
-        meaning: "bảo tàng mỹ thuật",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 13,
+    "word": "미술관",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bảo tàng mỹ thuật"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Nơi trưng bày tác phẩm mỹ thuật.",
-      "박물관 có phạm vi trưng bày rộng hơn, không chỉ mỹ thuật.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "미술관에 갔습니다.",
-        vietnamese: "Tôi đã đến bảo tàng mỹ thuật.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "미술관에 갔습니다.",
+        "vietnamese": "Tôi đã đến bảo tàng mỹ thuật."
       },
       {
-        id: "EX-02",
-        korean: "미술관에서 그림을 봅니다.",
-        vietnamese: "Tôi xem tranh tại bảo tàng mỹ thuật.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "미술관에서 그림을 봅니다.",
+        "vietnamese": "Tôi xem tranh tại bảo tàng mỹ thuật."
+      }
     ],
-    collocations: [
-      {
-        korean: "미술관에 가다",
-        vietnamese: "đến bảo tàng mỹ thuật",
-      },
-      {
-        korean: "미술관을 구경하다",
-        vietnamese: "tham quan bảo tàng mỹ thuật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "박물관 có phạm vi trưng bày rộng hơn, không chỉ mỹ thuật.",
-      },
-    ],
-    keyTakeaways: [
-      "Nơi trưng bày tác phẩm mỹ thuật.",
-      "박물관 có phạm vi trưng bày rộng hơn, không chỉ mỹ thuật.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "미술관에 갔습니다.",
-      },
-    ],
-    searchKeywords: ["미술관", "bảo tàng mỹ thuật"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bảo tàng mỹ thuật",
-        explanation: "Nơi trưng bày tác phẩm mỹ thuật.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "미술관에 가다",
-        description: "đến bảo tàng mỹ thuật",
-        example: {
-          korean: "미술관에 갔습니다.",
-          vietnamese: "Tôi đã đến bảo tàng mỹ thuật.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-014",
-    lesson: 6,
-    lessons: [6],
-    order: 14,
-    level: "beginner-1",
-    word: "바다",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["biển"],
-    summary: "Biển.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["바다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-014",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 21,
-        meaning: "biển",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 14,
+    "word": "바다",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "biển"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Biển.", "Phân biệt 바다 với 해변 (bãi biển)."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "바다에 갑니다.",
-        vietnamese: "Tôi đi biển.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "바다에 갑니다.",
+        "vietnamese": "Tôi đi biển."
       },
       {
-        id: "EX-02",
-        korean: "바다에서 수영했습니다.",
-        vietnamese: "Tôi đã bơi ở biển.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "바다에서 수영했습니다.",
+        "vietnamese": "Tôi đã bơi ở biển."
+      }
     ],
-    collocations: [
-      {
-        korean: "바다를 보다",
-        vietnamese: "ngắm biển",
-      },
-      {
-        korean: "바다에서 수영하다",
-        vietnamese: "bơi ở biển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 바다 với 해변 (bãi biển).",
-      },
-    ],
-    keyTakeaways: ["Biển.", "Phân biệt 바다 với 해변 (bãi biển)."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "바다에 갑니다.",
-      },
-    ],
-    searchKeywords: ["바다", "biển"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "biển",
-        explanation: "Biển.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "바다를 보다",
-        description: "ngắm biển",
-        example: {
-          korean: "바다에 갑니다.",
-          vietnamese: "Tôi đi biển.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-015",
-    lesson: 6,
-    lessons: [6, 9],
-    order: 15,
-    level: "beginner-1",
-    word: "박물관",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bảo tàng"],
-    summary: "Bảo tàng trưng bày hiện vật.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["박물관"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-015",
+    "lesson": 6,
+    "lessons": [
+      6,
+      9
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 22,
-        meaning: "bảo tàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "09 Nhà cửa",
-        row: 24,
-        meaning: "bảo tàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
+    "order": 15,
+    "word": "박물관",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bảo tàng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Bảo tàng trưng bày hiện vật.",
-      "미술관 chuyên về mỹ thuật; 박물관 có thể trưng bày lịch sử, khoa học và các hiện vật khác.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "박물관을 구경했습니다.",
-        vietnamese: "Tôi đã tham quan bảo tàng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "박물관을 구경했습니다.",
+        "vietnamese": "Tôi đã tham quan bảo tàng."
       },
       {
-        id: "EX-02",
-        korean: "박물관에 사람이 많습니다.",
-        vietnamese: "Bảo tàng có nhiều người.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "박물관에 사람이 많습니다.",
+        "vietnamese": "Bảo tàng có nhiều người."
+      }
     ],
-    collocations: [
-      {
-        korean: "박물관에 가다",
-        vietnamese: "đến bảo tàng",
-      },
-      {
-        korean: "박물관을 방문하다",
-        vietnamese: "thăm bảo tàng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "미술관 chuyên về mỹ thuật; 박물관 có thể trưng bày lịch sử, khoa học và các hiện vật khác.",
-      },
-    ],
-    keyTakeaways: [
-      "Bảo tàng trưng bày hiện vật.",
-      "미술관 chuyên về mỹ thuật; 박물관 có thể trưng bày lịch sử, khoa học và các hiện vật khác.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "박물관을 구경했습니다.",
-      },
-    ],
-    searchKeywords: ["박물관", "bảo tàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bảo tàng",
-        explanation: "Bảo tàng trưng bày hiện vật.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "박물관에 가다",
-        description: "đến bảo tàng",
-        example: {
-          korean: "박물관을 구경했습니다.",
-          vietnamese: "Tôi đã tham quan bảo tàng.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-016",
-    lesson: 6,
-    lessons: [6],
-    order: 16,
-    level: "beginner-1",
-    word: "배",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thuyền, quả lê"],
-    summary: "Thuyền, tàu; quả lê; ngoài ra còn có từ đồng âm chỉ bụng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["배"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-016",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 23,
-        meaning: "thuyền, quả lê",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 16,
+    "word": "배",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thuyền, quả lê"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "배를 탔습니다.",
+        "vietnamese": "Tôi đã đi thuyền."
       },
+      {
+        "id": "EX-02",
+        "korean": "배를 먹습니다.",
+        "vietnamese": "Tôi ăn lê."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-07-018", "VL-15-017"],
-    description: [
-      "Thuyền, tàu; quả lê; ngoài ra còn có từ đồng âm chỉ bụng.",
-      "Hai nghĩa trong Excel là các từ đồng âm, không phải một nghĩa chung; 배가 아프다 là đau bụng.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "배를 탔습니다.",
-        vietnamese: "Tôi đã đi thuyền.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "배를 먹습니다.",
-        vietnamese: "Tôi ăn lê.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "배를 타다",
-        vietnamese: "đi thuyền",
-      },
-      {
-        korean: "배를 먹다",
-        vietnamese: "ăn lê",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hai nghĩa trong Excel là các từ đồng âm, không phải một nghĩa chung; 배가 아프다 là đau bụng.",
-      },
-    ],
-    keyTakeaways: [
-      "Thuyền, tàu; quả lê; ngoài ra còn có từ đồng âm chỉ bụng.",
-      "Hai nghĩa trong Excel là các từ đồng âm, không phải một nghĩa chung; 배가 아프다 là đau bụng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "배를 탔습니다.",
-      },
-    ],
-    searchKeywords: ["배", "thuyền, quả lê"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thuyền, tàu",
-        explanation: "Phương tiện đi trên nước.",
-      },
-      {
-        id: "SENSE-02",
-        meaning: "quả lê",
-        explanation: "Một loại trái cây.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "배를 타다",
-        description: "đi thuyền",
-        example: {
-          korean: "배를 탔습니다.",
-          vietnamese: "Tôi đã đi thuyền.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    homonymNote: "Hai mục từ đồng âm được giữ chung ID theo danh mục nguồn.",
+    "possibleRelatedEntryIds": [
+      "VL-07-018",
+      "VL-15-017"
+    ]
   },
   {
-    id: "VL-06-017",
-    lesson: 6,
-    lessons: [6, 11, 14],
-    order: 17,
-    level: "beginner-1",
-    word: "사진",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ảnh"],
-    summary: "Ảnh chụp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["사진"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-017",
+    "lesson": 6,
+    "lessons": [
+      6,
+      11,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 24,
-        meaning: "ảnh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "11 Thời tiết",
-        row: 27,
-        meaning: "ảnh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 29,
-        meaning: "ảnh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 17,
+    "word": "사진",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ảnh"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ảnh chụp.", "Dùng 장 để đếm ảnh; 그림 là tranh/hình vẽ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "사진을 찍었습니다.",
-        vietnamese: "Tôi đã chụp ảnh.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "사진을 찍었습니다.",
+        "vietnamese": "Tôi đã chụp ảnh."
       },
       {
-        id: "EX-02",
-        korean: "가족사진을 봅니다.",
-        vietnamese: "Tôi xem ảnh gia đình.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "가족사진을 봅니다.",
+        "vietnamese": "Tôi xem ảnh gia đình."
+      }
     ],
-    collocations: [
-      {
-        korean: "사진을 찍다",
-        vietnamese: "chụp ảnh",
-      },
-      {
-        korean: "사진 한 장",
-        vietnamese: "một tấm ảnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dùng 장 để đếm ảnh; 그림 là tranh/hình vẽ.",
-      },
-    ],
-    keyTakeaways: ["Ảnh chụp.", "Dùng 장 để đếm ảnh; 그림 là tranh/hình vẽ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "사진을 찍었습니다.",
-      },
-    ],
-    searchKeywords: ["사진", "ảnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ảnh",
-        explanation: "Ảnh chụp.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "사진을 찍다",
-        description: "chụp ảnh",
-        example: {
-          korean: "사진을 찍었습니다.",
-          vietnamese: "Tôi đã chụp ảnh.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-018",
-    lesson: 6,
-    lessons: [6],
-    order: 18,
-    level: "beginner-1",
-    word: "소풍",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["dã ngoại"],
-    summary: "Chuyến đi chơi, dã ngoại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["소풍"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-018",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 26,
-        meaning: "dã ngoại",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 18,
+    "word": "소풍",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "dã ngoại"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chuyến đi chơi, dã ngoại.", "Có thể nói 소풍 가다 hoặc 소풍을 가다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구하고 소풍을 갔습니다.",
-        vietnamese: "Tôi đã đi dã ngoại cùng bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구하고 소풍을 갔습니다.",
+        "vietnamese": "Tôi đã đi dã ngoại cùng bạn."
       },
       {
-        id: "EX-02",
-        korean: "내일 소풍을 갑시다.",
-        vietnamese: "Ngày mai chúng ta đi dã ngoại nhé.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "내일 소풍을 갑시다.",
+        "vietnamese": "Ngày mai chúng ta đi dã ngoại nhé."
+      }
     ],
-    collocations: [
-      {
-        korean: "소풍을 가다",
-        vietnamese: "đi dã ngoại",
-      },
-      {
-        korean: "소풍 장소",
-        vietnamese: "địa điểm dã ngoại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có thể nói 소풍 가다 hoặc 소풍을 가다.",
-      },
-    ],
-    keyTakeaways: ["Chuyến đi chơi, dã ngoại.", "Có thể nói 소풍 가다 hoặc 소풍을 가다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구하고 소풍을 갔습니다.",
-      },
-    ],
-    searchKeywords: ["소풍", "dã ngoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dã ngoại",
-        explanation: "Chuyến đi chơi, dã ngoại.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "소풍을 가다",
-        description: "đi dã ngoại",
-        example: {
-          korean: "친구하고 소풍을 갔습니다.",
-          vietnamese: "Tôi đã đi dã ngoại cùng bạn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-019",
-    lesson: 6,
-    lessons: [6],
-    order: 19,
-    level: "beginner-1",
-    word: "수영장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hồ bơi"],
-    summary: "Hồ bơi, cơ sở dành cho bơi lội.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["수영장"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-019",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 27,
-        meaning: "hồ bơi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 19,
+    "word": "수영장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hồ bơi"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hồ bơi, cơ sở dành cho bơi lội.", "수영 là hoạt động bơi; 수영장 là địa điểm."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "수영장에 갑니다.",
-        vietnamese: "Tôi đến hồ bơi.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "수영장에 갑니다.",
+        "vietnamese": "Tôi đến hồ bơi."
       },
       {
-        id: "EX-02",
-        korean: "수영장에서 수영합니다.",
-        vietnamese: "Tôi bơi ở hồ bơi.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "수영장에서 수영합니다.",
+        "vietnamese": "Tôi bơi ở hồ bơi."
+      }
     ],
-    collocations: [
-      {
-        korean: "수영장에 가다",
-        vietnamese: "đi hồ bơi",
-      },
-      {
-        korean: "실내 수영장",
-        vietnamese: "hồ bơi trong nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "수영 là hoạt động bơi; 수영장 là địa điểm.",
-      },
-    ],
-    keyTakeaways: ["Hồ bơi, cơ sở dành cho bơi lội.", "수영 là hoạt động bơi; 수영장 là địa điểm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수영장에 갑니다.",
-      },
-    ],
-    searchKeywords: ["수영장", "hồ bơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hồ bơi",
-        explanation: "Hồ bơi, cơ sở dành cho bơi lội.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "수영장에 가다",
-        description: "đi hồ bơi",
-        example: {
-          korean: "수영장에 갑니다.",
-          vietnamese: "Tôi đến hồ bơi.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-020",
-    lesson: 6,
-    lessons: [6],
-    order: 20,
-    level: "beginner-1",
-    word: "약속",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cuộc hẹn, lời hứa"],
-    summary: "Lời hứa hoặc cuộc hẹn đã thỏa thuận.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["약속"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-020",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 29,
-        meaning: "cuộc hẹn, lời hứa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 20,
+    "word": "약속",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cuộc hẹn, lời hứa"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 약속이 있습니다.",
+        "vietnamese": "Hôm nay tôi có hẹn."
       },
+      {
+        "id": "EX-02",
+        "korean": "약속을 지킵니다.",
+        "vietnamese": "Tôi giữ lời hứa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-12-015"],
-    description: [
-      "Lời hứa hoặc cuộc hẹn đã thỏa thuận.",
-      "약속이 있다 thường chỉ có hẹn; 약속을 지키다 nhấn mạnh thực hiện điều đã hứa.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 약속이 있습니다.",
-        vietnamese: "Hôm nay tôi có hẹn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "약속을 지킵니다.",
-        vietnamese: "Tôi giữ lời hứa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "약속을 하다",
-        vietnamese: "hẹn/hứa",
-      },
-      {
-        korean: "약속을 지키다",
-        vietnamese: "giữ lời hứa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "약속이 있다 thường chỉ có hẹn; 약속을 지키다 nhấn mạnh thực hiện điều đã hứa.",
-      },
-    ],
-    keyTakeaways: [
-      "Lời hứa hoặc cuộc hẹn đã thỏa thuận.",
-      "약속이 있다 thường chỉ có hẹn; 약속을 지키다 nhấn mạnh thực hiện điều đã hứa.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 약속이 있습니다.",
-      },
-    ],
-    searchKeywords: ["약속", "cuộc hẹn, lời hứa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cuộc hẹn, lời hứa",
-        explanation: "Lời hứa hoặc cuộc hẹn đã thỏa thuận.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "약속을 하다",
-        description: "hẹn/hứa",
-        example: {
-          korean: "오늘 약속이 있습니다.",
-          vietnamese: "Hôm nay tôi có hẹn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-12-015"
+    ]
   },
   {
-    id: "VL-06-021",
-    lesson: 6,
-    lessons: [6],
-    order: 21,
-    level: "beginner-1",
-    word: "영화관",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["rạp chiếu phim"],
-    summary: "Rạp chiếu phim.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["영화관"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-021",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 31,
-        meaning: "rạp chiếu phim",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 21,
+    "word": "영화관",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "rạp chiếu phim"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Rạp chiếu phim.", "영화 là phim, 영화관 là nơi chiếu phim."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "영화관에 갔습니다.",
-        vietnamese: "Tôi đã đến rạp chiếu phim.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "영화관에 갔습니다.",
+        "vietnamese": "Tôi đã đến rạp chiếu phim."
       },
       {
-        id: "EX-02",
-        korean: "영화관에서 영화를 봅니다.",
-        vietnamese: "Tôi xem phim tại rạp.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "영화관에서 영화를 봅니다.",
+        "vietnamese": "Tôi xem phim tại rạp."
+      }
     ],
-    collocations: [
-      {
-        korean: "영화관에 가다",
-        vietnamese: "đi rạp",
-      },
-      {
-        korean: "영화관에서 만나다",
-        vietnamese: "gặp tại rạp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "영화 là phim, 영화관 là nơi chiếu phim.",
-      },
-    ],
-    keyTakeaways: ["Rạp chiếu phim.", "영화 là phim, 영화관 là nơi chiếu phim."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "영화관에 갔습니다.",
-      },
-    ],
-    searchKeywords: ["영화관", "rạp chiếu phim"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rạp chiếu phim",
-        explanation: "Rạp chiếu phim.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "영화관에 가다",
-        description: "đi rạp",
-        example: {
-          korean: "영화관에 갔습니다.",
-          vietnamese: "Tôi đã đến rạp chiếu phim.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-022",
-    lesson: 6,
-    lessons: [6, 14],
-    order: 22,
-    level: "beginner-1",
-    word: "운동",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thể thao"],
-    summary: "Hoạt động vận động, tập thể dục hoặc thể thao.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["운동"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-022",
+    "lesson": 6,
+    "lessons": [
+      6,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 32,
-        meaning: "thể thao",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 42,
-        meaning: "thể thao",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 22,
+    "word": "운동",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thể thao"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Hoạt động vận động, tập thể dục hoặc thể thao.",
-      "운동 không chỉ là thi đấu thể thao; 운동하다 cũng là động từ.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "매일 운동을 합니다.",
-        vietnamese: "Tôi tập thể dục mỗi ngày.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "매일 운동을 합니다.",
+        "vietnamese": "Tôi tập thể dục mỗi ngày."
       },
       {
-        id: "EX-02",
-        korean: "어제 운동을 했습니다.",
-        vietnamese: "Hôm qua tôi đã tập thể dục.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어제 운동을 했습니다.",
+        "vietnamese": "Hôm qua tôi đã tập thể dục."
+      }
     ],
-    collocations: [
-      {
-        korean: "운동을 하다",
-        vietnamese: "tập thể dục",
-      },
-      {
-        korean: "운동 시간",
-        vietnamese: "thời gian tập",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "운동 không chỉ là thi đấu thể thao; 운동하다 cũng là động từ.",
-      },
-    ],
-    keyTakeaways: [
-      "Hoạt động vận động, tập thể dục hoặc thể thao.",
-      "운동 không chỉ là thi đấu thể thao; 운동하다 cũng là động từ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "매일 운동을 합니다.",
-      },
-    ],
-    searchKeywords: ["운동", "thể thao"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thể thao",
-        explanation: "Hoạt động vận động, tập thể dục hoặc thể thao.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "운동을 하다",
-        description: "tập thể dục",
-        example: {
-          korean: "매일 운동을 합니다.",
-          vietnamese: "Tôi tập thể dục mỗi ngày.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-023",
-    lesson: 6,
-    lessons: [6, 14],
-    order: 23,
-    level: "beginner-1",
-    word: "축구",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bóng đá"],
-    summary: "Môn bóng đá.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["축구"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-023",
+    "lesson": 6,
+    "lessons": [
+      6,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 34,
-        meaning: "bóng đá",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 50,
-        meaning: "bóng đá",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 23,
+    "word": "축구",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bóng đá"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Môn bóng đá.",
-      "공을 차다 là đá quả bóng, không đồng nghĩa hoàn toàn với chơi bóng đá.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구하고 축구를 합니다.",
-        vietnamese: "Tôi đá bóng với bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구하고 축구를 합니다.",
+        "vietnamese": "Tôi đá bóng với bạn."
       },
       {
-        id: "EX-02",
-        korean: "축구 경기를 봤습니다.",
-        vietnamese: "Tôi đã xem trận bóng đá.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "축구 경기를 봤습니다.",
+        "vietnamese": "Tôi đã xem trận bóng đá."
+      }
     ],
-    collocations: [
-      {
-        korean: "축구를 하다",
-        vietnamese: "đá bóng",
-      },
-      {
-        korean: "축구 선수",
-        vietnamese: "cầu thủ bóng đá",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "공을 차다 là đá quả bóng, không đồng nghĩa hoàn toàn với chơi bóng đá.",
-      },
-    ],
-    keyTakeaways: [
-      "Môn bóng đá.",
-      "공을 차다 là đá quả bóng, không đồng nghĩa hoàn toàn với chơi bóng đá.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구하고 축구를 합니다.",
-      },
-    ],
-    searchKeywords: ["축구", "bóng đá"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bóng đá",
-        explanation: "Môn bóng đá.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "축구를 하다",
-        description: "đá bóng",
-        example: {
-          korean: "친구하고 축구를 합니다.",
-          vietnamese: "Tôi đá bóng với bạn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-024",
-    lesson: 6,
-    lessons: [6, 7],
-    order: 24,
-    level: "beginner-1",
-    word: "치마",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["váy"],
-    summary: "Váy, phần trang phục mặc từ thắt lưng trở xuống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["치마"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-024",
+    "lesson": 6,
+    "lessons": [
+      6,
+      7
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 35,
-        meaning: "váy",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "07 Mua sắm",
-        row: 44,
-        meaning: "váy",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/7",
-      },
+    "order": 24,
+    "word": "치마",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "váy"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Váy, phần trang phục mặc từ thắt lưng trở xuống.",
-      "Phân biệt 치마 với 원피스 (váy liền thân).",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "치마를 삽니다.",
-        vietnamese: "Tôi mua váy.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "치마를 삽니다.",
+        "vietnamese": "Tôi mua váy."
       },
       {
-        id: "EX-02",
-        korean: "동생은 치마를 입습니다.",
-        vietnamese: "Em tôi mặc váy.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "동생은 치마를 입습니다.",
+        "vietnamese": "Em tôi mặc váy."
+      }
     ],
-    collocations: [
-      {
-        korean: "치마를 입다",
-        vietnamese: "mặc váy",
-      },
-      {
-        korean: "긴 치마",
-        vietnamese: "váy dài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 치마 với 원피스 (váy liền thân).",
-      },
-    ],
-    keyTakeaways: [
-      "Váy, phần trang phục mặc từ thắt lưng trở xuống.",
-      "Phân biệt 치마 với 원피스 (váy liền thân).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "치마를 삽니다.",
-      },
-    ],
-    searchKeywords: ["치마", "váy"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "váy",
-        explanation: "Váy, phần trang phục mặc từ thắt lưng trở xuống.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "치마를 입다",
-        description: "mặc váy",
-        example: {
-          korean: "치마를 삽니다.",
-          vietnamese: "Tôi mua váy.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-025",
-    lesson: 6,
-    lessons: [6],
-    order: 25,
-    level: "beginner-1",
-    word: "무슨",
-    type: "determiner",
-    typeLabel: "Định từ",
-    meaning: ["gì, loại gì"],
-    summary: "Định từ hỏi tên, nội dung hoặc loại sự vật.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=66237",
-        lookup: ["무슨"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-025",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 37,
-        meaning: "gì, loại gì",
-        type: "Định từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 25,
+    "word": "무슨",
+    "type": "determiner",
+    "typeLabel": "Định từ",
+    "meaning": [
+      "gì, loại gì"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Định từ hỏi tên, nội dung hoặc loại sự vật.",
-      "Đứng trước danh từ; không gắn trợ từ trực tiếp vào 무슨 trong mẫu này.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "무슨 영화를 봅니까?",
-        vietnamese: "Bạn xem phim gì?",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "무슨 영화를 봅니까?",
+        "vietnamese": "Bạn xem phim gì?"
       },
       {
-        id: "EX-02",
-        korean: "무슨 음식을 좋아합니까?",
-        vietnamese: "Bạn thích món ăn gì?",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "무슨 음식을 좋아합니까?",
+        "vietnamese": "Bạn thích món ăn gì?"
+      }
     ],
-    collocations: [
-      {
-        korean: "무슨 영화",
-        vietnamese: "phim gì",
-      },
-      {
-        korean: "무슨 일",
-        vietnamese: "việc gì",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đứng trước danh từ; không gắn trợ từ trực tiếp vào 무슨 trong mẫu này.",
-      },
-    ],
-    keyTakeaways: [
-      "Định từ hỏi tên, nội dung hoặc loại sự vật.",
-      "Đứng trước danh từ; không gắn trợ từ trực tiếp vào 무슨 trong mẫu này.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "무슨 영화를 봅니까?",
-      },
-    ],
-    searchKeywords: ["무슨", "gì, loại gì"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gì, loại gì",
-        explanation: "Định từ hỏi tên, nội dung hoặc loại sự vật.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "무슨 영화",
-        description: "phim gì",
-        example: {
-          korean: "무슨 영화를 봅니까?",
-          vietnamese: "Bạn xem phim gì?",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-026",
-    lesson: 6,
-    lessons: [6],
-    order: 26,
-    level: "beginner-1",
-    word: "어느",
-    type: "determiner",
-    typeLabel: "Định từ",
-    meaning: ["nào"],
-    summary: "Định từ hỏi đối tượng nào, thường trong một phạm vi lựa chọn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62822",
-        lookup: ["어느"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-026",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 38,
-        meaning: "nào",
-        type: "Định từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 26,
+    "word": "어느",
+    "type": "determiner",
+    "typeLabel": "Định từ",
+    "meaning": [
+      "nào"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Định từ hỏi đối tượng nào, thường trong một phạm vi lựa chọn.",
-      "Không giới hạn tuyệt đối ở lựa chọn đã liệt kê; 어느 cũng có cách dùng không xác định.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "어느 학교에 다닙니까?",
-        vietnamese: "Bạn học trường nào?",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "어느 학교에 다닙니까?",
+        "vietnamese": "Bạn học trường nào?"
       },
       {
-        id: "EX-02",
-        korean: "어느 버스를 탑니까?",
-        vietnamese: "Bạn đi xe buýt nào?",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어느 버스를 탑니까?",
+        "vietnamese": "Bạn đi xe buýt nào?"
+      }
     ],
-    collocations: [
-      {
-        korean: "어느 학교",
-        vietnamese: "trường nào",
-      },
-      {
-        korean: "어느 나라",
-        vietnamese: "nước nào",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không giới hạn tuyệt đối ở lựa chọn đã liệt kê; 어느 cũng có cách dùng không xác định.",
-      },
-    ],
-    keyTakeaways: [
-      "Định từ hỏi đối tượng nào, thường trong một phạm vi lựa chọn.",
-      "Không giới hạn tuyệt đối ở lựa chọn đã liệt kê; 어느 cũng có cách dùng không xác định.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어느 학교에 다닙니까?",
-      },
-    ],
-    searchKeywords: ["어느", "nào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nào",
-        explanation: "Định từ hỏi đối tượng nào, thường trong một phạm vi lựa chọn.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "어느 학교",
-        description: "trường nào",
-        example: {
-          korean: "어느 학교에 다닙니까?",
-          vietnamese: "Bạn học trường nào?",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-027",
-    lesson: 6,
-    lessons: [6],
-    order: 27,
-    level: "beginner-1",
-    word: "어떤",
-    type: "determiner",
-    typeLabel: "Định từ",
-    meaning: ["loại nào, như thế nào"],
-    summary: "Định từ hỏi loại hoặc đặc điểm, đôi khi chỉ một đối tượng chưa xác định.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["어떤"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-027",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 39,
-        meaning: "loại nào, như thế nào",
-        type: "Định từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 27,
+    "word": "어떤",
+    "type": "determiner",
+    "typeLabel": "Định từ",
+    "meaning": [
+      "loại nào, như thế nào"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Định từ hỏi loại hoặc đặc điểm, đôi khi chỉ một đối tượng chưa xác định.",
-      "무슨, 어느, 어떤 có vùng nghĩa giao nhau; không thay thế máy móc trong mọi ngữ cảnh.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "어떤 영화를 좋아합니까?",
-        vietnamese: "Bạn thích loại phim nào?",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "어떤 영화를 좋아합니까?",
+        "vietnamese": "Bạn thích loại phim nào?"
       },
       {
-        id: "EX-02",
-        korean: "어떤 사람이 좋습니까?",
-        vietnamese: "Bạn thích người như thế nào?",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어떤 사람이 좋습니까?",
+        "vietnamese": "Bạn thích người như thế nào?"
+      }
     ],
-    collocations: [
-      {
-        korean: "어떤 영화",
-        vietnamese: "loại phim nào",
-      },
-      {
-        korean: "어떤 사람",
-        vietnamese: "người như thế nào",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "무슨, 어느, 어떤 có vùng nghĩa giao nhau; không thay thế máy móc trong mọi ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: [
-      "Định từ hỏi loại hoặc đặc điểm, đôi khi chỉ một đối tượng chưa xác định.",
-      "무슨, 어느, 어떤 có vùng nghĩa giao nhau; không thay thế máy móc trong mọi ngữ cảnh.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어떤 영화를 좋아합니까?",
-      },
-    ],
-    searchKeywords: ["어떤", "loại nào, như thế nào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "loại nào, như thế nào",
-        explanation: "Định từ hỏi loại hoặc đặc điểm, đôi khi chỉ một đối tượng chưa xác định.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "어떤 영화",
-        description: "loại phim nào",
-        example: {
-          korean: "어떤 영화를 좋아합니까?",
-          vietnamese: "Bạn thích loại phim nào?",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-028",
-    lesson: 6,
-    lessons: [6],
-    order: 28,
-    level: "beginner-1",
-    word: "낚시하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["câu cá"],
-    summary: "Thực hiện hoạt động câu cá.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["낚시하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-028",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 41,
-        meaning: "câu cá",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 28,
+    "word": "낚시하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "câu cá"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thực hiện hoạt động câu cá.", "Có thể dùng 낚시를 하다; khi có 를 phải viết tách 하다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "아버지는 낚시합니다.",
-        vietnamese: "Bố câu cá.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "아버지는 낚시합니다.",
+        "vietnamese": "Bố câu cá."
       },
       {
-        id: "EX-02",
-        korean: "어제 바다에서 낚시했습니다.",
-        vietnamese: "Hôm qua tôi câu cá ở biển.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어제 바다에서 낚시했습니다.",
+        "vietnamese": "Hôm qua tôi câu cá ở biển."
+      }
     ],
-    collocations: [
-      {
-        korean: "바다에서 낚시하다",
-        vietnamese: "câu cá ở biển",
-      },
-      {
-        korean: "친구와 낚시하다",
-        vietnamese: "câu cá cùng bạn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có thể dùng 낚시를 하다; khi có 를 phải viết tách 하다.",
-      },
-    ],
-    keyTakeaways: [
-      "Thực hiện hoạt động câu cá.",
-      "Có thể dùng 낚시를 하다; khi có 를 phải viết tách 하다.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아버지는 낚시합니다.",
-      },
-    ],
-    searchKeywords: ["낚시하다", "câu cá"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "câu cá",
-        explanation: "Thực hiện hoạt động câu cá.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "바다에서 낚시하다",
-        description: "câu cá ở biển",
-        example: {
-          korean: "아버지는 낚시합니다.",
-          vietnamese: "Bố câu cá.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "낚시합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "낚시해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "낚시했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "낚시하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "낚시합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "낚시하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "낚시하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-029",
-    lesson: 6,
-    lessons: [6],
-    order: 29,
-    level: "beginner-1",
-    word: "놀다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["chơi"],
-    summary: "Chơi, vui chơi hoặc dành thời gian thư giãn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=88353",
-        lookup: ["놀다"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한글 맞춤법 제18항 giải đáp",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=328265",
-      },
+    "id": "VL-06-029",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 42,
-        meaning: "chơi",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 29,
+    "word": "놀다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "chơi"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구하고 놉니다.",
+        "vietnamese": "Tôi chơi với bạn."
       },
-    },
-    description: [
-      "Chơi, vui chơi hoặc dành thời gian thư giãn.",
-      "Thân 놀- bỏ ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi tương ứng; giữ ㄹ trước -아/어요.",
+      {
+        "id": "EX-02",
+        "korean": "어제 공원에서 놀았습니다.",
+        "vietnamese": "Hôm qua tôi đã chơi ở công viên."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구하고 놉니다.",
-        vietnamese: "Tôi chơi với bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 공원에서 놀았습니다.",
-        vietnamese: "Hôm qua tôi đã chơi ở công viên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "친구와 놀다",
-        vietnamese: "chơi với bạn",
-      },
-      {
-        korean: "공원에서 놀다",
-        vietnamese: "chơi ở công viên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thân 놀- bỏ ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi tương ứng; giữ ㄹ trước -아/어요.",
-      },
-    ],
-    keyTakeaways: [
-      "Chơi, vui chơi hoặc dành thời gian thư giãn.",
-      "Thân 놀- bỏ ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi tương ứng; giữ ㄹ trước -아/어요.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구하고 놉니다.",
-      },
-    ],
-    searchKeywords: ["놀다", "chơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chơi",
-        explanation: "Chơi, vui chơi hoặc dành thời gian thư giãn.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "친구와 놀다",
-        description: "chơi với bạn",
-        example: {
-          korean: "친구하고 놉니다.",
-          vietnamese: "Tôi chơi với bạn.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "놉니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "놀아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "놀았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "노는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "놉시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "놀지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "놀습니다.",
-        correct: "놉니다.",
-        reason: "ㄹ lược bỏ trước -ㅂ니다.",
-      },
-    ],
-    grammarProperties: {
-      stem: "놀",
-      ending: "다",
-      batchim: true,
-      conjugationType: "ㄹ-drop",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-030",
-    lesson: 6,
-    lessons: [6],
-    order: 30,
-    level: "beginner-1",
-    word: "등산하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["leo núi"],
-    summary: "Leo núi, đi bộ lên núi.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["등산하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-030",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 43,
-        meaning: "leo núi",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 30,
+    "word": "등산하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "leo núi"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "주말에 등산합니다.",
+        "vietnamese": "Cuối tuần tôi leo núi."
       },
-    },
-    description: [
-      "Leo núi, đi bộ lên núi.",
-      "Có thể nói 산에 가다 khi đi đến núi; 등산하다 nhấn mạnh hoạt động leo núi.",
+      {
+        "id": "EX-02",
+        "korean": "친구와 등산했습니다.",
+        "vietnamese": "Tôi đã leo núi cùng bạn."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "주말에 등산합니다.",
-        vietnamese: "Cuối tuần tôi leo núi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 등산했습니다.",
-        vietnamese: "Tôi đã leo núi cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "같이 등산하다",
-        vietnamese: "leo núi cùng nhau",
-      },
-      {
-        korean: "등산을 하다",
-        vietnamese: "leo núi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có thể nói 산에 가다 khi đi đến núi; 등산하다 nhấn mạnh hoạt động leo núi.",
-      },
-    ],
-    keyTakeaways: [
-      "Leo núi, đi bộ lên núi.",
-      "Có thể nói 산에 가다 khi đi đến núi; 등산하다 nhấn mạnh hoạt động leo núi.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 등산합니다.",
-      },
-    ],
-    searchKeywords: ["등산하다", "leo núi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "leo núi",
-        explanation: "Leo núi, đi bộ lên núi.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "같이 등산하다",
-        description: "leo núi cùng nhau",
-        example: {
-          korean: "주말에 등산합니다.",
-          vietnamese: "Cuối tuần tôi leo núi.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "등산합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "등산해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "등산했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "등산하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "등산합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "등산하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "등산하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-031",
-    lesson: 6,
-    lessons: [6],
-    order: 31,
-    level: "beginner-1",
-    word: "보내다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["gửi, trải qua"],
-    summary: "Gửi một vật hoặc dành/trải qua thời gian.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["보내다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-031",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 45,
-        meaning: "gửi, trải qua",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 31,
+    "word": "보내다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "gửi, trải qua"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 편지를 보냅니다.",
+        "vietnamese": "Tôi gửi thư cho bạn."
       },
-    },
-    description: [
-      "Gửi một vật hoặc dành/trải qua thời gian.",
-      "보내다 có nhiều nghĩa; tân ngữ 편지 và 시간 giúp phân biệt.",
+      {
+        "id": "EX-02",
+        "korean": "주말을 잘 보냈습니다.",
+        "vietnamese": "Tôi đã trải qua cuối tuần vui vẻ."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 편지를 보냅니다.",
-        vietnamese: "Tôi gửi thư cho bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "주말을 잘 보냈습니다.",
-        vietnamese: "Tôi đã trải qua cuối tuần vui vẻ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "편지를 보내다",
-        vietnamese: "gửi thư",
-      },
-      {
-        korean: "시간을 보내다",
-        vietnamese: "dành thời gian",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "보내다 có nhiều nghĩa; tân ngữ 편지 và 시간 giúp phân biệt.",
-      },
-    ],
-    keyTakeaways: [
-      "Gửi một vật hoặc dành/trải qua thời gian.",
-      "보내다 có nhiều nghĩa; tân ngữ 편지 và 시간 giúp phân biệt.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 편지를 보냅니다.",
-      },
-    ],
-    searchKeywords: ["보내다", "gửi, trải qua"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gửi, trải qua",
-        explanation: "Gửi một vật hoặc dành/trải qua thời gian.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "편지를 보내다",
-        description: "gửi thư",
-        example: {
-          korean: "친구에게 편지를 보냅니다.",
-          vietnamese: "Tôi gửi thư cho bạn.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "보냅니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "보내요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "보냈습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "보내는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "보냅시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "보내지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "보내",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-032",
-    lesson: 6,
-    lessons: [6],
-    order: 32,
-    level: "beginner-1",
-    word: "빌리다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["mượn, thuê"],
-    summary: "Mượn hoặc thuê thứ gì đó để sử dụng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=17824",
-        lookup: ["빌리다"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-032",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 46,
-        meaning: "mượn, thuê",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 32,
+    "word": "빌리다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "mượn, thuê"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "도서관에서 책을 빌립니다.",
+        "vietnamese": "Tôi mượn sách ở thư viện."
       },
-    },
-    description: [
-      "Mượn hoặc thuê thứ gì đó để sử dụng.",
-      "빌려주다/빌려 주다 là cho mượn, trái hướng với 빌리다.",
+      {
+        "id": "EX-02",
+        "korean": "친구에게 우산을 빌렸습니다.",
+        "vietnamese": "Tôi đã mượn ô của bạn."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "도서관에서 책을 빌립니다.",
-        vietnamese: "Tôi mượn sách ở thư viện.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구에게 우산을 빌렸습니다.",
-        vietnamese: "Tôi đã mượn ô của bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "책을 빌리다",
-        vietnamese: "mượn sách",
-      },
-      {
-        korean: "차를 빌리다",
-        vietnamese: "thuê xe",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "빌려주다/빌려 주다 là cho mượn, trái hướng với 빌리다.",
-      },
-    ],
-    keyTakeaways: [
-      "Mượn hoặc thuê thứ gì đó để sử dụng.",
-      "빌려주다/빌려 주다 là cho mượn, trái hướng với 빌리다.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "도서관에서 책을 빌립니다.",
-      },
-    ],
-    searchKeywords: ["빌리다", "mượn, thuê"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mượn, thuê",
-        explanation: "Mượn hoặc thuê thứ gì đó để sử dụng.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "책을 빌리다",
-        description: "mượn sách",
-        example: {
-          korean: "도서관에서 책을 빌립니다.",
-          vietnamese: "Tôi mượn sách ở thư viện.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "빌립니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "빌려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "빌렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "빌리는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "빌립시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "빌리지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "빌려 줍니다.",
-        correct: "빌립니다.",
-        reason: "Nếu muốn nói mình mượn, dùng 빌리다; 빌려 주다 là cho người khác mượn.",
-      },
-    ],
-    grammarProperties: {
-      stem: "빌리",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-033",
-    lesson: 6,
-    lessons: [6],
-    order: 33,
-    level: "beginner-1",
-    word: "산책하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi dạo"],
-    summary: "Đi bộ thư giãn, đi dạo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["산책하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-033",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 47,
-        meaning: "đi dạo",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 33,
+    "word": "산책하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi dạo"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "공원에서 산책합니다.",
+        "vietnamese": "Tôi đi dạo ở công viên."
       },
+      {
+        "id": "EX-02",
+        "korean": "저녁에 산책했습니다.",
+        "vietnamese": "Buổi tối tôi đã đi dạo."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-03-034"],
-    description: [
-      "Đi bộ thư giãn, đi dạo.",
-      "걷다 chỉ hành động đi bộ nói chung; 산책하다 nhấn mạnh đi dạo.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "공원에서 산책합니다.",
-        vietnamese: "Tôi đi dạo ở công viên.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "저녁에 산책했습니다.",
-        vietnamese: "Buổi tối tôi đã đi dạo.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "공원에서 산책하다",
-        vietnamese: "đi dạo trong công viên",
-      },
-      {
-        korean: "같이 산책하다",
-        vietnamese: "đi dạo cùng nhau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "걷다 chỉ hành động đi bộ nói chung; 산책하다 nhấn mạnh đi dạo.",
-      },
-    ],
-    keyTakeaways: [
-      "Đi bộ thư giãn, đi dạo.",
-      "걷다 chỉ hành động đi bộ nói chung; 산책하다 nhấn mạnh đi dạo.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "공원에서 산책합니다.",
-      },
-    ],
-    searchKeywords: ["산책하다", "đi dạo"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi dạo",
-        explanation: "Đi bộ thư giãn, đi dạo.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "공원에서 산책하다",
-        description: "đi dạo trong công viên",
-        example: {
-          korean: "공원에서 산책합니다.",
-          vietnamese: "Tôi đi dạo ở công viên.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "산책합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "산책해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "산책했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "산책하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "산책합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "산책하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "산책하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-03-034"
+    ]
   },
   {
-    id: "VL-06-034",
-    lesson: 6,
-    lessons: [6],
-    order: 34,
-    level: "beginner-1",
-    word: "소풍 가다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi dã ngoại"],
-    summary: "Cụm động từ chỉ đi dã ngoại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["소풍 가다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-034",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 48,
-        meaning: "đi dã ngoại",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 34,
+    "word": "소풍 가다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi dã ngoại"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "주말에 소풍 갑니다.",
+        "vietnamese": "Cuối tuần tôi đi dã ngoại."
       },
-    },
-    description: [
-      "Cụm động từ chỉ đi dã ngoại.",
-      "Đây là cụm từ, chia động từ 가다 ở cuối; có thể thêm 을 sau 소풍.",
+      {
+        "id": "EX-02",
+        "korean": "친구하고 소풍 갔습니다.",
+        "vietnamese": "Tôi đã đi dã ngoại cùng bạn."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "주말에 소풍 갑니다.",
-        vietnamese: "Cuối tuần tôi đi dã ngoại.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구하고 소풍 갔습니다.",
-        vietnamese: "Tôi đã đi dã ngoại cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "같이 소풍 가다",
-        vietnamese: "đi dã ngoại cùng nhau",
-      },
-      {
-        korean: "소풍을 가다",
-        vietnamese: "đi dã ngoại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đây là cụm từ, chia động từ 가다 ở cuối; có thể thêm 을 sau 소풍.",
-      },
-    ],
-    keyTakeaways: [
-      "Cụm động từ chỉ đi dã ngoại.",
-      "Đây là cụm từ, chia động từ 가다 ở cuối; có thể thêm 을 sau 소풍.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 소풍 갑니다.",
-      },
-    ],
-    searchKeywords: ["소풍 가다", "đi dã ngoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi dã ngoại",
-        explanation: "Cụm động từ chỉ đi dã ngoại.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "같이 소풍 가다",
-        description: "đi dã ngoại cùng nhau",
-        example: {
-          korean: "주말에 소풍 갑니다.",
-          vietnamese: "Cuối tuần tôi đi dã ngoại.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "소풍 갑니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "소풍 가요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "소풍 갔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "소풍 가는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "소풍 갑시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "소풍 가지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "소풍갑니다.",
-        correct: "소풍 갑니다.",
-        reason: "Viết tách hai từ trong cụm.",
-      },
-    ],
-    grammarProperties: {
-      stem: "가",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-035",
-    lesson: 6,
-    lessons: [6, 14],
-    order: 35,
-    level: "beginner-1",
-    word: "수영하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["bơi"],
-    summary: "Bơi lội.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["수영하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-035",
+    "lesson": 6,
+    "lessons": [
+      6,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 50,
-        meaning: "bơi",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 71,
-        meaning: "bơi",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 35,
+    "word": "수영하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "bơi"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bơi lội.", "수영하다 là hoạt động; 수영장 là nơi bơi."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "수영장에서 수영합니다.",
-        vietnamese: "Tôi bơi ở hồ bơi.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "수영장에서 수영합니다.",
+        "vietnamese": "Tôi bơi ở hồ bơi."
       },
       {
-        id: "EX-02",
-        korean: "어제 바다에서 수영했습니다.",
-        vietnamese: "Hôm qua tôi đã bơi ở biển.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어제 바다에서 수영했습니다.",
+        "vietnamese": "Hôm qua tôi đã bơi ở biển."
+      }
     ],
-    collocations: [
-      {
-        korean: "바다에서 수영하다",
-        vietnamese: "bơi ở biển",
-      },
-      {
-        korean: "수영을 하다",
-        vietnamese: "bơi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "수영하다 là hoạt động; 수영장 là nơi bơi.",
-      },
-    ],
-    keyTakeaways: ["Bơi lội.", "수영하다 là hoạt động; 수영장 là nơi bơi."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수영장에서 수영합니다.",
-      },
-    ],
-    searchKeywords: ["수영하다", "bơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bơi",
-        explanation: "Bơi lội.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "바다에서 수영하다",
-        description: "bơi ở biển",
-        example: {
-          korean: "수영장에서 수영합니다.",
-          vietnamese: "Tôi bơi ở hồ bơi.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "수영합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "수영해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "수영했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "수영하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "수영합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "수영하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "수영하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-036",
-    lesson: 6,
-    lessons: [6],
-    order: 36,
-    level: "beginner-1",
-    word: "쉬다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["nghỉ"],
-    summary: "Nghỉ ngơi, tạm dừng hoạt động.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["쉬다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-036",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 51,
-        meaning: "nghỉ",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 36,
+    "word": "쉬다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "nghỉ"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에서 쉽니다.",
+        "vietnamese": "Tôi nghỉ ở nhà."
       },
+      {
+        "id": "EX-02",
+        "korean": "주말에 푹 쉬었습니다.",
+        "vietnamese": "Cuối tuần tôi đã nghỉ ngơi thoải mái."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-03-036"],
-    description: [
-      "Nghỉ ngơi, tạm dừng hoạt động.",
-      "쉬다 còn có nghĩa khác trong mục từ đồng âm; ở đây học nghĩa nghỉ ngơi.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에서 쉽니다.",
-        vietnamese: "Tôi nghỉ ở nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "주말에 푹 쉬었습니다.",
-        vietnamese: "Cuối tuần tôi đã nghỉ ngơi thoải mái.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집에서 쉬다",
-        vietnamese: "nghỉ ở nhà",
-      },
-      {
-        korean: "잠깐 쉬다",
-        vietnamese: "nghỉ một lát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "쉬다 còn có nghĩa khác trong mục từ đồng âm; ở đây học nghĩa nghỉ ngơi.",
-      },
-    ],
-    keyTakeaways: [
-      "Nghỉ ngơi, tạm dừng hoạt động.",
-      "쉬다 còn có nghĩa khác trong mục từ đồng âm; ở đây học nghĩa nghỉ ngơi.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에서 쉽니다.",
-      },
-    ],
-    searchKeywords: ["쉬다", "nghỉ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nghỉ",
-        explanation: "Nghỉ ngơi, tạm dừng hoạt động.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "집에서 쉬다",
-        description: "nghỉ ở nhà",
-        example: {
-          korean: "집에서 쉽니다.",
-          vietnamese: "Tôi nghỉ ở nhà.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "쉽니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "쉬어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "쉬었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "쉬는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "쉽시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "쉬지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "쉬",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-03-036"
+    ]
   },
   {
-    id: "VL-06-037",
-    lesson: 6,
-    lessons: [6],
-    order: 37,
-    level: "beginner-1",
-    word: "여행하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi du lịch"],
-    summary: "Đi du lịch, đi đến nơi khác để tham quan hoặc trải nghiệm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여행하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-037",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 52,
-        meaning: "đi du lịch",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 37,
+    "word": "여행하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi du lịch"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국을 여행합니다.",
+        "vietnamese": "Tôi đi du lịch vòng quanh Hàn Quốc."
       },
-    },
-    description: [
-      "Đi du lịch, đi đến nơi khác để tham quan hoặc trải nghiệm.",
-      "한국을 여행하다 nhấn mạnh nơi đi tham quan; 한국에 여행을 가다 nhấn mạnh đích đến.",
+      {
+        "id": "EX-02",
+        "korean": "가족과 여행했습니다.",
+        "vietnamese": "Tôi đã đi du lịch cùng gia đình."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국을 여행합니다.",
-        vietnamese: "Tôi đi du lịch vòng quanh Hàn Quốc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가족과 여행했습니다.",
-        vietnamese: "Tôi đã đi du lịch cùng gia đình.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가족과 여행하다",
-        vietnamese: "du lịch cùng gia đình",
-      },
-      {
-        korean: "여행을 하다",
-        vietnamese: "đi du lịch",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "한국을 여행하다 nhấn mạnh nơi đi tham quan; 한국에 여행을 가다 nhấn mạnh đích đến.",
-      },
-    ],
-    keyTakeaways: [
-      "Đi du lịch, đi đến nơi khác để tham quan hoặc trải nghiệm.",
-      "한국을 여행하다 nhấn mạnh nơi đi tham quan; 한국에 여행을 가다 nhấn mạnh đích đến.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국을 여행합니다.",
-      },
-    ],
-    searchKeywords: ["여행하다", "đi du lịch"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi du lịch",
-        explanation: "Đi du lịch, đi đến nơi khác để tham quan hoặc trải nghiệm.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "가족과 여행하다",
-        description: "du lịch cùng gia đình",
-        example: {
-          korean: "한국을 여행합니다.",
-          vietnamese: "Tôi đi du lịch vòng quanh Hàn Quốc.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "여행합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "여행해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "여행했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "여행하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "여행합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "여행하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "여행하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-038",
-    lesson: 6,
-    lessons: [6],
-    order: 38,
-    level: "beginner-1",
-    word: "외식하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["ăn ngoài"],
-    summary: "Ăn bữa ăn ở ngoài thay vì ăn tại nhà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["외식하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-038",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 53,
-        meaning: "ăn ngoài",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 38,
+    "word": "외식하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "ăn ngoài"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 가족과 외식합니다.",
+        "vietnamese": "Hôm nay tôi ăn ngoài với gia đình."
       },
-    },
-    description: [
-      "Ăn bữa ăn ở ngoài thay vì ăn tại nhà.",
-      "Không nhất thiết là ăn ở ngoài trời; thường là ăn tại quán hoặc nhà hàng.",
+      {
+        "id": "EX-02",
+        "korean": "어제 외식했습니다.",
+        "vietnamese": "Hôm qua tôi đã ăn ngoài."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 가족과 외식합니다.",
-        vietnamese: "Hôm nay tôi ăn ngoài với gia đình.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 외식했습니다.",
-        vietnamese: "Hôm qua tôi đã ăn ngoài.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가족과 외식하다",
-        vietnamese: "ăn ngoài với gia đình",
-      },
-      {
-        korean: "외식을 하다",
-        vietnamese: "ăn ngoài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không nhất thiết là ăn ở ngoài trời; thường là ăn tại quán hoặc nhà hàng.",
-      },
-    ],
-    keyTakeaways: [
-      "Ăn bữa ăn ở ngoài thay vì ăn tại nhà.",
-      "Không nhất thiết là ăn ở ngoài trời; thường là ăn tại quán hoặc nhà hàng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 가족과 외식합니다.",
-      },
-    ],
-    searchKeywords: ["외식하다", "ăn ngoài"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ăn ngoài",
-        explanation: "Ăn bữa ăn ở ngoài thay vì ăn tại nhà.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "가족과 외식하다",
-        description: "ăn ngoài với gia đình",
-        example: {
-          korean: "오늘 가족과 외식합니다.",
-          vietnamese: "Hôm nay tôi ăn ngoài với gia đình.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "외식합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "외식해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "외식했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "외식하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "외식합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "외식하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "외식하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-039",
-    lesson: 6,
-    lessons: [6],
-    order: 39,
-    level: "beginner-1",
-    word: "타다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi, lên xe"],
-    summary: "Lên hoặc đi bằng phương tiện; ở đây học nghĩa di chuyển.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["타다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-039",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 55,
-        meaning: "đi, lên xe",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 39,
+    "word": "타다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi, lên xe"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "버스를 탑니다.",
+        "vietnamese": "Tôi đi xe buýt."
       },
+      {
+        "id": "EX-02",
+        "korean": "어제 기차를 탔습니다.",
+        "vietnamese": "Hôm qua tôi đã đi tàu."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-13-043", "VL-14-055"],
-    description: [
-      "Lên hoặc đi bằng phương tiện; ở đây học nghĩa di chuyển.",
-      "Phương tiện thường đi với 을/를 trước 타다; 내리다 là xuống xe.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "버스를 탑니다.",
-        vietnamese: "Tôi đi xe buýt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 기차를 탔습니다.",
-        vietnamese: "Hôm qua tôi đã đi tàu.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "버스를 타다",
-        vietnamese: "đi xe buýt",
-      },
-      {
-        korean: "자전거를 타다",
-        vietnamese: "đi xe đạp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phương tiện thường đi với 을/를 trước 타다; 내리다 là xuống xe.",
-      },
-    ],
-    keyTakeaways: [
-      "Lên hoặc đi bằng phương tiện; ở đây học nghĩa di chuyển.",
-      "Phương tiện thường đi với 을/를 trước 타다; 내리다 là xuống xe.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "버스를 탑니다.",
-      },
-    ],
-    searchKeywords: ["타다", "đi, lên xe"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi, lên xe",
-        explanation: "Lên hoặc đi bằng phương tiện; ở đây học nghĩa di chuyển.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "버스를 타다",
-        description: "đi xe buýt",
-        example: {
-          korean: "버스를 탑니다.",
-          vietnamese: "Tôi đi xe buýt.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "탑니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "타요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "탔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "타는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "탑시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "타지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "타",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-13-043",
+      "VL-14-055"
+    ]
   },
   {
-    id: "VL-06-040",
-    lesson: 6,
-    lessons: [6],
-    order: 40,
-    level: "beginner-1",
-    word: "같이",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["cùng nhau"],
-    summary: "Cùng nhau; trong cách dùng khác còn có nghĩa tương tự như.",
-    pronunciation: "가치",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26799",
-        lookup: ["같이"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-040",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 56,
-        meaning: "cùng nhau",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 40,
+    "word": "같이",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "cùng nhau"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Cùng nhau; trong cách dùng khác còn có nghĩa tương tự như.",
-      "Phát âm [가치]. Phân biệt trạng từ 같이 với trợ từ 같이 trong 친구같이.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구하고 같이 공부합니다.",
-        vietnamese: "Tôi học cùng bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구하고 같이 공부합니다.",
+        "vietnamese": "Tôi học cùng bạn."
       },
       {
-        id: "EX-02",
-        korean: "같이 갑시다.",
-        vietnamese: "Chúng ta đi cùng nhau nhé.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "같이 갑시다.",
+        "vietnamese": "Chúng ta đi cùng nhau nhé."
+      }
     ],
-    collocations: [
-      {
-        korean: "같이 가다",
-        vietnamese: "đi cùng",
-      },
-      {
-        korean: "같이 먹다",
-        vietnamese: "ăn cùng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phát âm [가치]. Phân biệt trạng từ 같이 với trợ từ 같이 trong 친구같이.",
-      },
-    ],
-    keyTakeaways: [
-      "Cùng nhau; trong cách dùng khác còn có nghĩa tương tự như.",
-      "Phát âm [가치]. Phân biệt trạng từ 같이 với trợ từ 같이 trong 친구같이.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구하고 같이 공부합니다.",
-      },
-    ],
-    searchKeywords: ["같이", "cùng nhau"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cùng nhau",
-        explanation: "Cùng nhau; trong cách dùng khác còn có nghĩa tương tự như.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "같이 가다",
-        description: "đi cùng",
-        example: {
-          korean: "친구하고 같이 공부합니다.",
-          vietnamese: "Tôi học cùng bạn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "가치 갑시다.",
-        correct: "같이 갑시다.",
-        reason: "[가치] là phát âm của 같이, không phải chính tả của trạng từ này.",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-041",
-    lesson: 6,
-    lessons: [6],
-    order: 41,
-    level: "beginner-1",
-    word: "어제",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["hôm qua"],
-    summary: "Ngày trước hôm nay.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["어제"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-041",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 57,
-        meaning: "hôm qua",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 41,
+    "word": "어제",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "hôm qua"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "어제 영화를 봤습니다.",
+        "vietnamese": "Hôm qua tôi xem phim."
       },
+      {
+        "id": "EX-02",
+        "korean": "어제는 집에서 쉬었습니다.",
+        "vietnamese": "Riêng hôm qua tôi nghỉ ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-04-033"],
-    description: [
-      "Ngày trước hôm nay.",
-      "Khi trực tiếp chỉ thời điểm hành động, thường không thêm 에; 어제는 vẫn tự nhiên.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "어제 영화를 봤습니다.",
-        vietnamese: "Hôm qua tôi xem phim.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제는 집에서 쉬었습니다.",
-        vietnamese: "Riêng hôm qua tôi nghỉ ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "어제 저녁",
-        vietnamese: "tối hôm qua",
-      },
-      {
-        korean: "어제 아침",
-        vietnamese: "sáng hôm qua",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khi trực tiếp chỉ thời điểm hành động, thường không thêm 에; 어제는 vẫn tự nhiên.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày trước hôm nay.",
-      "Khi trực tiếp chỉ thời điểm hành động, thường không thêm 에; 어제는 vẫn tự nhiên.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어제 영화를 봤습니다.",
-      },
-    ],
-    searchKeywords: ["어제", "hôm qua"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hôm qua",
-        explanation: "Ngày trước hôm nay.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "어제 저녁",
-        description: "tối hôm qua",
-        example: {
-          korean: "어제 영화를 봤습니다.",
-          vietnamese: "Hôm qua tôi xem phim.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "어제에 영화를 봤습니다.",
-        correct: "어제 영화를 봤습니다.",
-        reason: "Thông thường không thêm 에 sau 어제 khi chỉ trực tiếp thời điểm.",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-04-033"
+    ]
   },
   {
-    id: "VL-06-042",
-    lesson: 6,
-    lessons: [6],
-    order: 42,
-    level: "beginner-1",
-    word: "잘",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["tốt, giỏi"],
-    summary: "Tốt, giỏi, đúng cách hoặc thuận lợi tùy động từ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["잘"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-042",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 58,
-        meaning: "tốt, giỏi",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 42,
+    "word": "잘",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "tốt, giỏi"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국어를 잘합니다.",
+        "vietnamese": "Tôi giỏi tiếng Hàn."
       },
+      {
+        "id": "EX-02",
+        "korean": "어제 잘 잤습니다.",
+        "vietnamese": "Hôm qua tôi ngủ ngon."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-14-065"],
-    description: [
-      "Tốt, giỏi, đúng cách hoặc thuận lợi tùy động từ.",
-      "잘하다 là động từ viết liền khi mang nghĩa làm tốt/giỏi; 잘 자다 viết tách.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국어를 잘합니다.",
-        vietnamese: "Tôi giỏi tiếng Hàn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 잘 잤습니다.",
-        vietnamese: "Hôm qua tôi ngủ ngon.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잘 자다",
-        vietnamese: "ngủ ngon",
-      },
-      {
-        korean: "잘 듣다",
-        vietnamese: "nghe tốt/chăm chú nghe",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "잘하다 là động từ viết liền khi mang nghĩa làm tốt/giỏi; 잘 자다 viết tách.",
-      },
-    ],
-    keyTakeaways: [
-      "Tốt, giỏi, đúng cách hoặc thuận lợi tùy động từ.",
-      "잘하다 là động từ viết liền khi mang nghĩa làm tốt/giỏi; 잘 자다 viết tách.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국어를 잘합니다.",
-      },
-    ],
-    searchKeywords: ["잘", "tốt, giỏi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tốt, giỏi",
-        explanation: "Tốt, giỏi, đúng cách hoặc thuận lợi tùy động từ.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "잘 자다",
-        description: "ngủ ngon",
-        example: {
-          korean: "한국어를 잘합니다.",
-          vietnamese: "Tôi giỏi tiếng Hàn.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-14-065"
+    ]
   },
   {
-    id: "VL-06-043",
-    lesson: 6,
-    lessons: [6],
-    order: 43,
-    level: "beginner-1",
-    word: "정말",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["thật sự"],
-    summary: "Thật sự, thực sự; dùng để nhấn mạnh hoặc hỏi xác nhận.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["정말"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-043",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 59,
-        meaning: "thật sự",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 43,
+    "word": "정말",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "thật sự"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Thật sự, thực sự; dùng để nhấn mạnh hoặc hỏi xác nhận.",
-      "정말 cũng có cách dùng danh từ; ở đây là trạng từ nhấn mạnh.",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "정말 재미있습니다.",
-        vietnamese: "Thật sự rất thú vị.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "정말 재미있습니다.",
+        "vietnamese": "Thật sự rất thú vị."
       },
       {
-        id: "EX-02",
-        korean: "정말 한국 사람입니까?",
-        vietnamese: "Bạn thực sự là người Hàn Quốc à?",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "정말 한국 사람입니까?",
+        "vietnamese": "Bạn thực sự là người Hàn Quốc à?"
+      }
     ],
-    collocations: [
-      {
-        korean: "정말 좋다",
-        vietnamese: "thật sự tốt",
-      },
-      {
-        korean: "정말 맛있다",
-        vietnamese: "thật sự ngon",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "정말 cũng có cách dùng danh từ; ở đây là trạng từ nhấn mạnh.",
-      },
-    ],
-    keyTakeaways: [
-      "Thật sự, thực sự; dùng để nhấn mạnh hoặc hỏi xác nhận.",
-      "정말 cũng có cách dùng danh từ; ở đây là trạng từ nhấn mạnh.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "정말 재미있습니다.",
-      },
-    ],
-    searchKeywords: ["정말", "thật sự"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thật sự",
-        explanation: "Thật sự, thực sự; dùng để nhấn mạnh hoặc hỏi xác nhận.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "정말 좋다",
-        description: "thật sự tốt",
-        example: {
-          korean: "정말 재미있습니다.",
-          vietnamese: "Thật sự rất thú vị.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-044",
-    lesson: 6,
-    lessons: [6],
-    order: 44,
-    level: "beginner-1",
-    word: "함께",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["cùng"],
-    summary: "Cùng nhau, cùng với.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["함께"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-044",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 60,
-        meaning: "cùng",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 44,
+    "word": "함께",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "cùng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가족과 함께 여행합니다.",
+        "vietnamese": "Tôi đi du lịch cùng gia đình."
       },
+      {
+        "id": "EX-02",
+        "korean": "함께 공부합시다.",
+        "vietnamese": "Chúng ta cùng học nhé."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-11-064"],
-    description: [
-      "Cùng nhau, cùng với.",
-      "Gần nghĩa với 같이 khi biểu thị cùng thực hiện hành động.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가족과 함께 여행합니다.",
-        vietnamese: "Tôi đi du lịch cùng gia đình.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "함께 공부합시다.",
-        vietnamese: "Chúng ta cùng học nhé.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "함께 가다",
-        vietnamese: "đi cùng",
-      },
-      {
-        korean: "함께 먹다",
-        vietnamese: "ăn cùng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gần nghĩa với 같이 khi biểu thị cùng thực hiện hành động.",
-      },
-    ],
-    keyTakeaways: [
-      "Cùng nhau, cùng với.",
-      "Gần nghĩa với 같이 khi biểu thị cùng thực hiện hành động.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가족과 함께 여행합니다.",
-      },
-    ],
-    searchKeywords: ["함께", "cùng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cùng",
-        explanation: "Cùng nhau, cùng với.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "함께 가다",
-        description: "đi cùng",
-        example: {
-          korean: "가족과 함께 여행합니다.",
-          vietnamese: "Tôi đi du lịch cùng gia đình.",
-        },
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-11-064"
+    ]
   },
   {
-    id: "VL-06-045",
-    lesson: 6,
-    lessons: [6],
-    order: 45,
-    level: "beginner-1",
-    word: "노래를 부르다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["hát"],
-    summary: "Cụm từ chỉ hành động hát.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=57304",
-        lookup: ["부르다"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-045",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 61,
-        meaning: "hát",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 45,
+    "word": "노래를 부르다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "hát"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가수가 노래를 부릅니다.",
+        "vietnamese": "Ca sĩ hát."
       },
-    },
-    description: [
-      "Cụm từ chỉ hành động hát.",
-      "부르다 thuộc bất quy tắc 르: 불러요, 불렀습니다; không dùng 부러요.",
+      {
+        "id": "EX-02",
+        "korean": "어제 노래를 불렀습니다.",
+        "vietnamese": "Hôm qua tôi đã hát."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가수가 노래를 부릅니다.",
-        vietnamese: "Ca sĩ hát.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 노래를 불렀습니다.",
-        vietnamese: "Hôm qua tôi đã hát.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "노래를 잘 부르다",
-        vietnamese: "hát hay",
-      },
-      {
-        korean: "같이 노래를 부르다",
-        vietnamese: "cùng hát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "부르다 thuộc bất quy tắc 르: 불러요, 불렀습니다; không dùng 부러요.",
-      },
-    ],
-    keyTakeaways: [
-      "Cụm từ chỉ hành động hát.",
-      "부르다 thuộc bất quy tắc 르: 불러요, 불렀습니다; không dùng 부러요.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가수가 노래를 부릅니다.",
-      },
-    ],
-    searchKeywords: ["노래를 부르다", "hát"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hát",
-        explanation: "Cụm từ chỉ hành động hát.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "노래를 잘 부르다",
-        description: "hát hay",
-        example: {
-          korean: "가수가 노래를 부릅니다.",
-          vietnamese: "Ca sĩ hát.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "노래를 부릅니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "노래를 불러요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "노래를 불렀습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "노래를 부르는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "노래를 부릅시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "노래를 부르지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "노래를 부러요.",
-        correct: "노래를 불러요.",
-        reason: "Bất quy tắc 르: 부르- → 불러.",
-      },
-    ],
-    grammarProperties: {
-      stem: "부르",
-      ending: "다",
-      batchim: false,
-      conjugationType: "르-irregular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-046",
-    lesson: 6,
-    lessons: [6, 11, 14],
-    order: 46,
-    level: "beginner-1",
-    word: "사진을 찍다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["chụp ảnh"],
-    summary: "Chụp ảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["사진을 찍다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-046",
+    "lesson": 6,
+    "lessons": [
+      6,
+      11,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 62,
-        meaning: "chụp ảnh",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "11 Thời tiết",
-        row: 84,
-        meaning: "chụp ảnh",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 96,
-        meaning: "chụp ảnh",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 46,
+    "word": "사진을 찍다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "chụp ảnh"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chụp ảnh.", "찍다 chia 찍습니다, 찍어요; 사진을 찍다 là kết hợp thông dụng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "공원에서 사진을 찍습니다.",
-        vietnamese: "Tôi chụp ảnh ở công viên.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "공원에서 사진을 찍습니다.",
+        "vietnamese": "Tôi chụp ảnh ở công viên."
       },
       {
-        id: "EX-02",
-        korean: "가족사진을 찍었습니다.",
-        vietnamese: "Tôi đã chụp ảnh gia đình.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "가족사진을 찍었습니다.",
+        "vietnamese": "Tôi đã chụp ảnh gia đình."
+      }
     ],
-    collocations: [
-      {
-        korean: "사진을 많이 찍다",
-        vietnamese: "chụp nhiều ảnh",
-      },
-      {
-        korean: "같이 사진을 찍다",
-        vietnamese: "chụp ảnh cùng nhau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "찍다 chia 찍습니다, 찍어요; 사진을 찍다 là kết hợp thông dụng.",
-      },
-    ],
-    keyTakeaways: ["Chụp ảnh.", "찍다 chia 찍습니다, 찍어요; 사진을 찍다 là kết hợp thông dụng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "공원에서 사진을 찍습니다.",
-      },
-    ],
-    searchKeywords: ["사진을 찍다", "chụp ảnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chụp ảnh",
-        explanation: "Chụp ảnh.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "사진을 많이 찍다",
-        description: "chụp nhiều ảnh",
-        example: {
-          korean: "공원에서 사진을 찍습니다.",
-          vietnamese: "Tôi chụp ảnh ở công viên.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "사진을 찍습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "사진을 찍어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "사진을 찍었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "사진을 찍는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "사진을 찍읍시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "사진을 찍지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "사진을 찍아요.",
-        correct: "사진을 찍어요.",
-        reason: "Nguyên âm ㅣ kết hợp với -어요.",
-      },
-    ],
-    grammarProperties: {
-      stem: "찍",
-      ending: "다",
-      batchim: true,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-047",
-    lesson: 6,
-    lessons: [6],
-    order: 47,
-    level: "beginner-1",
-    word: "영화를 보다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["xem phim"],
-    summary: "Xem phim.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["영화를 보다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-047",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 63,
-        meaning: "xem phim",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 47,
+    "word": "영화를 보다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "xem phim"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Xem phim.", "보다 + -아요 → 봐요; quá khứ 봤습니다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "영화관에서 영화를 봅니다.",
-        vietnamese: "Tôi xem phim ở rạp.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "영화관에서 영화를 봅니다.",
+        "vietnamese": "Tôi xem phim ở rạp."
       },
       {
-        id: "EX-02",
-        korean: "어제 영화를 봤습니다.",
-        vietnamese: "Hôm qua tôi đã xem phim.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어제 영화를 봤습니다.",
+        "vietnamese": "Hôm qua tôi đã xem phim."
+      }
     ],
-    collocations: [
-      {
-        korean: "공포 영화를 보다",
-        vietnamese: "xem phim kinh dị",
-      },
-      {
-        korean: "같이 영화를 보다",
-        vietnamese: "xem phim cùng nhau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "보다 + -아요 → 봐요; quá khứ 봤습니다.",
-      },
-    ],
-    keyTakeaways: ["Xem phim.", "보다 + -아요 → 봐요; quá khứ 봤습니다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "영화관에서 영화를 봅니다.",
-      },
-    ],
-    searchKeywords: ["영화를 보다", "xem phim"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xem phim",
-        explanation: "Xem phim.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "공포 영화를 보다",
-        description: "xem phim kinh dị",
-        example: {
-          korean: "영화관에서 영화를 봅니다.",
-          vietnamese: "Tôi xem phim ở rạp.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "영화를 봅니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "영화를 봐요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "영화를 봤습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "영화를 보는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "영화를 봅시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "영화를 보지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "영화를 보어요.",
-        correct: "영화를 봐요.",
-        reason: "Trong cách chia chuẩn, 보- kết hợp -아, có thể rút gọn thành 봐.",
-      },
-    ],
-    grammarProperties: {
-      stem: "보",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-048",
-    lesson: 6,
-    lessons: [6, 14],
-    order: 48,
-    level: "beginner-1",
-    word: "음악을 듣다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["nghe nhạc"],
-    summary: "Nghe nhạc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74104",
-        lookup: ["듣다"],
-        verification: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-      },
+    "id": "VL-06-048",
+    "lesson": 6,
+    "lessons": [
+      6,
+      14
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 64,
-        meaning: "nghe nhạc",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 99,
-        meaning: "nghe nhạc",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
+    "order": 48,
+    "word": "음악을 듣다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "nghe nhạc"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Nghe nhạc.", "듣다 bất quy tắc ㄷ: 들어요, 들었습니다; giữ ㄷ trong 듣습니다, 듣는."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "집에서 음악을 듣습니다.",
-        vietnamese: "Tôi nghe nhạc ở nhà.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "집에서 음악을 듣습니다.",
+        "vietnamese": "Tôi nghe nhạc ở nhà."
       },
       {
-        id: "EX-02",
-        korean: "어제 음악을 들었습니다.",
-        vietnamese: "Hôm qua tôi đã nghe nhạc.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어제 음악을 들었습니다.",
+        "vietnamese": "Hôm qua tôi đã nghe nhạc."
+      }
     ],
-    collocations: [
-      {
-        korean: "좋아하는 음악을 듣다",
-        vietnamese: "nghe nhạc mình thích",
-      },
-      {
-        korean: "같이 음악을 듣다",
-        vietnamese: "nghe nhạc cùng nhau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "듣다 bất quy tắc ㄷ: 들어요, 들었습니다; giữ ㄷ trong 듣습니다, 듣는.",
-      },
-    ],
-    keyTakeaways: ["Nghe nhạc.", "듣다 bất quy tắc ㄷ: 들어요, 들었습니다; giữ ㄷ trong 듣습니다, 듣는."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에서 음악을 듣습니다.",
-      },
-    ],
-    searchKeywords: ["음악을 듣다", "nghe nhạc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nghe nhạc",
-        explanation: "Nghe nhạc.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "좋아하는 음악을 듣다",
-        description: "nghe nhạc mình thích",
-        example: {
-          korean: "집에서 음악을 듣습니다.",
-          vietnamese: "Tôi nghe nhạc ở nhà.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "음악을 듣습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "음악을 들어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "음악을 들었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "음악을 듣는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "음악을 들읍시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "음악을 듣지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "음악을 듣어요.",
-        correct: "음악을 들어요.",
-        reason: "Bất quy tắc ㄷ trước -어.",
-      },
-    ],
-    grammarProperties: {
-      stem: "듣",
-      ending: "다",
-      batchim: true,
-      conjugationType: "ㄷ-irregular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-049",
-    lesson: 6,
-    lessons: [6],
-    order: 49,
-    level: "beginner-1",
-    word: "집에서 쉬다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["nghỉ ở nhà"],
-    summary: "Nghỉ ngơi tại nhà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["집에서 쉬다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-049",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 65,
-        meaning: "nghỉ ở nhà",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 49,
+    "word": "집에서 쉬다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "nghỉ ở nhà"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nghỉ ngơi tại nhà.", "에서 chỉ nơi thực hiện hoạt động nghỉ; chia 쉬다 ở cuối cụm."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "오늘 집에서 쉽니다.",
-        vietnamese: "Hôm nay tôi nghỉ ở nhà.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "오늘 집에서 쉽니다.",
+        "vietnamese": "Hôm nay tôi nghỉ ở nhà."
       },
       {
-        id: "EX-02",
-        korean: "어제 집에서 쉬었습니다.",
-        vietnamese: "Hôm qua tôi nghỉ ở nhà.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "어제 집에서 쉬었습니다.",
+        "vietnamese": "Hôm qua tôi nghỉ ở nhà."
+      }
     ],
-    collocations: [
-      {
-        korean: "주말에 집에서 쉬다",
-        vietnamese: "nghỉ ở nhà cuối tuần",
-      },
-      {
-        korean: "집에서 푹 쉬다",
-        vietnamese: "nghỉ ngơi thoải mái ở nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "에서 chỉ nơi thực hiện hoạt động nghỉ; chia 쉬다 ở cuối cụm.",
-      },
-    ],
-    keyTakeaways: [
-      "Nghỉ ngơi tại nhà.",
-      "에서 chỉ nơi thực hiện hoạt động nghỉ; chia 쉬다 ở cuối cụm.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 집에서 쉽니다.",
-      },
-    ],
-    searchKeywords: ["집에서 쉬다", "nghỉ ở nhà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nghỉ ở nhà",
-        explanation: "Nghỉ ngơi tại nhà.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "주말에 집에서 쉬다",
-        description: "nghỉ ở nhà cuối tuần",
-        example: {
-          korean: "오늘 집에서 쉽니다.",
-          vietnamese: "Hôm nay tôi nghỉ ở nhà.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "집에서 쉽니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "집에서 쉬어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "집에서 쉬었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "집에서 쉬는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "집에서 쉽시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "집에서 쉬지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "쉬",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-050",
-    lesson: 6,
-    lessons: [6],
-    order: 50,
-    level: "beginner-1",
-    word: "책을 읽다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["đọc sách"],
-    summary: "Đọc sách.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["책을 읽다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-050",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 66,
-        meaning: "đọc sách",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 50,
+    "word": "책을 읽다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "đọc sách"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "도서관에서 책을 읽습니다.",
+        "vietnamese": "Tôi đọc sách ở thư viện."
       },
-    },
-    description: [
-      "Đọc sách.",
-      "읽다 giữ 받침 ㄺ khi viết các dạng 읽어요, 읽습니다; phát âm thay đổi theo môi trường.",
+      {
+        "id": "EX-02",
+        "korean": "어제 책을 읽었습니다.",
+        "vietnamese": "Hôm qua tôi đã đọc sách."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "도서관에서 책을 읽습니다.",
-        vietnamese: "Tôi đọc sách ở thư viện.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 책을 읽었습니다.",
-        vietnamese: "Hôm qua tôi đã đọc sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "책을 많이 읽다",
-        vietnamese: "đọc nhiều sách",
-      },
-      {
-        korean: "책 한 권을 읽다",
-        vietnamese: "đọc một quyển sách",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "읽다 giữ 받침 ㄺ khi viết các dạng 읽어요, 읽습니다; phát âm thay đổi theo môi trường.",
-      },
-    ],
-    keyTakeaways: [
-      "Đọc sách.",
-      "읽다 giữ 받침 ㄺ khi viết các dạng 읽어요, 읽습니다; phát âm thay đổi theo môi trường.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "도서관에서 책을 읽습니다.",
-      },
-    ],
-    searchKeywords: ["책을 읽다", "đọc sách"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đọc sách",
-        explanation: "Đọc sách.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "책을 많이 읽다",
-        description: "đọc nhiều sách",
-        example: {
-          korean: "도서관에서 책을 읽습니다.",
-          vietnamese: "Tôi đọc sách ở thư viện.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "책을 읽습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "책을 읽어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "책을 읽었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "책을 읽는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "책을 읽읍시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "책을 읽지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "읽",
-      ending: "다",
-      batchim: true,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-06-051",
-    lesson: 6,
-    lessons: [6],
-    order: 51,
-    level: "beginner-1",
-    word: "축구를 하다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["đá bóng"],
-    summary: "Chơi bóng đá.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["축구를 하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-051",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 67,
-        meaning: "đá bóng",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 51,
+    "word": "축구를 하다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "đá bóng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구하고 축구를 합니다.",
+        "vietnamese": "Tôi chơi bóng đá cùng bạn."
       },
+      {
+        "id": "EX-02",
+        "korean": "어제 축구를 했습니다.",
+        "vietnamese": "Hôm qua tôi đã đá bóng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-03-059"],
-    description: ["Chơi bóng đá.", "Có 를 thì viết tách 축구를 하다; 하다 chia 해요, 했습니다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구하고 축구를 합니다.",
-        vietnamese: "Tôi chơi bóng đá cùng bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 축구를 했습니다.",
-        vietnamese: "Hôm qua tôi đã đá bóng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "같이 축구를 하다",
-        vietnamese: "đá bóng cùng nhau",
-      },
-      {
-        korean: "운동장에서 축구를 하다",
-        vietnamese: "đá bóng ở sân thể thao",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có 를 thì viết tách 축구를 하다; 하다 chia 해요, 했습니다.",
-      },
-    ],
-    keyTakeaways: ["Chơi bóng đá.", "Có 를 thì viết tách 축구를 하다; 하다 chia 해요, 했습니다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구하고 축구를 합니다.",
-      },
-    ],
-    searchKeywords: ["축구를 하다", "đá bóng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đá bóng",
-        explanation: "Chơi bóng đá.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "같이 축구를 하다",
-        description: "đá bóng cùng nhau",
-        example: {
-          korean: "친구하고 축구를 합니다.",
-          vietnamese: "Tôi chơi bóng đá cùng bạn.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "축구를 합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "축구를 해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "축구를 했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "축구를 하는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "축구를 합시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "축구를 하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "축구를합니다.",
-        correct: "축구를 합니다.",
-        reason: "Viết tách danh từ có trợ từ và động từ.",
-      },
-    ],
-    grammarProperties: {
-      stem: "하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-03-059"
+    ]
   },
   {
-    id: "VL-06-052",
-    lesson: 6,
-    lessons: [6],
-    order: 52,
-    level: "beginner-1",
-    word: "친구를 만나다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["gặp bạn"],
-    summary: "Gặp bạn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["친구를 만나다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp",
-      },
+    "id": "VL-06-052",
+    "lesson": 6,
+    "lessons": [
+      6
     ],
-    sourceRows: [
-      {
-        sheet: "06 Cuối tuần",
-        row: 68,
-        meaning: "gặp bạn",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
+    "order": 52,
+    "word": "친구를 만나다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "gặp bạn"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학교에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn ở trường."
       },
-    },
-    description: [
-      "Gặp bạn.",
-      "Người được gặp có thể đánh dấu bằng 을/를; 친구하고 만나다 cũng dùng được trong ngữ cảnh gặp nhau.",
+      {
+        "id": "EX-02",
+        "korean": "어제 친구를 만났습니다.",
+        "vietnamese": "Hôm qua tôi đã gặp bạn."
+      }
     ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학교에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn ở trường.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 친구를 만났습니다.",
-        vietnamese: "Hôm qua tôi đã gặp bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "친구를 자주 만나다",
-        vietnamese: "thường gặp bạn",
-      },
-      {
-        korean: "친구를 만나러 가다",
-        vietnamese: "đi gặp bạn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Người được gặp có thể đánh dấu bằng 을/를; 친구하고 만나다 cũng dùng được trong ngữ cảnh gặp nhau.",
-      },
-    ],
-    keyTakeaways: [
-      "Gặp bạn.",
-      "Người được gặp có thể đánh dấu bằng 을/를; 친구하고 만나다 cũng dùng được trong ngữ cảnh gặp nhau.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학교에서 친구를 만납니다.",
-      },
-    ],
-    searchKeywords: ["친구를 만나다", "gặp bạn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gặp bạn",
-        explanation: "Gặp bạn.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        formula: "친구를 자주 만나다",
-        description: "thường gặp bạn",
-        example: {
-          korean: "학교에서 친구를 만납니다.",
-          vietnamese: "Tôi gặp bạn ở trường.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "친구를 만납니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "친구를 만나요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "친구를 만났습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "친구를 만나는",
-      },
-      {
-        type: "Đề nghị cùng thực hiện",
-        formula: "-(으)ㅂ시다",
-        result: "친구를 만납시다",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "친구를 만나지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "만나",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-    tags: ["cuối tuần"],
-    practiceRefs: {
-      lesson: 6,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "practiceRefs": {
+      "lesson": 6,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  }
 ];

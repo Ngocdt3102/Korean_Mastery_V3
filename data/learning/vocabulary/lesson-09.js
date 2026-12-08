@@ -1,10008 +1,2678 @@
+// Korean Mastery V3 | Compact Vocabulary | Bài 09
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_09 = [
   {
-    id: "VL-09-001",
-    lesson: 9,
-    lessons: [9],
-    order: 1,
-    level: "beginner-1",
-    word: "가구",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["đồ nội thất"],
-    summary: "Đồ đạc nội thất như bàn, ghế, tủ; không nhầm với 가구 nghĩa hộ gia đình.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["가구"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 7,
-        meaning: "đồ nội thất",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đồ đạc nội thất như bàn, ghế, tủ; không nhầm với 가구 nghĩa hộ gia đình."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가구를 새로 삽니다.",
-        vietnamese: "Tôi mua đồ nội thất mới.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "거실에 가구가 많습니다.",
-        vietnamese: "Phòng khách có nhiều đồ nội thất.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "새 가구",
-        vietnamese: "đồ nội thất mới",
-      },
-      {
-        korean: "가구를 사다",
-        vietnamese: "mua đồ nội thất",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đồ đạc nội thất như bàn, ghế, tủ; không nhầm với 가구 nghĩa hộ gia đình.",
-      },
-    ],
-    keyTakeaways: ["Đồ đạc nội thất như bàn, ghế, tủ; không nhầm với 가구 nghĩa hộ gia đình."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가구를 새로 삽니다. — Tôi mua đồ nội thất mới.",
-      },
-    ],
-    searchKeywords: ["가구", "đồ nội thất"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đồ nội thất",
-        explanation: "Đồ đạc nội thất như bàn, ghế, tủ; không nhầm với 가구 nghĩa hộ gia đình.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-002",
-    lesson: 9,
-    lessons: [9],
-    order: 2,
-    level: "beginner-1",
-    word: "거실",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phòng khách"],
-    summary: "Phòng sinh hoạt chung trong nhà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["거실"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 8,
-        meaning: "phòng khách",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phòng sinh hoạt chung trong nhà."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "거실에서 텔레비전을 봅니다.",
-        vietnamese: "Tôi xem tivi ở phòng khách.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "거실에 소파가 있습니다.",
-        vietnamese: "Trong phòng khách có ghế sofa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "넓은 거실",
-        vietnamese: "phòng khách rộng",
-      },
-      {
-        korean: "거실에서 쉬다",
-        vietnamese: "nghỉ ở phòng khách",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phòng sinh hoạt chung trong nhà.",
-      },
-    ],
-    keyTakeaways: ["Phòng sinh hoạt chung trong nhà."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "거실에서 텔레비전을 봅니다. — Tôi xem tivi ở phòng khách.",
-      },
-    ],
-    searchKeywords: ["거실", "phòng khách"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phòng khách",
-        explanation: "Phòng sinh hoạt chung trong nhà.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-003",
-    lesson: 9,
-    lessons: [9],
-    order: 3,
-    level: "beginner-1",
-    word: "건너편",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phía đối diện bên kia"],
-    summary: "Phía bên kia một đường, sông hoặc khoảng ngăn cách.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["건너편"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 9,
-        meaning: "phía đối diện bên kia",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phía bên kia một đường, sông hoặc khoảng ngăn cách."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "길 건너편에 은행이 있습니다.",
-        vietnamese: "Bên kia đường có ngân hàng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "학교 건너편에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn ở phía bên kia trường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "길 건너편",
-        vietnamese: "bên kia đường",
-      },
-      {
-        korean: "건너편에 있다",
-        vietnamese: "ở phía bên kia",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía bên kia một đường, sông hoặc khoảng ngăn cách.",
-      },
-    ],
-    keyTakeaways: ["Phía bên kia một đường, sông hoặc khoảng ngăn cách."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "길 건너편에 은행이 있습니다. — Bên kia đường có ngân hàng.",
-      },
-    ],
-    searchKeywords: ["건너편", "phía đối diện bên kia"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phía đối diện bên kia",
-        explanation: "Phía bên kia một đường, sông hoặc khoảng ngăn cách.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 건너편에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "길 건너편에 은행이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-004",
-    lesson: 9,
-    lessons: [9],
-    order: 4,
-    level: "beginner-1",
-    word: "건물",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tòa nhà"],
-    summary: "Công trình xây dựng, tòa nhà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["건물"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 10,
-        meaning: "tòa nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Công trình xây dựng, tòa nhà."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저 건물은 병원입니다.",
-        vietnamese: "Tòa nhà kia là bệnh viện.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "건물 앞에 차가 있습니다.",
-        vietnamese: "Trước tòa nhà có xe.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "높은 건물",
-        vietnamese: "tòa nhà cao",
-      },
-      {
-        korean: "건물 입구",
-        vietnamese: "lối vào tòa nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Công trình xây dựng, tòa nhà.",
-      },
-    ],
-    keyTakeaways: ["Công trình xây dựng, tòa nhà."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저 건물은 병원입니다. — Tòa nhà kia là bệnh viện.",
-      },
-    ],
-    searchKeywords: ["건물", "tòa nhà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tòa nhà",
-        explanation: "Công trình xây dựng, tòa nhà.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-005",
-    lesson: 9,
-    lessons: [9],
-    order: 5,
-    level: "beginner-1",
-    word: "경찰서",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["đồn cảnh sát"],
-    summary: "Cơ quan hoặc trụ sở cảnh sát.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["경찰서"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 11,
-        meaning: "đồn cảnh sát",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cơ quan hoặc trụ sở cảnh sát."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "경찰서가 어디에 있습니까?",
-        vietnamese: "Đồn cảnh sát ở đâu?",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "은행 옆에 경찰서가 있습니다.",
-        vietnamese: "Cạnh ngân hàng có đồn cảnh sát.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "경찰서에 가다",
-        vietnamese: "đến đồn cảnh sát",
-      },
-      {
-        korean: "경찰서 앞",
-        vietnamese: "trước đồn cảnh sát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cơ quan hoặc trụ sở cảnh sát.",
-      },
-    ],
-    keyTakeaways: ["Cơ quan hoặc trụ sở cảnh sát."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "경찰서가 어디에 있습니까? — Đồn cảnh sát ở đâu?",
-      },
-    ],
-    searchKeywords: ["경찰서", "đồn cảnh sát"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đồn cảnh sát",
-        explanation: "Cơ quan hoặc trụ sở cảnh sát.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-006",
-    lesson: 9,
-    lessons: [9],
-    order: 6,
-    level: "beginner-1",
-    word: "공부방",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phòng học tại nhà"],
-    summary: "Phòng dành cho việc học; cũng có thể chỉ cơ sở học thêm nhỏ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["공부방"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 12,
-        meaning: "phòng học tại nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phòng dành cho việc học; cũng có thể chỉ cơ sở học thêm nhỏ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에 공부방이 있습니다.",
-        vietnamese: "Trong nhà có phòng học.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "공부방에서 숙제를 합니다.",
-        vietnamese: "Tôi làm bài tập ở phòng học.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 공부방",
-        vietnamese: "phòng học nhỏ",
-      },
-      {
-        korean: "공부방에서 공부하다",
-        vietnamese: "học trong phòng học",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phòng dành cho việc học; cũng có thể chỉ cơ sở học thêm nhỏ.",
-      },
-    ],
-    keyTakeaways: ["Phòng dành cho việc học; cũng có thể chỉ cơ sở học thêm nhỏ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에 공부방이 있습니다. — Trong nhà có phòng học.",
-      },
-    ],
-    searchKeywords: ["공부방", "phòng học tại nhà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phòng học tại nhà",
-        explanation: "Phòng dành cho việc học; cũng có thể chỉ cơ sở học thêm nhỏ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-007",
-    lesson: 9,
-    lessons: [9],
-    order: 7,
-    level: "beginner-1",
-    word: "꽃집",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tiệm hoa"],
-    summary: "Cửa hàng bán hoa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["꽃집"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 14,
-        meaning: "tiệm hoa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cửa hàng bán hoa."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "꽃집에서 꽃을 삽니다.",
-        vietnamese: "Tôi mua hoa ở tiệm hoa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "꽃집은 은행 옆에 있습니다.",
-        vietnamese: "Tiệm hoa ở cạnh ngân hàng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "꽃집에 가다",
-        vietnamese: "đến tiệm hoa",
-      },
-      {
-        korean: "동네 꽃집",
-        vietnamese: "tiệm hoa trong khu phố",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cửa hàng bán hoa.",
-      },
-    ],
-    keyTakeaways: ["Cửa hàng bán hoa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "꽃집에서 꽃을 삽니다. — Tôi mua hoa ở tiệm hoa.",
-      },
-    ],
-    searchKeywords: ["꽃집", "tiệm hoa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tiệm hoa",
-        explanation: "Cửa hàng bán hoa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-008",
-    lesson: 9,
-    lessons: [9],
-    order: 8,
-    level: "beginner-1",
-    word: "남",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hướng nam"],
-    summary: "Hướng nam trong nhóm từ chỉ phương hướng; không nhầm với 남 nghĩa người khác.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["남"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 15,
-        meaning: "nam",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hướng nam trong nhóm từ chỉ phương hướng; không nhầm với 남 nghĩa người khác."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "남쪽에 산이 있습니다.",
-        vietnamese: "Phía nam có núi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "창문이 남쪽을 향합니다.",
-        vietnamese: "Cửa sổ hướng về phía nam.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "남쪽",
-        vietnamese: "phía nam",
-      },
-      {
-        korean: "동서남북",
-        vietnamese: "đông tây nam bắc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hướng nam trong nhóm từ chỉ phương hướng; không nhầm với 남 nghĩa người khác.",
-      },
-    ],
-    keyTakeaways: ["Hướng nam trong nhóm từ chỉ phương hướng; không nhầm với 남 nghĩa người khác."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "남쪽에 산이 있습니다. — Phía nam có núi.",
-      },
-    ],
-    searchKeywords: ["남", "hướng nam"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hướng nam",
-        explanation: "Hướng nam trong nhóm từ chỉ phương hướng; không nhầm với 남 nghĩa người khác.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "북",
-        meaning: "hướng bắc",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-009",
-    lesson: 9,
-    lessons: [9],
-    order: 9,
-    level: "beginner-1",
-    word: "냉장고",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tủ lạnh"],
-    summary: "Thiết bị giữ lạnh thực phẩm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["냉장고"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 16,
-        meaning: "tủ lạnh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thiết bị giữ lạnh thực phẩm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "냉장고에 우유가 있습니다.",
-        vietnamese: "Trong tủ lạnh có sữa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "냉장고에서 물을 꺼냅니다.",
-        vietnamese: "Tôi lấy nước ra khỏi tủ lạnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "냉장고 문",
-        vietnamese: "cửa tủ lạnh",
-      },
-      {
-        korean: "냉장고에 넣다",
-        vietnamese: "cho vào tủ lạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thiết bị giữ lạnh thực phẩm.",
-      },
-    ],
-    keyTakeaways: ["Thiết bị giữ lạnh thực phẩm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "냉장고에 우유가 있습니다. — Trong tủ lạnh có sữa.",
-      },
-    ],
-    searchKeywords: ["냉장고", "tủ lạnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tủ lạnh",
-        explanation: "Thiết bị giữ lạnh thực phẩm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-010",
-    lesson: 9,
-    lessons: [9],
-    order: 10,
-    level: "beginner-1",
-    word: "단독주택",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà riêng biệt"],
-    summary: "Nhà ở riêng lẻ, phân biệt với căn hộ chung cư.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["단독주택"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 17,
-        meaning: "nhà riêng biệt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhà ở riêng lẻ, phân biệt với căn hộ chung cư."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 단독주택에 삽니다.",
-        vietnamese: "Tôi sống trong nhà riêng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "이 단독주택에는 정원이 있습니다.",
-        vietnamese: "Nhà riêng này có vườn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 단독주택",
-        vietnamese: "nhà riêng nhỏ",
-      },
-      {
-        korean: "단독주택에 살다",
-        vietnamese: "sống trong nhà riêng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà ở riêng lẻ, phân biệt với căn hộ chung cư.",
-      },
-    ],
-    keyTakeaways: ["Nhà ở riêng lẻ, phân biệt với căn hộ chung cư."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 단독주택에 삽니다. — Tôi sống trong nhà riêng.",
-      },
-    ],
-    searchKeywords: ["단독주택", "nhà riêng biệt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà riêng biệt",
-        explanation: "Nhà ở riêng lẻ, phân biệt với căn hộ chung cư.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-011",
-    lesson: 9,
-    lessons: [9],
-    order: 11,
-    level: "beginner-1",
-    word: "동",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hướng đông"],
-    summary: "Hướng đông trong nhóm phương hướng; khác 동 chỉ đơn vị khu dân cư hoặc khối nhà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["동"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 18,
-        meaning: "đông",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Hướng đông trong nhóm phương hướng; khác 동 chỉ đơn vị khu dân cư hoặc khối nhà.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "동쪽에서 해가 뜹니다.",
-        vietnamese: "Mặt trời mọc ở phía đông.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "학교 동쪽에 공원이 있습니다.",
-        vietnamese: "Phía đông trường có công viên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "동쪽",
-        vietnamese: "phía đông",
-      },
-      {
-        korean: "동서남북",
-        vietnamese: "đông tây nam bắc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hướng đông trong nhóm phương hướng; khác 동 chỉ đơn vị khu dân cư hoặc khối nhà.",
-      },
-    ],
-    keyTakeaways: [
-      "Hướng đông trong nhóm phương hướng; khác 동 chỉ đơn vị khu dân cư hoặc khối nhà.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "동쪽에서 해가 뜹니다. — Mặt trời mọc ở phía đông.",
-      },
-    ],
-    searchKeywords: ["동", "hướng đông"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hướng đông",
-        explanation: "Hướng đông trong nhóm phương hướng; khác 동 chỉ đơn vị khu dân cư hoặc khối nhà.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "서",
-        meaning: "hướng tây",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-012",
-    lesson: 9,
-    lessons: [9],
-    order: 12,
-    level: "beginner-1",
-    word: "동네",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["khu phố"],
-    summary: "Khu dân cư hoặc khu phố nơi sinh sống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["동네"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 19,
-        meaning: "khu phố",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khu dân cư hoặc khu phố nơi sinh sống."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "우리 동네는 조용합니다.",
-        vietnamese: "Khu phố của chúng tôi yên tĩnh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "동네에 빵집이 있습니다.",
-        vietnamese: "Trong khu phố có tiệm bánh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "우리 동네",
-        vietnamese: "khu phố của chúng tôi",
-      },
-      {
-        korean: "동네 가게",
-        vietnamese: "cửa hàng trong khu phố",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khu dân cư hoặc khu phố nơi sinh sống.",
-      },
-    ],
-    keyTakeaways: ["Khu dân cư hoặc khu phố nơi sinh sống."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "우리 동네는 조용합니다. — Khu phố của chúng tôi yên tĩnh.",
-      },
-    ],
-    searchKeywords: ["동네", "khu phố"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khu phố",
-        explanation: "Khu dân cư hoặc khu phố nơi sinh sống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-013",
-    lesson: 9,
-    lessons: [9],
-    order: 13,
-    level: "beginner-1",
-    word: "뒤",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phía sau"],
-    summary: "Phía sau; có thể chỉ thời điểm sau một sự việc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["뒤"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 20,
-        meaning: "phía sau",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phía sau; có thể chỉ thời điểm sau một sự việc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집 뒤에 나무가 있습니다.",
-        vietnamese: "Sau nhà có cây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "학교 뒤에서 만납니다.",
-        vietnamese: "Chúng tôi gặp nhau phía sau trường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "건물 뒤",
-        vietnamese: "sau tòa nhà",
-      },
-      {
-        korean: "뒤에 있다",
-        vietnamese: "ở phía sau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía sau; có thể chỉ thời điểm sau một sự việc.",
-      },
-    ],
-    keyTakeaways: ["Phía sau; có thể chỉ thời điểm sau một sự việc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집 뒤에 나무가 있습니다. — Sau nhà có cây.",
-      },
-    ],
-    searchKeywords: ["뒤", "phía sau"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phía sau",
-        explanation: "Phía sau; có thể chỉ thời điểm sau một sự việc.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 뒤에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "집 뒤에 나무가 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "앞",
-        meaning: "phía trước",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-014",
-    lesson: 9,
-    lessons: [9],
-    order: 14,
-    level: "beginner-1",
-    word: "맞은편",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phía đối diện"],
-    summary: "Phía đối diện với một vị trí; gần nghĩa 건너편 nhưng không nhất thiết nhấn mạnh vật ngăn cách.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["맞은편"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 21,
-        meaning: "phía đối diện",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Phía đối diện với một vị trí; gần nghĩa 건너편 nhưng không nhất thiết nhấn mạnh vật ngăn cách.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "은행 맞은편에 약국이 있습니다.",
-        vietnamese: "Đối diện ngân hàng có hiệu thuốc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "제 맞은편에 친구가 앉습니다.",
-        vietnamese: "Bạn ngồi đối diện tôi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "길 맞은편",
-        vietnamese: "phía đối diện đường",
-      },
-      {
-        korean: "맞은편 자리",
-        vietnamese: "chỗ ngồi đối diện",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía đối diện với một vị trí; gần nghĩa 건너편 nhưng không nhất thiết nhấn mạnh vật ngăn cách.",
-      },
-    ],
-    keyTakeaways: [
-      "Phía đối diện với một vị trí; gần nghĩa 건너편 nhưng không nhất thiết nhấn mạnh vật ngăn cách.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "은행 맞은편에 약국이 있습니다. — Đối diện ngân hàng có hiệu thuốc.",
-      },
-    ],
-    searchKeywords: ["맞은편", "phía đối diện"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phía đối diện",
-        explanation: "Phía đối diện với một vị trí; gần nghĩa 건너편 nhưng không nhất thiết nhấn mạnh vật ngăn cách.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 맞은편에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "은행 맞은편에 약국이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-015",
-    lesson: 9,
-    lessons: [9],
-    order: 15,
-    level: "beginner-1",
-    word: "미용실",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tiệm làm tóc"],
-    summary: "Tiệm chăm sóc và tạo kiểu tóc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["미용실"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 23,
-        meaning: "tiệm làm tóc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tiệm chăm sóc và tạo kiểu tóc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "미용실에서 머리를 자릅니다.",
-        vietnamese: "Tôi cắt tóc ở tiệm.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집 근처에 미용실이 있습니다.",
-        vietnamese: "Gần nhà có tiệm làm tóc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "미용실에 가다",
-        vietnamese: "đến tiệm tóc",
-      },
-      {
-        korean: "동네 미용실",
-        vietnamese: "tiệm tóc trong khu phố",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tiệm chăm sóc và tạo kiểu tóc.",
-      },
-    ],
-    keyTakeaways: ["Tiệm chăm sóc và tạo kiểu tóc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "미용실에서 머리를 자릅니다. — Tôi cắt tóc ở tiệm.",
-      },
-    ],
-    searchKeywords: ["미용실", "tiệm làm tóc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tiệm làm tóc",
-        explanation: "Tiệm chăm sóc và tạo kiểu tóc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-016",
-    lesson: 9,
-    lessons: [9],
-    order: 16,
-    level: "beginner-1",
-    word: "밖",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bên ngoài"],
-    summary: "Không gian bên ngoài; phân biệt với trợ từ 밖에 trong cấu trúc phủ định.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["밖"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 25,
-        meaning: "bên ngoài",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Không gian bên ngoài; phân biệt với trợ từ 밖에 trong cấu trúc phủ định."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집 밖에 사람이 있습니다.",
-        vietnamese: "Có người bên ngoài nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밖에서 친구를 기다립니다.",
-        vietnamese: "Tôi đợi bạn ở bên ngoài.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "문 밖",
-        vietnamese: "bên ngoài cửa",
-      },
-      {
-        korean: "밖으로 나가다",
-        vietnamese: "đi ra ngoài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không gian bên ngoài; phân biệt với trợ từ 밖에 trong cấu trúc phủ định.",
-      },
-    ],
-    keyTakeaways: ["Không gian bên ngoài; phân biệt với trợ từ 밖에 trong cấu trúc phủ định."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집 밖에 사람이 있습니다. — Có người bên ngoài nhà.",
-      },
-    ],
-    searchKeywords: ["밖", "bên ngoài"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bên ngoài",
-        explanation: "Không gian bên ngoài; phân biệt với trợ từ 밖에 trong cấu trúc phủ định.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 밖에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "집 밖에 사람이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "안",
-        meaning: "bên trong",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-017",
-    lesson: 9,
-    lessons: [9, 15],
-    order: 17,
-    level: "beginner-1",
-    word: "버스 정류장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điểm dừng xe buýt"],
-    summary: "Nơi xe buýt dừng đón trả khách.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["버스 정류장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 27,
-        meaning: "điểm dừng xe buýt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 27,
-        meaning: "điểm dừng xe buýt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nơi xe buýt dừng đón trả khách."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "버스 정류장에서 기다립니다.",
-        vietnamese: "Tôi đợi ở trạm xe buýt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집 앞에 버스 정류장이 있습니다.",
-        vietnamese: "Trước nhà có trạm xe buýt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가까운 버스 정류장",
-        vietnamese: "trạm xe buýt gần",
-      },
-      {
-        korean: "버스 정류장에 가다",
-        vietnamese: "đến trạm xe buýt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nơi xe buýt dừng đón trả khách.",
-      },
-    ],
-    keyTakeaways: ["Nơi xe buýt dừng đón trả khách."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "버스 정류장에서 기다립니다. — Tôi đợi ở trạm xe buýt.",
-      },
-    ],
-    searchKeywords: ["버스 정류장", "điểm dừng xe buýt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điểm dừng xe buýt",
-        explanation: "Nơi xe buýt dừng đón trả khách.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-018",
-    lesson: 9,
-    lessons: [9],
-    order: 18,
-    level: "beginner-1",
-    word: "베란다",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ban công"],
-    summary: "Không gian hiên hoặc phần mở rộng của nhà, thường được gọi là ban công trong sinh hoạt tại Hàn Quốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["베란다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 28,
-        meaning: "ban công",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Không gian hiên hoặc phần mở rộng của nhà, thường được gọi là ban công trong sinh hoạt tại Hàn Quốc.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "베란다에 화분이 있습니다.",
-        vietnamese: "Ở ban công có chậu cây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "베란다에서 빨래를 말립니다.",
-        vietnamese: "Tôi phơi quần áo ở ban công.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "베란다 문",
-        vietnamese: "cửa ban công",
-      },
-      {
-        korean: "베란다에 나가다",
-        vietnamese: "ra ban công",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không gian hiên hoặc phần mở rộng của nhà, thường được gọi là ban công trong sinh hoạt tại Hàn Quốc.",
-      },
-    ],
-    keyTakeaways: [
-      "Không gian hiên hoặc phần mở rộng của nhà, thường được gọi là ban công trong sinh hoạt tại Hàn Quốc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "베란다에 화분이 있습니다. — Ở ban công có chậu cây.",
-      },
-    ],
-    searchKeywords: ["베란다", "ban công"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ban công",
-        explanation: "Không gian hiên hoặc phần mở rộng của nhà, thường được gọi là ban công trong sinh hoạt tại Hàn Quốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-019",
-    lesson: 9,
-    lessons: [9],
-    order: 19,
-    level: "beginner-1",
-    word: "부엌",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà bếp"],
-    summary: "Không gian nấu nướng trong nhà; gần nghĩa 주방.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["부엌"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 29,
-        meaning: "nhà bếp",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Không gian nấu nướng trong nhà; gần nghĩa 주방."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "부엌에서 요리합니다.",
-        vietnamese: "Tôi nấu ăn trong bếp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "부엌에 냉장고가 있습니다.",
-        vietnamese: "Trong bếp có tủ lạnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 부엌",
-        vietnamese: "nhà bếp nhỏ",
-      },
-      {
-        korean: "부엌에서 일하다",
-        vietnamese: "làm việc trong bếp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không gian nấu nướng trong nhà; gần nghĩa 주방.",
-      },
-    ],
-    keyTakeaways: ["Không gian nấu nướng trong nhà; gần nghĩa 주방."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "부엌에서 요리합니다. — Tôi nấu ăn trong bếp.",
-      },
-    ],
-    searchKeywords: ["부엌", "nhà bếp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà bếp",
-        explanation: "Không gian nấu nướng trong nhà; gần nghĩa 주방.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-020",
-    lesson: 9,
-    lessons: [9],
-    order: 20,
-    level: "beginner-1",
-    word: "북",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hướng bắc"],
-    summary: "Hướng bắc trong nhóm phương hướng; khác 북 nghĩa trống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["북"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 30,
-        meaning: "bắc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hướng bắc trong nhóm phương hướng; khác 북 nghĩa trống."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "북쪽에 산이 있습니다.",
-        vietnamese: "Phía bắc có núi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "북쪽으로 갑니다.",
-        vietnamese: "Tôi đi về phía bắc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "북쪽",
-        vietnamese: "phía bắc",
-      },
-      {
-        korean: "동서남북",
-        vietnamese: "đông tây nam bắc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hướng bắc trong nhóm phương hướng; khác 북 nghĩa trống.",
-      },
-    ],
-    keyTakeaways: ["Hướng bắc trong nhóm phương hướng; khác 북 nghĩa trống."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "북쪽에 산이 있습니다. — Phía bắc có núi.",
-      },
-    ],
-    searchKeywords: ["북", "hướng bắc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hướng bắc",
-        explanation: "Hướng bắc trong nhóm phương hướng; khác 북 nghĩa trống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "남",
-        meaning: "hướng nam",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-021",
-    lesson: 9,
-    lessons: [9],
-    order: 21,
-    level: "beginner-1",
-    word: "빵집",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tiệm bánh mì"],
-    summary: "Cửa hàng bánh mì và các loại bánh nướng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["빵집"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 31,
-        meaning: "tiệm bánh mì",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cửa hàng bánh mì và các loại bánh nướng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "빵집에서 빵을 삽니다.",
-        vietnamese: "Tôi mua bánh mì ở tiệm bánh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "빵집이 집 앞에 있습니다.",
-        vietnamese: "Tiệm bánh ở trước nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "동네 빵집",
-        vietnamese: "tiệm bánh khu phố",
-      },
-      {
-        korean: "빵집에 가다",
-        vietnamese: "đến tiệm bánh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cửa hàng bánh mì và các loại bánh nướng.",
-      },
-    ],
-    keyTakeaways: ["Cửa hàng bánh mì và các loại bánh nướng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "빵집에서 빵을 삽니다. — Tôi mua bánh mì ở tiệm bánh.",
-      },
-    ],
-    searchKeywords: ["빵집", "tiệm bánh mì"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tiệm bánh mì",
-        explanation: "Cửa hàng bánh mì và các loại bánh nướng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-022",
-    lesson: 9,
-    lessons: [9],
-    order: 22,
-    level: "beginner-1",
-    word: "사이",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["giữa"],
-    summary: "Khoảng giữa hai đối tượng; cũng có thể chỉ quan hệ hoặc khoảng thời gian.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["사이"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 33,
-        meaning: "giữa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khoảng giữa hai đối tượng; cũng có thể chỉ quan hệ hoặc khoảng thời gian."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "은행과 약국 사이에 꽃집이 있습니다.",
-        vietnamese: "Giữa ngân hàng và hiệu thuốc có tiệm hoa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책상 사이로 지나갑니다.",
-        vietnamese: "Tôi đi qua khoảng giữa các bàn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "두 건물 사이",
-        vietnamese: "giữa hai tòa nhà",
-      },
-      {
-        korean: "사이에 있다",
-        vietnamese: "ở giữa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khoảng giữa hai đối tượng; cũng có thể chỉ quan hệ hoặc khoảng thời gian.",
-      },
-    ],
-    keyTakeaways: ["Khoảng giữa hai đối tượng; cũng có thể chỉ quan hệ hoặc khoảng thời gian."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "은행과 약국 사이에 꽃집이 있습니다. — Giữa ngân hàng và hiệu thuốc có tiệm hoa.",
-      },
-    ],
-    searchKeywords: ["사이", "giữa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giữa",
-        explanation: "Khoảng giữa hai đối tượng; cũng có thể chỉ quan hệ hoặc khoảng thời gian.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 사이에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "은행과 약국 사이에 꽃집이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-023",
-    lesson: 9,
-    lessons: [9],
-    order: 23,
-    level: "beginner-1",
-    word: "서",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hướng tây"],
-    summary: "Hướng tây trong nhóm phương hướng; thường dùng dưới dạng 서쪽.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["서"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 34,
-        meaning: "tây",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hướng tây trong nhóm phương hướng; thường dùng dưới dạng 서쪽."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "서쪽에서 해가 집니다.",
-        vietnamese: "Mặt trời lặn ở phía tây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "학교 서쪽에 병원이 있습니다.",
-        vietnamese: "Phía tây trường có bệnh viện.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "서쪽",
-        vietnamese: "phía tây",
-      },
-      {
-        korean: "동서남북",
-        vietnamese: "đông tây nam bắc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hướng tây trong nhóm phương hướng; thường dùng dưới dạng 서쪽.",
-      },
-    ],
-    keyTakeaways: ["Hướng tây trong nhóm phương hướng; thường dùng dưới dạng 서쪽."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "서쪽에서 해가 집니다. — Mặt trời lặn ở phía tây.",
-      },
-    ],
-    searchKeywords: ["서", "hướng tây"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hướng tây",
-        explanation: "Hướng tây trong nhóm phương hướng; thường dùng dưới dạng 서쪽.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "동",
-        meaning: "hướng đông",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-024",
-    lesson: 9,
-    lessons: [9],
-    order: 24,
-    level: "beginner-1",
-    word: "세탁기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["máy giặt"],
-    summary: "Máy dùng để giặt đồ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["세탁기"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 35,
-        meaning: "máy giặt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Máy dùng để giặt đồ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "세탁기로 옷을 빱니다.",
-        vietnamese: "Tôi giặt quần áo bằng máy giặt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "세탁기가 고장 났습니다.",
-        vietnamese: "Máy giặt bị hỏng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "세탁기를 사용하다",
-        vietnamese: "dùng máy giặt",
-      },
-      {
-        korean: "세탁기에 넣다",
-        vietnamese: "cho vào máy giặt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Máy dùng để giặt đồ.",
-      },
-    ],
-    keyTakeaways: ["Máy dùng để giặt đồ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "세탁기로 옷을 빱니다. — Tôi giặt quần áo bằng máy giặt.",
-      },
-    ],
-    searchKeywords: ["세탁기", "máy giặt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "máy giặt",
-        explanation: "Máy dùng để giặt đồ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-025",
-    lesson: 9,
-    lessons: [9],
-    order: 25,
-    level: "beginner-1",
-    word: "세탁소",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tiệm giặt là"],
-    summary: "Cửa hàng nhận giặt là quần áo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["세탁소"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 36,
-        meaning: "tiệm giặt là",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cửa hàng nhận giặt là quần áo."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "세탁소에 옷을 맡깁니다.",
-        vietnamese: "Tôi gửi quần áo ở tiệm giặt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "세탁소가 집 근처에 있습니다.",
-        vietnamese: "Tiệm giặt ở gần nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "세탁소에 가다",
-        vietnamese: "đến tiệm giặt",
-      },
-      {
-        korean: "세탁소에서 옷을 찾다",
-        vietnamese: "lấy đồ ở tiệm giặt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cửa hàng nhận giặt là quần áo.",
-      },
-    ],
-    keyTakeaways: ["Cửa hàng nhận giặt là quần áo."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "세탁소에 옷을 맡깁니다. — Tôi gửi quần áo ở tiệm giặt.",
-      },
-    ],
-    searchKeywords: ["세탁소", "tiệm giặt là"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tiệm giặt là",
-        explanation: "Cửa hàng nhận giặt là quần áo.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-026",
-    lesson: 9,
-    lessons: [9],
-    order: 26,
-    level: "beginner-1",
-    word: "세탁실",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phòng giặt"],
-    summary: "Phòng dành cho giặt giũ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["세탁실"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 37,
-        meaning: "phòng giặt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phòng dành cho giặt giũ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "세탁실에 세탁기가 있습니다.",
-        vietnamese: "Trong phòng giặt có máy giặt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "세탁실에서 빨래를 합니다.",
-        vietnamese: "Tôi giặt đồ ở phòng giặt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "공용 세탁실",
-        vietnamese: "phòng giặt chung",
-      },
-      {
-        korean: "세탁실 문",
-        vietnamese: "cửa phòng giặt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phòng dành cho giặt giũ.",
-      },
-    ],
-    keyTakeaways: ["Phòng dành cho giặt giũ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "세탁실에 세탁기가 있습니다. — Trong phòng giặt có máy giặt.",
-      },
-    ],
-    searchKeywords: ["세탁실", "phòng giặt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phòng giặt",
-        explanation: "Phòng dành cho giặt giũ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-027",
-    lesson: 9,
-    lessons: [9],
-    order: 27,
-    level: "beginner-1",
-    word: "소파",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ghế sofa"],
-    summary: "Ghế sofa, ghế dài có đệm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["소파"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 38,
-        meaning: "ghế sofa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ghế sofa, ghế dài có đệm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "소파에 앉습니다.",
-        vietnamese: "Tôi ngồi trên sofa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "거실에 소파를 놓습니다.",
-        vietnamese: "Tôi đặt sofa trong phòng khách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "소파에 앉다",
-        vietnamese: "ngồi trên sofa",
-      },
-      {
-        korean: "편한 소파",
-        vietnamese: "sofa thoải mái",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ghế sofa, ghế dài có đệm.",
-      },
-    ],
-    keyTakeaways: ["Ghế sofa, ghế dài có đệm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "소파에 앉습니다. — Tôi ngồi trên sofa.",
-      },
-    ],
-    searchKeywords: ["소파", "ghế sofa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ghế sofa",
-        explanation: "Ghế sofa, ghế dài có đệm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-028",
-    lesson: 9,
-    lessons: [9],
-    order: 28,
-    level: "beginner-1",
-    word: "슈퍼마켓",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["siêu thị"],
-    summary: "Cửa hàng bán hàng tiêu dùng và thực phẩm; thường rút gọn thành 슈퍼.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["슈퍼마켓"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 39,
-        meaning: "siêu thị",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cửa hàng bán hàng tiêu dùng và thực phẩm; thường rút gọn thành 슈퍼."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "슈퍼마켓에서 과일을 삽니다.",
-        vietnamese: "Tôi mua trái cây ở siêu thị.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집 옆에 슈퍼마켓이 있습니다.",
-        vietnamese: "Cạnh nhà có siêu thị.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "동네 슈퍼마켓",
-        vietnamese: "siêu thị khu phố",
-      },
-      {
-        korean: "슈퍼마켓에 가다",
-        vietnamese: "đến siêu thị",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cửa hàng bán hàng tiêu dùng và thực phẩm; thường rút gọn thành 슈퍼.",
-      },
-    ],
-    keyTakeaways: ["Cửa hàng bán hàng tiêu dùng và thực phẩm; thường rút gọn thành 슈퍼."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "슈퍼마켓에서 과일을 삽니다. — Tôi mua trái cây ở siêu thị.",
-      },
-    ],
-    searchKeywords: ["슈퍼마켓", "siêu thị"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "siêu thị",
-        explanation: "Cửa hàng bán hàng tiêu dùng và thực phẩm; thường rút gọn thành 슈퍼.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-029",
-    lesson: 9,
-    lessons: [9],
-    order: 29,
-    level: "beginner-1",
-    word: "식탁",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bàn ăn"],
-    summary: "Bàn dùng để ăn uống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["식탁"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 40,
-        meaning: "bàn ăn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bàn dùng để ăn uống."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "식탁 위에 접시가 있습니다.",
-        vietnamese: "Trên bàn ăn có đĩa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가족이 식탁에 둘러앉습니다.",
-        vietnamese: "Gia đình ngồi quanh bàn ăn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "식탁 위",
-        vietnamese: "trên bàn ăn",
-      },
-      {
-        korean: "식탁을 닦다",
-        vietnamese: "lau bàn ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bàn dùng để ăn uống.",
-      },
-    ],
-    keyTakeaways: ["Bàn dùng để ăn uống."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "식탁 위에 접시가 있습니다. — Trên bàn ăn có đĩa.",
-      },
-    ],
-    searchKeywords: ["식탁", "bàn ăn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bàn ăn",
-        explanation: "Bàn dùng để ăn uống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-030",
-    lesson: 9,
-    lessons: [9],
-    order: 30,
-    level: "beginner-1",
-    word: "신발장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tủ giày"],
-    summary: "Tủ hoặc kệ đựng giày dép.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["신발장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 41,
-        meaning: "tủ giày",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tủ hoặc kệ đựng giày dép."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "신발장에 신발을 넣습니다.",
-        vietnamese: "Tôi cho giày vào tủ giày.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "현관에 신발장이 있습니다.",
-        vietnamese: "Ở lối vào có tủ giày.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "신발장 문",
-        vietnamese: "cửa tủ giày",
-      },
-      {
-        korean: "신발장을 정리하다",
-        vietnamese: "sắp xếp tủ giày",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tủ hoặc kệ đựng giày dép.",
-      },
-    ],
-    keyTakeaways: ["Tủ hoặc kệ đựng giày dép."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "신발장에 신발을 넣습니다. — Tôi cho giày vào tủ giày.",
-      },
-    ],
-    searchKeywords: ["신발장", "tủ giày"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tủ giày",
-        explanation: "Tủ hoặc kệ đựng giày dép.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-031",
-    lesson: 9,
-    lessons: [9],
-    order: 31,
-    level: "beginner-1",
-    word: "아래",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phía dưới"],
-    summary: "Phía dưới; đối lập với 위.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["아래"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 42,
-        meaning: "phía dưới",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phía dưới; đối lập với 위."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "책상 아래에 가방이 있습니다.",
-        vietnamese: "Dưới bàn có cặp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "침대 아래를 청소합니다.",
-        vietnamese: "Tôi dọn dưới gầm giường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "의자 아래",
-        vietnamese: "dưới ghế",
-      },
-      {
-        korean: "아래에 놓다",
-        vietnamese: "đặt ở phía dưới",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía dưới; đối lập với 위.",
-      },
-    ],
-    keyTakeaways: ["Phía dưới; đối lập với 위."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "책상 아래에 가방이 있습니다. — Dưới bàn có cặp.",
-      },
-    ],
-    searchKeywords: ["아래", "phía dưới"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phía dưới",
-        explanation: "Phía dưới; đối lập với 위.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 아래에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "책상 아래에 가방이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-032",
-    lesson: 9,
-    lessons: [9],
-    order: 32,
-    level: "beginner-1",
-    word: "아파트",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["căn hộ"],
-    summary: "Căn hộ hoặc tòa chung cư tùy ngữ cảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["아파트"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 43,
-        meaning: "căn hộ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Căn hộ hoặc tòa chung cư tùy ngữ cảnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 아파트에 삽니다.",
-        vietnamese: "Tôi sống ở căn hộ chung cư.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아파트 앞에 공원이 있습니다.",
-        vietnamese: "Trước chung cư có công viên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "새 아파트",
-        vietnamese: "căn hộ mới",
-      },
-      {
-        korean: "아파트에 살다",
-        vietnamese: "sống ở chung cư",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Căn hộ hoặc tòa chung cư tùy ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: ["Căn hộ hoặc tòa chung cư tùy ngữ cảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 아파트에 삽니다. — Tôi sống ở căn hộ chung cư.",
-      },
-    ],
-    searchKeywords: ["아파트", "căn hộ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "căn hộ",
-        explanation: "Căn hộ hoặc tòa chung cư tùy ngữ cảnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-033",
-    lesson: 9,
-    lessons: [9],
-    order: 33,
-    level: "beginner-1",
-    word: "안",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bên trong"],
-    summary: "Phần bên trong; khác trạng từ phủ định 안.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["안"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 44,
-        meaning: "bên trong",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-05-075"],
-    description: ["Phần bên trong; khác trạng từ phủ định 안."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "방 안에 책상이 있습니다.",
-        vietnamese: "Trong phòng có bàn học.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가방 안을 봅니다.",
-        vietnamese: "Tôi nhìn vào bên trong cặp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집 안",
-        vietnamese: "trong nhà",
-      },
-      {
-        korean: "안으로 들어가다",
-        vietnamese: "đi vào trong",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phần bên trong; khác trạng từ phủ định 안.",
-      },
-    ],
-    keyTakeaways: ["Phần bên trong; khác trạng từ phủ định 안."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "방 안에 책상이 있습니다. — Trong phòng có bàn học.",
-      },
-    ],
-    searchKeywords: ["안", "bên trong"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bên trong",
-        explanation: "Phần bên trong; khác trạng từ phủ định 안.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 안에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "방 안에 책상이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "밖",
-        meaning: "bên ngoài",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-034",
-    lesson: 9,
-    lessons: [9],
-    order: 34,
-    level: "beginner-1",
-    word: "안방",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phòng ngủ chính"],
-    summary: "Phòng chính trong nhà, thường là phòng ngủ chính.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["안방"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 45,
-        meaning: "phòng ngủ chính",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phòng chính trong nhà, thường là phòng ngủ chính."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "부모님은 안방에 계십니다.",
-        vietnamese: "Bố mẹ đang ở phòng ngủ chính.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "안방에 큰 침대가 있습니다.",
-        vietnamese: "Trong phòng ngủ chính có giường lớn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "안방 문",
-        vietnamese: "cửa phòng ngủ chính",
-      },
-      {
-        korean: "안방에 있다",
-        vietnamese: "ở phòng ngủ chính",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phòng chính trong nhà, thường là phòng ngủ chính.",
-      },
-    ],
-    keyTakeaways: ["Phòng chính trong nhà, thường là phòng ngủ chính."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "부모님은 안방에 계십니다. — Bố mẹ đang ở phòng ngủ chính.",
-      },
-    ],
-    searchKeywords: ["안방", "phòng ngủ chính"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phòng ngủ chính",
-        explanation: "Phòng chính trong nhà, thường là phòng ngủ chính.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-035",
-    lesson: 9,
-    lessons: [9],
-    order: 35,
-    level: "beginner-1",
-    word: "앞",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phía trước"],
-    summary: "Phía trước; cũng có thể chỉ phần trước của một sự việc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["앞"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 46,
-        meaning: "phía trước",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phía trước; cũng có thể chỉ phần trước của một sự việc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학교 앞에 서점이 있습니다.",
-        vietnamese: "Trước trường có hiệu sách.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "문 앞에서 기다립니다.",
-        vietnamese: "Tôi đợi trước cửa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집 앞",
-        vietnamese: "trước nhà",
-      },
-      {
-        korean: "앞에 서다",
-        vietnamese: "đứng phía trước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía trước; cũng có thể chỉ phần trước của một sự việc.",
-      },
-    ],
-    keyTakeaways: ["Phía trước; cũng có thể chỉ phần trước của một sự việc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학교 앞에 서점이 있습니다. — Trước trường có hiệu sách.",
-      },
-    ],
-    searchKeywords: ["앞", "phía trước"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phía trước",
-        explanation: "Phía trước; cũng có thể chỉ phần trước của một sự việc.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 앞에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "학교 앞에 서점이 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "뒤",
-        meaning: "phía sau",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-036",
-    lesson: 9,
-    lessons: [9],
-    order: 36,
-    level: "beginner-1",
-    word: "양쪽",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hai phía"],
-    summary: "Cả hai phía hoặc hai bên.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["양쪽"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 47,
-        meaning: "hai phía",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cả hai phía hoặc hai bên."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "길 양쪽에 나무가 있습니다.",
-        vietnamese: "Hai bên đường có cây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "문 양쪽을 청소합니다.",
-        vietnamese: "Tôi dọn cả hai bên cửa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "길 양쪽",
-        vietnamese: "hai bên đường",
-      },
-      {
-        korean: "양쪽에 있다",
-        vietnamese: "ở cả hai phía",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cả hai phía hoặc hai bên.",
-      },
-    ],
-    keyTakeaways: ["Cả hai phía hoặc hai bên."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "길 양쪽에 나무가 있습니다. — Hai bên đường có cây.",
-      },
-    ],
-    searchKeywords: ["양쪽", "hai phía"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hai phía",
-        explanation: "Cả hai phía hoặc hai bên.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-037",
-    lesson: 9,
-    lessons: [9],
-    order: 37,
-    level: "beginner-1",
-    word: "에어컨",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điều hòa"],
-    summary: "Máy điều hòa không khí.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["에어컨"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 48,
-        meaning: "điều hòa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Máy điều hòa không khí."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "에어컨을 켭니다.",
-        vietnamese: "Tôi bật điều hòa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "방에 에어컨이 있습니다.",
-        vietnamese: "Trong phòng có điều hòa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "에어컨을 끄다",
-        vietnamese: "tắt điều hòa",
-      },
-      {
-        korean: "에어컨을 켜다",
-        vietnamese: "bật điều hòa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Máy điều hòa không khí.",
-      },
-    ],
-    keyTakeaways: ["Máy điều hòa không khí."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "에어컨을 켭니다. — Tôi bật điều hòa.",
-      },
-    ],
-    searchKeywords: ["에어컨", "điều hòa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điều hòa",
-        explanation: "Máy điều hòa không khí.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-038",
-    lesson: 9,
-    lessons: [9],
-    order: 38,
-    level: "beginner-1",
-    word: "옆",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bên cạnh"],
-    summary: "Vị trí sát bên hoặc cạnh đối tượng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["옆"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 49,
-        meaning: "bên cạnh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Vị trí sát bên hoặc cạnh đối tượng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "은행 옆에 카페가 있습니다.",
-        vietnamese: "Cạnh ngân hàng có quán cà phê.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구 옆에 앉습니다.",
-        vietnamese: "Tôi ngồi cạnh bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "책상 옆",
-        vietnamese: "cạnh bàn",
-      },
-      {
-        korean: "옆에 있다",
-        vietnamese: "ở bên cạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Vị trí sát bên hoặc cạnh đối tượng.",
-      },
-    ],
-    keyTakeaways: ["Vị trí sát bên hoặc cạnh đối tượng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "은행 옆에 카페가 있습니다. — Cạnh ngân hàng có quán cà phê.",
-      },
-    ],
-    searchKeywords: ["옆", "bên cạnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bên cạnh",
-        explanation: "Vị trí sát bên hoặc cạnh đối tượng.",
-      },
-    ],
-    sentencePatterns: [
-      {
-        id: "PAT-01",
-        formula: "N 옆에 + N이/가 있다",
-        description: "Chỉ vị trí tồn tại; dùng 에서 nếu diễn tả hoạt động diễn ra tại đó.",
-        example: "은행 옆에 카페가 있습니다.",
-      },
-    ],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-039",
-    lesson: 9,
-    lessons: [9],
-    order: 39,
-    level: "beginner-1",
-    word: "오른쪽",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bên phải"],
-    summary: "Phía bên phải theo hướng nhìn hoặc mốc quy chiếu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["오른쪽"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 50,
-        meaning: "bên phải",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phía bên phải theo hướng nhìn hoặc mốc quy chiếu."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오른쪽에 약국이 있습니다.",
-        vietnamese: "Bên phải có hiệu thuốc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오른쪽으로 갑니다.",
-        vietnamese: "Tôi đi về bên phải.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오른쪽 문",
-        vietnamese: "cửa bên phải",
-      },
-      {
-        korean: "오른쪽으로 돌다",
-        vietnamese: "rẽ phải",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía bên phải theo hướng nhìn hoặc mốc quy chiếu.",
-      },
-    ],
-    keyTakeaways: ["Phía bên phải theo hướng nhìn hoặc mốc quy chiếu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오른쪽에 약국이 있습니다. — Bên phải có hiệu thuốc.",
-      },
-    ],
-    searchKeywords: ["오른쪽", "bên phải"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bên phải",
-        explanation: "Phía bên phải theo hướng nhìn hoặc mốc quy chiếu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "왼쪽",
-        meaning: "bên trái",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-040",
-    lesson: 9,
-    lessons: [9],
-    order: 40,
-    level: "beginner-1",
-    word: "오피스텔",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["căn hộ kiêm văn phòng"],
-    summary: "Loại không gian có thể dùng làm văn phòng hoặc nơi ở tại Hàn Quốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["오피스텔"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 51,
-        meaning: "căn hộ kiêm văn phòng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Loại không gian có thể dùng làm văn phòng hoặc nơi ở tại Hàn Quốc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 오피스텔에 삽니다.",
-        vietnamese: "Tôi sống ở officetel.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "역 근처에 오피스텔이 있습니다.",
-        vietnamese: "Gần ga có một tòa officetel.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 오피스텔",
-        vietnamese: "officetel nhỏ",
-      },
-      {
-        korean: "오피스텔을 구하다",
-        vietnamese: "tìm officetel",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Loại không gian có thể dùng làm văn phòng hoặc nơi ở tại Hàn Quốc.",
-      },
-    ],
-    keyTakeaways: ["Loại không gian có thể dùng làm văn phòng hoặc nơi ở tại Hàn Quốc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 오피스텔에 삽니다. — Tôi sống ở officetel.",
-      },
-    ],
-    searchKeywords: ["오피스텔", "căn hộ kiêm văn phòng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "căn hộ kiêm văn phòng",
-        explanation: "Loại không gian có thể dùng làm văn phòng hoặc nơi ở tại Hàn Quốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-041",
-    lesson: 9,
-    lessons: [9],
-    order: 41,
-    level: "beginner-1",
-    word: "옷장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tủ quần áo"],
-    summary: "Tủ đựng quần áo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["옷장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 52,
-        meaning: "tủ quần áo",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tủ đựng quần áo."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "옷장에 옷을 넣습니다.",
-        vietnamese: "Tôi cho quần áo vào tủ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "침대 옆에 옷장이 있습니다.",
-        vietnamese: "Cạnh giường có tủ quần áo.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "옷장 문",
-        vietnamese: "cửa tủ quần áo",
-      },
-      {
-        korean: "옷장을 열다",
-        vietnamese: "mở tủ quần áo",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tủ đựng quần áo.",
-      },
-    ],
-    keyTakeaways: ["Tủ đựng quần áo."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "옷장에 옷을 넣습니다. — Tôi cho quần áo vào tủ.",
-      },
-    ],
-    searchKeywords: ["옷장", "tủ quần áo"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tủ quần áo",
-        explanation: "Tủ đựng quần áo.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-042",
-    lesson: 9,
-    lessons: [9],
-    order: 42,
-    level: "beginner-1",
-    word: "왼쪽",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bên trái"],
-    summary: "Phía bên trái theo hướng nhìn hoặc mốc quy chiếu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["왼쪽"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 53,
-        meaning: "bên trái",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phía bên trái theo hướng nhìn hoặc mốc quy chiếu."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "왼쪽에 편의점이 있습니다.",
-        vietnamese: "Bên trái có cửa hàng tiện lợi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "왼쪽으로 돕니다.",
-        vietnamese: "Tôi rẽ trái.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "왼쪽 문",
-        vietnamese: "cửa bên trái",
-      },
-      {
-        korean: "왼쪽으로 돌다",
-        vietnamese: "rẽ trái",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phía bên trái theo hướng nhìn hoặc mốc quy chiếu.",
-      },
-    ],
-    keyTakeaways: ["Phía bên trái theo hướng nhìn hoặc mốc quy chiếu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "왼쪽에 편의점이 있습니다. — Bên trái có cửa hàng tiện lợi.",
-      },
-    ],
-    searchKeywords: ["왼쪽", "bên trái"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bên trái",
-        explanation: "Phía bên trái theo hướng nhìn hoặc mốc quy chiếu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "오른쪽",
-        meaning: "bên phải",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-043",
-    lesson: 9,
-    lessons: [9],
-    order: 43,
-    level: "beginner-1",
-    word: "자취집",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà trọ tự túc"],
-    summary: "Nhà hoặc phòng trọ nơi người thuê tự lo sinh hoạt, ăn uống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["자취집"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 57,
-        meaning: "nhà trọ tự túc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhà hoặc phòng trọ nơi người thuê tự lo sinh hoạt, ăn uống."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 학교 근처 자취집에 삽니다.",
-        vietnamese: "Tôi ở nhà trọ tự túc gần trường.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구의 자취집에 갑니다.",
-        vietnamese: "Tôi đến nhà trọ của bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "자취집을 구하다",
-        vietnamese: "tìm nhà trọ tự túc",
-      },
-      {
-        korean: "자취집에서 살다",
-        vietnamese: "sống ở nhà trọ tự túc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà hoặc phòng trọ nơi người thuê tự lo sinh hoạt, ăn uống.",
-      },
-    ],
-    keyTakeaways: ["Nhà hoặc phòng trọ nơi người thuê tự lo sinh hoạt, ăn uống."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 학교 근처 자취집에 삽니다. — Tôi ở nhà trọ tự túc gần trường.",
-      },
-    ],
-    searchKeywords: ["자취집", "nhà trọ tự túc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà trọ tự túc",
-        explanation: "Nhà hoặc phòng trọ nơi người thuê tự lo sinh hoạt, ăn uống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-044",
-    lesson: 9,
-    lessons: [9],
-    order: 44,
-    level: "beginner-1",
-    word: "정원",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["vườn"],
-    summary: "Vườn được bố trí trong khuôn viên; khác 정원 nghĩa số người quy định.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["정원"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 58,
-        meaning: "vườn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Vườn được bố trí trong khuôn viên; khác 정원 nghĩa số người quy định."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "정원에 꽃이 많습니다.",
-        vietnamese: "Trong vườn có nhiều hoa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "정원에서 쉽니다.",
-        vietnamese: "Tôi nghỉ ngơi trong vườn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 정원",
-        vietnamese: "khu vườn nhỏ",
-      },
-      {
-        korean: "정원을 가꾸다",
-        vietnamese: "chăm sóc vườn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Vườn được bố trí trong khuôn viên; khác 정원 nghĩa số người quy định.",
-      },
-    ],
-    keyTakeaways: ["Vườn được bố trí trong khuôn viên; khác 정원 nghĩa số người quy định."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "정원에 꽃이 많습니다. — Trong vườn có nhiều hoa.",
-      },
-    ],
-    searchKeywords: ["정원", "vườn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vườn",
-        explanation: "Vườn được bố trí trong khuôn viên; khác 정원 nghĩa số người quy định.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-045",
-    lesson: 9,
-    lessons: [9],
-    order: 45,
-    level: "beginner-1",
-    word: "주택",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà ở"],
-    summary: "Nhà ở, từ chỉ chung công trình dùng để cư trú.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["주택"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 60,
-        meaning: "nhà ở",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhà ở, từ chỉ chung công trình dùng để cư trú."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 동네에는 주택이 많습니다.",
-        vietnamese: "Khu phố này có nhiều nhà ở.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "주택을 구합니다.",
-        vietnamese: "Tôi tìm nhà ở.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "주택가",
-        vietnamese: "khu dân cư",
-      },
-      {
-        korean: "단독주택",
-        vietnamese: "nhà riêng lẻ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà ở, từ chỉ chung công trình dùng để cư trú.",
-      },
-    ],
-    keyTakeaways: ["Nhà ở, từ chỉ chung công trình dùng để cư trú."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 동네에는 주택이 많습니다. — Khu phố này có nhiều nhà ở.",
-      },
-    ],
-    searchKeywords: ["주택", "nhà ở"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà ở",
-        explanation: "Nhà ở, từ chỉ chung công trình dùng để cư trú.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-046",
-    lesson: 9,
-    lessons: [9],
-    order: 46,
-    level: "beginner-1",
-    word: "지하",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["dưới mặt đất", "tầng hầm"],
-    summary: "Không gian dưới mặt đất; 지하 1층 chỉ tầng hầm thứ nhất.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["지하"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 61,
-        meaning: "tầng hầm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Không gian dưới mặt đất; 지하 1층 chỉ tầng hầm thứ nhất."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "지하에 주차장이 있습니다.",
-        vietnamese: "Dưới tầng hầm có bãi đỗ xe.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "지하 일 층으로 갑니다.",
-        vietnamese: "Tôi đi xuống tầng hầm B1.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지하 주차장",
-        vietnamese: "bãi xe tầng hầm",
-      },
-      {
-        korean: "지하 일 층",
-        vietnamese: "tầng hầm thứ nhất",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không gian dưới mặt đất; 지하 1층 chỉ tầng hầm thứ nhất.",
-      },
-    ],
-    keyTakeaways: ["Không gian dưới mặt đất; 지하 1층 chỉ tầng hầm thứ nhất."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지하에 주차장이 있습니다. — Dưới tầng hầm có bãi đỗ xe.",
-      },
-    ],
-    searchKeywords: ["지하", "dưới mặt đất", "tầng hầm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dưới mặt đất, tầng hầm",
-        explanation: "Không gian dưới mặt đất; 지하 1층 chỉ tầng hầm thứ nhất.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-047",
-    lesson: 9,
-    lessons: [9, 15],
-    order: 47,
-    level: "beginner-1",
-    word: "지하철역",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ga tàu điện ngầm"],
-    summary: "Ga tàu điện ngầm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["지하철역"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 62,
-        meaning: "ga tàu điện ngầm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 56,
-        meaning: "ga tàu điện ngầm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ga tàu điện ngầm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "지하철역에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn ở ga tàu điện ngầm.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집이 지하철역에서 가깝습니다.",
-        vietnamese: "Nhà gần ga tàu điện ngầm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지하철역 입구",
-        vietnamese: "lối vào ga",
-      },
-      {
-        korean: "지하철역에 가다",
-        vietnamese: "đến ga tàu điện ngầm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ga tàu điện ngầm.",
-      },
-    ],
-    keyTakeaways: ["Ga tàu điện ngầm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지하철역에서 친구를 만납니다. — Tôi gặp bạn ở ga tàu điện ngầm.",
-      },
-    ],
-    searchKeywords: ["지하철역", "ga tàu điện ngầm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ga tàu điện ngầm",
-        explanation: "Ga tàu điện ngầm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-048",
-    lesson: 9,
-    lessons: [9],
-    order: 48,
-    level: "beginner-1",
-    word: "책장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["giá sách"],
-    summary: "Kệ hoặc tủ sách; khác 책장 nghĩa trang sách.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["책장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 66,
-        meaning: "giá sách",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Kệ hoặc tủ sách; khác 책장 nghĩa trang sách."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "책장에 책이 많습니다.",
-        vietnamese: "Trên giá sách có nhiều sách.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 책장에 놓습니다.",
-        vietnamese: "Tôi đặt sách lên giá.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "큰 책장",
-        vietnamese: "giá sách lớn",
-      },
-      {
-        korean: "책장을 정리하다",
-        vietnamese: "sắp xếp giá sách",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Kệ hoặc tủ sách; khác 책장 nghĩa trang sách.",
-      },
-    ],
-    keyTakeaways: ["Kệ hoặc tủ sách; khác 책장 nghĩa trang sách."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "책장에 책이 많습니다. — Trên giá sách có nhiều sách.",
-      },
-    ],
-    searchKeywords: ["책장", "giá sách"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giá sách",
-        explanation: "Kệ hoặc tủ sách; khác 책장 nghĩa trang sách.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-049",
-    lesson: 9,
-    lessons: [9],
-    order: 49,
-    level: "beginner-1",
-    word: "층",
-    type: "noun",
-    typeLabel: "Danh từ phụ thuộc",
-    meaning: ["tầng"],
-    summary: "Danh từ phụ thuộc chỉ tầng của tòa nhà, thường dùng số Hán Hàn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["층"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 67,
-        meaning: "tầng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-04-078"],
-    description: ["Danh từ phụ thuộc chỉ tầng của tòa nhà, thường dùng số Hán Hàn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 삼 층에 삽니다.",
-        vietnamese: "Tôi sống ở tầng ba.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "이 층에 화장실이 있습니다.",
-        vietnamese: "Ở tầng này có nhà vệ sinh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "삼 층",
-        vietnamese: "tầng ba",
-      },
-      {
-        korean: "지하 일 층",
-        vietnamese: "tầng hầm thứ nhất",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Danh từ phụ thuộc chỉ tầng của tòa nhà, thường dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: ["Danh từ phụ thuộc chỉ tầng của tòa nhà, thường dùng số Hán Hàn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 삼 층에 삽니다. — Tôi sống ở tầng ba.",
-      },
-    ],
-    searchKeywords: ["층", "tầng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tầng",
-        explanation: "Danh từ phụ thuộc chỉ tầng của tòa nhà, thường dùng số Hán Hàn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-050",
-    lesson: 9,
-    lessons: [9],
-    order: 50,
-    level: "beginner-1",
-    word: "침대",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["giường"],
-    summary: "Giường dùng để ngủ hoặc nghỉ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["침대"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 68,
-        meaning: "giường",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Giường dùng để ngủ hoặc nghỉ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "침대에서 잡니다.",
-        vietnamese: "Tôi ngủ trên giường.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "침대 옆에 탁자가 있습니다.",
-        vietnamese: "Cạnh giường có một cái bàn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "큰 침대",
-        vietnamese: "giường lớn",
-      },
-      {
-        korean: "침대에 눕다",
-        vietnamese: "nằm trên giường",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Giường dùng để ngủ hoặc nghỉ.",
-      },
-    ],
-    keyTakeaways: ["Giường dùng để ngủ hoặc nghỉ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "침대에서 잡니다. — Tôi ngủ trên giường.",
-      },
-    ],
-    searchKeywords: ["침대", "giường"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giường",
-        explanation: "Giường dùng để ngủ hoặc nghỉ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-051",
-    lesson: 9,
-    lessons: [9],
-    order: 51,
-    level: "beginner-1",
-    word: "침실",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["phòng ngủ"],
-    summary: "Phòng dùng để ngủ; không nhất thiết là phòng ngủ chính.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["침실"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 69,
-        meaning: "phòng ngủ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phòng dùng để ngủ; không nhất thiết là phòng ngủ chính."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "침실이 조용합니다.",
-        vietnamese: "Phòng ngủ yên tĩnh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "침실에 침대가 있습니다.",
-        vietnamese: "Trong phòng ngủ có giường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 침실",
-        vietnamese: "phòng ngủ nhỏ",
-      },
-      {
-        korean: "침실을 청소하다",
-        vietnamese: "dọn phòng ngủ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phòng dùng để ngủ; không nhất thiết là phòng ngủ chính.",
-      },
-    ],
-    keyTakeaways: ["Phòng dùng để ngủ; không nhất thiết là phòng ngủ chính."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "침실이 조용합니다. — Phòng ngủ yên tĩnh.",
-      },
-    ],
-    searchKeywords: ["침실", "phòng ngủ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phòng ngủ",
-        explanation: "Phòng dùng để ngủ; không nhất thiết là phòng ngủ chính.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-052",
-    lesson: 9,
-    lessons: [9],
-    order: 52,
-    level: "beginner-1",
-    word: "탁자",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bàn"],
-    summary: "Bàn nói chung, thường chỉ loại bàn để đặt đồ; 책상 là bàn học hoặc làm việc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["탁자"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 70,
-        meaning: "bàn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bàn nói chung, thường chỉ loại bàn để đặt đồ; 책상 là bàn học hoặc làm việc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "탁자 위에 컵이 있습니다.",
-        vietnamese: "Trên bàn có cốc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "탁자를 창문 옆에 놓습니다.",
-        vietnamese: "Tôi đặt bàn cạnh cửa sổ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작은 탁자",
-        vietnamese: "bàn nhỏ",
-      },
-      {
-        korean: "탁자 위",
-        vietnamese: "trên bàn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bàn nói chung, thường chỉ loại bàn để đặt đồ; 책상 là bàn học hoặc làm việc.",
-      },
-    ],
-    keyTakeaways: ["Bàn nói chung, thường chỉ loại bàn để đặt đồ; 책상 là bàn học hoặc làm việc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "탁자 위에 컵이 있습니다. — Trên bàn có cốc.",
-      },
-    ],
-    searchKeywords: ["탁자", "bàn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bàn",
-        explanation: "Bàn nói chung, thường chỉ loại bàn để đặt đồ; 책상 là bàn học hoặc làm việc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-053",
-    lesson: 9,
-    lessons: [9],
-    order: 53,
-    level: "beginner-1",
-    word: "하숙비",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tiền trọ có phục vụ"],
-    summary: "Khoản tiền trả cho việc ở trọ kiểu 하숙, có thể bao gồm bữa ăn tùy thỏa thuận.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["하숙비"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 72,
-        meaning: "tiền trọ có phục vụ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khoản tiền trả cho việc ở trọ kiểu 하숙, có thể bao gồm bữa ăn tùy thỏa thuận."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "하숙비를 냅니다.",
-        vietnamese: "Tôi trả tiền trọ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "한 달 하숙비가 얼마입니까?",
-        vietnamese: "Tiền trọ một tháng bao nhiêu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "하숙비를 내다",
-        vietnamese: "trả tiền trọ",
-      },
-      {
-        korean: "한 달 하숙비",
-        vietnamese: "tiền trọ một tháng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khoản tiền trả cho việc ở trọ kiểu 하숙, có thể bao gồm bữa ăn tùy thỏa thuận.",
-      },
-    ],
-    keyTakeaways: ["Khoản tiền trả cho việc ở trọ kiểu 하숙, có thể bao gồm bữa ăn tùy thỏa thuận."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "하숙비를 냅니다. — Tôi trả tiền trọ.",
-      },
-    ],
-    searchKeywords: ["하숙비", "tiền trọ có phục vụ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tiền trọ có phục vụ",
-        explanation: "Khoản tiền trả cho việc ở trọ kiểu 하숙, có thể bao gồm bữa ăn tùy thỏa thuận.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-054",
-    lesson: 9,
-    lessons: [9],
-    order: 54,
-    level: "beginner-1",
-    word: "하숙집",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà trọ có phục vụ"],
-    summary: "Nhà cho thuê phòng kiểu ở trọ, thường có cung cấp bữa ăn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["하숙집"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 73,
-        meaning: "nhà trọ có phục vụ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhà cho thuê phòng kiểu ở trọ, thường có cung cấp bữa ăn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 하숙집에 삽니다.",
-        vietnamese: "Tôi sống ở nhà trọ có phục vụ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "학교 근처에서 하숙집을 구합니다.",
-        vietnamese: "Tôi tìm nhà trọ có phục vụ gần trường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "하숙집을 구하다",
-        vietnamese: "tìm nhà trọ",
-      },
-      {
-        korean: "하숙집 주인",
-        vietnamese: "chủ nhà trọ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà cho thuê phòng kiểu ở trọ, thường có cung cấp bữa ăn.",
-      },
-    ],
-    keyTakeaways: ["Nhà cho thuê phòng kiểu ở trọ, thường có cung cấp bữa ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 하숙집에 삽니다. — Tôi sống ở nhà trọ có phục vụ.",
-      },
-    ],
-    searchKeywords: ["하숙집", "nhà trọ có phục vụ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà trọ có phục vụ",
-        explanation: "Nhà cho thuê phòng kiểu ở trọ, thường có cung cấp bữa ăn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-055",
-    lesson: 9,
-    lessons: [9],
-    order: 55,
-    level: "beginner-1",
-    word: "현관",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lối vào nhà"],
-    summary: "Khu vực lối vào nhà, thường là nơi tháo và để giày.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["현관"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 74,
-        meaning: "lối vào nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khu vực lối vào nhà, thường là nơi tháo và để giày."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "현관에서 신발을 벗습니다.",
-        vietnamese: "Tôi tháo giày ở lối vào.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "현관에 신발장이 있습니다.",
-        vietnamese: "Ở lối vào có tủ giày.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "현관 앞",
-        vietnamese: "trước lối vào",
-      },
-      {
-        korean: "현관에서 신발을 벗다",
-        vietnamese: "tháo giày ở lối vào",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khu vực lối vào nhà, thường là nơi tháo và để giày.",
-      },
-    ],
-    keyTakeaways: ["Khu vực lối vào nhà, thường là nơi tháo và để giày."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "현관에서 신발을 벗습니다. — Tôi tháo giày ở lối vào.",
-      },
-    ],
-    searchKeywords: ["현관", "lối vào nhà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lối vào nhà",
-        explanation: "Khu vực lối vào nhà, thường là nơi tháo và để giày.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-056",
-    lesson: 9,
-    lessons: [9],
-    order: 56,
-    level: "beginner-1",
-    word: "현관문",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cửa ra vào chính"],
-    summary: "Cánh cửa chính tại lối vào nhà.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["현관문"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 75,
-        meaning: "cửa ra vào chính",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cánh cửa chính tại lối vào nhà."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "현관문을 엽니다.",
-        vietnamese: "Tôi mở cửa chính.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "현관문을 꼭 닫습니다.",
-        vietnamese: "Tôi đóng cửa chính thật kín.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "현관문을 열다",
-        vietnamese: "mở cửa chính",
-      },
-      {
-        korean: "현관문을 닫다",
-        vietnamese: "đóng cửa chính",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cánh cửa chính tại lối vào nhà.",
-      },
-    ],
-    keyTakeaways: ["Cánh cửa chính tại lối vào nhà."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "현관문을 엽니다. — Tôi mở cửa chính.",
-      },
-    ],
-    searchKeywords: ["현관문", "cửa ra vào chính"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cửa ra vào chính",
-        explanation: "Cánh cửa chính tại lối vào nhà.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-057",
-    lesson: 9,
-    lessons: [9],
-    order: 57,
-    level: "beginner-1",
-    word: "화장대",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bàn trang điểm"],
-    summary: "Bàn dùng để trang điểm và để đồ mỹ phẩm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["화장대"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 77,
-        meaning: "bàn trang điểm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bàn dùng để trang điểm và để đồ mỹ phẩm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "화장대 위에 거울이 있습니다.",
-        vietnamese: "Trên bàn trang điểm có gương.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "침실에 화장대가 있습니다.",
-        vietnamese: "Trong phòng ngủ có bàn trang điểm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "화장대 거울",
-        vietnamese: "gương bàn trang điểm",
-      },
-      {
-        korean: "화장대를 정리하다",
-        vietnamese: "sắp xếp bàn trang điểm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bàn dùng để trang điểm và để đồ mỹ phẩm.",
-      },
-    ],
-    keyTakeaways: ["Bàn dùng để trang điểm và để đồ mỹ phẩm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "화장대 위에 거울이 있습니다. — Trên bàn trang điểm có gương.",
-      },
-    ],
-    searchKeywords: ["화장대", "bàn trang điểm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bàn trang điểm",
-        explanation: "Bàn dùng để trang điểm và để đồ mỹ phẩm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-058",
-    lesson: 9,
-    lessons: [9],
-    order: 58,
-    level: "beginner-1",
-    word: "나오다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi ra"],
-    summary: "Đi từ trong ra ngoài hoặc di chuyển ra phía mốc quy chiếu; khác 나가다 về hướng nhìn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["나오다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 80,
-        meaning: "đi ra",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Đi từ trong ra ngoài hoặc di chuyển ra phía mốc quy chiếu; khác 나가다 về hướng nhìn.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구가 방에서 나옵니다.",
-        vietnamese: "Bạn đi ra khỏi phòng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집 밖으로 나왔습니다.",
-        vietnamese: "Tôi đã đi ra ngoài nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "방에서 나오다",
-        vietnamese: "ra khỏi phòng",
-      },
-      {
-        korean: "밖으로 나오다",
-        vietnamese: "đi ra ngoài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đi từ trong ra ngoài hoặc di chuyển ra phía mốc quy chiếu; khác 나가다 về hướng nhìn.",
-      },
-    ],
-    keyTakeaways: [
-      "Đi từ trong ra ngoài hoặc di chuyển ra phía mốc quy chiếu; khác 나가다 về hướng nhìn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구가 방에서 나옵니다. — Bạn đi ra khỏi phòng.",
-      },
-    ],
-    searchKeywords: ["나오다", "đi ra"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi ra",
-        explanation: "Đi từ trong ra ngoài hoặc di chuyển ra phía mốc quy chiếu; khác 나가다 về hướng nhìn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "나옵니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "나와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "나왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "나오는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "나올",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "나오",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-059",
-    lesson: 9,
-    lessons: [9],
-    order: 59,
-    level: "beginner-1",
-    word: "들어가다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi vào"],
-    summary: "Đi vào một nơi, thường theo hướng xa mốc người nói; 들어오다 là đi vào theo hướng về mốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["들어가다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 81,
-        meaning: "đi vào",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Đi vào một nơi, thường theo hướng xa mốc người nói; 들어오다 là đi vào theo hướng về mốc.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "교실에 들어갑니다.",
-        vietnamese: "Tôi đi vào lớp học.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "방으로 들어갔습니다.",
-        vietnamese: "Tôi đã đi vào phòng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집에 들어가다",
-        vietnamese: "đi vào nhà",
-      },
-      {
-        korean: "안으로 들어가다",
-        vietnamese: "đi vào trong",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đi vào một nơi, thường theo hướng xa mốc người nói; 들어오다 là đi vào theo hướng về mốc.",
-      },
-    ],
-    keyTakeaways: [
-      "Đi vào một nơi, thường theo hướng xa mốc người nói; 들어오다 là đi vào theo hướng về mốc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "교실에 들어갑니다. — Tôi đi vào lớp học.",
-      },
-    ],
-    searchKeywords: ["들어가다", "đi vào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi vào",
-        explanation: "Đi vào một nơi, thường theo hướng xa mốc người nói; 들어오다 là đi vào theo hướng về mốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "들어갑니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "들어가요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "들어갔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "들어가는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "들어갈",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "들어가",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-060",
-    lesson: 9,
-    lessons: [9],
-    order: 60,
-    level: "beginner-1",
-    word: "사용하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["sử dụng"],
-    summary: "Sử dụng một vật, thiết bị hoặc phương tiện.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["사용하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 82,
-        meaning: "sử dụng",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sử dụng một vật, thiết bị hoặc phương tiện."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "세탁기를 사용합니다.",
-        vietnamese: "Tôi sử dụng máy giặt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "이 컴퓨터를 사용해도 됩니까?",
-        vietnamese: "Tôi có thể dùng máy tính này không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "에어컨을 사용하다",
-        vietnamese: "dùng điều hòa",
-      },
-      {
-        korean: "사용 방법",
-        vietnamese: "cách sử dụng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sử dụng một vật, thiết bị hoặc phương tiện.",
-      },
-    ],
-    keyTakeaways: ["Sử dụng một vật, thiết bị hoặc phương tiện."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "세탁기를 사용합니다. — Tôi sử dụng máy giặt.",
-      },
-    ],
-    searchKeywords: ["사용하다", "sử dụng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sử dụng",
-        explanation: "Sử dụng một vật, thiết bị hoặc phương tiện.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "사용합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "사용해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "사용했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "사용하는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "사용할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "사용하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-061",
-    lesson: 9,
-    lessons: [9],
-    order: 61,
-    level: "beginner-1",
-    word: "살다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["sống"],
-    summary: "Sinh sống, cư trú; địa điểm cư trú thường kết hợp 에.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["살다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 83,
-        meaning: "sống",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sinh sống, cư trú; địa điểm cư trú thường kết hợp 에."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 다낭에 삽니다.",
-        vietnamese: "Tôi sống ở Đà Nẵng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 같이 살았습니다.",
-        vietnamese: "Tôi đã sống cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "혼자 살다",
-        vietnamese: "sống một mình",
-      },
-      {
-        korean: "아파트에 살다",
-        vietnamese: "sống ở chung cư",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sinh sống, cư trú; địa điểm cư trú thường kết hợp 에.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Lược ㄹ trước ㅂ니다, giữ ㄹ trong 살아요.",
-      },
-    ],
-    keyTakeaways: ["Sinh sống, cư trú; địa điểm cư trú thường kết hợp 에."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 다낭에 삽니다. — Tôi sống ở Đà Nẵng.",
-      },
-    ],
-    searchKeywords: ["살다", "sống"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sống",
-        explanation: "Sinh sống, cư trú; địa điểm cư trú thường kết hợp 에.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "삽니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "살아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "살았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "사는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "살",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "살습니다",
-        correct: "삽니다",
-        reason: "Lược ㄹ trước ㅂ니다, giữ ㄹ trong 살아요.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "살",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-062",
-    lesson: 9,
-    lessons: [9],
-    order: 62,
-    level: "beginner-1",
-    word: "지내다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["sống, trải qua"],
-    summary: "Sống, ở hoặc trải qua một khoảng thời gian; 잘 지내다 là sống khỏe, vẫn ổn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["지내다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 84,
-        meaning: "sống, trải qua",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sống, ở hoặc trải qua một khoảng thời gian; 잘 지내다 là sống khỏe, vẫn ổn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "요즘 잘 지냅니까?",
-        vietnamese: "Dạo này bạn có khỏe không?",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "주말을 잘 지냈습니다.",
-        vietnamese: "Tôi đã có một cuối tuần tốt đẹp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잘 지내다",
-        vietnamese: "sống khỏe",
-      },
-      {
-        korean: "함께 지내다",
-        vietnamese: "ở cùng nhau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sống, ở hoặc trải qua một khoảng thời gian; 잘 지내다 là sống khỏe, vẫn ổn.",
-      },
-    ],
-    keyTakeaways: ["Sống, ở hoặc trải qua một khoảng thời gian; 잘 지내다 là sống khỏe, vẫn ổn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "요즘 잘 지냅니까? — Dạo này bạn có khỏe không?",
-      },
-    ],
-    searchKeywords: ["지내다", "sống, trải qua"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sống, trải qua",
-        explanation: "Sống, ở hoặc trải qua một khoảng thời gian; 잘 지내다 là sống khỏe, vẫn ổn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "지냅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "지내요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "지냈습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "지내는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "지낼",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "지내",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-063",
-    lesson: 9,
-    lessons: [9, 15],
-    order: 63,
-    level: "beginner-1",
-    word: "가깝다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["gần"],
-    summary: "Khoảng cách gần; dùng 에, 에서 hoặc 와/과 tùy cấu trúc so sánh vị trí.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65200",
-        scope: "Đối chiếu chọn lọc mục từ",
-        lookup: ["가깝다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 85,
-        meaning: "gần",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 73,
-        meaning: "gần",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Khoảng cách gần; dùng 에, 에서 hoặc 와/과 tùy cấu trúc so sánh vị trí."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집이 학교에서 가깝습니다.",
-        vietnamese: "Nhà gần trường.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가까운 곳에 약국이 있습니다.",
-        vietnamese: "Ở nơi gần đây có hiệu thuốc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가까운 곳",
-        vietnamese: "nơi gần",
-      },
-      {
-        korean: "학교에서 가깝다",
-        vietnamese: "gần trường",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khoảng cách gần; dùng 에, 에서 hoặc 와/과 tùy cấu trúc so sánh vị trí.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "ㅂ đổi thành 우 trước -어.",
-      },
-    ],
-    keyTakeaways: ["Khoảng cách gần; dùng 에, 에서 hoặc 와/과 tùy cấu trúc so sánh vị trí."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집이 학교에서 가깝습니다. — Nhà gần trường.",
-      },
-    ],
-    searchKeywords: ["가깝다", "gần"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gần",
-        explanation: "Khoảng cách gần; dùng 에, 에서 hoặc 와/과 tùy cấu trúc so sánh vị trí.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "가깝습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "가까워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "가까웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "가까운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "가까울",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "멀다",
-        meaning: "xa",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "가깝어요",
-        correct: "가까워요",
-        reason: "ㅂ đổi thành 우 trước -어.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "가깝",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-064",
-    lesson: 9,
-    lessons: [9],
-    order: 64,
-    level: "beginner-1",
-    word: "깨끗하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["sạch sẽ"],
-    summary: "Sạch sẽ, không bẩn hoặc gọn sạch.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["깨끗하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 86,
-        meaning: "sạch sẽ",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-11-048"],
-    description: ["Sạch sẽ, không bẩn hoặc gọn sạch."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "방이 깨끗합니다.",
-        vietnamese: "Phòng sạch sẽ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "부엌을 깨끗하게 청소합니다.",
-        vietnamese: "Tôi dọn nhà bếp sạch sẽ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "깨끗한 방",
-        vietnamese: "phòng sạch",
-      },
-      {
-        korean: "깨끗하게 하다",
-        vietnamese: "làm cho sạch",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sạch sẽ, không bẩn hoặc gọn sạch.",
-      },
-    ],
-    keyTakeaways: ["Sạch sẽ, không bẩn hoặc gọn sạch."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "방이 깨끗합니다. — Phòng sạch sẽ.",
-      },
-    ],
-    searchKeywords: ["깨끗하다", "sạch sẽ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sạch sẽ",
-        explanation: "Sạch sẽ, không bẩn hoặc gọn sạch.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "깨끗합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "깨끗해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "깨끗했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "깨끗한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "깨끗할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "더럽다",
-        meaning: "bẩn",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "깨끗하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-065",
-    lesson: 9,
-    lessons: [9],
-    order: 65,
-    level: "beginner-1",
-    word: "넓다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["rộng"],
-    summary: "Rộng về diện tích hoặc phạm vi; không biến đổi ㅂ như 맵다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["넓다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 87,
-        meaning: "rộng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Rộng về diện tích hoặc phạm vi; không biến đổi ㅂ như 맵다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "거실이 넓습니다.",
-        vietnamese: "Phòng khách rộng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "넓은 방을 구합니다.",
-        vietnamese: "Tôi tìm phòng rộng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "넓은 집",
-        vietnamese: "nhà rộng",
-      },
-      {
-        korean: "방이 넓다",
-        vietnamese: "phòng rộng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Rộng về diện tích hoặc phạm vi; không biến đổi ㅂ như 맵다.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Giữ thân 넓- khi chia; không áp dụng bất quy tắc ㅂ.",
-      },
-    ],
-    keyTakeaways: ["Rộng về diện tích hoặc phạm vi; không biến đổi ㅂ như 맵다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "거실이 넓습니다. — Phòng khách rộng.",
-      },
-    ],
-    searchKeywords: ["넓다", "rộng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rộng",
-        explanation: "Rộng về diện tích hoặc phạm vi; không biến đổi ㅂ như 맵다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "넓습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "넓어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "넓었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "넓은",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "넓을",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "좁다",
-        meaning: "hẹp",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "널워요",
-        correct: "넓어요",
-        reason: "Giữ thân 넓- khi chia; không áp dụng bất quy tắc ㅂ.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "넓",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-066",
-    lesson: 9,
-    lessons: [9],
-    order: 66,
-    level: "beginner-1",
-    word: "더럽다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["bẩn"],
-    summary: "Bẩn, không sạch; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=47384",
-        scope: "Đối chiếu chọn lọc mục từ",
-        lookup: ["더럽다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 88,
-        meaning: "bẩn",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Bẩn, không sạch; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "바닥이 더럽습니다.",
-        vietnamese: "Sàn nhà bẩn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "더러운 옷을 빱니다.",
-        vietnamese: "Tôi giặt quần áo bẩn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "더러운 방",
-        vietnamese: "phòng bẩn",
-      },
-      {
-        korean: "손이 더럽다",
-        vietnamese: "tay bẩn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bẩn, không sạch; bất quy tắc ㅂ.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "ㅂ đổi thành 우 trước -어.",
-      },
-    ],
-    keyTakeaways: ["Bẩn, không sạch; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "바닥이 더럽습니다. — Sàn nhà bẩn.",
-      },
-    ],
-    searchKeywords: ["더럽다", "bẩn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bẩn",
-        explanation: "Bẩn, không sạch; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "더럽습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "더러워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "더러웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "더러운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "더러울",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "깨끗하다",
-        meaning: "sạch sẽ",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "더럽어요",
-        correct: "더러워요",
-        reason: "ㅂ đổi thành 우 trước -어.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "더럽",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-067",
-    lesson: 9,
-    lessons: [9, 15],
-    order: 67,
-    level: "beginner-1",
-    word: "멀다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["xa"],
-    summary: "Xa về khoảng cách; giản lược ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi thích hợp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["멀다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 89,
-        meaning: "xa",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 75,
-        meaning: "xa",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Xa về khoảng cách; giản lược ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi thích hợp."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집이 학교에서 멉니다.",
-        vietnamese: "Nhà xa trường.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "먼 곳으로 갑니다.",
-        vietnamese: "Tôi đi đến một nơi xa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "먼 곳",
-        vietnamese: "nơi xa",
-      },
-      {
-        korean: "역에서 멀다",
-        vietnamese: "xa ga",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Xa về khoảng cách; giản lược ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi thích hợp.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "Lược ㄹ trước ㅂ니다, giữ ㄹ trong 멀어요.",
-      },
-    ],
-    keyTakeaways: ["Xa về khoảng cách; giản lược ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi thích hợp."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집이 학교에서 멉니다. — Nhà xa trường.",
-      },
-    ],
-    searchKeywords: ["멀다", "xa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xa",
-        explanation: "Xa về khoảng cách; giản lược ㄹ trước ㅂ, ㄴ, ㅅ trong các đuôi thích hợp.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "멉니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "멀어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "멀었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "먼",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "멀",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "가깝다",
-        meaning: "gần",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "멀습니다",
-        correct: "멉니다",
-        reason: "Lược ㄹ trước ㅂ니다, giữ ㄹ trong 멀어요.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "멀",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-068",
-    lesson: 9,
-    lessons: [9],
-    order: 68,
-    level: "beginner-1",
-    word: "복잡하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["phức tạp, đông đúc"],
-    summary: "Phức tạp hoặc đông đúc, rối rắm tùy đối tượng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["복잡하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 90,
-        meaning: "phức tạp, đông đúc",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Phức tạp hoặc đông đúc, rối rắm tùy đối tượng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "시내가 복잡합니다.",
-        vietnamese: "Khu trung tâm đông đúc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "이 문제는 복잡합니다.",
-        vietnamese: "Vấn đề này phức tạp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "복잡한 길",
-        vietnamese: "đường đông đúc hoặc rối",
-      },
-      {
-        korean: "복잡한 문제",
-        vietnamese: "vấn đề phức tạp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phức tạp hoặc đông đúc, rối rắm tùy đối tượng.",
-      },
-    ],
-    keyTakeaways: ["Phức tạp hoặc đông đúc, rối rắm tùy đối tượng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "시내가 복잡합니다. — Khu trung tâm đông đúc.",
-      },
-    ],
-    searchKeywords: ["복잡하다", "phức tạp, đông đúc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phức tạp, đông đúc",
-        explanation: "Phức tạp hoặc đông đúc, rối rắm tùy đối tượng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "복잡합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "복잡해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "복잡했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "복잡한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "복잡할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "복잡하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-069",
-    lesson: 9,
-    lessons: [9, 13],
-    order: 69,
-    level: "beginner-1",
-    word: "불편하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["bất tiện"],
-    summary: "Bất tiện hoặc không thoải mái.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["불편하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 91,
-        meaning: "bất tiện",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 66,
-        meaning: "bất tiện",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bất tiện hoặc không thoải mái."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 의자는 불편합니다.",
-        vietnamese: "Ghế này không thoải mái.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "교통이 불편합니다.",
-        vietnamese: "Giao thông bất tiện.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "불편한 의자",
-        vietnamese: "ghế không thoải mái",
-      },
-      {
-        korean: "생활이 불편하다",
-        vietnamese: "sinh hoạt bất tiện",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bất tiện hoặc không thoải mái.",
-      },
-    ],
-    keyTakeaways: ["Bất tiện hoặc không thoải mái."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 의자는 불편합니다. — Ghế này không thoải mái.",
-      },
-    ],
-    searchKeywords: ["불편하다", "bất tiện"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bất tiện",
-        explanation: "Bất tiện hoặc không thoải mái.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "불편합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "불편해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "불편했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "불편한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "불편할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "편리하다",
-        meaning: "thuận tiện",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "불편하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-070",
-    lesson: 9,
-    lessons: [9, 11],
-    order: 70,
-    level: "beginner-1",
-    word: "시끄럽다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ồn ào"],
-    summary: "Ồn ào, nhiều tiếng động; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15961",
-        scope: "Đối chiếu chọn lọc mục từ",
-        lookup: ["시끄럽다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 92,
-        meaning: "ồn ào",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "11 Thời tiết",
-        row: 62,
-        meaning: "ồn ào",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Ồn ào, nhiều tiếng động; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "밖이 시끄럽습니다.",
-        vietnamese: "Bên ngoài ồn ào.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "시끄러운 곳에서 공부하기 어렵습니다.",
-        vietnamese: "Khó học ở nơi ồn ào.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시끄러운 곳",
-        vietnamese: "nơi ồn ào",
-      },
-      {
-        korean: "너무 시끄럽다",
-        vietnamese: "quá ồn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ồn ào, nhiều tiếng động; bất quy tắc ㅂ.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "ㅂ đổi thành 우 trước -어.",
-      },
-    ],
-    keyTakeaways: ["Ồn ào, nhiều tiếng động; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "밖이 시끄럽습니다. — Bên ngoài ồn ào.",
-      },
-    ],
-    searchKeywords: ["시끄럽다", "ồn ào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ồn ào",
-        explanation: "Ồn ào, nhiều tiếng động; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "시끄럽습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "시끄러워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "시끄러웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "시끄러운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "시끄러울",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "조용하다",
-        meaning: "yên tĩnh",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "시끄럽어요",
-        correct: "시끄러워요",
-        reason: "ㅂ đổi thành 우 trước -어.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "시끄럽",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-071",
-    lesson: 9,
-    lessons: [9],
-    order: 71,
-    level: "beginner-1",
-    word: "조용하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["yên tĩnh"],
-    summary: "Yên tĩnh, ít tiếng động.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["조용하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 93,
-        meaning: "yên tĩnh",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Yên tĩnh, ít tiếng động."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "우리 동네는 조용합니다.",
-        vietnamese: "Khu phố chúng tôi yên tĩnh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "조용한 방에서 공부합니다.",
-        vietnamese: "Tôi học ở phòng yên tĩnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "조용한 곳",
-        vietnamese: "nơi yên tĩnh",
-      },
-      {
-        korean: "조용히 말하다",
-        vietnamese: "nói nhỏ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Yên tĩnh, ít tiếng động.",
-      },
-    ],
-    keyTakeaways: ["Yên tĩnh, ít tiếng động."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "우리 동네는 조용합니다. — Khu phố chúng tôi yên tĩnh.",
-      },
-    ],
-    searchKeywords: ["조용하다", "yên tĩnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "yên tĩnh",
-        explanation: "Yên tĩnh, ít tiếng động.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "조용합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "조용해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "조용했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "조용한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "조용할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "시끄럽다",
-        meaning: "ồn ào",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "조용하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-072",
-    lesson: 9,
-    lessons: [9, 11],
-    order: 72,
-    level: "beginner-1",
-    word: "좁다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["hẹp"],
-    summary: "Hẹp về diện tích hoặc phạm vi; chia thông thường dù có 받침 ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=75801",
-        scope: "Đối chiếu chọn lọc mục từ",
-        lookup: ["좁다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 94,
-        meaning: "hẹp",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "11 Thời tiết",
-        row: 67,
-        meaning: "hẹp",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Hẹp về diện tích hoặc phạm vi; chia thông thường dù có 받침 ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 방은 좁습니다.",
-        vietnamese: "Phòng này hẹp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "좁은 길을 지나갑니다.",
-        vietnamese: "Tôi đi qua con đường hẹp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "좁은 방",
-        vietnamese: "phòng hẹp",
-      },
-      {
-        korean: "길이 좁다",
-        vietnamese: "đường hẹp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hẹp về diện tích hoặc phạm vi; chia thông thường dù có 받침 ㅂ.",
-      },
-      {
-        type: "important",
-        title: "Biến đổi thân từ",
-        content: "좁다 chia thông thường; giữ ㅂ.",
-      },
-    ],
-    keyTakeaways: ["Hẹp về diện tích hoặc phạm vi; chia thông thường dù có 받침 ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 방은 좁습니다. — Phòng này hẹp.",
-      },
-    ],
-    searchKeywords: ["좁다", "hẹp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hẹp",
-        explanation: "Hẹp về diện tích hoặc phạm vi; chia thông thường dù có 받침 ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "좁습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "좁아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "좁았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "좁은",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "좁을",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "넓다",
-        meaning: "rộng",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "조워요",
-        correct: "좁아요",
-        reason: "좁다 chia thông thường; giữ ㅂ.",
-        errorType: "conjugation",
-      },
-    ],
-    grammarProperties: {
-      stem: "좁",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-073",
-    lesson: 9,
-    lessons: [9],
-    order: 73,
-    level: "beginner-1",
-    word: "친절하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["tử tế"],
-    summary: "Tử tế, thân thiện và nhiệt tình với người khác.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["친절하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 95,
-        meaning: "tử tế",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tử tế, thân thiện và nhiệt tình với người khác."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집주인이 친절합니다.",
-        vietnamese: "Chủ nhà tử tế.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "직원이 친절하게 설명합니다.",
-        vietnamese: "Nhân viên giải thích nhiệt tình.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "친절한 사람",
-        vietnamese: "người tử tế",
-      },
-      {
-        korean: "친절하게 말하다",
-        vietnamese: "nói một cách thân thiện",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tử tế, thân thiện và nhiệt tình với người khác.",
-      },
-    ],
-    keyTakeaways: ["Tử tế, thân thiện và nhiệt tình với người khác."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집주인이 친절합니다. — Chủ nhà tử tế.",
-      },
-    ],
-    searchKeywords: ["친절하다", "tử tế"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tử tế",
-        explanation: "Tử tế, thân thiện và nhiệt tình với người khác.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "친절합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "친절해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "친절했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "친절한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "친절할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "친절하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-074",
-    lesson: 9,
-    lessons: [9],
-    order: 74,
-    level: "beginner-1",
-    word: "편리하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["thuận tiện"],
-    summary: "Thuận tiện khi sử dụng hoặc đi lại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["편리하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 96,
-        meaning: "thuận tiện",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thuận tiện khi sử dụng hoặc đi lại."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "교통이 편리합니다.",
-        vietnamese: "Giao thông thuận tiện.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "이 기계는 사용하기 편리합니다.",
-        vietnamese: "Máy này tiện sử dụng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "편리한 교통",
-        vietnamese: "giao thông thuận tiện",
-      },
-      {
-        korean: "생활이 편리하다",
-        vietnamese: "sinh hoạt thuận tiện",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thuận tiện khi sử dụng hoặc đi lại.",
-      },
-    ],
-    keyTakeaways: ["Thuận tiện khi sử dụng hoặc đi lại."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "교통이 편리합니다. — Giao thông thuận tiện.",
-      },
-    ],
-    searchKeywords: ["편리하다", "thuận tiện"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thuận tiện",
-        explanation: "Thuận tiện khi sử dụng hoặc đi lại.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "편리합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "편리해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "편리했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "편리한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "편리할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "불편하다",
-        meaning: "bất tiện",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "편리하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-075",
-    lesson: 9,
-    lessons: [9],
-    order: 75,
-    level: "beginner-1",
-    word: "편하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["thoải mái"],
-    summary: "Thoải mái, dễ chịu; cũng có thể mang nghĩa tiện tùy ngữ cảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["편하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 97,
-        meaning: "thoải mái",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thoải mái, dễ chịu; cũng có thể mang nghĩa tiện tùy ngữ cảnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 침대는 편합니다.",
-        vietnamese: "Giường này thoải mái.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 쉬면 마음이 편합니다.",
-        vietnamese: "Nghỉ ở nhà thì lòng tôi thấy dễ chịu.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "편한 의자",
-        vietnamese: "ghế thoải mái",
-      },
-      {
-        korean: "마음이 편하다",
-        vietnamese: "thấy thanh thản",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thoải mái, dễ chịu; cũng có thể mang nghĩa tiện tùy ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: ["Thoải mái, dễ chịu; cũng có thể mang nghĩa tiện tùy ngữ cảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 침대는 편합니다. — Giường này thoải mái.",
-      },
-    ],
-    searchKeywords: ["편하다", "thoải mái"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thoải mái",
-        explanation: "Thoải mái, dễ chịu; cũng có thể mang nghĩa tiện tùy ngữ cảnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "편합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "편해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "편했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "편한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "편할",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "편하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-076",
-    lesson: 9,
-    lessons: [9],
-    order: 76,
-    level: "beginner-1",
-    word: "똑바로",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["thẳng"],
-    summary: "Thẳng, ngay ngắn hoặc đúng đắn; bổ nghĩa cho động từ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["똑바로"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 98,
-        meaning: "thẳng",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-15-058"],
-    description: ["Thẳng, ngay ngắn hoặc đúng đắn; bổ nghĩa cho động từ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 길로 똑바로 갑니다.",
-        vietnamese: "Tôi đi thẳng theo đường này.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "의자에 똑바로 앉습니다.",
-        vietnamese: "Tôi ngồi ngay ngắn trên ghế.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "똑바로 가다",
-        vietnamese: "đi thẳng",
-      },
-      {
-        korean: "똑바로 앉다",
-        vietnamese: "ngồi ngay ngắn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thẳng, ngay ngắn hoặc đúng đắn; bổ nghĩa cho động từ.",
-      },
-    ],
-    keyTakeaways: ["Thẳng, ngay ngắn hoặc đúng đắn; bổ nghĩa cho động từ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 길로 똑바로 갑니다. — Tôi đi thẳng theo đường này.",
-      },
-    ],
-    searchKeywords: ["똑바로", "thẳng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thẳng",
-        explanation: "Thẳng, ngay ngắn hoặc đúng đắn; bổ nghĩa cho động từ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-09-077",
-    lesson: 9,
-    lessons: [9, 15],
-    order: 77,
-    level: "beginner-1",
-    word: "쭉",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["thẳng một mạch"],
-    summary: "Liên tục, một mạch hoặc kéo dài theo một hướng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["쭉"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 99,
-        meaning: "thẳng một mạch",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 81,
-        meaning: "thẳng một mạch",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Liên tục, một mạch hoặc kéo dài theo một hướng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 길을 따라 쭉 갑니다.",
-        vietnamese: "Tôi đi thẳng một mạch theo đường này.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "여기서 쭉 걸어갑니다.",
-        vietnamese: "Tôi đi bộ tiếp một mạch từ đây.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "쭉 가다",
-        vietnamese: "đi một mạch",
-      },
-      {
-        korean: "쭉 걷다",
-        vietnamese: "đi bộ liên tục",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Liên tục, một mạch hoặc kéo dài theo một hướng.",
-      },
-    ],
-    keyTakeaways: ["Liên tục, một mạch hoặc kéo dài theo một hướng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 길을 따라 쭉 갑니다. — Tôi đi thẳng một mạch theo đường này.",
-      },
-    ],
-    searchKeywords: ["쭉", "thẳng một mạch"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thẳng một mạch",
-        explanation: "Liên tục, một mạch hoặc kéo dài theo một hướng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "id": "VL-09-001",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 1,
+    "word": "가구",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "đồ nội thất"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가구를 새로 삽니다.",
+        "vietnamese": "Tôi mua đồ nội thất mới."
+      },
+      {
+        "id": "EX-02",
+        "korean": "거실에 가구가 많습니다.",
+        "vietnamese": "Phòng khách có nhiều đồ nội thất."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-002",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 2,
+    "word": "거실",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phòng khách"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "거실에서 텔레비전을 봅니다.",
+        "vietnamese": "Tôi xem tivi ở phòng khách."
+      },
+      {
+        "id": "EX-02",
+        "korean": "거실에 소파가 있습니다.",
+        "vietnamese": "Trong phòng khách có ghế sofa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-003",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 3,
+    "word": "건너편",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phía đối diện bên kia"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "길 건너편에 은행이 있습니다.",
+        "vietnamese": "Bên kia đường có ngân hàng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "학교 건너편에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn ở phía bên kia trường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
   {
-    id: "VL-09-078",
-    lesson: 9,
-    lessons: [9, 14],
-    order: 78,
-    level: "beginner-1",
-    word: "혼자",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["một mình"],
-    summary: "Một mình, không có người khác cùng tham gia; không nhất thiết có nghĩa cô đơn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa đối chiếu trực tiếp",
-        lookup: ["혼자"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "09 Nhà cửa",
-        row: 100,
-        meaning: "một mình",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 93,
-        meaning: "một mình",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung biên soạn, danh mục và cấu trúc; nguồn chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Một mình, không có người khác cùng tham gia; không nhất thiết có nghĩa cô đơn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 혼자 삽니다.",
-        vietnamese: "Tôi sống một mình.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "혼자 밥을 먹습니다.",
-        vietnamese: "Tôi ăn cơm một mình.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "혼자 살다",
-        vietnamese: "sống một mình",
-      },
-      {
-        korean: "혼자 공부하다",
-        vietnamese: "học một mình",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Một mình, không có người khác cùng tham gia; không nhất thiết có nghĩa cô đơn.",
-      },
-    ],
-    keyTakeaways: [
-      "Một mình, không có người khác cùng tham gia; không nhất thiết có nghĩa cô đơn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 혼자 삽니다. — Tôi sống một mình.",
-      },
-    ],
-    searchKeywords: ["혼자", "một mình"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một mình",
-        explanation: "Một mình, không có người khác cùng tham gia; không nhất thiết có nghĩa cô đơn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["nhà cửa"],
-    practiceRefs: {
-      lesson: 9,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "id": "VL-09-004",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 4,
+    "word": "건물",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tòa nhà"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저 건물은 병원입니다.",
+        "vietnamese": "Tòa nhà kia là bệnh viện."
+      },
+      {
+        "id": "EX-02",
+        "korean": "건물 앞에 차가 있습니다.",
+        "vietnamese": "Trước tòa nhà có xe."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-005",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 5,
+    "word": "경찰서",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "đồn cảnh sát"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "경찰서가 어디에 있습니까?",
+        "vietnamese": "Đồn cảnh sát ở đâu?"
+      },
+      {
+        "id": "EX-02",
+        "korean": "은행 옆에 경찰서가 있습니다.",
+        "vietnamese": "Cạnh ngân hàng có đồn cảnh sát."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-006",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 6,
+    "word": "공부방",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phòng học tại nhà"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에 공부방이 있습니다.",
+        "vietnamese": "Trong nhà có phòng học."
+      },
+      {
+        "id": "EX-02",
+        "korean": "공부방에서 숙제를 합니다.",
+        "vietnamese": "Tôi làm bài tập ở phòng học."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-007",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 7,
+    "word": "꽃집",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tiệm hoa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "꽃집에서 꽃을 삽니다.",
+        "vietnamese": "Tôi mua hoa ở tiệm hoa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "꽃집은 은행 옆에 있습니다.",
+        "vietnamese": "Tiệm hoa ở cạnh ngân hàng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-008",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 8,
+    "word": "남",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hướng nam"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "남쪽에 산이 있습니다.",
+        "vietnamese": "Phía nam có núi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "창문이 남쪽을 향합니다.",
+        "vietnamese": "Cửa sổ hướng về phía nam."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-009",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 9,
+    "word": "냉장고",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tủ lạnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "냉장고에 우유가 있습니다.",
+        "vietnamese": "Trong tủ lạnh có sữa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "냉장고에서 물을 꺼냅니다.",
+        "vietnamese": "Tôi lấy nước ra khỏi tủ lạnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-010",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 10,
+    "word": "단독주택",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà riêng biệt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 단독주택에 삽니다.",
+        "vietnamese": "Tôi sống trong nhà riêng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "이 단독주택에는 정원이 있습니다.",
+        "vietnamese": "Nhà riêng này có vườn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-011",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 11,
+    "word": "동",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hướng đông"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "동쪽에서 해가 뜹니다.",
+        "vietnamese": "Mặt trời mọc ở phía đông."
+      },
+      {
+        "id": "EX-02",
+        "korean": "학교 동쪽에 공원이 있습니다.",
+        "vietnamese": "Phía đông trường có công viên."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-012",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 12,
+    "word": "동네",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "khu phố"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "우리 동네는 조용합니다.",
+        "vietnamese": "Khu phố của chúng tôi yên tĩnh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "동네에 빵집이 있습니다.",
+        "vietnamese": "Trong khu phố có tiệm bánh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-013",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 13,
+    "word": "뒤",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phía sau"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집 뒤에 나무가 있습니다.",
+        "vietnamese": "Sau nhà có cây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "학교 뒤에서 만납니다.",
+        "vietnamese": "Chúng tôi gặp nhau phía sau trường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-014",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 14,
+    "word": "맞은편",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phía đối diện"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "은행 맞은편에 약국이 있습니다.",
+        "vietnamese": "Đối diện ngân hàng có hiệu thuốc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "제 맞은편에 친구가 앉습니다.",
+        "vietnamese": "Bạn ngồi đối diện tôi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-015",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 15,
+    "word": "미용실",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tiệm làm tóc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "미용실에서 머리를 자릅니다.",
+        "vietnamese": "Tôi cắt tóc ở tiệm."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집 근처에 미용실이 있습니다.",
+        "vietnamese": "Gần nhà có tiệm làm tóc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-016",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 16,
+    "word": "밖",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bên ngoài"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집 밖에 사람이 있습니다.",
+        "vietnamese": "Có người bên ngoài nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밖에서 친구를 기다립니다.",
+        "vietnamese": "Tôi đợi bạn ở bên ngoài."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-017",
+    "lesson": 9,
+    "lessons": [
+      9,
+      15
+    ],
+    "order": 17,
+    "word": "버스 정류장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điểm dừng xe buýt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "버스 정류장에서 기다립니다.",
+        "vietnamese": "Tôi đợi ở trạm xe buýt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집 앞에 버스 정류장이 있습니다.",
+        "vietnamese": "Trước nhà có trạm xe buýt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-018",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 18,
+    "word": "베란다",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ban công"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "베란다에 화분이 있습니다.",
+        "vietnamese": "Ở ban công có chậu cây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "베란다에서 빨래를 말립니다.",
+        "vietnamese": "Tôi phơi quần áo ở ban công."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-019",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 19,
+    "word": "부엌",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà bếp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "부엌에서 요리합니다.",
+        "vietnamese": "Tôi nấu ăn trong bếp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "부엌에 냉장고가 있습니다.",
+        "vietnamese": "Trong bếp có tủ lạnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-020",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 20,
+    "word": "북",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hướng bắc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "북쪽에 산이 있습니다.",
+        "vietnamese": "Phía bắc có núi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "북쪽으로 갑니다.",
+        "vietnamese": "Tôi đi về phía bắc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-021",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 21,
+    "word": "빵집",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tiệm bánh mì"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "빵집에서 빵을 삽니다.",
+        "vietnamese": "Tôi mua bánh mì ở tiệm bánh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "빵집이 집 앞에 있습니다.",
+        "vietnamese": "Tiệm bánh ở trước nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-022",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 22,
+    "word": "사이",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "giữa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "은행과 약국 사이에 꽃집이 있습니다.",
+        "vietnamese": "Giữa ngân hàng và hiệu thuốc có tiệm hoa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책상 사이로 지나갑니다.",
+        "vietnamese": "Tôi đi qua khoảng giữa các bàn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-023",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 23,
+    "word": "서",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hướng tây"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "서쪽에서 해가 집니다.",
+        "vietnamese": "Mặt trời lặn ở phía tây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "학교 서쪽에 병원이 있습니다.",
+        "vietnamese": "Phía tây trường có bệnh viện."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-024",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 24,
+    "word": "세탁기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "máy giặt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "세탁기로 옷을 빱니다.",
+        "vietnamese": "Tôi giặt quần áo bằng máy giặt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "세탁기가 고장 났습니다.",
+        "vietnamese": "Máy giặt bị hỏng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-025",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 25,
+    "word": "세탁소",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tiệm giặt là"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "세탁소에 옷을 맡깁니다.",
+        "vietnamese": "Tôi gửi quần áo ở tiệm giặt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "세탁소가 집 근처에 있습니다.",
+        "vietnamese": "Tiệm giặt ở gần nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-026",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 26,
+    "word": "세탁실",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phòng giặt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "세탁실에 세탁기가 있습니다.",
+        "vietnamese": "Trong phòng giặt có máy giặt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "세탁실에서 빨래를 합니다.",
+        "vietnamese": "Tôi giặt đồ ở phòng giặt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-027",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 27,
+    "word": "소파",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ghế sofa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "소파에 앉습니다.",
+        "vietnamese": "Tôi ngồi trên sofa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "거실에 소파를 놓습니다.",
+        "vietnamese": "Tôi đặt sofa trong phòng khách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-028",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 28,
+    "word": "슈퍼마켓",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "siêu thị"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "슈퍼마켓에서 과일을 삽니다.",
+        "vietnamese": "Tôi mua trái cây ở siêu thị."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집 옆에 슈퍼마켓이 있습니다.",
+        "vietnamese": "Cạnh nhà có siêu thị."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-029",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 29,
+    "word": "식탁",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bàn ăn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "식탁 위에 접시가 있습니다.",
+        "vietnamese": "Trên bàn ăn có đĩa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가족이 식탁에 둘러앉습니다.",
+        "vietnamese": "Gia đình ngồi quanh bàn ăn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-030",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 30,
+    "word": "신발장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tủ giày"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "신발장에 신발을 넣습니다.",
+        "vietnamese": "Tôi cho giày vào tủ giày."
+      },
+      {
+        "id": "EX-02",
+        "korean": "현관에 신발장이 있습니다.",
+        "vietnamese": "Ở lối vào có tủ giày."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-031",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 31,
+    "word": "아래",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phía dưới"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "책상 아래에 가방이 있습니다.",
+        "vietnamese": "Dưới bàn có cặp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "침대 아래를 청소합니다.",
+        "vietnamese": "Tôi dọn dưới gầm giường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-032",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 32,
+    "word": "아파트",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "căn hộ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 아파트에 삽니다.",
+        "vietnamese": "Tôi sống ở căn hộ chung cư."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아파트 앞에 공원이 있습니다.",
+        "vietnamese": "Trước chung cư có công viên."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-033",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 33,
+    "word": "안",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bên trong"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "방 안에 책상이 있습니다.",
+        "vietnamese": "Trong phòng có bàn học."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가방 안을 봅니다.",
+        "vietnamese": "Tôi nhìn vào bên trong cặp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-05-075"
+    ]
+  },
+  {
+    "id": "VL-09-034",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 34,
+    "word": "안방",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phòng ngủ chính"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "부모님은 안방에 계십니다.",
+        "vietnamese": "Bố mẹ đang ở phòng ngủ chính."
+      },
+      {
+        "id": "EX-02",
+        "korean": "안방에 큰 침대가 있습니다.",
+        "vietnamese": "Trong phòng ngủ chính có giường lớn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-035",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 35,
+    "word": "앞",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phía trước"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학교 앞에 서점이 있습니다.",
+        "vietnamese": "Trước trường có hiệu sách."
+      },
+      {
+        "id": "EX-02",
+        "korean": "문 앞에서 기다립니다.",
+        "vietnamese": "Tôi đợi trước cửa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-036",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 36,
+    "word": "양쪽",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hai phía"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "길 양쪽에 나무가 있습니다.",
+        "vietnamese": "Hai bên đường có cây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "문 양쪽을 청소합니다.",
+        "vietnamese": "Tôi dọn cả hai bên cửa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-037",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 37,
+    "word": "에어컨",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điều hòa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "에어컨을 켭니다.",
+        "vietnamese": "Tôi bật điều hòa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "방에 에어컨이 있습니다.",
+        "vietnamese": "Trong phòng có điều hòa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-038",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 38,
+    "word": "옆",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bên cạnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "은행 옆에 카페가 있습니다.",
+        "vietnamese": "Cạnh ngân hàng có quán cà phê."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구 옆에 앉습니다.",
+        "vietnamese": "Tôi ngồi cạnh bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-039",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 39,
+    "word": "오른쪽",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bên phải"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오른쪽에 약국이 있습니다.",
+        "vietnamese": "Bên phải có hiệu thuốc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오른쪽으로 갑니다.",
+        "vietnamese": "Tôi đi về bên phải."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-040",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 40,
+    "word": "오피스텔",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "căn hộ kiêm văn phòng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 오피스텔에 삽니다.",
+        "vietnamese": "Tôi sống ở officetel."
+      },
+      {
+        "id": "EX-02",
+        "korean": "역 근처에 오피스텔이 있습니다.",
+        "vietnamese": "Gần ga có một tòa officetel."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-041",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 41,
+    "word": "옷장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tủ quần áo"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "옷장에 옷을 넣습니다.",
+        "vietnamese": "Tôi cho quần áo vào tủ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "침대 옆에 옷장이 있습니다.",
+        "vietnamese": "Cạnh giường có tủ quần áo."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-042",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 42,
+    "word": "왼쪽",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bên trái"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "왼쪽에 편의점이 있습니다.",
+        "vietnamese": "Bên trái có cửa hàng tiện lợi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "왼쪽으로 돕니다.",
+        "vietnamese": "Tôi rẽ trái."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-043",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 43,
+    "word": "자취집",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà trọ tự túc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 학교 근처 자취집에 삽니다.",
+        "vietnamese": "Tôi ở nhà trọ tự túc gần trường."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구의 자취집에 갑니다.",
+        "vietnamese": "Tôi đến nhà trọ của bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-044",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 44,
+    "word": "정원",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "vườn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "정원에 꽃이 많습니다.",
+        "vietnamese": "Trong vườn có nhiều hoa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "정원에서 쉽니다.",
+        "vietnamese": "Tôi nghỉ ngơi trong vườn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-045",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 45,
+    "word": "주택",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà ở"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 동네에는 주택이 많습니다.",
+        "vietnamese": "Khu phố này có nhiều nhà ở."
+      },
+      {
+        "id": "EX-02",
+        "korean": "주택을 구합니다.",
+        "vietnamese": "Tôi tìm nhà ở."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-046",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 46,
+    "word": "지하",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "dưới mặt đất",
+      "tầng hầm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "지하에 주차장이 있습니다.",
+        "vietnamese": "Dưới tầng hầm có bãi đỗ xe."
+      },
+      {
+        "id": "EX-02",
+        "korean": "지하 일 층으로 갑니다.",
+        "vietnamese": "Tôi đi xuống tầng hầm B1."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-047",
+    "lesson": 9,
+    "lessons": [
+      9,
+      15
+    ],
+    "order": 47,
+    "word": "지하철역",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ga tàu điện ngầm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "지하철역에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn ở ga tàu điện ngầm."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집이 지하철역에서 가깝습니다.",
+        "vietnamese": "Nhà gần ga tàu điện ngầm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-048",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 48,
+    "word": "책장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "giá sách"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "책장에 책이 많습니다.",
+        "vietnamese": "Trên giá sách có nhiều sách."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 책장에 놓습니다.",
+        "vietnamese": "Tôi đặt sách lên giá."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-049",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 49,
+    "word": "층",
+    "type": "noun",
+    "typeLabel": "Danh từ phụ thuộc",
+    "meaning": [
+      "tầng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 삼 층에 삽니다.",
+        "vietnamese": "Tôi sống ở tầng ba."
+      },
+      {
+        "id": "EX-02",
+        "korean": "이 층에 화장실이 있습니다.",
+        "vietnamese": "Ở tầng này có nhà vệ sinh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-04-078"
+    ]
+  },
+  {
+    "id": "VL-09-050",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 50,
+    "word": "침대",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "giường"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "침대에서 잡니다.",
+        "vietnamese": "Tôi ngủ trên giường."
+      },
+      {
+        "id": "EX-02",
+        "korean": "침대 옆에 탁자가 있습니다.",
+        "vietnamese": "Cạnh giường có một cái bàn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-051",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 51,
+    "word": "침실",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "phòng ngủ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "침실이 조용합니다.",
+        "vietnamese": "Phòng ngủ yên tĩnh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "침실에 침대가 있습니다.",
+        "vietnamese": "Trong phòng ngủ có giường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-052",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 52,
+    "word": "탁자",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bàn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "탁자 위에 컵이 있습니다.",
+        "vietnamese": "Trên bàn có cốc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "탁자를 창문 옆에 놓습니다.",
+        "vietnamese": "Tôi đặt bàn cạnh cửa sổ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-053",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 53,
+    "word": "하숙비",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tiền trọ có phục vụ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "하숙비를 냅니다.",
+        "vietnamese": "Tôi trả tiền trọ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "한 달 하숙비가 얼마입니까?",
+        "vietnamese": "Tiền trọ một tháng bao nhiêu?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-054",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 54,
+    "word": "하숙집",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà trọ có phục vụ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 하숙집에 삽니다.",
+        "vietnamese": "Tôi sống ở nhà trọ có phục vụ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "학교 근처에서 하숙집을 구합니다.",
+        "vietnamese": "Tôi tìm nhà trọ có phục vụ gần trường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-055",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 55,
+    "word": "현관",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lối vào nhà"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "현관에서 신발을 벗습니다.",
+        "vietnamese": "Tôi tháo giày ở lối vào."
+      },
+      {
+        "id": "EX-02",
+        "korean": "현관에 신발장이 있습니다.",
+        "vietnamese": "Ở lối vào có tủ giày."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-056",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 56,
+    "word": "현관문",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cửa ra vào chính"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "현관문을 엽니다.",
+        "vietnamese": "Tôi mở cửa chính."
+      },
+      {
+        "id": "EX-02",
+        "korean": "현관문을 꼭 닫습니다.",
+        "vietnamese": "Tôi đóng cửa chính thật kín."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-057",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 57,
+    "word": "화장대",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bàn trang điểm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "화장대 위에 거울이 있습니다.",
+        "vietnamese": "Trên bàn trang điểm có gương."
+      },
+      {
+        "id": "EX-02",
+        "korean": "침실에 화장대가 있습니다.",
+        "vietnamese": "Trong phòng ngủ có bàn trang điểm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-058",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 58,
+    "word": "나오다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi ra"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구가 방에서 나옵니다.",
+        "vietnamese": "Bạn đi ra khỏi phòng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집 밖으로 나왔습니다.",
+        "vietnamese": "Tôi đã đi ra ngoài nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-059",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 59,
+    "word": "들어가다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi vào"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "교실에 들어갑니다.",
+        "vietnamese": "Tôi đi vào lớp học."
+      },
+      {
+        "id": "EX-02",
+        "korean": "방으로 들어갔습니다.",
+        "vietnamese": "Tôi đã đi vào phòng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-060",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 60,
+    "word": "사용하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "sử dụng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "세탁기를 사용합니다.",
+        "vietnamese": "Tôi sử dụng máy giặt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "이 컴퓨터를 사용해도 됩니까?",
+        "vietnamese": "Tôi có thể dùng máy tính này không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-061",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 61,
+    "word": "살다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "sống"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 다낭에 삽니다.",
+        "vietnamese": "Tôi sống ở Đà Nẵng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 같이 살았습니다.",
+        "vietnamese": "Tôi đã sống cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-062",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 62,
+    "word": "지내다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "sống, trải qua"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "요즘 잘 지냅니까?",
+        "vietnamese": "Dạo này bạn có khỏe không?"
+      },
+      {
+        "id": "EX-02",
+        "korean": "주말을 잘 지냈습니다.",
+        "vietnamese": "Tôi đã có một cuối tuần tốt đẹp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-063",
+    "lesson": 9,
+    "lessons": [
+      9,
+      15
+    ],
+    "order": 63,
+    "word": "가깝다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "gần"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집이 학교에서 가깝습니다.",
+        "vietnamese": "Nhà gần trường."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가까운 곳에 약국이 있습니다.",
+        "vietnamese": "Ở nơi gần đây có hiệu thuốc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-064",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 64,
+    "word": "깨끗하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "sạch sẽ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "방이 깨끗합니다.",
+        "vietnamese": "Phòng sạch sẽ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "부엌을 깨끗하게 청소합니다.",
+        "vietnamese": "Tôi dọn nhà bếp sạch sẽ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-11-048"
+    ]
+  },
+  {
+    "id": "VL-09-065",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 65,
+    "word": "넓다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "rộng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "거실이 넓습니다.",
+        "vietnamese": "Phòng khách rộng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "넓은 방을 구합니다.",
+        "vietnamese": "Tôi tìm phòng rộng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-066",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 66,
+    "word": "더럽다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "bẩn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "바닥이 더럽습니다.",
+        "vietnamese": "Sàn nhà bẩn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "더러운 옷을 빱니다.",
+        "vietnamese": "Tôi giặt quần áo bẩn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-067",
+    "lesson": 9,
+    "lessons": [
+      9,
+      15
+    ],
+    "order": 67,
+    "word": "멀다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "xa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집이 학교에서 멉니다.",
+        "vietnamese": "Nhà xa trường."
+      },
+      {
+        "id": "EX-02",
+        "korean": "먼 곳으로 갑니다.",
+        "vietnamese": "Tôi đi đến một nơi xa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-068",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 68,
+    "word": "복잡하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "phức tạp, đông đúc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "시내가 복잡합니다.",
+        "vietnamese": "Khu trung tâm đông đúc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "이 문제는 복잡합니다.",
+        "vietnamese": "Vấn đề này phức tạp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-069",
+    "lesson": 9,
+    "lessons": [
+      9,
+      13
+    ],
+    "order": 69,
+    "word": "불편하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "bất tiện"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 의자는 불편합니다.",
+        "vietnamese": "Ghế này không thoải mái."
+      },
+      {
+        "id": "EX-02",
+        "korean": "교통이 불편합니다.",
+        "vietnamese": "Giao thông bất tiện."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-070",
+    "lesson": 9,
+    "lessons": [
+      9,
+      11
+    ],
+    "order": 70,
+    "word": "시끄럽다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ồn ào"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "밖이 시끄럽습니다.",
+        "vietnamese": "Bên ngoài ồn ào."
+      },
+      {
+        "id": "EX-02",
+        "korean": "시끄러운 곳에서 공부하기 어렵습니다.",
+        "vietnamese": "Khó học ở nơi ồn ào."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-071",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 71,
+    "word": "조용하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "yên tĩnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "우리 동네는 조용합니다.",
+        "vietnamese": "Khu phố chúng tôi yên tĩnh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "조용한 방에서 공부합니다.",
+        "vietnamese": "Tôi học ở phòng yên tĩnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-072",
+    "lesson": 9,
+    "lessons": [
+      9,
+      11
+    ],
+    "order": 72,
+    "word": "좁다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "hẹp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 방은 좁습니다.",
+        "vietnamese": "Phòng này hẹp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "좁은 길을 지나갑니다.",
+        "vietnamese": "Tôi đi qua con đường hẹp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-073",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 73,
+    "word": "친절하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "tử tế"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집주인이 친절합니다.",
+        "vietnamese": "Chủ nhà tử tế."
+      },
+      {
+        "id": "EX-02",
+        "korean": "직원이 친절하게 설명합니다.",
+        "vietnamese": "Nhân viên giải thích nhiệt tình."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-074",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 74,
+    "word": "편리하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "thuận tiện"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "교통이 편리합니다.",
+        "vietnamese": "Giao thông thuận tiện."
+      },
+      {
+        "id": "EX-02",
+        "korean": "이 기계는 사용하기 편리합니다.",
+        "vietnamese": "Máy này tiện sử dụng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-075",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 75,
+    "word": "편하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "thoải mái"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 침대는 편합니다.",
+        "vietnamese": "Giường này thoải mái."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 쉬면 마음이 편합니다.",
+        "vietnamese": "Nghỉ ở nhà thì lòng tôi thấy dễ chịu."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-076",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "order": 76,
+    "word": "똑바로",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "thẳng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 길로 똑바로 갑니다.",
+        "vietnamese": "Tôi đi thẳng theo đường này."
+      },
+      {
+        "id": "EX-02",
+        "korean": "의자에 똑바로 앉습니다.",
+        "vietnamese": "Tôi ngồi ngay ngắn trên ghế."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-15-058"
+    ]
+  },
+  {
+    "id": "VL-09-077",
+    "lesson": 9,
+    "lessons": [
+      9,
+      15
+    ],
+    "order": 77,
+    "word": "쭉",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "thẳng một mạch"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 길을 따라 쭉 갑니다.",
+        "vietnamese": "Tôi đi thẳng một mạch theo đường này."
+      },
+      {
+        "id": "EX-02",
+        "korean": "여기서 쭉 걸어갑니다.",
+        "vietnamese": "Tôi đi bộ tiếp một mạch từ đây."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-09-078",
+    "lesson": 9,
+    "lessons": [
+      9,
+      14
+    ],
+    "order": 78,
+    "word": "혼자",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "một mình"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 혼자 삽니다.",
+        "vietnamese": "Tôi sống một mình."
+      },
+      {
+        "id": "EX-02",
+        "korean": "혼자 밥을 먹습니다.",
+        "vietnamese": "Tôi ăn cơm một mình."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 9,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  }
 ];

@@ -1,14273 +1,5753 @@
-// Korean Mastery V3 — Bài 04 날짜와 요일
-// Đã rà soát nội dung và đối chiếu 86 dòng Excel; chưa kiểm định độc lập toàn bộ mục từ.
+// Korean Mastery V3 | Compact Vocabulary | Bài 04
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_04 = [
   {
-    id: "VL-04-001",
-    lesson: 4,
-    lessons: [4],
-    order: 1,
-    level: "beginner-1",
-    word: "강사",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["giảng viên"],
-    summary: "Giảng viên",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["강사"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 7,
-        meaning: "giảng viên",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Người giảng dạy một môn hoặc khóa học; không nhất thiết là giáo sư đại học.",
-      "Phân biệt 교수 (giáo sư/giảng viên đại học) và 선생님 (cách gọi giáo viên hoặc người được kính trọng).",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "講師",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giảng viên",
-        explanation: "Người giảng dạy một môn hoặc khóa học; không nhất thiết là giáo sư đại học.",
-      },
-    ],
-    examples: [
-      {
-        korean: "한국어 강사입니다.",
-        vietnamese: "Tôi là giảng viên tiếng Hàn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "강사에게 질문합니다.",
-        vietnamese: "Tôi hỏi giảng viên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "한국어 강사",
-        vietnamese: "giảng viên tiếng Hàn",
-      },
-      {
-        korean: "강사로 일하다",
-        vietnamese: "làm giảng viên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Phân biệt 교수 (giáo sư/giảng viên đại học) và 선생님 (cách gọi giáo viên hoặc người được kính trọng).",
-      },
-    ],
-    keyTakeaways: [
-      "Người giảng dạy một môn hoặc khóa học; không nhất thiết là giáo sư đại học.",
-      "Phân biệt 교수 (giáo sư/giảng viên đại học) và 선생님 (cách gọi giáo viên hoặc người được kính trọng).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국어 강사입니다.",
-      },
-    ],
-    searchKeywords: ["강사", "giảng viên", "講師"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "계획표",
-        meaning: "bảng kế hoạch",
-        id: "VL-04-002",
-        relation: "same-topic",
-      },
-      {
-        word: "숙제",
-        meaning: "bài tập về nhà",
-        id: "VL-04-026",
-        relation: "same-topic",
-      },
-      {
-        word: "시험",
-        meaning: "kỳ thi",
-        id: "VL-04-028",
-        relation: "same-topic",
-      },
-      {
-        word: "졸업하다",
-        meaning: "tốt nghiệp",
-        id: "VL-04-082",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-002",
-    lesson: 4,
-    lessons: [4],
-    order: 2,
-    level: "beginner-1",
-    word: "계획표",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bảng kế hoạch"],
-    summary: "Bảng kế hoạch",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["계획표"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 8,
-        meaning: "bảng kế hoạch",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Bảng ghi các hoạt động dự kiến theo thời gian hoặc mục tiêu.",
-      "시간표 thường là thời khóa biểu; 계획표 rộng hơn, dùng cho kế hoạch cá nhân.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "計劃表",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bảng kế hoạch",
-        explanation: "Bảng ghi các hoạt động dự kiến theo thời gian hoặc mục tiêu.",
-      },
-    ],
-    examples: [
-      {
-        korean: "계획표를 만듭니다.",
-        vietnamese: "Tôi lập bảng kế hoạch.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "계획표를 봅니다.",
-        vietnamese: "Tôi xem bảng kế hoạch.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "주간 계획표",
-        vietnamese: "bảng kế hoạch tuần",
-      },
-      {
-        korean: "계획표를 작성하다",
-        vietnamese: "lập bảng kế hoạch",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "시간표 thường là thời khóa biểu; 계획표 rộng hơn, dùng cho kế hoạch cá nhân.",
-      },
-    ],
-    keyTakeaways: [
-      "Bảng ghi các hoạt động dự kiến theo thời gian hoặc mục tiêu.",
-      "시간표 thường là thời khóa biểu; 계획표 rộng hơn, dùng cho kế hoạch cá nhân.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "계획표를 만듭니다.",
-      },
-    ],
-    searchKeywords: ["계획표", "bảng kế hoạch", "計劃表"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "강사",
-        meaning: "giảng viên",
-        id: "VL-04-001",
-        relation: "same-topic",
-      },
-      {
-        word: "숙제",
-        meaning: "bài tập về nhà",
-        id: "VL-04-026",
-        relation: "same-topic",
-      },
-      {
-        word: "시험",
-        meaning: "kỳ thi",
-        id: "VL-04-028",
-        relation: "same-topic",
-      },
-      {
-        word: "졸업하다",
-        meaning: "tốt nghiệp",
-        id: "VL-04-082",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-003",
-    lesson: 4,
-    lessons: [4],
-    order: 3,
-    level: "beginner-1",
-    word: "공휴일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ngày nghỉ lễ chính thức"],
-    summary: "Ngày nghỉ lễ chính thức",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["공휴일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 9,
-        meaning: "ngày nghỉ lễ chính thức",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày nghỉ được quy định chính thức.",
-      "Không đồng nhất 공휴일 với 모든 휴일 (mọi ngày nghỉ) hoặc 명절 (lễ truyền thống).",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "公休日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngày nghỉ lễ chính thức",
-        explanation: "Ngày nghỉ được quy định chính thức.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 공휴일입니다.",
-        vietnamese: "Hôm nay là ngày nghỉ lễ.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "공휴일에 쉽니다.",
-        vietnamese: "Tôi nghỉ vào ngày lễ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "법정 공휴일",
-        vietnamese: "ngày nghỉ lễ theo luật",
-      },
-      {
-        korean: "공휴일에 쉬다",
-        vietnamese: "nghỉ vào ngày lễ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Không đồng nhất 공휴일 với 모든 휴일 (mọi ngày nghỉ) hoặc 명절 (lễ truyền thống).",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày nghỉ được quy định chính thức.",
-      "Không đồng nhất 공휴일 với 모든 휴일 (mọi ngày nghỉ) hoặc 명절 (lễ truyền thống).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 공휴일입니다.",
-      },
-    ],
-    searchKeywords: ["공휴일", "ngày nghỉ lễ chính thức", "公休日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
-      },
-      {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
-      },
-      {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
-      },
-      {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
-      },
-      {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-      {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-004",
-    lesson: 4,
-    lessons: [4],
-    order: 4,
-    level: "beginner-1",
-    word: "구월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 9"],
-    summary: "Tháng 9",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["구월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 10,
-        meaning: "tháng 9",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 9 trong năm dương lịch.",
-      "Tháng 9 viết bằng chữ số là 9월; khi đọc dùng 구월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "九月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 9",
-        explanation: "Tháng thứ 9 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "구월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 9.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 구월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 9.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "구월 초",
-        vietnamese: "đầu tháng 9",
-      },
-      {
-        korean: "구월 말",
-        vietnamese: "cuối tháng 9",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 9 viết bằng chữ số là 9월; khi đọc dùng 구월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 9 trong năm dương lịch.",
-      "Tháng 9 viết bằng chữ số là 9월; khi đọc dùng 구월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "구월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["구월", "tháng 9", "九月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-005",
-    lesson: 4,
-    lessons: [4],
-    order: 5,
-    level: "beginner-1",
-    word: "그저께",
-    type: "noun",
-    typeLabel: "Danh từ / trạng từ",
-    meaning: ["hôm kia"],
-    summary: "Hôm kia",
-    pronunciation: "그저께",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["그저께"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 65920,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65920",
-        scope: "Từ loại trạng từ và nghĩa",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 11,
-        meaning: "hôm kia",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày cách hôm nay hai ngày về trước, tức ngày trước hôm qua.",
-      "Đồng nghĩa gần như hoàn toàn với 그제. Khi chỉ thời điểm, thường không thêm 에.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hôm kia",
-        explanation: "Ngày cách hôm nay hai ngày về trước, tức ngày trước hôm qua.",
-      },
-    ],
-    examples: [
-      {
-        korean: "그저께 친구를 만났습니다.",
-        vietnamese: "Hôm kia tôi đã gặp bạn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "그저께는 비가 왔습니다.",
-        vietnamese: "Hôm kia trời mưa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "그저께 아침",
-        vietnamese: "sáng hôm kia",
-      },
-      {
-        korean: "그저께 저녁",
-        vietnamese: "tối hôm kia",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Đồng nghĩa gần như hoàn toàn với 그제. Khi chỉ thời điểm, thường không thêm 에.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày cách hôm nay hai ngày về trước, tức ngày trước hôm qua.",
-      "Đồng nghĩa gần như hoàn toàn với 그제. Khi chỉ thời điểm, thường không thêm 에.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "그저께 친구를 만났습니다.",
-      },
-    ],
-    searchKeywords: ["그저께", "hôm kia"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "내일",
-        meaning: "ngày mai",
-        id: "VL-04-010",
-        relation: "same-topic",
-      },
-      {
-        word: "모레",
-        meaning: "ngày kia",
-        id: "VL-04-017",
-        relation: "same-topic",
-      },
-      {
-        word: "어제",
-        meaning: "hôm qua",
-        id: "VL-04-033",
-        relation: "same-topic",
-      },
-      {
-        word: "오늘",
-        meaning: "hôm nay",
-        id: "VL-04-034",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "그저께에 친구를 만났습니다.",
-        correct: "그저께 친구를 만났습니다.",
-        reason: "Trong trạng ngữ thời gian thông thường không cần 에.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "명사 / 부사",
-    alternateTypes: ["adverb"],
-  },
-  {
-    id: "VL-04-006",
-    lesson: 4,
-    lessons: [4],
-    order: 6,
-    level: "beginner-1",
-    word: "금년",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["năm nay"],
-    summary: "Năm nay",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["금년"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 12,
-        meaning: "năm nay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Năm hiện tại; sắc thái thường gặp trong văn viết hoặc thông báo.",
-      "올해 phổ biến hơn trong hội thoại; 금년에는 là cách kết hợp tự nhiên.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "今年",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm nay",
-        explanation: "Năm hiện tại; sắc thái thường gặp trong văn viết hoặc thông báo.",
-      },
-    ],
-    examples: [
-      {
-        korean: "금년에 대학을 졸업합니다.",
-        vietnamese: "Tôi tốt nghiệp đại học năm nay.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "금년 계획을 세웁니다.",
-        vietnamese: "Tôi lập kế hoạch năm nay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "금년 목표",
-        vietnamese: "mục tiêu năm nay",
-      },
-      {
-        korean: "금년 말",
-        vietnamese: "cuối năm nay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "올해 phổ biến hơn trong hội thoại; 금년에는 là cách kết hợp tự nhiên.",
-      },
-    ],
-    keyTakeaways: [
-      "Năm hiện tại; sắc thái thường gặp trong văn viết hoặc thông báo.",
-      "올해 phổ biến hơn trong hội thoại; 금년에는 là cách kết hợp tự nhiên.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "금년에 대학을 졸업합니다.",
-      },
-    ],
-    searchKeywords: ["금년", "năm nay", "今年"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "내년",
-        meaning: "năm sau",
-        id: "VL-04-009",
-        relation: "same-topic",
-      },
-      {
-        word: "다음 해",
-        meaning: "năm sau",
-        id: "VL-04-013",
-        relation: "same-topic",
-      },
-      {
-        word: "올해",
-        meaning: "năm nay",
-        id: "VL-04-036",
-        relation: "same-topic",
-      },
-      {
-        word: "작년",
-        meaning: "năm ngoái",
-        id: "VL-04-045",
-        relation: "same-topic",
-      },
-      {
-        word: "지난해",
-        meaning: "năm ngoái",
-        id: "VL-04-051",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-007",
-    lesson: 4,
-    lessons: [4],
-    order: 7,
-    level: "beginner-1",
-    word: "금요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ sáu"],
-    summary: "Thứ sáu",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["금요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 13,
-        meaning: "thứ sáu",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày thứ sáu trong tuần.",
-      "Viết liền 금요일; khi nói thời điểm có thể dùng 금요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "金曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thứ sáu",
-        explanation: "Tên ngày thứ sáu trong tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 금요일입니다.",
-        vietnamese: "Hôm nay là thứ sáu.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "금요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào thứ sáu.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "금요일 아침",
-        vietnamese: "sáng thứ sáu",
-      },
-      {
-        korean: "매주 금요일",
-        vietnamese: "mỗi thứ sáu",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 금요일; khi nói thời điểm có thể dùng 금요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-      },
-    ],
-    keyTakeaways: [
-      "Tên ngày thứ sáu trong tuần.",
-      "Viết liền 금요일; khi nói thời điểm có thể dùng 금요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 금요일입니다.",
-      },
-    ],
-    searchKeywords: ["금요일", "thứ sáu", "金曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "목요일",
-        meaning: "thứ năm",
-        id: "VL-04-018",
-        relation: "same-topic",
-      },
-      {
-        word: "수요일",
-        meaning: "thứ tư",
-        id: "VL-04-025",
-        relation: "same-topic",
-      },
-      {
-        word: "월요일",
-        meaning: "thứ hai",
-        id: "VL-04-038",
-        relation: "same-topic",
-      },
-      {
-        word: "일요일",
-        meaning: "chủ nhật",
-        id: "VL-04-043",
-        relation: "same-topic",
-      },
-      {
-        word: "토요일",
-        meaning: "thứ bảy",
-        id: "VL-04-055",
-        relation: "same-topic",
-      },
-      {
-        word: "화요일",
-        meaning: "thứ ba",
-        id: "VL-04-059",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-008",
-    lesson: 4,
-    lessons: [4],
-    order: 8,
-    level: "beginner-1",
-    word: "날짜",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ngày tháng"],
-    summary: "Ngày tháng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["날짜"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 14,
-        meaning: "ngày tháng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày cụ thể theo lịch, không phải tên thứ trong tuần.",
-      "Hỏi ngày bằng 몇 월 며칠; hỏi thứ bằng 무슨 요일. 며칠 không viết 몇 일 khi hỏi ngày bao nhiêu.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngày tháng",
-        explanation: "Ngày cụ thể theo lịch, không phải tên thứ trong tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "날짜를 확인합니다.",
-        vietnamese: "Tôi kiểm tra ngày tháng.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "오늘 날짜가 어떻게 됩니까?",
-        vietnamese: "Hôm nay là ngày bao nhiêu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "날짜를 정하다",
-        vietnamese: "ấn định ngày",
-      },
-      {
-        korean: "시험 날짜",
-        vietnamese: "ngày thi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Hỏi ngày bằng 몇 월 며칠; hỏi thứ bằng 무슨 요일. 며칠 không viết 몇 일 khi hỏi ngày bao nhiêu.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày cụ thể theo lịch, không phải tên thứ trong tuần.",
-      "Hỏi ngày bằng 몇 월 며칠; hỏi thứ bằng 무슨 요일. 며칠 không viết 몇 일 khi hỏi ngày bao nhiêu.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "날짜를 확인합니다.",
-      },
-    ],
-    searchKeywords: ["날짜", "ngày tháng"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "달력",
-        meaning: "lịch",
-        id: "VL-04-014",
-        relation: "same-topic",
-      },
-      {
-        word: "요일",
-        meaning: "thứ trong tuần",
-        id: "VL-04-037",
-        relation: "same-topic",
-      },
-      {
-        word: "전화번호",
-        meaning: "số điện thoại",
-        id: "VL-04-046",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "몇 일입니까?",
-        correct: "며칠입니까?",
-        reason: "Khi hỏi ngày bao nhiêu dùng 며칠.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-009",
-    lesson: 4,
-    lessons: [4],
-    order: 9,
-    level: "beginner-1",
-    word: "내년",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["năm sau"],
-    summary: "Năm sau",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["내년"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 15,
-        meaning: "năm sau",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Năm ngay sau năm hiện tại.",
-      "Gần nghĩa 다음 해 khi lấy năm hiện tại làm mốc; 다음 해 cũng có thể lấy năm khác làm mốc.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "來年",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm sau",
-        explanation: "Năm ngay sau năm hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "내년에 졸업합니다.",
-        vietnamese: "Tôi tốt nghiệp năm sau.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "내년에는 한국에 갑니다.",
-        vietnamese: "Năm sau tôi đi Hàn Quốc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "내년 초",
-        vietnamese: "đầu năm sau",
-      },
-      {
-        korean: "내년 계획",
-        vietnamese: "kế hoạch năm sau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Gần nghĩa 다음 해 khi lấy năm hiện tại làm mốc; 다음 해 cũng có thể lấy năm khác làm mốc.",
-      },
-    ],
-    keyTakeaways: [
-      "Năm ngay sau năm hiện tại.",
-      "Gần nghĩa 다음 해 khi lấy năm hiện tại làm mốc; 다음 해 cũng có thể lấy năm khác làm mốc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "내년에 졸업합니다.",
-      },
-    ],
-    searchKeywords: ["내년", "năm sau", "來年"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금년",
-        meaning: "năm nay",
-        id: "VL-04-006",
-        relation: "same-topic",
-      },
-      {
-        word: "다음 해",
-        meaning: "năm sau",
-        id: "VL-04-013",
-        relation: "same-topic",
-      },
-      {
-        word: "올해",
-        meaning: "năm nay",
-        id: "VL-04-036",
-        relation: "same-topic",
-      },
-      {
-        word: "작년",
-        meaning: "năm ngoái",
-        id: "VL-04-045",
-        relation: "same-topic",
-      },
-      {
-        word: "지난해",
-        meaning: "năm ngoái",
-        id: "VL-04-051",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-010",
-    lesson: 4,
-    lessons: [4],
-    order: 10,
-    level: "beginner-1",
-    word: "내일",
-    type: "noun",
-    typeLabel: "Danh từ / trạng từ",
-    meaning: ["ngày mai"],
-    summary: "Ngày mai",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["내일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 16,
-        meaning: "ngày mai",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày ngay sau hôm nay.",
-      "Khi làm trạng ngữ thời gian thông thường không thêm 에; có thể dùng 내일은, 내일도.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "來日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngày mai",
-        explanation: "Ngày ngay sau hôm nay.",
-      },
-    ],
-    examples: [
-      {
-        korean: "내일 학교에 갑니다.",
-        vietnamese: "Ngày mai tôi đi học.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "내일은 시험이 있습니다.",
-        vietnamese: "Ngày mai có kỳ thi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "내일 아침",
-        vietnamese: "sáng mai",
-      },
-      {
-        korean: "내일 만나다",
-        vietnamese: "gặp ngày mai",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Khi làm trạng ngữ thời gian thông thường không thêm 에; có thể dùng 내일은, 내일도.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày ngay sau hôm nay.",
-      "Khi làm trạng ngữ thời gian thông thường không thêm 에; có thể dùng 내일은, 내일도.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "내일 학교에 갑니다.",
-      },
-    ],
-    searchKeywords: ["내일", "ngày mai", "來日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "그저께",
-        meaning: "hôm kia",
-        id: "VL-04-005",
-        relation: "same-topic",
-      },
-      {
-        word: "모레",
-        meaning: "ngày kia",
-        id: "VL-04-017",
-        relation: "same-topic",
-      },
-      {
-        word: "어제",
-        meaning: "hôm qua",
-        id: "VL-04-033",
-        relation: "same-topic",
-      },
-      {
-        word: "오늘",
-        meaning: "hôm nay",
-        id: "VL-04-034",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "내일에 학교에 갑니다.",
-        correct: "내일 학교에 갑니다.",
-        reason: "내일 thường làm trạng ngữ trực tiếp.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "명사 / 부사",
-    alternateTypes: ["adverb"],
-  },
-  {
-    id: "VL-04-011",
-    lesson: 4,
-    lessons: [4],
-    order: 11,
-    level: "beginner-1",
-    word: "다음 달",
-    type: "noun",
-    typeLabel: "Cụm danh từ",
-    meaning: ["tháng sau"],
-    summary: "Tháng sau",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["다음 달"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=327846",
-        scope: "Chính tả 다음 주, 다음 달, 다음 해",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 17,
-        meaning: "tháng sau",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tháng liền sau tháng được lấy làm mốc.", "Viết tách 다음 달; khác 지난달 viết liền."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng sau",
-        explanation: "Tháng liền sau tháng được lấy làm mốc.",
-      },
-    ],
-    examples: [
-      {
-        korean: "다음 달에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch tháng sau.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "다음 달에는 시험이 있습니다.",
-        vietnamese: "Tháng sau có kỳ thi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "다음 달 초",
-        vietnamese: "đầu tháng sau",
-      },
-      {
-        korean: "다음 달 일정",
-        vietnamese: "lịch tháng sau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết tách 다음 달; khác 지난달 viết liền.",
-      },
-    ],
-    keyTakeaways: ["Tháng liền sau tháng được lấy làm mốc.", "Viết tách 다음 달; khác 지난달 viết liền."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "다음 달에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["다음 달", "tháng sau"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "이번 달",
-        meaning: "tháng này",
-        id: "VL-04-040",
-        relation: "same-topic",
-      },
-      {
-        word: "지난달",
-        meaning: "tháng trước",
-        id: "VL-04-049",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "다음달",
-        correct: "다음 달",
-        reason: "Viết tách.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-    koreanType: "명사구",
-  },
-  {
-    id: "VL-04-012",
-    lesson: 4,
-    lessons: [4],
-    order: 12,
-    level: "beginner-1",
-    word: "다음 주",
-    type: "noun",
-    typeLabel: "Cụm danh từ",
-    meaning: ["tuần sau"],
-    summary: "Tuần sau",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["다음 주"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=320453",
-        scope: "Chính tả 지난주, 이번 주, 다음 주",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=327846",
-        scope: "Chính tả 다음 주, 다음 달, 다음 해",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 18,
-        meaning: "tuần sau",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tuần liền sau tuần đang nói tới.",
-      "Viết tách 다음 주. 에 có thể đứng sau cụm thời gian; không cần lặp 에 sau từng thành phần.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuần sau",
-        explanation: "Tuần liền sau tuần đang nói tới.",
-      },
-    ],
-    examples: [
-      {
-        korean: "다음 주에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn tuần sau.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "다음 주 월요일에 시험이 있습니다.",
-        vietnamese: "Thứ hai tuần sau có kỳ thi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "다음 주 월요일",
-        vietnamese: "thứ hai tuần sau",
-      },
-      {
-        korean: "다음 주 일정",
-        vietnamese: "lịch tuần sau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết tách 다음 주. 에 có thể đứng sau cụm thời gian; không cần lặp 에 sau từng thành phần.",
-      },
-    ],
-    keyTakeaways: [
-      "Tuần liền sau tuần đang nói tới.",
-      "Viết tách 다음 주. 에 có thể đứng sau cụm thời gian; không cần lặp 에 sau từng thành phần.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "다음 주에 친구를 만납니다.",
-      },
-    ],
-    searchKeywords: ["다음 주", "tuần sau"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "이번 주",
-        meaning: "tuần này",
-        id: "VL-04-041",
-        relation: "same-topic",
-      },
-      {
-        word: "지난주",
-        meaning: "tuần trước",
-        id: "VL-04-050",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "다음주",
-        correct: "다음 주",
-        reason: "Viết tách.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-    koreanType: "명사구",
-  },
-  {
-    id: "VL-04-013",
-    lesson: 4,
-    lessons: [4],
-    order: 13,
-    level: "beginner-1",
-    word: "다음 해",
-    type: "noun",
-    typeLabel: "Cụm danh từ",
-    meaning: ["năm sau"],
-    summary: "Năm sau",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["다음 해"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=327846",
-        scope: "Chính tả 다음 주, 다음 달, 다음 해",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 19,
-        meaning: "năm sau",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Năm liền sau năm được lấy làm mốc.",
-      "Viết tách 다음 해; 내년 thường lấy năm hiện tại làm mốc.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm sau",
-        explanation: "Năm liền sau năm được lấy làm mốc.",
-      },
-    ],
-    examples: [
-      {
-        korean: "다음 해에 다시 만납니다.",
-        vietnamese: "Chúng tôi gặp lại vào năm sau.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "다음 해 계획을 세웁니다.",
-        vietnamese: "Tôi lập kế hoạch cho năm sau.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "다음 해 봄",
-        vietnamese: "mùa xuân năm sau",
-      },
-      {
-        korean: "다음 해 초",
-        vietnamese: "đầu năm sau",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết tách 다음 해; 내년 thường lấy năm hiện tại làm mốc.",
-      },
-    ],
-    keyTakeaways: [
-      "Năm liền sau năm được lấy làm mốc.",
-      "Viết tách 다음 해; 내년 thường lấy năm hiện tại làm mốc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "다음 해에 다시 만납니다.",
-      },
-    ],
-    searchKeywords: ["다음 해", "năm sau"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금년",
-        meaning: "năm nay",
-        id: "VL-04-006",
-        relation: "same-topic",
-      },
-      {
-        word: "내년",
-        meaning: "năm sau",
-        id: "VL-04-009",
-        relation: "same-topic",
-      },
-      {
-        word: "올해",
-        meaning: "năm nay",
-        id: "VL-04-036",
-        relation: "same-topic",
-      },
-      {
-        word: "작년",
-        meaning: "năm ngoái",
-        id: "VL-04-045",
-        relation: "same-topic",
-      },
-      {
-        word: "지난해",
-        meaning: "năm ngoái",
-        id: "VL-04-051",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "다음해",
-        correct: "다음 해",
-        reason: "Viết tách.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-    koreanType: "명사구",
-  },
-  {
-    id: "VL-04-014",
-    lesson: 4,
-    lessons: [4],
-    order: 14,
-    level: "beginner-1",
-    word: "달력",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lịch"],
-    summary: "Lịch",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["달력"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 20,
-        meaning: "lịch",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Vật hoặc bảng thể hiện các ngày, tuần, tháng.",
-      "달력 là lịch theo ngày tháng; 일정 là lịch trình hoặc kế hoạch cụ thể.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lịch",
-        explanation: "Vật hoặc bảng thể hiện các ngày, tuần, tháng.",
-      },
-    ],
-    examples: [
-      {
-        korean: "달력을 봅니다.",
-        vietnamese: "Tôi xem lịch.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "달력에 생일을 표시합니다.",
-        vietnamese: "Tôi đánh dấu sinh nhật trên lịch.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "벽에 달력을 걸다",
-        vietnamese: "treo lịch lên tường",
-      },
-      {
-        korean: "달력을 넘기다",
-        vietnamese: "lật lịch",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "달력 là lịch theo ngày tháng; 일정 là lịch trình hoặc kế hoạch cụ thể.",
-      },
-    ],
-    keyTakeaways: [
-      "Vật hoặc bảng thể hiện các ngày, tuần, tháng.",
-      "달력 là lịch theo ngày tháng; 일정 là lịch trình hoặc kế hoạch cụ thể.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "달력을 봅니다.",
-      },
-    ],
-    searchKeywords: ["달력", "lịch"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "날짜",
-        meaning: "ngày tháng",
-        id: "VL-04-008",
-        relation: "same-topic",
-      },
-      {
-        word: "요일",
-        meaning: "thứ trong tuần",
-        id: "VL-04-037",
-        relation: "same-topic",
-      },
-      {
-        word: "전화번호",
-        meaning: "số điện thoại",
-        id: "VL-04-046",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-015",
-    lesson: 4,
-    lessons: [4],
-    order: 15,
-    level: "beginner-1",
-    word: "등산",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["việc leo núi"],
-    summary: "Việc leo núi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["등산"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 21,
-        meaning: "việc leo núi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Hoạt động leo núi, đi bộ lên núi.",
-      "등산 là danh từ; 등산하다 hoặc 등산을 하다 diễn đạt hành động.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "登山",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "việc leo núi",
-        explanation: "Hoạt động leo núi, đi bộ lên núi.",
-      },
-    ],
-    examples: [
-      {
-        korean: "주말에 등산을 합니다.",
-        vietnamese: "Tôi leo núi cuối tuần.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "등산이 재미있습니다.",
-        vietnamese: "Leo núi rất thú vị.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "등산을 하다",
-        vietnamese: "leo núi",
-      },
-      {
-        korean: "등산 가방",
-        vietnamese: "ba lô leo núi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "등산 là danh từ; 등산하다 hoặc 등산을 하다 diễn đạt hành động.",
-      },
-    ],
-    keyTakeaways: [
-      "Hoạt động leo núi, đi bộ lên núi.",
-      "등산 là danh từ; 등산하다 hoặc 등산을 하다 diễn đạt hành động.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 등산을 합니다.",
-      },
-    ],
-    searchKeywords: ["등산", "việc leo núi", "登山"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "산",
-        meaning: "núi",
-        id: "VL-04-021",
-        relation: "same-topic",
-      },
-      {
-        word: "구경하다",
-        meaning: "tham quan",
-        id: "VL-04-081",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-016",
-    lesson: 4,
-    lessons: [4],
-    order: 16,
-    level: "beginner-1",
-    word: "명절",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["dịp lễ truyền thống"],
-    summary: "Dịp lễ truyền thống",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["명절"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 22,
-        meaning: "dịp lễ truyền thống",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Dịp lễ truyền thống có ý nghĩa văn hóa.",
-      "설날 và 추석 là ví dụ; không phải mọi 공휴일 đều là 명절.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "名節",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dịp lễ truyền thống",
-        explanation: "Dịp lễ truyền thống có ý nghĩa văn hóa.",
-      },
-    ],
-    examples: [
-      {
-        korean: "설날은 한국의 명절입니다.",
-        vietnamese: "Seollal là lễ truyền thống Hàn Quốc.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "명절에 가족을 만납니다.",
-        vietnamese: "Tôi gặp gia đình vào dịp lễ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전통 명절",
-        vietnamese: "lễ truyền thống",
-      },
-      {
-        korean: "명절 음식",
-        vietnamese: "món ăn ngày lễ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "설날 và 추석 là ví dụ; không phải mọi 공휴일 đều là 명절.",
-      },
-    ],
-    keyTakeaways: [
-      "Dịp lễ truyền thống có ý nghĩa văn hóa.",
-      "설날 và 추석 là ví dụ; không phải mọi 공휴일 đều là 명절.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "설날은 한국의 명절입니다.",
-      },
-    ],
-    searchKeywords: ["명절", "dịp lễ truyền thống", "名節"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
-      },
-      {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
-      },
-      {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
-      },
-      {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
-      },
-      {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-      {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-017",
-    lesson: 4,
-    lessons: [4],
-    order: 17,
-    level: "beginner-1",
-    word: "모레",
-    type: "noun",
-    typeLabel: "Danh từ / trạng từ",
-    meaning: ["ngày kia"],
-    summary: "Ngày kia",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["모레"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 23,
-        meaning: "ngày kia",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày sau ngày mai, tức hai ngày sau hôm nay.",
-      "Không nhầm với 그저께 (hôm kia). Thông thường dùng 모레 trực tiếp làm trạng ngữ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngày kia",
-        explanation: "Ngày sau ngày mai, tức hai ngày sau hôm nay.",
-      },
-    ],
-    examples: [
-      {
-        korean: "모레 친구를 만납니다.",
-        vietnamese: "Ngày kia tôi gặp bạn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "모레는 수업이 없습니다.",
-        vietnamese: "Ngày kia không có tiết học.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "모레 아침",
-        vietnamese: "sáng ngày kia",
-      },
-      {
-        korean: "모레 만나다",
-        vietnamese: "gặp ngày kia",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Không nhầm với 그저께 (hôm kia). Thông thường dùng 모레 trực tiếp làm trạng ngữ.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày sau ngày mai, tức hai ngày sau hôm nay.",
-      "Không nhầm với 그저께 (hôm kia). Thông thường dùng 모레 trực tiếp làm trạng ngữ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "모레 친구를 만납니다.",
-      },
-    ],
-    searchKeywords: ["모레", "ngày kia"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "그저께",
-        meaning: "hôm kia",
-        id: "VL-04-005",
-        relation: "same-topic",
-      },
-      {
-        word: "내일",
-        meaning: "ngày mai",
-        id: "VL-04-010",
-        relation: "same-topic",
-      },
-      {
-        word: "어제",
-        meaning: "hôm qua",
-        id: "VL-04-033",
-        relation: "same-topic",
-      },
-      {
-        word: "오늘",
-        meaning: "hôm nay",
-        id: "VL-04-034",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "명사 / 부사",
-    alternateTypes: ["adverb"],
-  },
-  {
-    id: "VL-04-018",
-    lesson: 4,
-    lessons: [4],
-    order: 18,
-    level: "beginner-1",
-    word: "목요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ năm"],
-    summary: "Thứ năm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["목요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 24,
-        meaning: "thứ năm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày thứ năm trong tuần.",
-      "Viết liền 목요일; khi nói thời điểm có thể dùng 목요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "木曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thứ năm",
-        explanation: "Tên ngày thứ năm trong tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 목요일입니다.",
-        vietnamese: "Hôm nay là thứ năm.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "목요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào thứ năm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "목요일 아침",
-        vietnamese: "sáng thứ năm",
-      },
-      {
-        korean: "매주 목요일",
-        vietnamese: "mỗi thứ năm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 목요일; khi nói thời điểm có thể dùng 목요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-      },
-    ],
-    keyTakeaways: [
-      "Tên ngày thứ năm trong tuần.",
-      "Viết liền 목요일; khi nói thời điểm có thể dùng 목요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 목요일입니다.",
-      },
-    ],
-    searchKeywords: ["목요일", "thứ năm", "木曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금요일",
-        meaning: "thứ sáu",
-        id: "VL-04-007",
-        relation: "same-topic",
-      },
-      {
-        word: "수요일",
-        meaning: "thứ tư",
-        id: "VL-04-025",
-        relation: "same-topic",
-      },
-      {
-        word: "월요일",
-        meaning: "thứ hai",
-        id: "VL-04-038",
-        relation: "same-topic",
-      },
-      {
-        word: "일요일",
-        meaning: "chủ nhật",
-        id: "VL-04-043",
-        relation: "same-topic",
-      },
-      {
-        word: "토요일",
-        meaning: "thứ bảy",
-        id: "VL-04-055",
-        relation: "same-topic",
-      },
-      {
-        word: "화요일",
-        meaning: "thứ ba",
-        id: "VL-04-059",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-019",
-    lesson: 4,
-    lessons: [4],
-    order: 19,
-    level: "beginner-1",
-    word: "방학",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["kỳ nghỉ học"],
-    summary: "Kỳ nghỉ học",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["방학"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 25,
-        meaning: "kỳ nghỉ học",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng nghỉ giữa các kỳ học của trường.",
-      "방학 dùng cho nhà trường; 휴가 thường là kỳ nghỉ phép của người đi làm.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "放學",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kỳ nghỉ học",
-        explanation: "Khoảng nghỉ giữa các kỳ học của trường.",
-      },
-    ],
-    examples: [
-      {
-        korean: "방학에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào kỳ nghỉ học.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "방학이 시작됩니다.",
-        vietnamese: "Kỳ nghỉ học bắt đầu.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여름 방학",
-        vietnamese: "nghỉ hè",
-      },
-      {
-        korean: "방학 동안",
-        vietnamese: "trong kỳ nghỉ học",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "방학 dùng cho nhà trường; 휴가 thường là kỳ nghỉ phép của người đi làm.",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng nghỉ giữa các kỳ học của trường.",
-      "방학 dùng cho nhà trường; 휴가 thường là kỳ nghỉ phép của người đi làm.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "방학에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["방학", "kỳ nghỉ học", "放學"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
-      },
-      {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
-      },
-      {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
-      },
-      {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
-      },
-      {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
-      },
-      {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-020",
-    lesson: 4,
-    lessons: [4],
-    order: 20,
-    level: "beginner-1",
-    word: "사월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 4"],
-    summary: "Tháng 4",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["사월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 26,
-        meaning: "tháng 4",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 4 trong năm dương lịch.",
-      "Tháng 4 viết bằng chữ số là 4월; khi đọc dùng 사월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "四月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 4",
-        explanation: "Tháng thứ 4 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "사월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 4.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 사월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 4.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "사월 초",
-        vietnamese: "đầu tháng 4",
-      },
-      {
-        korean: "사월 말",
-        vietnamese: "cuối tháng 4",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 4 viết bằng chữ số là 4월; khi đọc dùng 사월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 4 trong năm dương lịch.",
-      "Tháng 4 viết bằng chữ số là 4월; khi đọc dùng 사월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "사월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["사월", "tháng 4", "四月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-021",
-    lesson: 4,
-    lessons: [4, 6],
-    order: 21,
-    level: "beginner-1",
-    word: "산",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["núi"],
-    summary: "Núi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["산"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 27,
-        meaning: "núi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "06 Cuối tuần",
-        row: 25,
-        meaning: "núi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Địa hình cao nổi lên so với khu vực xung quanh.",
-      "산에 가다 chỉ đích đến; 산에서 chỉ nơi hoạt động diễn ra.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "山",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "núi",
-        explanation: "Địa hình cao nổi lên so với khu vực xung quanh.",
-      },
-    ],
-    examples: [
-      {
-        korean: "산에 갑니다.",
-        vietnamese: "Tôi đi lên núi.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "산에서 사진을 찍습니다.",
-        vietnamese: "Tôi chụp ảnh trên núi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "높은 산",
-        vietnamese: "núi cao",
-      },
-      {
-        korean: "산에 오르다",
-        vietnamese: "leo lên núi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "산에 가다 chỉ đích đến; 산에서 chỉ nơi hoạt động diễn ra.",
-      },
-    ],
-    keyTakeaways: [
-      "Địa hình cao nổi lên so với khu vực xung quanh.",
-      "산에 가다 chỉ đích đến; 산에서 chỉ nơi hoạt động diễn ra.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "산에 갑니다.",
-      },
-    ],
-    searchKeywords: ["산", "núi", "山"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "등산",
-        meaning: "việc leo núi",
-        id: "VL-04-015",
-        relation: "same-topic",
-      },
-      {
-        word: "구경하다",
-        meaning: "tham quan",
-        id: "VL-04-081",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-022",
-    lesson: 4,
-    lessons: [4],
-    order: 22,
-    level: "beginner-1",
-    word: "삼월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 3"],
-    summary: "Tháng 3",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["삼월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 28,
-        meaning: "tháng 3",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 3 trong năm dương lịch.",
-      "Tháng 3 viết bằng chữ số là 3월; khi đọc dùng 삼월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "三月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 3",
-        explanation: "Tháng thứ 3 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "삼월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 3.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 삼월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 3.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "삼월 초",
-        vietnamese: "đầu tháng 3",
-      },
-      {
-        korean: "삼월 말",
-        vietnamese: "cuối tháng 3",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 3 viết bằng chữ số là 3월; khi đọc dùng 삼월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 3 trong năm dương lịch.",
-      "Tháng 3 viết bằng chữ số là 3월; khi đọc dùng 삼월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "삼월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["삼월", "tháng 3", "三月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-023",
-    lesson: 4,
-    lessons: [4, 13],
-    order: 23,
-    level: "beginner-1",
-    word: "생일 파티",
-    type: "noun",
-    typeLabel: "Cụm danh từ",
-    meaning: ["tiệc sinh nhật"],
-    summary: "Tiệc sinh nhật",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["생일 파티"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 29,
-        meaning: "tiệc sinh nhật",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 21,
-        meaning: "tiệc sinh nhật",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Buổi tiệc tổ chức nhân dịp sinh nhật.",
-      "Viết tách 생일 파티; 생신 là cách gọi sinh nhật kính ngữ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tiệc sinh nhật",
-        explanation: "Buổi tiệc tổ chức nhân dịp sinh nhật.",
-      },
-    ],
-    examples: [
-      {
-        korean: "친구의 생일 파티에 갑니다.",
-        vietnamese: "Tôi đến tiệc sinh nhật bạn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "오늘 생일 파티를 합니다.",
-        vietnamese: "Hôm nay tổ chức tiệc sinh nhật.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "생일 파티를 열다",
-        vietnamese: "mở tiệc sinh nhật",
-      },
-      {
-        korean: "생일 파티에 초대하다",
-        vietnamese: "mời đến tiệc sinh nhật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết tách 생일 파티; 생신 là cách gọi sinh nhật kính ngữ.",
-      },
-    ],
-    keyTakeaways: [
-      "Buổi tiệc tổ chức nhân dịp sinh nhật.",
-      "Viết tách 생일 파티; 생신 là cách gọi sinh nhật kính ngữ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구의 생일 파티에 갑니다.",
-      },
-    ],
-    searchKeywords: ["생일 파티", "tiệc sinh nhật"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "파티를 하다",
-        meaning: "tổ chức tiệc",
-        id: "VL-04-086",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-    koreanType: "명사구",
-  },
-  {
-    id: "VL-04-024",
-    lesson: 4,
-    lessons: [4],
-    order: 24,
-    level: "beginner-1",
-    word: "설날",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["Tết âm lịch"],
-    summary: "Tết âm lịch",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["설날"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 30,
-        meaning: "Tết âm lịch",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày đầu năm âm lịch, một dịp lễ truyền thống của Hàn Quốc.",
-      "설날 theo âm lịch, không đồng nhất với ngày 1 tháng 1 dương lịch.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "Tết âm lịch",
-        explanation: "Ngày đầu năm âm lịch, một dịp lễ truyền thống của Hàn Quốc.",
-      },
-    ],
-    examples: [
-      {
-        korean: "설날에 가족을 만납니다.",
-        vietnamese: "Tôi gặp gia đình vào Tết âm lịch.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "설날에 떡국을 먹습니다.",
-        vietnamese: "Vào Tết âm lịch, tôi ăn canh bánh gạo.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "설날 음식",
-        vietnamese: "món ăn Tết",
-      },
-      {
-        korean: "설날에 세배하다",
-        vietnamese: "lạy chúc Tết",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "설날 theo âm lịch, không đồng nhất với ngày 1 tháng 1 dương lịch.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày đầu năm âm lịch, một dịp lễ truyền thống của Hàn Quốc.",
-      "설날 theo âm lịch, không đồng nhất với ngày 1 tháng 1 dương lịch.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "설날에 가족을 만납니다.",
-      },
-    ],
-    searchKeywords: ["설날", "Tết âm lịch"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
-      },
-      {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
-      },
-      {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
-      },
-      {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
-      },
-      {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-      {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-025",
-    lesson: 4,
-    lessons: [4],
-    order: 25,
-    level: "beginner-1",
-    word: "수요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ tư"],
-    summary: "Thứ tư",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["수요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 31,
-        meaning: "thứ tư",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày thứ tư trong tuần.",
-      "Viết liền 수요일; khi nói thời điểm có thể dùng 수요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "水曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thứ tư",
-        explanation: "Tên ngày thứ tư trong tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 수요일입니다.",
-        vietnamese: "Hôm nay là thứ tư.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "수요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào thứ tư.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수요일 아침",
-        vietnamese: "sáng thứ tư",
-      },
-      {
-        korean: "매주 수요일",
-        vietnamese: "mỗi thứ tư",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 수요일; khi nói thời điểm có thể dùng 수요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-      },
-    ],
-    keyTakeaways: [
-      "Tên ngày thứ tư trong tuần.",
-      "Viết liền 수요일; khi nói thời điểm có thể dùng 수요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 수요일입니다.",
-      },
-    ],
-    searchKeywords: ["수요일", "thứ tư", "水曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금요일",
-        meaning: "thứ sáu",
-        id: "VL-04-007",
-        relation: "same-topic",
-      },
-      {
-        word: "목요일",
-        meaning: "thứ năm",
-        id: "VL-04-018",
-        relation: "same-topic",
-      },
-      {
-        word: "월요일",
-        meaning: "thứ hai",
-        id: "VL-04-038",
-        relation: "same-topic",
-      },
-      {
-        word: "일요일",
-        meaning: "chủ nhật",
-        id: "VL-04-043",
-        relation: "same-topic",
-      },
-      {
-        word: "토요일",
-        meaning: "thứ bảy",
-        id: "VL-04-055",
-        relation: "same-topic",
-      },
-      {
-        word: "화요일",
-        meaning: "thứ ba",
-        id: "VL-04-059",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-026",
-    lesson: 4,
-    lessons: [4],
-    order: 26,
-    level: "beginner-1",
-    word: "숙제",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bài tập về nhà"],
-    summary: "Bài tập về nhà",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["숙제"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 32,
-        meaning: "bài tập về nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Bài được giao để làm ngoài giờ học.",
-      "숙제하다 cũng dùng được; 과제 có nghĩa rộng hơn, gồm nhiệm vụ hoặc bài tập được giao.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "宿題",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bài tập về nhà",
-        explanation: "Bài được giao để làm ngoài giờ học.",
-      },
-    ],
-    examples: [
-      {
-        korean: "숙제를 합니다.",
-        vietnamese: "Tôi làm bài tập về nhà.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "숙제를 냅니다.",
-        vietnamese: "Tôi nộp bài tập về nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "한국어 숙제",
-        vietnamese: "bài tập tiếng Hàn",
-      },
-      {
-        korean: "숙제를 끝내다",
-        vietnamese: "làm xong bài tập",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "숙제하다 cũng dùng được; 과제 có nghĩa rộng hơn, gồm nhiệm vụ hoặc bài tập được giao.",
-      },
-    ],
-    keyTakeaways: [
-      "Bài được giao để làm ngoài giờ học.",
-      "숙제하다 cũng dùng được; 과제 có nghĩa rộng hơn, gồm nhiệm vụ hoặc bài tập được giao.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "숙제를 합니다.",
-      },
-    ],
-    searchKeywords: ["숙제", "bài tập về nhà", "宿題"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "강사",
-        meaning: "giảng viên",
-        id: "VL-04-001",
-        relation: "same-topic",
-      },
-      {
-        word: "계획표",
-        meaning: "bảng kế hoạch",
-        id: "VL-04-002",
-        relation: "same-topic",
-      },
-      {
-        word: "시험",
-        meaning: "kỳ thi",
-        id: "VL-04-028",
-        relation: "same-topic",
-      },
-      {
-        word: "졸업하다",
-        meaning: "tốt nghiệp",
-        id: "VL-04-082",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-027",
-    lesson: 4,
-    lessons: [4],
-    order: 27,
-    level: "beginner-1",
-    word: "시월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 10"],
-    summary: "Tháng 10",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 33,
-        meaning: "tháng 10",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 10 trong năm dương lịch.",
-      "Tháng 10 viết bằng chữ số là 10월; khi đọc dùng 시월. Dùng 에 khi nói thời điểm trong tháng. Dạng chuẩn là 시월, không phải 십월.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "十月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 10",
-        explanation: "Tháng thứ 10 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "시월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 10.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 시월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 10.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시월 초",
-        vietnamese: "đầu tháng 10",
-      },
-      {
-        korean: "시월 말",
-        vietnamese: "cuối tháng 10",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 10 viết bằng chữ số là 10월; khi đọc dùng 시월. Dùng 에 khi nói thời điểm trong tháng. Dạng chuẩn là 시월, không phải 십월.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 10 trong năm dương lịch.",
-      "Tháng 10 viết bằng chữ số là 10월; khi đọc dùng 시월. Dùng 에 khi nói thời điểm trong tháng. Dạng chuẩn là 시월, không phải 십월.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "시월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["시월", "tháng 10", "十月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "십월",
-        correct: "시월",
-        reason: "Tên tháng 10 dùng 시월.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-028",
-    lesson: 4,
-    lessons: [4],
-    order: 28,
-    level: "beginner-1",
-    word: "시험",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["kỳ thi"],
-    summary: "Kỳ thi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시험"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 34,
-        meaning: "kỳ thi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Hoạt động kiểm tra kiến thức, năng lực.",
-      "시험을 보다 là dự thi/làm bài thi, không dịch từng chữ là xem kỳ thi.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "試驗",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kỳ thi",
-        explanation: "Hoạt động kiểm tra kiến thức, năng lực.",
-      },
-    ],
-    examples: [
-      {
-        korean: "내일 시험이 있습니다.",
-        vietnamese: "Ngày mai có kỳ thi.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "시험을 봅니다.",
-        vietnamese: "Tôi làm bài thi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시험을 준비하다",
-        vietnamese: "chuẩn bị thi",
-      },
-      {
-        korean: "시험 날짜",
-        vietnamese: "ngày thi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "시험을 보다 là dự thi/làm bài thi, không dịch từng chữ là xem kỳ thi.",
-      },
-    ],
-    keyTakeaways: [
-      "Hoạt động kiểm tra kiến thức, năng lực.",
-      "시험을 보다 là dự thi/làm bài thi, không dịch từng chữ là xem kỳ thi.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "내일 시험이 있습니다.",
-      },
-    ],
-    searchKeywords: ["시험", "kỳ thi", "試驗"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "강사",
-        meaning: "giảng viên",
-        id: "VL-04-001",
-        relation: "same-topic",
-      },
-      {
-        word: "계획표",
-        meaning: "bảng kế hoạch",
-        id: "VL-04-002",
-        relation: "same-topic",
-      },
-      {
-        word: "숙제",
-        meaning: "bài tập về nhà",
-        id: "VL-04-026",
-        relation: "same-topic",
-      },
-      {
-        word: "졸업하다",
-        meaning: "tốt nghiệp",
-        id: "VL-04-082",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-029",
-    lesson: 4,
-    lessons: [4],
-    order: 29,
-    level: "beginner-1",
-    word: "십이월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 12"],
-    summary: "Tháng 12",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["십이월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 35,
-        meaning: "tháng 12",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 12 trong năm dương lịch.",
-      "Tháng 12 viết bằng chữ số là 12월; khi đọc dùng 십이월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "十二月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 12",
-        explanation: "Tháng thứ 12 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "십이월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 12.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 십이월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 12.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "십이월 초",
-        vietnamese: "đầu tháng 12",
-      },
-      {
-        korean: "십이월 말",
-        vietnamese: "cuối tháng 12",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 12 viết bằng chữ số là 12월; khi đọc dùng 십이월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 12 trong năm dương lịch.",
-      "Tháng 12 viết bằng chữ số là 12월; khi đọc dùng 십이월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "십이월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["십이월", "tháng 12", "十二月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-030",
-    lesson: 4,
-    lessons: [4],
-    order: 30,
-    level: "beginner-1",
-    word: "십일월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 11"],
-    summary: "Tháng 11",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["십일월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 36,
-        meaning: "tháng 11",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 11 trong năm dương lịch.",
-      "Tháng 11 viết bằng chữ số là 11월; khi đọc dùng 십일월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "十一月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 11",
-        explanation: "Tháng thứ 11 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "십일월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 11.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 십일월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 11.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "십일월 초",
-        vietnamese: "đầu tháng 11",
-      },
-      {
-        korean: "십일월 말",
-        vietnamese: "cuối tháng 11",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 11 viết bằng chữ số là 11월; khi đọc dùng 십일월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 11 trong năm dương lịch.",
-      "Tháng 11 viết bằng chữ số là 11월; khi đọc dùng 십일월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "십일월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["십일월", "tháng 11", "十一月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-031",
-    lesson: 4,
-    lessons: [4],
-    order: 31,
-    level: "beginner-1",
-    word: "아르바이트",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["việc làm thêm"],
-    summary: "Việc làm thêm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아르바이트"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 37,
-        meaning: "việc làm thêm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Công việc làm thêm, thường làm theo giờ hoặc thời gian ngắn.",
-      "Từ vay mượn qua tiếng Nhật từ tiếng Đức Arbeit; 알바 là dạng rút gọn thông dụng trong hội thoại.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "việc làm thêm",
-        explanation: "Công việc làm thêm, thường làm theo giờ hoặc thời gian ngắn.",
-      },
-    ],
-    examples: [
-      {
-        korean: "주말에 아르바이트를 합니다.",
-        vietnamese: "Tôi làm thêm vào cuối tuần.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "아르바이트를 구합니다.",
-        vietnamese: "Tôi tìm việc làm thêm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아르바이트 자리",
-        vietnamese: "chỗ làm thêm",
-      },
-      {
-        korean: "아르바이트를 하다",
-        vietnamese: "làm thêm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Từ vay mượn qua tiếng Nhật từ tiếng Đức Arbeit; 알바 là dạng rút gọn thông dụng trong hội thoại.",
-      },
-    ],
-    keyTakeaways: [
-      "Công việc làm thêm, thường làm theo giờ hoặc thời gian ngắn.",
-      "Từ vay mượn qua tiếng Nhật từ tiếng Đức Arbeit; 알바 là dạng rút gọn thông dụng trong hội thoại.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 아르바이트를 합니다.",
-      },
-    ],
-    searchKeywords: ["아르바이트", "việc làm thêm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "회의하다",
-        meaning: "họp",
-        id: "VL-04-083",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-032",
-    lesson: 4,
-    lessons: [4],
-    order: 32,
-    level: "beginner-1",
-    word: "안내",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hướng dẫn"],
-    summary: "Hướng dẫn",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["안내"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 38,
-        meaning: "hướng dẫn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Việc cung cấp thông tin, chỉ dẫn hoặc dẫn đường.",
-      "안내하다 là động từ; 안내를 받다 là nhận sự hướng dẫn, 안내를 하다 là hướng dẫn.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "案內",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hướng dẫn",
-        explanation: "Việc cung cấp thông tin, chỉ dẫn hoặc dẫn đường.",
-      },
-    ],
-    examples: [
-      {
-        korean: "안내를 받습니다.",
-        vietnamese: "Tôi được hướng dẫn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "학교 안내를 읽습니다.",
-        vietnamese: "Tôi đọc thông tin hướng dẫn về trường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "안내 데스크",
-        vietnamese: "quầy hướng dẫn",
-      },
-      {
-        korean: "안내문",
-        vietnamese: "thông báo hướng dẫn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "안내하다 là động từ; 안내를 받다 là nhận sự hướng dẫn, 안내를 하다 là hướng dẫn.",
-      },
-    ],
-    keyTakeaways: [
-      "Việc cung cấp thông tin, chỉ dẫn hoặc dẫn đường.",
-      "안내하다 là động từ; 안내를 받다 là nhận sự hướng dẫn, 안내를 하다 là hướng dẫn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "안내를 받습니다.",
-      },
-    ],
-    searchKeywords: ["안내", "hướng dẫn", "案內"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-033",
-    lesson: 4,
-    lessons: [4],
-    order: 33,
-    level: "beginner-1",
-    word: "어제",
-    type: "noun",
-    typeLabel: "Danh từ / trạng từ",
-    meaning: ["hôm qua"],
-    summary: "Hôm qua",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["어제"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 39,
-        meaning: "hôm qua",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-06-041"],
-    description: [
-      "Ngày ngay trước hôm nay.",
-      "Thường không thêm 에 khi làm trạng ngữ chỉ thời điểm; 어제는 vẫn tự nhiên.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hôm qua",
-        explanation: "Ngày ngay trước hôm nay.",
-      },
-    ],
-    examples: [
-      {
-        korean: "어제 학교에 갔습니다.",
-        vietnamese: "Hôm qua tôi đã đến trường.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "어제는 비가 왔습니다.",
-        vietnamese: "Hôm qua trời mưa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "어제 아침",
-        vietnamese: "sáng hôm qua",
-      },
-      {
-        korean: "어제 만나다",
-        vietnamese: "gặp hôm qua",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Thường không thêm 에 khi làm trạng ngữ chỉ thời điểm; 어제는 vẫn tự nhiên.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày ngay trước hôm nay.",
-      "Thường không thêm 에 khi làm trạng ngữ chỉ thời điểm; 어제는 vẫn tự nhiên.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어제 학교에 갔습니다.",
-      },
-    ],
-    searchKeywords: ["어제", "hôm qua"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "그저께",
-        meaning: "hôm kia",
-        id: "VL-04-005",
-        relation: "same-topic",
-      },
-      {
-        word: "내일",
-        meaning: "ngày mai",
-        id: "VL-04-010",
-        relation: "same-topic",
-      },
-      {
-        word: "모레",
-        meaning: "ngày kia",
-        id: "VL-04-017",
-        relation: "same-topic",
-      },
-      {
-        word: "오늘",
-        meaning: "hôm nay",
-        id: "VL-04-034",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "어제에 학교에 갔습니다.",
-        correct: "어제 학교에 갔습니다.",
-        reason: "Không dùng 에 trong trạng ngữ thông thường.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "명사 / 부사",
-    alternateTypes: ["adverb"],
-  },
-  {
-    id: "VL-04-034",
-    lesson: 4,
-    lessons: [4],
-    order: 34,
-    level: "beginner-1",
-    word: "오늘",
-    type: "noun",
-    typeLabel: "Danh từ / trạng từ",
-    meaning: ["hôm nay"],
-    summary: "Hôm nay",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["오늘"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 40,
-        meaning: "hôm nay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày hiện tại.",
-      "Không cần 에 trong trạng ngữ thời gian thông thường; có thể kết hợp 은/는, 도.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hôm nay",
-        explanation: "Ngày hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 월요일입니다.",
-        vietnamese: "Hôm nay là thứ hai.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "오늘 한국어를 공부합니다.",
-        vietnamese: "Hôm nay tôi học tiếng Hàn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오늘 아침",
-        vietnamese: "sáng nay",
-      },
-      {
-        korean: "오늘 일정",
-        vietnamese: "lịch hôm nay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Không cần 에 trong trạng ngữ thời gian thông thường; có thể kết hợp 은/는, 도.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày hiện tại.",
-      "Không cần 에 trong trạng ngữ thời gian thông thường; có thể kết hợp 은/는, 도.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 월요일입니다.",
-      },
-    ],
-    searchKeywords: ["오늘", "hôm nay"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "그저께",
-        meaning: "hôm kia",
-        id: "VL-04-005",
-        relation: "same-topic",
-      },
-      {
-        word: "내일",
-        meaning: "ngày mai",
-        id: "VL-04-010",
-        relation: "same-topic",
-      },
-      {
-        word: "모레",
-        meaning: "ngày kia",
-        id: "VL-04-017",
-        relation: "same-topic",
-      },
-      {
-        word: "어제",
-        meaning: "hôm qua",
-        id: "VL-04-033",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "오늘에 공부합니다.",
-        correct: "오늘 공부합니다.",
-        reason: "오늘 làm trạng ngữ trực tiếp.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "명사 / 부사",
-    alternateTypes: ["adverb"],
-  },
-  {
-    id: "VL-04-035",
-    lesson: 4,
-    lessons: [4],
-    order: 35,
-    level: "beginner-1",
-    word: "오월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 5"],
-    summary: "Tháng 5",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["오월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 41,
-        meaning: "tháng 5",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 5 trong năm dương lịch.",
-      "Tháng 5 viết bằng chữ số là 5월; khi đọc dùng 오월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "五月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 5",
-        explanation: "Tháng thứ 5 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 5.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 오월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 5.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오월 초",
-        vietnamese: "đầu tháng 5",
-      },
-      {
-        korean: "오월 말",
-        vietnamese: "cuối tháng 5",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 5 viết bằng chữ số là 5월; khi đọc dùng 오월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 5 trong năm dương lịch.",
-      "Tháng 5 viết bằng chữ số là 5월; khi đọc dùng 오월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["오월", "tháng 5", "五月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "유월",
-        meaning: "tháng 6",
-        id: "VL-04-039",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-036",
-    lesson: 4,
-    lessons: [4, 10],
-    order: 36,
-    level: "beginner-1",
-    word: "올해",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["năm nay"],
-    summary: "Năm nay",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["올해"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 42,
-        meaning: "năm nay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "10 Gia đình",
-        row: 53,
-        meaning: "năm nay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/10",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Năm hiện tại.",
-      "올해 thường dùng trực tiếp làm trạng ngữ; 올해에 không phải cách ưu tiên trong câu sơ cấp.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm nay",
-        explanation: "Năm hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "올해 대학을 졸업합니다.",
-        vietnamese: "Tôi tốt nghiệp đại học năm nay.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "올해는 한국어를 공부합니다.",
-        vietnamese: "Năm nay tôi học tiếng Hàn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "올해 목표",
-        vietnamese: "mục tiêu năm nay",
-      },
-      {
-        korean: "올해 말",
-        vietnamese: "cuối năm nay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "올해 thường dùng trực tiếp làm trạng ngữ; 올해에 không phải cách ưu tiên trong câu sơ cấp.",
-      },
-    ],
-    keyTakeaways: [
-      "Năm hiện tại.",
-      "올해 thường dùng trực tiếp làm trạng ngữ; 올해에 không phải cách ưu tiên trong câu sơ cấp.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "올해 대학을 졸업합니다.",
-      },
-    ],
-    searchKeywords: ["올해", "năm nay"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금년",
-        meaning: "năm nay",
-        id: "VL-04-006",
-        relation: "same-topic",
-      },
-      {
-        word: "내년",
-        meaning: "năm sau",
-        id: "VL-04-009",
-        relation: "same-topic",
-      },
-      {
-        word: "다음 해",
-        meaning: "năm sau",
-        id: "VL-04-013",
-        relation: "same-topic",
-      },
-      {
-        word: "작년",
-        meaning: "năm ngoái",
-        id: "VL-04-045",
-        relation: "same-topic",
-      },
-      {
-        word: "지난해",
-        meaning: "năm ngoái",
-        id: "VL-04-051",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-037",
-    lesson: 4,
-    lessons: [4],
-    order: 37,
-    level: "beginner-1",
-    word: "요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ trong tuần"],
-    summary: "Thứ trong tuần",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 43,
-        meaning: "thứ trong tuần",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên của một ngày trong chu kỳ bảy ngày.",
-      "Không nhầm 날짜 (ngày tháng cụ thể) và 요일 (thứ trong tuần).",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thứ trong tuần",
-        explanation: "Tên của một ngày trong chu kỳ bảy ngày.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 무슨 요일입니까?",
-        vietnamese: "Hôm nay là thứ mấy?",
-        speechStyle: "formal",
-      },
-      {
-        korean: "요일을 확인합니다.",
-        vietnamese: "Tôi kiểm tra thứ trong tuần.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "무슨 요일",
-        vietnamese: "thứ mấy",
-      },
-      {
-        korean: "요일별 일정",
-        vietnamese: "lịch theo từng thứ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Không nhầm 날짜 (ngày tháng cụ thể) và 요일 (thứ trong tuần).",
-      },
-    ],
-    keyTakeaways: [
-      "Tên của một ngày trong chu kỳ bảy ngày.",
-      "Không nhầm 날짜 (ngày tháng cụ thể) và 요일 (thứ trong tuần).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 무슨 요일입니까?",
-      },
-    ],
-    searchKeywords: ["요일", "thứ trong tuần", "曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "달력",
-        meaning: "lịch",
-        id: "VL-04-014",
-        relation: "same-topic",
-      },
-      {
-        word: "날짜",
-        meaning: "ngày tháng",
-        id: "VL-04-008",
-        relation: "same-topic",
-      },
-      {
-        word: "전화번호",
-        meaning: "số điện thoại",
-        id: "VL-04-046",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-038",
-    lesson: 4,
-    lessons: [4],
-    order: 38,
-    level: "beginner-1",
-    word: "월요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ hai"],
-    summary: "Thứ hai",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["월요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 44,
-        meaning: "thứ hai",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày thứ hai trong tuần.",
-      "Viết liền 월요일; khi nói thời điểm có thể dùng 월요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "月曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thứ hai",
-        explanation: "Tên ngày thứ hai trong tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 월요일입니다.",
-        vietnamese: "Hôm nay là thứ hai.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "월요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào thứ hai.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "월요일 아침",
-        vietnamese: "sáng thứ hai",
-      },
-      {
-        korean: "매주 월요일",
-        vietnamese: "mỗi thứ hai",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 월요일; khi nói thời điểm có thể dùng 월요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-      },
-    ],
-    keyTakeaways: [
-      "Tên ngày thứ hai trong tuần.",
-      "Viết liền 월요일; khi nói thời điểm có thể dùng 월요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 월요일입니다.",
-      },
-    ],
-    searchKeywords: ["월요일", "thứ hai", "月曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금요일",
-        meaning: "thứ sáu",
-        id: "VL-04-007",
-        relation: "same-topic",
-      },
-      {
-        word: "목요일",
-        meaning: "thứ năm",
-        id: "VL-04-018",
-        relation: "same-topic",
-      },
-      {
-        word: "수요일",
-        meaning: "thứ tư",
-        id: "VL-04-025",
-        relation: "same-topic",
-      },
-      {
-        word: "일요일",
-        meaning: "chủ nhật",
-        id: "VL-04-043",
-        relation: "same-topic",
-      },
-      {
-        word: "토요일",
-        meaning: "thứ bảy",
-        id: "VL-04-055",
-        relation: "same-topic",
-      },
-      {
-        word: "화요일",
-        meaning: "thứ ba",
-        id: "VL-04-059",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-039",
-    lesson: 4,
-    lessons: [4],
-    order: 39,
-    level: "beginner-1",
-    word: "유월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 6"],
-    summary: "Tháng 6",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["유월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 45,
-        meaning: "tháng 6",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 6 trong năm dương lịch.",
-      "Tháng 6 viết bằng chữ số là 6월; khi đọc dùng 유월. Dùng 에 khi nói thời điểm trong tháng. Dạng chuẩn là 유월, không phải 육월.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "六月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 6",
-        explanation: "Tháng thứ 6 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "유월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 6.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 유월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 6.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "유월 초",
-        vietnamese: "đầu tháng 6",
-      },
-      {
-        korean: "유월 말",
-        vietnamese: "cuối tháng 6",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 6 viết bằng chữ số là 6월; khi đọc dùng 유월. Dùng 에 khi nói thời điểm trong tháng. Dạng chuẩn là 유월, không phải 육월.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 6 trong năm dương lịch.",
-      "Tháng 6 viết bằng chữ số là 6월; khi đọc dùng 유월. Dùng 에 khi nói thời điểm trong tháng. Dạng chuẩn là 유월, không phải 육월.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "유월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["유월", "tháng 6", "六月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "육월",
-        correct: "유월",
-        reason: "Tên tháng 6 dùng 유월.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-040",
-    lesson: 4,
-    lessons: [4],
-    order: 40,
-    level: "beginner-1",
-    word: "이번 달",
-    type: "noun",
-    typeLabel: "Cụm danh từ",
-    meaning: ["tháng này"],
-    summary: "Tháng này",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["이번 달"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 46,
-        meaning: "tháng này",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng hiện tại.",
-      "Viết tách 이번 달; 에 chỉ thời điểm và có thể lược khi ngữ cảnh rõ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng này",
-        explanation: "Tháng hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "이번 달에 시험이 있습니다.",
-        vietnamese: "Tháng này có kỳ thi.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "이번 달에는 바쁩니다.",
-        vietnamese: "Tháng này tôi bận.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "이번 달 말",
-        vietnamese: "cuối tháng này",
-      },
-      {
-        korean: "이번 달 계획",
-        vietnamese: "kế hoạch tháng này",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết tách 이번 달; 에 chỉ thời điểm và có thể lược khi ngữ cảnh rõ.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng hiện tại.",
-      "Viết tách 이번 달; 에 chỉ thời điểm và có thể lược khi ngữ cảnh rõ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이번 달에 시험이 있습니다.",
-      },
-    ],
-    searchKeywords: ["이번 달", "tháng này"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "다음 달",
-        meaning: "tháng sau",
-        id: "VL-04-011",
-        relation: "same-topic",
-      },
-      {
-        word: "지난달",
-        meaning: "tháng trước",
-        id: "VL-04-049",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "이번달",
-        correct: "이번 달",
-        reason: "Viết tách.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-    koreanType: "명사구",
-  },
-  {
-    id: "VL-04-041",
-    lesson: 4,
-    lessons: [4],
-    order: 41,
-    level: "beginner-1",
-    word: "이번 주",
-    type: "noun",
-    typeLabel: "Cụm danh từ",
-    meaning: ["tuần này"],
-    summary: "Tuần này",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["이번 주"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=320453",
-        scope: "Chính tả 지난주, 이번 주, 다음 주",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 47,
-        meaning: "tuần này",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tuần hiện tại.", "Viết tách 이번 주, khác 지난주."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuần này",
-        explanation: "Tuần hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "이번 주에 수업이 있습니다.",
-        vietnamese: "Tuần này có tiết học.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "이번 주 금요일에 만납니다.",
-        vietnamese: "Chúng tôi gặp nhau thứ sáu tuần này.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "이번 주 금요일",
-        vietnamese: "thứ sáu tuần này",
-      },
-      {
-        korean: "이번 주 일정",
-        vietnamese: "lịch tuần này",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết tách 이번 주, khác 지난주.",
-      },
-    ],
-    keyTakeaways: ["Tuần hiện tại.", "Viết tách 이번 주, khác 지난주."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이번 주에 수업이 있습니다.",
-      },
-    ],
-    searchKeywords: ["이번 주", "tuần này"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "다음 주",
-        meaning: "tuần sau",
-        id: "VL-04-012",
-        relation: "same-topic",
-      },
-      {
-        word: "지난주",
-        meaning: "tuần trước",
-        id: "VL-04-050",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "이번주",
-        correct: "이번 주",
-        reason: "Viết tách.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-    koreanType: "명사구",
-  },
-  {
-    id: "VL-04-042",
-    lesson: 4,
-    lessons: [4],
-    order: 42,
-    level: "beginner-1",
-    word: "이월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 2"],
-    summary: "Tháng 2",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["이월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 48,
-        meaning: "tháng 2",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 2 trong năm dương lịch.",
-      "Tháng 2 viết bằng chữ số là 2월; khi đọc dùng 이월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "二月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 2",
-        explanation: "Tháng thứ 2 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "이월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 2.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 이월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 2.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "이월 초",
-        vietnamese: "đầu tháng 2",
-      },
-      {
-        korean: "이월 말",
-        vietnamese: "cuối tháng 2",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 2 viết bằng chữ số là 2월; khi đọc dùng 이월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 2 trong năm dương lịch.",
-      "Tháng 2 viết bằng chữ số là 2월; khi đọc dùng 이월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["이월", "tháng 2", "二月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-043",
-    lesson: 4,
-    lessons: [4],
-    order: 43,
-    level: "beginner-1",
-    word: "일요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["chủ nhật"],
-    summary: "Chủ nhật",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 49,
-        meaning: "chủ nhật",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày chủ nhật trong tuần.",
-      "Viết liền 일요일; khi nói thời điểm có thể dùng 일요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "日曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chủ nhật",
-        explanation: "Tên ngày chủ nhật trong tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "오늘은 일요일입니다.",
-        vietnamese: "Hôm nay là chủ nhật.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "일요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào chủ nhật.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일요일 아침",
-        vietnamese: "sáng chủ nhật",
-      },
-      {
-        korean: "매주 일요일",
-        vietnamese: "mỗi chủ nhật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 일요일; khi nói thời điểm có thể dùng 일요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-      },
-    ],
-    keyTakeaways: [
-      "Tên ngày chủ nhật trong tuần.",
-      "Viết liền 일요일; khi nói thời điểm có thể dùng 일요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 일요일입니다.",
-      },
-    ],
-    searchKeywords: ["일요일", "chủ nhật", "日曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금요일",
-        meaning: "thứ sáu",
-        id: "VL-04-007",
-        relation: "same-topic",
-      },
-      {
-        word: "목요일",
-        meaning: "thứ năm",
-        id: "VL-04-018",
-        relation: "same-topic",
-      },
-      {
-        word: "수요일",
-        meaning: "thứ tư",
-        id: "VL-04-025",
-        relation: "same-topic",
-      },
-      {
-        word: "월요일",
-        meaning: "thứ hai",
-        id: "VL-04-038",
-        relation: "same-topic",
-      },
-      {
-        word: "토요일",
-        meaning: "thứ bảy",
-        id: "VL-04-055",
-        relation: "same-topic",
-      },
-      {
-        word: "화요일",
-        meaning: "thứ ba",
-        id: "VL-04-059",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-044",
-    lesson: 4,
-    lessons: [4],
-    order: 44,
-    level: "beginner-1",
-    word: "일월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 1"],
-    summary: "Tháng 1",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 50,
-        meaning: "tháng 1",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 1 trong năm dương lịch.",
-      "Tháng 1 viết bằng chữ số là 1월; khi đọc dùng 일월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "一月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 1",
-        explanation: "Tháng thứ 1 trong năm dương lịch.",
-      },
-    ],
-    examples: [
-      {
-        korean: "일월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 1.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "생일은 일월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 1.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일월 초",
-        vietnamese: "đầu tháng 1",
-      },
-      {
-        korean: "일월 말",
-        vietnamese: "cuối tháng 1",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 1 viết bằng chữ số là 1월; khi đọc dùng 일월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
-    ],
-    keyTakeaways: [
-      "Tháng thứ 1 trong năm dương lịch.",
-      "Tháng 1 viết bằng chữ số là 1월; khi đọc dùng 일월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "일월에 여행을 갑니다.",
-      },
-    ],
-    searchKeywords: ["일월", "tháng 1", "一月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
-      {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
-      },
-      {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
-      },
-      {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
-      },
-      {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
-      {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
-      },
-      {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-045",
-    lesson: 4,
-    lessons: [4],
-    order: 45,
-    level: "beginner-1",
-    word: "작년",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["năm ngoái"],
-    summary: "Năm ngoái",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["작년"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 51,
-        meaning: "năm ngoái",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Năm ngay trước năm hiện tại.",
-      "작년 và 지난해 gần nghĩa; có thể dùng 작년에 hoặc 작년 khi làm trạng ngữ phù hợp.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "昨年",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm ngoái",
-        explanation: "Năm ngay trước năm hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "작년에 한국어를 배웠습니다.",
-        vietnamese: "Năm ngoái tôi học tiếng Hàn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "작년에는 학생이었습니다.",
-        vietnamese: "Năm ngoái tôi là học sinh/sinh viên.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "작년 말",
-        vietnamese: "cuối năm ngoái",
-      },
-      {
-        korean: "작년 여름",
-        vietnamese: "mùa hè năm ngoái",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "작년 và 지난해 gần nghĩa; có thể dùng 작년에 hoặc 작년 khi làm trạng ngữ phù hợp.",
-      },
-    ],
-    keyTakeaways: [
-      "Năm ngay trước năm hiện tại.",
-      "작년 và 지난해 gần nghĩa; có thể dùng 작년에 hoặc 작년 khi làm trạng ngữ phù hợp.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "작년에 한국어를 배웠습니다.",
-      },
-    ],
-    searchKeywords: ["작년", "năm ngoái", "昨年"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금년",
-        meaning: "năm nay",
-        id: "VL-04-006",
-        relation: "same-topic",
-      },
-      {
-        word: "내년",
-        meaning: "năm sau",
-        id: "VL-04-009",
-        relation: "same-topic",
-      },
-      {
-        word: "다음 해",
-        meaning: "năm sau",
-        id: "VL-04-013",
-        relation: "same-topic",
-      },
-      {
-        word: "올해",
-        meaning: "năm nay",
-        id: "VL-04-036",
-        relation: "same-topic",
-      },
-      {
-        word: "지난해",
-        meaning: "năm ngoái",
-        id: "VL-04-051",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-046",
-    lesson: 4,
-    lessons: [4, 12],
-    order: 46,
-    level: "beginner-1",
-    word: "전화번호",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["số điện thoại"],
-    summary: "Số điện thoại",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["전화번호"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 52,
-        meaning: "số điện thoại",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "12 Điện thoại",
-        row: 28,
-        meaning: "số điện thoại",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Dãy chữ số dùng để liên lạc qua điện thoại.",
-      "Đọc từng chữ số Hán Hàn, 0 thường đọc 공; không ghép như số lượng hàng chục, trăm.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "電話番號",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "số điện thoại",
-        explanation: "Dãy chữ số dùng để liên lạc qua điện thoại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "전화번호가 어떻게 됩니까?",
-        vietnamese: "Số điện thoại của bạn là bao nhiêu?",
-        speechStyle: "formal",
-      },
-      {
-        korean: "전화번호를 적습니다.",
-        vietnamese: "Tôi ghi số điện thoại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화번호를 묻다",
-        vietnamese: "hỏi số điện thoại",
-      },
-      {
-        korean: "전화번호를 확인하다",
-        vietnamese: "kiểm tra số điện thoại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Đọc từng chữ số Hán Hàn, 0 thường đọc 공; không ghép như số lượng hàng chục, trăm.",
-      },
-    ],
-    keyTakeaways: [
-      "Dãy chữ số dùng để liên lạc qua điện thoại.",
-      "Đọc từng chữ số Hán Hàn, 0 thường đọc 공; không ghép như số lượng hàng chục, trăm.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화번호가 어떻게 됩니까?",
-      },
-    ],
-    searchKeywords: ["전화번호", "số điện thoại", "電話番號"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "달력",
-        meaning: "lịch",
-        id: "VL-04-014",
-        relation: "same-topic",
-      },
-      {
-        word: "날짜",
-        meaning: "ngày tháng",
-        id: "VL-04-008",
-        relation: "same-topic",
-      },
-      {
-        word: "요일",
-        meaning: "thứ trong tuần",
-        id: "VL-04-037",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-047",
-    lesson: 4,
-    lessons: [4, 6, 8],
-    order: 47,
-    level: "beginner-1",
-    word: "주말",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cuối tuần"],
-    summary: "Cuối tuần",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["주말"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 53,
-        meaning: "cuối tuần",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "06 Cuối tuần",
-        row: 33,
-        meaning: "cuối tuần",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "08 Thức ăn",
-        row: 59,
-        meaning: "cuối tuần",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/8",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng cuối tuần, thường là thứ bảy và chủ nhật.",
-      "Phân biệt 주중 (trong tuần) và 평일 (ngày thường).",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "週末",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cuối tuần",
-        explanation: "Khoảng cuối tuần, thường là thứ bảy và chủ nhật.",
-      },
-    ],
-    examples: [
-      {
-        korean: "주말에 쉽니다.",
-        vietnamese: "Tôi nghỉ cuối tuần.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "주말에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào cuối tuần.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "이번 주말",
-        vietnamese: "cuối tuần này",
-      },
-      {
-        korean: "주말 계획",
-        vietnamese: "kế hoạch cuối tuần",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Phân biệt 주중 (trong tuần) và 평일 (ngày thường).",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng cuối tuần, thường là thứ bảy và chủ nhật.",
-      "Phân biệt 주중 (trong tuần) và 평일 (ngày thường).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 쉽니다.",
-      },
-    ],
-    searchKeywords: ["주말", "cuối tuần", "週末"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
-      },
-      {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
-      },
-      {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
-      },
-      {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
-      },
-      {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-      {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-048",
-    lesson: 4,
-    lessons: [4],
-    order: 48,
-    level: "beginner-1",
-    word: "주중",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["trong tuần"],
-    summary: "Trong tuần",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["주중"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 54,
-        meaning: "trong tuần",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng thời gian trong tuần, thường đối lập với cuối tuần.",
-      "Không đồng nhất tuyệt đối với 평일: 주중 nói về khoảng trong tuần, 평일 nói về ngày thường.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "週中",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trong tuần",
-        explanation: "Khoảng thời gian trong tuần, thường đối lập với cuối tuần.",
-      },
-    ],
-    examples: [
-      {
-        korean: "주중에는 학교에 갑니다.",
-        vietnamese: "Trong tuần tôi đi học.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "주중에 만납시다.",
-        vietnamese: "Chúng ta gặp nhau trong tuần nhé.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "주중 일정",
-        vietnamese: "lịch trong tuần",
-      },
-      {
-        korean: "주중에 일하다",
-        vietnamese: "làm việc trong tuần",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Không đồng nhất tuyệt đối với 평일: 주중 nói về khoảng trong tuần, 평일 nói về ngày thường.",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng thời gian trong tuần, thường đối lập với cuối tuần.",
-      "Không đồng nhất tuyệt đối với 평일: 주중 nói về khoảng trong tuần, 평일 nói về ngày thường.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주중에는 학교에 갑니다.",
-      },
+    "id": "VL-04-001",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    searchKeywords: ["주중", "trong tuần", "週中"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
-      },
-      {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
-      },
-      {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
-      },
-      {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
-      },
-      {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-      {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-049",
-    lesson: 4,
-    lessons: [4],
-    order: 49,
-    level: "beginner-1",
-    word: "지난달",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng trước"],
-    summary: "Tháng trước",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["지난달"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 55,
-        meaning: "tháng trước",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tháng liền trước tháng hiện tại.", "Viết liền 지난달; khác 다음 달, 이번 달."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng trước",
-        explanation: "Tháng liền trước tháng hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "지난달에 여행을 갔습니다.",
-        vietnamese: "Tháng trước tôi đã đi du lịch.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "지난달에는 바빴습니다.",
-        vietnamese: "Tháng trước tôi bận.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지난달 말",
-        vietnamese: "cuối tháng trước",
-      },
-      {
-        korean: "지난달 일정",
-        vietnamese: "lịch tháng trước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 지난달; khác 다음 달, 이번 달.",
-      },
-    ],
-    keyTakeaways: ["Tháng liền trước tháng hiện tại.", "Viết liền 지난달; khác 다음 달, 이번 달."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지난달에 여행을 갔습니다.",
-      },
-    ],
-    searchKeywords: ["지난달", "tháng trước"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "다음 달",
-        meaning: "tháng sau",
-        id: "VL-04-011",
-        relation: "same-topic",
-      },
-      {
-        word: "이번 달",
-        meaning: "tháng này",
-        id: "VL-04-040",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "지난 달",
-        correct: "지난달",
-        reason: "Danh từ chỉ tháng trước viết liền.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-050",
-    lesson: 4,
-    lessons: [4],
-    order: 50,
-    level: "beginner-1",
-    word: "지난주",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tuần trước"],
-    summary: "Tuần trước",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["지난주"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=320453",
-        scope: "Chính tả 지난주, 이번 주, 다음 주",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 56,
-        meaning: "tuần trước",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tuần liền trước tuần hiện tại.",
-      "Viết liền 지난주; cả 지난주 도서관에 갔습니다 và 지난주에 도서관에 갔습니다 đều tự nhiên.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuần trước",
-        explanation: "Tuần liền trước tuần hiện tại.",
-      },
-    ],
-    examples: [
-      {
-        korean: "지난주에 도서관에 갔습니다.",
-        vietnamese: "Tuần trước tôi đã đến thư viện.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "지난주 친구를 만났습니다.",
-        vietnamese: "Tuần trước tôi đã gặp bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지난주 월요일",
-        vietnamese: "thứ hai tuần trước",
-      },
-      {
-        korean: "지난주 시험",
-        vietnamese: "kỳ thi tuần trước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 지난주; cả 지난주 도서관에 갔습니다 và 지난주에 도서관에 갔습니다 đều tự nhiên.",
-      },
-    ],
-    keyTakeaways: [
-      "Tuần liền trước tuần hiện tại.",
-      "Viết liền 지난주; cả 지난주 도서관에 갔습니다 và 지난주에 도서관에 갔습니다 đều tự nhiên.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지난주에 도서관에 갔습니다.",
-      },
-    ],
-    searchKeywords: ["지난주", "tuần trước"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "다음 주",
-        meaning: "tuần sau",
-        id: "VL-04-012",
-        relation: "same-topic",
-      },
-      {
-        word: "이번 주",
-        meaning: "tuần này",
-        id: "VL-04-041",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "지난 주",
-        correct: "지난주",
-        reason: "Danh từ chỉ tuần trước viết liền.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-051",
-    lesson: 4,
-    lessons: [4],
-    order: 51,
-    level: "beginner-1",
-    word: "지난해",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["năm ngoái"],
-    summary: "Năm ngoái",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["지난해"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6365",
-        scope: "Cách kết hợp 에 với danh từ thời gian và trạng từ",
-        verification: "Đối chiếu quy tắc chung",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=311276",
-        scope: "Không dùng 에 thông thường sau 오늘, 내일, 어제",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 57,
-        meaning: "năm ngoái",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Năm trước; có thể nói về năm trước năm đang được lấy làm mốc.",
-      "Viết liền 지난해; gần nghĩa 작년 trong ngữ cảnh hiện tại.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm ngoái",
-        explanation: "Năm trước; có thể nói về năm trước năm đang được lấy làm mốc.",
-      },
-    ],
-    examples: [
-      {
-        korean: "지난해에 한국어를 배웠습니다.",
-        vietnamese: "Năm ngoái tôi học tiếng Hàn.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "지난해에는 여행을 많이 했습니다.",
-        vietnamese: "Năm ngoái tôi đi du lịch nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지난해 말",
-        vietnamese: "cuối năm trước",
-      },
-      {
-        korean: "지난해 여름",
-        vietnamese: "mùa hè năm trước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 지난해; gần nghĩa 작년 trong ngữ cảnh hiện tại.",
-      },
-    ],
-    keyTakeaways: [
-      "Năm trước; có thể nói về năm trước năm đang được lấy làm mốc.",
-      "Viết liền 지난해; gần nghĩa 작년 trong ngữ cảnh hiện tại.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지난해에 한국어를 배웠습니다.",
-      },
-    ],
-    searchKeywords: ["지난해", "năm ngoái"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "금년",
-        meaning: "năm nay",
-        id: "VL-04-006",
-        relation: "same-topic",
-      },
-      {
-        word: "내년",
-        meaning: "năm sau",
-        id: "VL-04-009",
-        relation: "same-topic",
-      },
-      {
-        word: "다음 해",
-        meaning: "năm sau",
-        id: "VL-04-013",
-        relation: "same-topic",
-      },
-      {
-        word: "올해",
-        meaning: "năm nay",
-        id: "VL-04-036",
-        relation: "same-topic",
-      },
-      {
-        word: "작년",
-        meaning: "năm ngoái",
-        id: "VL-04-045",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [
-      {
-        wrong: "지난 해",
-        correct: "지난해",
-        reason: "Danh từ chỉ năm trước viết liền.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-052",
-    lesson: 4,
-    lessons: [4],
-    order: 52,
-    level: "beginner-1",
-    word: "칠월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 7"],
-    summary: "Tháng 7",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["칠월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 58,
-        meaning: "tháng 7",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 7 trong năm dương lịch.",
-      "Tháng 7 viết bằng chữ số là 7월; khi đọc dùng 칠월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "七月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 7",
-        explanation: "Tháng thứ 7 trong năm dương lịch.",
-      },
+    "order": 1,
+    "word": "강사",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "giảng viên"
     ],
-    examples: [
+    "examples": [
       {
-        korean: "칠월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 7.",
-        speechStyle: "formal",
+        "korean": "한국어 강사입니다.",
+        "vietnamese": "Tôi là giảng viên tiếng Hàn."
       },
       {
-        korean: "생일은 칠월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 7.",
-        speechStyle: "formal",
-      },
+        "korean": "강사에게 질문합니다.",
+        "vietnamese": "Tôi hỏi giảng viên."
+      }
     ],
-    collocations: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "칠월 초",
-        vietnamese: "đầu tháng 7",
+        "word": "계획표",
+        "meaning": "bảng kế hoạch",
+        "id": "VL-04-002",
+        "relation": "same-topic"
       },
       {
-        korean: "칠월 말",
-        vietnamese: "cuối tháng 7",
+        "word": "숙제",
+        "meaning": "bài tập về nhà",
+        "id": "VL-04-026",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 7 viết bằng chữ số là 7월; khi đọc dùng 칠월. Dùng 에 khi nói thời điểm trong tháng.",
+        "word": "시험",
+        "meaning": "kỳ thi",
+        "id": "VL-04-028",
+        "relation": "same-topic"
       },
+      {
+        "word": "졸업하다",
+        "meaning": "tốt nghiệp",
+        "id": "VL-04-082",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-002",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Tháng thứ 7 trong năm dương lịch.",
-      "Tháng 7 viết bằng chữ số là 7월; khi đọc dùng 칠월. Dùng 에 khi nói thời điểm trong tháng.",
+    "order": 2,
+    "word": "계획표",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bảng kế hoạch"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "칠월에 여행을 갑니다.",
+        "korean": "계획표를 만듭니다.",
+        "vietnamese": "Tôi lập bảng kế hoạch."
       },
+      {
+        "korean": "계획표를 봅니다.",
+        "vietnamese": "Tôi xem bảng kế hoạch."
+      }
     ],
-    searchKeywords: ["칠월", "tháng 7", "七月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
-      },
+    "relatedWords": [
       {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
+        "word": "강사",
+        "meaning": "giảng viên",
+        "id": "VL-04-001",
+        "relation": "same-topic"
       },
       {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
+        "word": "숙제",
+        "meaning": "bài tập về nhà",
+        "id": "VL-04-026",
+        "relation": "same-topic"
       },
       {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
+        "word": "시험",
+        "meaning": "kỳ thi",
+        "id": "VL-04-028",
+        "relation": "same-topic"
       },
       {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
+        "word": "졸업하다",
+        "meaning": "tốt nghiệp",
+        "id": "VL-04-082",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-003",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 3,
+    "word": "공휴일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ngày nghỉ lễ chính thức"
+    ],
+    "examples": [
       {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
+        "korean": "오늘은 공휴일입니다.",
+        "vietnamese": "Hôm nay là ngày nghỉ lễ."
       },
       {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
+        "korean": "공휴일에 쉽니다.",
+        "vietnamese": "Tôi nghỉ vào ngày lễ."
+      }
     ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-053",
-    lesson: 4,
-    lessons: [4],
-    order: 53,
-    level: "beginner-1",
-    word: "커피숍",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["quán cà phê"],
-    summary: "Quán cà phê",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["커피숍"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 59,
-        meaning: "quán cà phê",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Quán phục vụ cà phê và đồ uống.",
-      "카페 thường dùng với nghĩa gần giống; đây là từ vay mượn, không có Hanja.",
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "quán cà phê",
-        explanation: "Quán phục vụ cà phê và đồ uống.",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "커피숍에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn ở quán cà phê.",
-        speechStyle: "formal",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
       {
-        korean: "커피숍에 갑니다.",
-        vietnamese: "Tôi đi đến quán cà phê.",
-        speechStyle: "formal",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "커피숍에서 공부하다",
-        vietnamese: "học ở quán cà phê",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
       {
-        korean: "커피숍에 가다",
-        vietnamese: "đi quán cà phê",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "카페 thường dùng với nghĩa gần giống; đây là từ vay mượn, không có Hanja.",
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
       },
+      {
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-004",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Quán phục vụ cà phê và đồ uống.",
-      "카페 thường dùng với nghĩa gần giống; đây là từ vay mượn, không có Hanja.",
+    "order": 4,
+    "word": "구월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 9"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "커피숍에서 친구를 만납니다.",
+        "korean": "구월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 9."
       },
+      {
+        "korean": "생일은 구월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 9."
+      }
     ],
-    searchKeywords: ["커피숍", "quán cà phê"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-054",
-    lesson: 4,
-    lessons: [4],
-    order: 54,
-    level: "beginner-1",
-    word: "크리스마스",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["Giáng sinh"],
-    summary: "Giáng sinh",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["크리스마스"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 60,
-        meaning: "Giáng sinh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    description: ["Dịp lễ Giáng sinh ngày 25 tháng 12.", "성탄절 là tên gọi khác; không nhầm với 설날."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "Giáng sinh",
-        explanation: "Dịp lễ Giáng sinh ngày 25 tháng 12.",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "크리스마스는 12월 25일입니다.",
-        vietnamese: "Giáng sinh là ngày 25 tháng 12.",
-        speechStyle: "formal",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        korean: "크리스마스에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào Giáng sinh.",
-        speechStyle: "formal",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "크리스마스 선물",
-        vietnamese: "quà Giáng sinh",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        korean: "크리스마스 트리",
-        vietnamese: "cây thông Giáng sinh",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "성탄절 là tên gọi khác; không nhầm với 설날.",
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
       },
+      {
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-005",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Dịp lễ Giáng sinh ngày 25 tháng 12.",
-      "성탄절 là tên gọi khác; không nhầm với 설날.",
+    "order": 5,
+    "word": "그저께",
+    "type": "noun",
+    "typeLabel": "Danh từ / trạng từ",
+    "meaning": [
+      "hôm kia"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "크리스마스는 12월 25일입니다.",
+        "korean": "그저께 친구를 만났습니다.",
+        "vietnamese": "Hôm kia tôi đã gặp bạn."
       },
+      {
+        "korean": "그저께는 비가 왔습니다.",
+        "vietnamese": "Hôm kia trời mưa."
+      }
+    ],
+    "alternateTypes": [
+      "adverb"
     ],
-    searchKeywords: ["크리스마스", "Giáng sinh"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
+        "word": "내일",
+        "meaning": "ngày mai",
+        "id": "VL-04-010",
+        "relation": "same-topic"
       },
       {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
+        "word": "모레",
+        "meaning": "ngày kia",
+        "id": "VL-04-017",
+        "relation": "same-topic"
       },
       {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
+        "word": "어제",
+        "meaning": "hôm qua",
+        "id": "VL-04-033",
+        "relation": "same-topic"
       },
       {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
-      },
-      {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
-      },
-      {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-      {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
+        "word": "오늘",
+        "meaning": "hôm nay",
+        "id": "VL-04-034",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-055",
-    lesson: 4,
-    lessons: [4],
-    order: 55,
-    level: "beginner-1",
-    word: "토요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ bảy"],
-    summary: "Thứ bảy",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["토요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 61,
-        meaning: "thứ bảy",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày thứ bảy trong tuần.",
-      "Viết liền 토요일; khi nói thời điểm có thể dùng 토요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "土曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
+    "id": "VL-04-006",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 6,
+    "word": "금년",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "năm nay"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "thứ bảy",
-        explanation: "Tên ngày thứ bảy trong tuần.",
+        "korean": "금년에 대학을 졸업합니다.",
+        "vietnamese": "Tôi tốt nghiệp đại học năm nay."
       },
+      {
+        "korean": "금년 계획을 세웁니다.",
+        "vietnamese": "Tôi lập kế hoạch năm nay."
+      }
     ],
-    examples: [
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "오늘은 토요일입니다.",
-        vietnamese: "Hôm nay là thứ bảy.",
-        speechStyle: "formal",
+        "word": "내년",
+        "meaning": "năm sau",
+        "id": "VL-04-009",
+        "relation": "same-topic"
       },
       {
-        korean: "토요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào thứ bảy.",
-        speechStyle: "formal",
+        "word": "다음 해",
+        "meaning": "năm sau",
+        "id": "VL-04-013",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "토요일 아침",
-        vietnamese: "sáng thứ bảy",
+        "word": "올해",
+        "meaning": "năm nay",
+        "id": "VL-04-036",
+        "relation": "same-topic"
       },
       {
-        korean: "매주 토요일",
-        vietnamese: "mỗi thứ bảy",
+        "word": "작년",
+        "meaning": "năm ngoái",
+        "id": "VL-04-045",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 토요일; khi nói thời điểm có thể dùng 토요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-      },
+        "word": "지난해",
+        "meaning": "năm ngoái",
+        "id": "VL-04-051",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-007",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Tên ngày thứ bảy trong tuần.",
-      "Viết liền 토요일; khi nói thời điểm có thể dùng 토요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
+    "order": 7,
+    "word": "금요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ sáu"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "오늘은 토요일입니다.",
+        "korean": "오늘은 금요일입니다.",
+        "vietnamese": "Hôm nay là thứ sáu."
       },
+      {
+        "korean": "금요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào thứ sáu."
+      }
     ],
-    searchKeywords: ["토요일", "thứ bảy", "土曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "금요일",
-        meaning: "thứ sáu",
-        id: "VL-04-007",
-        relation: "same-topic",
+        "word": "목요일",
+        "meaning": "thứ năm",
+        "id": "VL-04-018",
+        "relation": "same-topic"
       },
       {
-        word: "목요일",
-        meaning: "thứ năm",
-        id: "VL-04-018",
-        relation: "same-topic",
+        "word": "수요일",
+        "meaning": "thứ tư",
+        "id": "VL-04-025",
+        "relation": "same-topic"
       },
       {
-        word: "수요일",
-        meaning: "thứ tư",
-        id: "VL-04-025",
-        relation: "same-topic",
+        "word": "월요일",
+        "meaning": "thứ hai",
+        "id": "VL-04-038",
+        "relation": "same-topic"
       },
       {
-        word: "월요일",
-        meaning: "thứ hai",
-        id: "VL-04-038",
-        relation: "same-topic",
+        "word": "일요일",
+        "meaning": "chủ nhật",
+        "id": "VL-04-043",
+        "relation": "same-topic"
       },
       {
-        word: "일요일",
-        meaning: "chủ nhật",
-        id: "VL-04-043",
-        relation: "same-topic",
+        "word": "토요일",
+        "meaning": "thứ bảy",
+        "id": "VL-04-055",
+        "relation": "same-topic"
       },
       {
-        word: "화요일",
-        meaning: "thứ ba",
-        id: "VL-04-059",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
+        "word": "화요일",
+        "meaning": "thứ ba",
+        "id": "VL-04-059",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-056",
-    lesson: 4,
-    lessons: [4],
-    order: 56,
-    level: "beginner-1",
-    word: "팔월",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tháng 8"],
-    summary: "Tháng 8",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["팔월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 62,
-        meaning: "tháng 8",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tháng thứ 8 trong năm dương lịch.",
-      "Tháng 8 viết bằng chữ số là 8월; khi đọc dùng 팔월. Dùng 에 khi nói thời điểm trong tháng.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "八月",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tháng 8",
-        explanation: "Tháng thứ 8 trong năm dương lịch.",
-      },
+    "id": "VL-04-008",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    examples: [
+    "order": 8,
+    "word": "날짜",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ngày tháng"
+    ],
+    "examples": [
       {
-        korean: "팔월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch vào tháng 8.",
-        speechStyle: "formal",
+        "korean": "날짜를 확인합니다.",
+        "vietnamese": "Tôi kiểm tra ngày tháng."
       },
       {
-        korean: "생일은 팔월입니다.",
-        vietnamese: "Sinh nhật của tôi vào tháng 8.",
-        speechStyle: "formal",
-      },
+        "korean": "오늘 날짜가 어떻게 됩니까?",
+        "vietnamese": "Hôm nay là ngày bao nhiêu?"
+      }
     ],
-    collocations: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "팔월 초",
-        vietnamese: "đầu tháng 8",
+        "word": "달력",
+        "meaning": "lịch",
+        "id": "VL-04-014",
+        "relation": "same-topic"
       },
       {
-        korean: "팔월 말",
-        vietnamese: "cuối tháng 8",
+        "word": "요일",
+        "meaning": "thứ trong tuần",
+        "id": "VL-04-037",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Tháng 8 viết bằng chữ số là 8월; khi đọc dùng 팔월. Dùng 에 khi nói thời điểm trong tháng.",
-      },
+        "word": "전화번호",
+        "meaning": "số điện thoại",
+        "id": "VL-04-046",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-009",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Tháng thứ 8 trong năm dương lịch.",
-      "Tháng 8 viết bằng chữ số là 8월; khi đọc dùng 팔월. Dùng 에 khi nói thời điểm trong tháng.",
+    "order": 9,
+    "word": "내년",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "năm sau"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "팔월에 여행을 갑니다.",
+        "korean": "내년에 졸업합니다.",
+        "vietnamese": "Tôi tốt nghiệp năm sau."
       },
+      {
+        "korean": "내년에는 한국에 갑니다.",
+        "vietnamese": "Năm sau tôi đi Hàn Quốc."
+      }
     ],
-    searchKeywords: ["팔월", "tháng 8", "八月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "구월",
-        meaning: "tháng 9",
-        id: "VL-04-004",
-        relation: "same-topic",
+        "word": "금년",
+        "meaning": "năm nay",
+        "id": "VL-04-006",
+        "relation": "same-topic"
       },
       {
-        word: "사월",
-        meaning: "tháng 4",
-        id: "VL-04-020",
-        relation: "same-topic",
+        "word": "다음 해",
+        "meaning": "năm sau",
+        "id": "VL-04-013",
+        "relation": "same-topic"
       },
       {
-        word: "삼월",
-        meaning: "tháng 3",
-        id: "VL-04-022",
-        relation: "same-topic",
+        "word": "올해",
+        "meaning": "năm nay",
+        "id": "VL-04-036",
+        "relation": "same-topic"
       },
       {
-        word: "시월",
-        meaning: "tháng 10",
-        id: "VL-04-027",
-        relation: "same-topic",
+        "word": "작년",
+        "meaning": "năm ngoái",
+        "id": "VL-04-045",
+        "relation": "same-topic"
       },
       {
-        word: "십이월",
-        meaning: "tháng 12",
-        id: "VL-04-029",
-        relation: "same-topic",
-      },
+        "word": "지난해",
+        "meaning": "năm ngoái",
+        "id": "VL-04-051",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-010",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 10,
+    "word": "내일",
+    "type": "noun",
+    "typeLabel": "Danh từ / trạng từ",
+    "meaning": [
+      "ngày mai"
+    ],
+    "examples": [
       {
-        word: "십일월",
-        meaning: "tháng 11",
-        id: "VL-04-030",
-        relation: "same-topic",
+        "korean": "내일 학교에 갑니다.",
+        "vietnamese": "Ngày mai tôi đi học."
       },
       {
-        word: "오월",
-        meaning: "tháng 5",
-        id: "VL-04-035",
-        relation: "same-topic",
-      },
+        "korean": "내일은 시험이 있습니다.",
+        "vietnamese": "Ngày mai có kỳ thi."
+      }
     ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-057",
-    lesson: 4,
-    lessons: [4],
-    order: 57,
-    level: "beginner-1",
-    word: "평일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ngày thường"],
-    summary: "Ngày thường",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["평일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 63,
-        meaning: "ngày thường",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày thường, thường đối lập với ngày nghỉ hoặc ngày lễ.",
-      "평일 thường là thứ hai đến thứ sáu trong lịch làm việc thông thường; ngày lễ giữa tuần có thể không được tính là 평일 trong ngữ cảnh lịch hoạt động.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "平日",
-      origin: "Sino-Korean",
+    "alternateTypes": [
+      "adverb"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "ngày thường",
-        explanation: "Ngày thường, thường đối lập với ngày nghỉ hoặc ngày lễ.",
+        "word": "그저께",
+        "meaning": "hôm kia",
+        "id": "VL-04-005",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "평일에 일합니다.",
-        vietnamese: "Tôi làm việc vào ngày thường.",
-        speechStyle: "formal",
+        "word": "모레",
+        "meaning": "ngày kia",
+        "id": "VL-04-017",
+        "relation": "same-topic"
       },
       {
-        korean: "평일에는 사람이 적습니다.",
-        vietnamese: "Ngày thường ít người.",
-        speechStyle: "formal",
+        "word": "어제",
+        "meaning": "hôm qua",
+        "id": "VL-04-033",
+        "relation": "same-topic"
       },
+      {
+        "word": "오늘",
+        "meaning": "hôm nay",
+        "id": "VL-04-034",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-011",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    collocations: [
+    "order": 11,
+    "word": "다음 달",
+    "type": "noun",
+    "typeLabel": "Cụm danh từ",
+    "meaning": [
+      "tháng sau"
+    ],
+    "examples": [
       {
-        korean: "평일 오전",
-        vietnamese: "buổi sáng ngày thường",
+        "korean": "다음 달에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch tháng sau."
       },
       {
-        korean: "평일에 이용하다",
-        vietnamese: "sử dụng vào ngày thường",
-      },
+        "korean": "다음 달에는 시험이 있습니다.",
+        "vietnamese": "Tháng sau có kỳ thi."
+      }
     ],
-    notes: [
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "평일 thường là thứ hai đến thứ sáu trong lịch làm việc thông thường; ngày lễ giữa tuần có thể không được tính là 평일 trong ngữ cảnh lịch hoạt động.",
+        "word": "이번 달",
+        "meaning": "tháng này",
+        "id": "VL-04-040",
+        "relation": "same-topic"
       },
+      {
+        "word": "지난달",
+        "meaning": "tháng trước",
+        "id": "VL-04-049",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-012",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Ngày thường, thường đối lập với ngày nghỉ hoặc ngày lễ.",
-      "평일 thường là thứ hai đến thứ sáu trong lịch làm việc thông thường; ngày lễ giữa tuần có thể không được tính là 평일 trong ngữ cảnh lịch hoạt động.",
+    "order": 12,
+    "word": "다음 주",
+    "type": "noun",
+    "typeLabel": "Cụm danh từ",
+    "meaning": [
+      "tuần sau"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "평일에 일합니다.",
+        "korean": "다음 주에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn tuần sau."
       },
+      {
+        "korean": "다음 주 월요일에 시험이 있습니다.",
+        "vietnamese": "Thứ hai tuần sau có kỳ thi."
+      }
     ],
-    searchKeywords: ["평일", "ngày thường", "平日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
+        "word": "이번 주",
+        "meaning": "tuần này",
+        "id": "VL-04-041",
+        "relation": "same-topic"
       },
       {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
-      },
+        "word": "지난주",
+        "meaning": "tuần trước",
+        "id": "VL-04-050",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-013",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 13,
+    "word": "다음 해",
+    "type": "noun",
+    "typeLabel": "Cụm danh từ",
+    "meaning": [
+      "năm sau"
+    ],
+    "examples": [
       {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
+        "korean": "다음 해에 다시 만납니다.",
+        "vietnamese": "Chúng tôi gặp lại vào năm sau."
       },
+      {
+        "korean": "다음 해 계획을 세웁니다.",
+        "vietnamese": "Tôi lập kế hoạch cho năm sau."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
+        "word": "금년",
+        "meaning": "năm nay",
+        "id": "VL-04-006",
+        "relation": "same-topic"
       },
       {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
+        "word": "내년",
+        "meaning": "năm sau",
+        "id": "VL-04-009",
+        "relation": "same-topic"
       },
       {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
+        "word": "올해",
+        "meaning": "năm nay",
+        "id": "VL-04-036",
+        "relation": "same-topic"
       },
       {
-        word: "한글날",
-        meaning: "ngày chữ Hangeul",
-        id: "VL-04-058",
-        relation: "same-topic",
+        "word": "작년",
+        "meaning": "năm ngoái",
+        "id": "VL-04-045",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
+      {
+        "word": "지난해",
+        "meaning": "năm ngoái",
+        "id": "VL-04-051",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-058",
-    lesson: 4,
-    lessons: [4],
-    order: 58,
-    level: "beginner-1",
-    word: "한글날",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ngày chữ Hangeul"],
-    summary: "Ngày chữ hangeul",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["한글날"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 64,
-        meaning: "ngày chữ Hangeul",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày kỷ niệm chữ Hangeul ở Hàn Quốc, ngày 9 tháng 10.",
-      "Khi đọc 10월 dùng 시월, không đọc 십월.",
+    "id": "VL-04-014",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
+    "order": 14,
+    "word": "달력",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lịch"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "ngày chữ Hangeul",
-        explanation: "Ngày kỷ niệm chữ Hangeul ở Hàn Quốc, ngày 9 tháng 10.",
+        "korean": "달력을 봅니다.",
+        "vietnamese": "Tôi xem lịch."
       },
+      {
+        "korean": "달력에 생일을 표시합니다.",
+        "vietnamese": "Tôi đánh dấu sinh nhật trên lịch."
+      }
     ],
-    examples: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "한글날은 10월 9일입니다.",
-        vietnamese: "Ngày Hangeul là ngày 9 tháng 10.",
-        speechStyle: "formal",
+        "word": "날짜",
+        "meaning": "ngày tháng",
+        "id": "VL-04-008",
+        "relation": "same-topic"
       },
       {
-        korean: "한글날에 한글을 공부합니다.",
-        vietnamese: "Tôi học Hangeul vào ngày Hangeul.",
-        speechStyle: "formal",
+        "word": "요일",
+        "meaning": "thứ trong tuần",
+        "id": "VL-04-037",
+        "relation": "same-topic"
       },
+      {
+        "word": "전화번호",
+        "meaning": "số điện thoại",
+        "id": "VL-04-046",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-015",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    collocations: [
+    "order": 15,
+    "word": "등산",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "việc leo núi"
+    ],
+    "examples": [
       {
-        korean: "한글날 행사",
-        vietnamese: "sự kiện ngày Hangeul",
+        "korean": "주말에 등산을 합니다.",
+        "vietnamese": "Tôi leo núi cuối tuần."
       },
       {
-        korean: "한글날 기념",
-        vietnamese: "kỷ niệm ngày Hangeul",
-      },
+        "korean": "등산이 재미있습니다.",
+        "vietnamese": "Leo núi rất thú vị."
+      }
     ],
-    notes: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Khi đọc 10월 dùng 시월, không đọc 십월.",
+        "word": "산",
+        "meaning": "núi",
+        "id": "VL-04-021",
+        "relation": "same-topic"
       },
+      {
+        "word": "구경하다",
+        "meaning": "tham quan",
+        "id": "VL-04-081",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-016",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Ngày kỷ niệm chữ Hangeul ở Hàn Quốc, ngày 9 tháng 10.",
-      "Khi đọc 10월 dùng 시월, không đọc 십월.",
+    "order": 16,
+    "word": "명절",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "dịp lễ truyền thống"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "한글날은 10월 9일입니다.",
+        "korean": "설날은 한국의 명절입니다.",
+        "vietnamese": "Seollal là lễ truyền thống Hàn Quốc."
       },
+      {
+        "korean": "명절에 가족을 만납니다.",
+        "vietnamese": "Tôi gặp gia đình vào dịp lễ."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    searchKeywords: ["한글날", "ngày chữ Hangeul"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
       {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
       {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
       {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
       {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
       },
       {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-059",
-    lesson: 4,
-    lessons: [4],
-    order: 59,
-    level: "beginner-1",
-    word: "화요일",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thứ ba"],
-    summary: "Thứ ba",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["화요일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 65,
-        meaning: "thứ ba",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tên ngày thứ ba trong tuần.",
-      "Viết liền 화요일; khi nói thời điểm có thể dùng 화요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "火曜日",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thứ ba",
-        explanation: "Tên ngày thứ ba trong tuần.",
-      },
+    "id": "VL-04-017",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 17,
+    "word": "모레",
+    "type": "noun",
+    "typeLabel": "Danh từ / trạng từ",
+    "meaning": [
+      "ngày kia"
     ],
-    examples: [
+    "examples": [
       {
-        korean: "오늘은 화요일입니다.",
-        vietnamese: "Hôm nay là thứ ba.",
-        speechStyle: "formal",
+        "korean": "모레 친구를 만납니다.",
+        "vietnamese": "Ngày kia tôi gặp bạn."
       },
       {
-        korean: "화요일에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào thứ ba.",
-        speechStyle: "formal",
-      },
+        "korean": "모레는 수업이 없습니다.",
+        "vietnamese": "Ngày kia không có tiết học."
+      }
+    ],
+    "alternateTypes": [
+      "adverb"
     ],
-    collocations: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "화요일 아침",
-        vietnamese: "sáng thứ ba",
+        "word": "그저께",
+        "meaning": "hôm kia",
+        "id": "VL-04-005",
+        "relation": "same-topic"
       },
       {
-        korean: "매주 화요일",
-        vietnamese: "mỗi thứ ba",
+        "word": "내일",
+        "meaning": "ngày mai",
+        "id": "VL-04-010",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Viết liền 화요일; khi nói thời điểm có thể dùng 화요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
+        "word": "어제",
+        "meaning": "hôm qua",
+        "id": "VL-04-033",
+        "relation": "same-topic"
       },
+      {
+        "word": "오늘",
+        "meaning": "hôm nay",
+        "id": "VL-04-034",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-018",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Tên ngày thứ ba trong tuần.",
-      "Viết liền 화요일; khi nói thời điểm có thể dùng 화요일에. Hỏi thứ bằng 무슨 요일, không dùng 몇 일.",
+    "order": 18,
+    "word": "목요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ năm"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "오늘은 화요일입니다.",
+        "korean": "오늘은 목요일입니다.",
+        "vietnamese": "Hôm nay là thứ năm."
       },
+      {
+        "korean": "목요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào thứ năm."
+      }
     ],
-    searchKeywords: ["화요일", "thứ ba", "火曜日"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "금요일",
-        meaning: "thứ sáu",
-        id: "VL-04-007",
-        relation: "same-topic",
+        "word": "금요일",
+        "meaning": "thứ sáu",
+        "id": "VL-04-007",
+        "relation": "same-topic"
       },
       {
-        word: "목요일",
-        meaning: "thứ năm",
-        id: "VL-04-018",
-        relation: "same-topic",
+        "word": "수요일",
+        "meaning": "thứ tư",
+        "id": "VL-04-025",
+        "relation": "same-topic"
       },
       {
-        word: "수요일",
-        meaning: "thứ tư",
-        id: "VL-04-025",
-        relation: "same-topic",
+        "word": "월요일",
+        "meaning": "thứ hai",
+        "id": "VL-04-038",
+        "relation": "same-topic"
       },
       {
-        word: "월요일",
-        meaning: "thứ hai",
-        id: "VL-04-038",
-        relation: "same-topic",
+        "word": "일요일",
+        "meaning": "chủ nhật",
+        "id": "VL-04-043",
+        "relation": "same-topic"
       },
       {
-        word: "일요일",
-        meaning: "chủ nhật",
-        id: "VL-04-043",
-        relation: "same-topic",
+        "word": "토요일",
+        "meaning": "thứ bảy",
+        "id": "VL-04-055",
+        "relation": "same-topic"
       },
       {
-        word: "토요일",
-        meaning: "thứ bảy",
-        id: "VL-04-055",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
+        "word": "화요일",
+        "meaning": "thứ ba",
+        "id": "VL-04-059",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-060",
-    lesson: 4,
-    lessons: [4],
-    order: 60,
-    level: "beginner-1",
-    word: "휴가",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["kỳ nghỉ phép"],
-    summary: "Kỳ nghỉ phép",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["휴가"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 66,
-        meaning: "kỳ nghỉ phép",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-019",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 19,
+    "word": "방학",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "kỳ nghỉ học"
+    ],
+    "examples": [
+      {
+        "korean": "방학에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào kỳ nghỉ học."
       },
-    },
-    description: [
-      "Khoảng thời gian nghỉ khỏi công việc hoặc nghĩa vụ thường ngày.",
-      "휴가 là nghỉ phép/kỳ nghỉ; 방학 là kỳ nghỉ học; 휴일 là ngày nghỉ.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "休暇",
-      origin: "Sino-Korean",
+      {
+        "korean": "방학이 시작됩니다.",
+        "vietnamese": "Kỳ nghỉ học bắt đầu."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "kỳ nghỉ phép",
-        explanation: "Khoảng thời gian nghỉ khỏi công việc hoặc nghĩa vụ thường ngày.",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "휴가를 갑니다.",
-        vietnamese: "Tôi đi nghỉ phép.",
-        speechStyle: "formal",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        korean: "휴가를 냅니다.",
-        vietnamese: "Tôi xin nghỉ phép.",
-        speechStyle: "formal",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "여름 휴가",
-        vietnamese: "kỳ nghỉ hè của người đi làm",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        korean: "휴가를 보내다",
-        vietnamese: "trải qua kỳ nghỉ",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "휴가 là nghỉ phép/kỳ nghỉ; 방학 là kỳ nghỉ học; 휴일 là ngày nghỉ.",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
+      {
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-020",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Khoảng thời gian nghỉ khỏi công việc hoặc nghĩa vụ thường ngày.",
-      "휴가 là nghỉ phép/kỳ nghỉ; 방학 là kỳ nghỉ học; 휴일 là ngày nghỉ.",
+    "order": 20,
+    "word": "사월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 4"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "휴가를 갑니다.",
+        "korean": "사월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 4."
       },
+      {
+        "korean": "생일은 사월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 4."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    searchKeywords: ["휴가", "kỳ nghỉ phép", "休暇"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공휴일",
-        meaning: "ngày nghỉ lễ chính thức",
-        id: "VL-04-003",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "명절",
-        meaning: "dịp lễ truyền thống",
-        id: "VL-04-016",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "설날",
-        meaning: "Tết âm lịch",
-        id: "VL-04-024",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "주말",
-        meaning: "cuối tuần",
-        id: "VL-04-047",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "주중",
-        meaning: "trong tuần",
-        id: "VL-04-048",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "크리스마스",
-        meaning: "Giáng sinh",
-        id: "VL-04-054",
-        relation: "same-topic",
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
       },
       {
-        word: "평일",
-        meaning: "ngày thường",
-        id: "VL-04-057",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-003"],
-    grammarProperties: null,
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-061",
-    lesson: 4,
-    lessons: [4],
-    order: 61,
-    level: "beginner-1",
-    word: "공",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["0 (đọc số điện thoại)"],
-    summary: "0 (đọc số điện thoại)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["공"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 67,
-        meaning: "0 (đọc số điện thoại)",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 0.",
-      "공 thường dùng khi đọc từng chữ số điện thoại; 영 thường dùng cho giá trị số 0, chẳng hạn nhiệt độ.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "空",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "0 (đọc số điện thoại)",
-        explanation: "Số Hán Hàn biểu thị giá trị 0.",
-      },
+    "id": "VL-04-021",
+    "lesson": 4,
+    "lessons": [
+      4,
+      6
     ],
-    examples: [
-      {
-        korean: "전화번호의 0은 공으로 읽습니다.",
-        vietnamese: "Số 0 trong số điện thoại được đọc là 공.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "010은 공일공으로 읽습니다.",
-        vietnamese: "010 được đọc là 공일공.",
-        speechStyle: "formal",
-      },
+    "order": 21,
+    "word": "산",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "núi"
     ],
-    collocations: [
+    "examples": [
       {
-        korean: "공일공",
-        vietnamese: "010",
+        "korean": "산에 갑니다.",
+        "vietnamese": "Tôi đi lên núi."
       },
       {
-        korean: "공이",
-        vietnamese: "02",
-      },
+        "korean": "산에서 사진을 찍습니다.",
+        "vietnamese": "Tôi chụp ảnh trên núi."
+      }
     ],
-    notes: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "공 thường dùng khi đọc từng chữ số điện thoại; 영 thường dùng cho giá trị số 0, chẳng hạn nhiệt độ.",
+        "word": "등산",
+        "meaning": "việc leo núi",
+        "id": "VL-04-015",
+        "relation": "same-topic"
       },
+      {
+        "word": "구경하다",
+        "meaning": "tham quan",
+        "id": "VL-04-081",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-022",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 0.",
-      "공 thường dùng khi đọc từng chữ số điện thoại; 영 thường dùng cho giá trị số 0, chẳng hạn nhiệt độ.",
+    "order": 22,
+    "word": "삼월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 3"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "전화번호의 0은 공으로 읽습니다.",
+        "korean": "삼월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 3."
       },
+      {
+        "korean": "생일은 삼월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 3."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    searchKeywords: ["공", "0 (đọc số điện thoại)", "空"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-062",
-    lesson: 4,
-    lessons: [4],
-    order: 62,
-    level: "beginner-1",
-    word: "구",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["9"],
-    summary: "9",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["구"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 68,
-        meaning: "9",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Số Hán Hàn biểu thị giá trị 9.", "구 là số Hán Hàn 9; 아홉 là số thuần Hàn 9."],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "九",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "9",
-        explanation: "Số Hán Hàn biểu thị giá trị 9.",
-      },
+    "id": "VL-04-023",
+    "lesson": 4,
+    "lessons": [
+      4,
+      13
     ],
-    examples: [
-      {
-        korean: "구월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch tháng 9.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "구천 원입니다.",
-        vietnamese: "Giá là 9.000 won.",
-        speechStyle: "formal",
-      },
+    "order": 23,
+    "word": "생일 파티",
+    "type": "noun",
+    "typeLabel": "Cụm danh từ",
+    "meaning": [
+      "tiệc sinh nhật"
     ],
-    collocations: [
+    "examples": [
       {
-        korean: "구월",
-        vietnamese: "tháng 9",
+        "korean": "친구의 생일 파티에 갑니다.",
+        "vietnamese": "Tôi đến tiệc sinh nhật bạn."
       },
       {
-        korean: "구천 원",
-        vietnamese: "9.000 won",
-      },
+        "korean": "오늘 생일 파티를 합니다.",
+        "vietnamese": "Hôm nay tổ chức tiệc sinh nhật."
+      }
     ],
-    notes: [
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "구 là số Hán Hàn 9; 아홉 là số thuần Hàn 9.",
-      },
+        "word": "파티를 하다",
+        "meaning": "tổ chức tiệc",
+        "id": "VL-04-086",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-024",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 24,
+    "word": "설날",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "Tết âm lịch"
     ],
-    keyTakeaways: ["Số Hán Hàn biểu thị giá trị 9.", "구 là số Hán Hàn 9; 아홉 là số thuần Hàn 9."],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "구월에 여행을 갑니다.",
+        "korean": "설날에 가족을 만납니다.",
+        "vietnamese": "Tôi gặp gia đình vào Tết âm lịch."
       },
+      {
+        "korean": "설날에 떡국을 먹습니다.",
+        "vietnamese": "Vào Tết âm lịch, tôi ăn canh bánh gạo."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    searchKeywords: ["구", "9", "九"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-063",
-    lesson: 4,
-    lessons: [4],
-    order: 63,
-    level: "beginner-1",
-    word: "만",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["10000"],
-    summary: "10000",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["만"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 69,
-        meaning: "10000",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 10.000.",
-      "Hệ số Hán Hàn nhóm theo 만 (10.000), không phải 1.000; 100.000 là 십만.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "萬",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "10000",
-        explanation: "Số Hán Hàn biểu thị giá trị 10.000.",
-      },
+    "id": "VL-04-025",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    examples: [
-      {
-        korean: "이만 원입니다.",
-        vietnamese: "Giá là 20.000 won.",
-        speechStyle: "formal",
-      },
-      {
-        korean: "책이 만 원입니다.",
-        vietnamese: "Cuốn sách giá 10.000 won.",
-        speechStyle: "formal",
-      },
+    "order": 25,
+    "word": "수요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ tư"
     ],
-    collocations: [
-      {
-        korean: "만 원",
-        vietnamese: "10.000 won",
-      },
+    "examples": [
       {
-        korean: "삼만 원",
-        vietnamese: "30.000 won",
+        "korean": "오늘은 수요일입니다.",
+        "vietnamese": "Hôm nay là thứ tư."
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Hệ số Hán Hàn nhóm theo 만 (10.000), không phải 1.000; 100.000 là 십만.",
-      },
-    ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 10.000.",
-      "Hệ số Hán Hàn nhóm theo 만 (10.000), không phải 1.000; 100.000 là 십만.",
+        "korean": "수요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào thứ tư."
+      }
     ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이만 원입니다.",
-      },
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    searchKeywords: ["만", "10000", "萬"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
-      },
-      {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
-      },
+    "relatedWords": [
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "금요일",
+        "meaning": "thứ sáu",
+        "id": "VL-04-007",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "목요일",
+        "meaning": "thứ năm",
+        "id": "VL-04-018",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "월요일",
+        "meaning": "thứ hai",
+        "id": "VL-04-038",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "word": "일요일",
+        "meaning": "chủ nhật",
+        "id": "VL-04-043",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
+        "word": "토요일",
+        "meaning": "thứ bảy",
+        "id": "VL-04-055",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [
       {
-        wrong: "십만 = 10.000",
-        correct: "만 = 10.000",
-        reason: "십만 là 100.000.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "화요일",
+        "meaning": "thứ ba",
+        "id": "VL-04-059",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-064",
-    lesson: 4,
-    lessons: [4],
-    order: 64,
-    level: "beginner-1",
-    word: "백",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["100"],
-    summary: "100",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["백"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 70,
-        meaning: "100",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 100.",
-      "100 thường đọc 백, không cần 일 ở đầu; 105 là 백오.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "百",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "100",
-        explanation: "Số Hán Hàn biểu thị giá trị 100.",
-      },
+    "id": "VL-04-026",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    examples: [
+    "order": 26,
+    "word": "숙제",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bài tập về nhà"
+    ],
+    "examples": [
       {
-        korean: "백 원입니다.",
-        vietnamese: "Giá là 100 won.",
-        speechStyle: "formal",
+        "korean": "숙제를 합니다.",
+        "vietnamese": "Tôi làm bài tập về nhà."
       },
       {
-        korean: "이백 원입니다.",
-        vietnamese: "Giá là 200 won.",
-        speechStyle: "formal",
-      },
+        "korean": "숙제를 냅니다.",
+        "vietnamese": "Tôi nộp bài tập về nhà."
+      }
     ],
-    collocations: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "백 원",
-        vietnamese: "100 won",
+        "word": "강사",
+        "meaning": "giảng viên",
+        "id": "VL-04-001",
+        "relation": "same-topic"
       },
       {
-        korean: "삼백 원",
-        vietnamese: "300 won",
+        "word": "계획표",
+        "meaning": "bảng kế hoạch",
+        "id": "VL-04-002",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "100 thường đọc 백, không cần 일 ở đầu; 105 là 백오.",
+        "word": "시험",
+        "meaning": "kỳ thi",
+        "id": "VL-04-028",
+        "relation": "same-topic"
       },
+      {
+        "word": "졸업하다",
+        "meaning": "tốt nghiệp",
+        "id": "VL-04-082",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-027",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 100.",
-      "100 thường đọc 백, không cần 일 ở đầu; 105 là 백오.",
+    "order": 27,
+    "word": "시월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 10"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "백 원입니다.",
+        "korean": "시월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 10."
       },
+      {
+        "korean": "생일은 시월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 10."
+      }
     ],
-    searchKeywords: ["백", "100", "百"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-065",
-    lesson: 4,
-    lessons: [4],
-    order: 65,
-    level: "beginner-1",
-    word: "사",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["4"],
-    summary: "4",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["사"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 71,
-        meaning: "4",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Số Hán Hàn biểu thị giá trị 4.", "사 là 4 Hán Hàn; 넷/네 là số thuần Hàn."],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "四",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "4",
-        explanation: "Số Hán Hàn biểu thị giá trị 4.",
-      },
+    "id": "VL-04-028",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    examples: [
+    "order": 28,
+    "word": "시험",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "kỳ thi"
+    ],
+    "examples": [
       {
-        korean: "사월에 시험이 있습니다.",
-        vietnamese: "Tháng 4 có kỳ thi.",
-        speechStyle: "formal",
+        "korean": "내일 시험이 있습니다.",
+        "vietnamese": "Ngày mai có kỳ thi."
       },
       {
-        korean: "사천 원입니다.",
-        vietnamese: "Giá là 4.000 won.",
-        speechStyle: "formal",
-      },
+        "korean": "시험을 봅니다.",
+        "vietnamese": "Tôi làm bài thi."
+      }
     ],
-    collocations: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "사월",
-        vietnamese: "tháng 4",
+        "word": "강사",
+        "meaning": "giảng viên",
+        "id": "VL-04-001",
+        "relation": "same-topic"
       },
       {
-        korean: "사 층",
-        vietnamese: "tầng 4",
+        "word": "계획표",
+        "meaning": "bảng kế hoạch",
+        "id": "VL-04-002",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "사 là 4 Hán Hàn; 넷/네 là số thuần Hàn.",
+        "word": "숙제",
+        "meaning": "bài tập về nhà",
+        "id": "VL-04-026",
+        "relation": "same-topic"
       },
+      {
+        "word": "졸업하다",
+        "meaning": "tốt nghiệp",
+        "id": "VL-04-082",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-029",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: ["Số Hán Hàn biểu thị giá trị 4.", "사 là 4 Hán Hàn; 넷/네 là số thuần Hàn."],
-    memoryTips: [
+    "order": 29,
+    "word": "십이월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 12"
+    ],
+    "examples": [
       {
-        type: "sentence",
-        content: "사월에 시험이 있습니다.",
+        "korean": "십이월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 12."
       },
+      {
+        "korean": "생일은 십이월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 12."
+      }
     ],
-    searchKeywords: ["사", "4", "四"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-066",
-    lesson: 4,
-    lessons: [4],
-    order: 66,
-    level: "beginner-1",
-    word: "삼",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["3"],
-    summary: "3",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["삼"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 72,
-        meaning: "3",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-030",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 30,
+    "word": "십일월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 11"
+    ],
+    "examples": [
+      {
+        "korean": "십일월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 11."
       },
-    },
-    description: ["Số Hán Hàn biểu thị giá trị 3.", "삼 là 3 Hán Hàn; 셋/세 là số thuần Hàn."],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "三",
-      origin: "Sino-Korean",
+      {
+        "korean": "생일은 십일월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 11."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "3",
-        explanation: "Số Hán Hàn biểu thị giá trị 3.",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "삼월에 학교에 갑니다.",
-        vietnamese: "Tôi đi học vào tháng 3.",
-        speechStyle: "formal",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        korean: "삼천 원입니다.",
-        vietnamese: "Giá là 3.000 won.",
-        speechStyle: "formal",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "삼월",
-        vietnamese: "tháng 3",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        korean: "삼천 원",
-        vietnamese: "3.000 won",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "삼 là 3 Hán Hàn; 셋/세 là số thuần Hàn.",
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
       },
+      {
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-031",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: ["Số Hán Hàn biểu thị giá trị 3.", "삼 là 3 Hán Hàn; 셋/세 là số thuần Hàn."],
-    memoryTips: [
+    "order": 31,
+    "word": "아르바이트",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "việc làm thêm"
+    ],
+    "examples": [
       {
-        type: "sentence",
-        content: "삼월에 학교에 갑니다.",
+        "korean": "주말에 아르바이트를 합니다.",
+        "vietnamese": "Tôi làm thêm vào cuối tuần."
       },
+      {
+        "korean": "아르바이트를 구합니다.",
+        "vietnamese": "Tôi tìm việc làm thêm."
+      }
     ],
-    searchKeywords: ["삼", "3", "三"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
-      },
+        "word": "회의하다",
+        "meaning": "họp",
+        "id": "VL-04-083",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-032",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 32,
+    "word": "안내",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hướng dẫn"
+    ],
+    "examples": [
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "korean": "안내를 받습니다.",
+        "vietnamese": "Tôi được hướng dẫn."
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
-      },
+        "korean": "학교 안내를 읽습니다.",
+        "vietnamese": "Tôi đọc thông tin hướng dẫn về trường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-04-033",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 33,
+    "word": "어제",
+    "type": "noun",
+    "typeLabel": "Danh từ / trạng từ",
+    "meaning": [
+      "hôm qua"
+    ],
+    "examples": [
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "korean": "어제 학교에 갔습니다.",
+        "vietnamese": "Hôm qua tôi đã đến trường."
       },
+      {
+        "korean": "어제는 비가 왔습니다.",
+        "vietnamese": "Hôm qua trời mưa."
+      }
+    ],
+    "alternateTypes": [
+      "adverb"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-06-041"
+    ],
+    "relatedWords": [
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "그저께",
+        "meaning": "hôm kia",
+        "id": "VL-04-005",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "word": "내일",
+        "meaning": "ngày mai",
+        "id": "VL-04-010",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
+        "word": "모레",
+        "meaning": "ngày kia",
+        "id": "VL-04-017",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+      {
+        "word": "오늘",
+        "meaning": "hôm nay",
+        "id": "VL-04-034",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-067",
-    lesson: 4,
-    lessons: [4],
-    order: 67,
-    level: "beginner-1",
-    word: "십",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["10"],
-    summary: "10",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["십"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 73,
-        meaning: "10",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 10.",
-      "10 là 십; 11 là 십일, 20 là 이십. Riêng tháng 10 đọc 시월.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "十",
-      origin: "Sino-Korean",
-    },
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "10",
-        explanation: "Số Hán Hàn biểu thị giá trị 10.",
-      },
+    "id": "VL-04-034",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 34,
+    "word": "오늘",
+    "type": "noun",
+    "typeLabel": "Danh từ / trạng từ",
+    "meaning": [
+      "hôm nay"
     ],
-    examples: [
+    "examples": [
       {
-        korean: "십 분 기다립니다.",
-        vietnamese: "Tôi đợi 10 phút.",
-        speechStyle: "formal",
+        "korean": "오늘은 월요일입니다.",
+        "vietnamese": "Hôm nay là thứ hai."
       },
       {
-        korean: "십이월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch tháng 12.",
-        speechStyle: "formal",
-      },
+        "korean": "오늘 한국어를 공부합니다.",
+        "vietnamese": "Hôm nay tôi học tiếng Hàn."
+      }
+    ],
+    "alternateTypes": [
+      "adverb"
     ],
-    collocations: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "십 분",
-        vietnamese: "10 phút",
+        "word": "그저께",
+        "meaning": "hôm kia",
+        "id": "VL-04-005",
+        "relation": "same-topic"
       },
       {
-        korean: "십이",
-        vietnamese: "12",
+        "word": "내일",
+        "meaning": "ngày mai",
+        "id": "VL-04-010",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "10 là 십; 11 là 십일, 20 là 이십. Riêng tháng 10 đọc 시월.",
+        "word": "모레",
+        "meaning": "ngày kia",
+        "id": "VL-04-017",
+        "relation": "same-topic"
       },
+      {
+        "word": "어제",
+        "meaning": "hôm qua",
+        "id": "VL-04-033",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-035",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 10.",
-      "10 là 십; 11 là 십일, 20 là 이십. Riêng tháng 10 đọc 시월.",
+    "order": 35,
+    "word": "오월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 5"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "십 분 기다립니다.",
+        "korean": "오월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 5."
       },
+      {
+        "korean": "생일은 오월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 5."
+      }
     ],
-    searchKeywords: ["십", "10", "十"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "영",
-        meaning: "0",
-        id: "VL-04-068",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "유월",
+        "meaning": "tháng 6",
+        "id": "VL-04-039",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-068",
-    lesson: 4,
-    lessons: [4],
-    order: 68,
-    level: "beginner-1",
-    word: "영",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["0"],
-    summary: "0",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["영"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 18686,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=18686",
-        scope: "Nghĩa số 0, cách đọc 공",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 74,
-        meaning: "0",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 0.",
-      "영 là số 0 trong phép tính, điểm, nhiệt độ; 공 thường gặp khi đọc số điện thoại.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "零",
-      origin: "Sino-Korean",
-    },
-    senses: [
+    "id": "VL-04-036",
+    "lesson": 4,
+    "lessons": [
+      4,
+      10
+    ],
+    "order": 36,
+    "word": "올해",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "năm nay"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "0",
-        explanation: "Số Hán Hàn biểu thị giá trị 0.",
+        "korean": "올해 대학을 졸업합니다.",
+        "vietnamese": "Tôi tốt nghiệp đại học năm nay."
       },
+      {
+        "korean": "올해는 한국어를 공부합니다.",
+        "vietnamese": "Năm nay tôi học tiếng Hàn."
+      }
     ],
-    examples: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "오늘 기온은 영 도입니다.",
-        vietnamese: "Nhiệt độ hôm nay là 0 độ.",
-        speechStyle: "formal",
+        "word": "금년",
+        "meaning": "năm nay",
+        "id": "VL-04-006",
+        "relation": "same-topic"
       },
       {
-        korean: "점수가 영 점입니다.",
-        vietnamese: "Điểm số là 0 điểm.",
-        speechStyle: "formal",
+        "word": "내년",
+        "meaning": "năm sau",
+        "id": "VL-04-009",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "영 도",
-        vietnamese: "0 độ",
+        "word": "다음 해",
+        "meaning": "năm sau",
+        "id": "VL-04-013",
+        "relation": "same-topic"
       },
       {
-        korean: "영 점",
-        vietnamese: "0 điểm",
+        "word": "작년",
+        "meaning": "năm ngoái",
+        "id": "VL-04-045",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "영 là số 0 trong phép tính, điểm, nhiệt độ; 공 thường gặp khi đọc số điện thoại.",
-      },
+        "word": "지난해",
+        "meaning": "năm ngoái",
+        "id": "VL-04-051",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-037",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 0.",
-      "영 là số 0 trong phép tính, điểm, nhiệt độ; 공 thường gặp khi đọc số điện thoại.",
+    "order": 37,
+    "word": "요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ trong tuần"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "오늘 기온은 영 도입니다.",
+        "korean": "오늘은 무슨 요일입니까?",
+        "vietnamese": "Hôm nay là thứ mấy?"
       },
+      {
+        "korean": "요일을 확인합니다.",
+        "vietnamese": "Tôi kiểm tra thứ trong tuần."
+      }
     ],
-    searchKeywords: ["영", "0", "零"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
-      },
+    "relatedWords": [
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "달력",
+        "meaning": "lịch",
+        "id": "VL-04-014",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "날짜",
+        "meaning": "ngày tháng",
+        "id": "VL-04-008",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
-      },
-      {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
-      },
+        "word": "전화번호",
+        "meaning": "số điện thoại",
+        "id": "VL-04-046",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-038",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 38,
+    "word": "월요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ hai"
+    ],
+    "examples": [
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "korean": "오늘은 월요일입니다.",
+        "vietnamese": "Hôm nay là thứ hai."
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
-      },
+        "korean": "월요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào thứ hai."
+      }
     ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-04-069",
-    lesson: 4,
-    lessons: [4],
-    order: 69,
-    level: "beginner-1",
-    word: "오",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["5"],
-    summary: "5",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["오"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 75,
-        meaning: "5",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Số Hán Hàn biểu thị giá trị 5.", "오 là 5 Hán Hàn; 다섯 là số thuần Hàn."],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "五",
-      origin: "Sino-Korean",
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "5",
-        explanation: "Số Hán Hàn biểu thị giá trị 5.",
+        "word": "금요일",
+        "meaning": "thứ sáu",
+        "id": "VL-04-007",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "오월에 소풍을 갑니다.",
-        vietnamese: "Tôi đi dã ngoại tháng 5.",
-        speechStyle: "formal",
+        "word": "목요일",
+        "meaning": "thứ năm",
+        "id": "VL-04-018",
+        "relation": "same-topic"
       },
       {
-        korean: "오 분 기다립니다.",
-        vietnamese: "Tôi đợi 5 phút.",
-        speechStyle: "formal",
+        "word": "수요일",
+        "meaning": "thứ tư",
+        "id": "VL-04-025",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "오월",
-        vietnamese: "tháng 5",
+        "word": "일요일",
+        "meaning": "chủ nhật",
+        "id": "VL-04-043",
+        "relation": "same-topic"
       },
       {
-        korean: "오 분",
-        vietnamese: "5 phút",
+        "word": "토요일",
+        "meaning": "thứ bảy",
+        "id": "VL-04-055",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "오 là 5 Hán Hàn; 다섯 là số thuần Hàn.",
-      },
+        "word": "화요일",
+        "meaning": "thứ ba",
+        "id": "VL-04-059",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-039",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 39,
+    "word": "유월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 6"
     ],
-    keyTakeaways: ["Số Hán Hàn biểu thị giá trị 5.", "오 là 5 Hán Hàn; 다섯 là số thuần Hàn."],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "오월에 소풍을 갑니다.",
+        "korean": "유월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 6."
       },
+      {
+        "korean": "생일은 유월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 6."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    searchKeywords: ["오", "5", "五"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-070",
-    lesson: 4,
-    lessons: [4],
-    order: 70,
-    level: "beginner-1",
-    word: "육",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["6"],
-    summary: "6",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["육"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 76,
-        meaning: "6",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 6.",
-      "6 là 육 nhưng tháng 6 đọc 유월. Số thuần Hàn là 여섯.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "六",
-      origin: "Sino-Korean",
-    },
-    senses: [
+    "id": "VL-04-040",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 40,
+    "word": "이번 달",
+    "type": "noun",
+    "typeLabel": "Cụm danh từ",
+    "meaning": [
+      "tháng này"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "6",
-        explanation: "Số Hán Hàn biểu thị giá trị 6.",
+        "korean": "이번 달에 시험이 있습니다.",
+        "vietnamese": "Tháng này có kỳ thi."
       },
+      {
+        "korean": "이번 달에는 바쁩니다.",
+        "vietnamese": "Tháng này tôi bận."
+      }
     ],
-    examples: [
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "육천 원입니다.",
-        vietnamese: "Giá là 6.000 won.",
-        speechStyle: "formal",
+        "word": "다음 달",
+        "meaning": "tháng sau",
+        "id": "VL-04-011",
+        "relation": "same-topic"
       },
       {
-        korean: "육 분 기다립니다.",
-        vietnamese: "Tôi đợi 6 phút.",
-        speechStyle: "formal",
-      },
+        "word": "지난달",
+        "meaning": "tháng trước",
+        "id": "VL-04-049",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-041",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 41,
+    "word": "이번 주",
+    "type": "noun",
+    "typeLabel": "Cụm danh từ",
+    "meaning": [
+      "tuần này"
     ],
-    collocations: [
+    "examples": [
       {
-        korean: "육천 원",
-        vietnamese: "6.000 won",
+        "korean": "이번 주에 수업이 있습니다.",
+        "vietnamese": "Tuần này có tiết học."
       },
       {
-        korean: "육 분",
-        vietnamese: "6 phút",
-      },
+        "korean": "이번 주 금요일에 만납니다.",
+        "vietnamese": "Chúng tôi gặp nhau thứ sáu tuần này."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    notes: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "6 là 육 nhưng tháng 6 đọc 유월. Số thuần Hàn là 여섯.",
+        "word": "다음 주",
+        "meaning": "tuần sau",
+        "id": "VL-04-012",
+        "relation": "same-topic"
       },
+      {
+        "word": "지난주",
+        "meaning": "tuần trước",
+        "id": "VL-04-050",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-042",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 6.",
-      "6 là 육 nhưng tháng 6 đọc 유월. Số thuần Hàn là 여섯.",
+    "order": 42,
+    "word": "이월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 2"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "육천 원입니다.",
+        "korean": "이월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 2."
       },
+      {
+        "korean": "생일은 이월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 2."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    searchKeywords: ["육", "6", "六"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-071",
-    lesson: 4,
-    lessons: [4],
-    order: 71,
-    level: "beginner-1",
-    word: "이",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["2"],
-    summary: "2",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["이"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 77,
-        meaning: "2",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-01-051"],
-    description: [
-      "Số Hán Hàn biểu thị giá trị 2.",
-      "이 là 2 Hán Hàn; 둘/두 là số thuần Hàn. Không nhầm với trợ từ 이.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "二",
-      origin: "Sino-Korean",
-    },
-    senses: [
+    "id": "VL-04-043",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 43,
+    "word": "일요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "chủ nhật"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "2",
-        explanation: "Số Hán Hàn biểu thị giá trị 2.",
+        "korean": "오늘은 일요일입니다.",
+        "vietnamese": "Hôm nay là chủ nhật."
       },
+      {
+        "korean": "일요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào chủ nhật."
+      }
     ],
-    examples: [
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "이월에 방학이 끝납니다.",
-        vietnamese: "Kỳ nghỉ học kết thúc vào tháng 2.",
-        speechStyle: "formal",
+        "word": "금요일",
+        "meaning": "thứ sáu",
+        "id": "VL-04-007",
+        "relation": "same-topic"
       },
       {
-        korean: "이천 원입니다.",
-        vietnamese: "Giá là 2.000 won.",
-        speechStyle: "formal",
+        "word": "목요일",
+        "meaning": "thứ năm",
+        "id": "VL-04-018",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "이월",
-        vietnamese: "tháng 2",
+        "word": "수요일",
+        "meaning": "thứ tư",
+        "id": "VL-04-025",
+        "relation": "same-topic"
       },
       {
-        korean: "이천 원",
-        vietnamese: "2.000 won",
+        "word": "월요일",
+        "meaning": "thứ hai",
+        "id": "VL-04-038",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "이 là 2 Hán Hàn; 둘/두 là số thuần Hàn. Không nhầm với trợ từ 이.",
+        "word": "토요일",
+        "meaning": "thứ bảy",
+        "id": "VL-04-055",
+        "relation": "same-topic"
       },
+      {
+        "word": "화요일",
+        "meaning": "thứ ba",
+        "id": "VL-04-059",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-044",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 2.",
-      "이 là 2 Hán Hàn; 둘/두 là số thuần Hàn. Không nhầm với trợ từ 이.",
+    "order": 44,
+    "word": "일월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 1"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "이월에 방학이 끝납니다.",
+        "korean": "일월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 1."
       },
+      {
+        "korean": "생일은 일월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 1."
+      }
     ],
-    searchKeywords: ["이", "2", "二"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-072",
-    lesson: 4,
-    lessons: [4],
-    order: 72,
-    level: "beginner-1",
-    word: "천",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["1000"],
-    summary: "1000",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["천"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 78,
-        meaning: "1000",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-045",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 45,
+    "word": "작년",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "năm ngoái"
+    ],
+    "examples": [
+      {
+        "korean": "작년에 한국어를 배웠습니다.",
+        "vietnamese": "Năm ngoái tôi học tiếng Hàn."
       },
-    },
-    description: ["Số Hán Hàn biểu thị giá trị 1.000.", "1.000 thường đọc 천; 10.000 là 만."],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "千",
-      origin: "Sino-Korean",
+      {
+        "korean": "작년에는 학생이었습니다.",
+        "vietnamese": "Năm ngoái tôi là học sinh/sinh viên."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "1000",
-        explanation: "Số Hán Hàn biểu thị giá trị 1.000.",
+        "word": "금년",
+        "meaning": "năm nay",
+        "id": "VL-04-006",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "천 원입니다.",
-        vietnamese: "Giá là 1.000 won.",
-        speechStyle: "formal",
+        "word": "내년",
+        "meaning": "năm sau",
+        "id": "VL-04-009",
+        "relation": "same-topic"
       },
       {
-        korean: "삼천 원입니다.",
-        vietnamese: "Giá là 3.000 won.",
-        speechStyle: "formal",
+        "word": "다음 해",
+        "meaning": "năm sau",
+        "id": "VL-04-013",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "천 원",
-        vietnamese: "1.000 won",
+        "word": "올해",
+        "meaning": "năm nay",
+        "id": "VL-04-036",
+        "relation": "same-topic"
       },
+      {
+        "word": "지난해",
+        "meaning": "năm ngoái",
+        "id": "VL-04-051",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-046",
+    "lesson": 4,
+    "lessons": [
+      4,
+      12
+    ],
+    "order": 46,
+    "word": "전화번호",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "số điện thoại"
+    ],
+    "examples": [
       {
-        korean: "오천 원",
-        vietnamese: "5.000 won",
+        "korean": "전화번호가 어떻게 됩니까?",
+        "vietnamese": "Số điện thoại của bạn là bao nhiêu?"
       },
+      {
+        "korean": "전화번호를 적습니다.",
+        "vietnamese": "Tôi ghi số điện thoại."
+      }
     ],
-    notes: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "달력",
+        "meaning": "lịch",
+        "id": "VL-04-014",
+        "relation": "same-topic"
+      },
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "1.000 thường đọc 천; 10.000 là 만.",
+        "word": "날짜",
+        "meaning": "ngày tháng",
+        "id": "VL-04-008",
+        "relation": "same-topic"
       },
+      {
+        "word": "요일",
+        "meaning": "thứ trong tuần",
+        "id": "VL-04-037",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-047",
+    "lesson": 4,
+    "lessons": [
+      4,
+      6,
+      8
     ],
-    keyTakeaways: ["Số Hán Hàn biểu thị giá trị 1.000.", "1.000 thường đọc 천; 10.000 là 만."],
-    memoryTips: [
+    "order": 47,
+    "word": "주말",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cuối tuần"
+    ],
+    "examples": [
       {
-        type: "sentence",
-        content: "천 원입니다.",
+        "korean": "주말에 쉽니다.",
+        "vietnamese": "Tôi nghỉ cuối tuần."
       },
+      {
+        "korean": "주말에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào cuối tuần."
+      }
     ],
-    searchKeywords: ["천", "1000", "千"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-073",
-    lesson: 4,
-    lessons: [4],
-    order: 73,
-    level: "beginner-1",
-    word: "칠",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["7"],
-    summary: "7",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["칠"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 79,
-        meaning: "7",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-048",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 48,
+    "word": "주중",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "trong tuần"
+    ],
+    "examples": [
+      {
+        "korean": "주중에는 학교에 갑니다.",
+        "vietnamese": "Trong tuần tôi đi học."
       },
-    },
-    description: ["Số Hán Hàn biểu thị giá trị 7.", "칠 là 7 Hán Hàn; 일곱 là số thuần Hàn."],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "七",
-      origin: "Sino-Korean",
+      {
+        "korean": "주중에 만납시다.",
+        "vietnamese": "Chúng ta gặp nhau trong tuần nhé."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "7",
-        explanation: "Số Hán Hàn biểu thị giá trị 7.",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "칠월에 방학이 시작됩니다.",
-        vietnamese: "Kỳ nghỉ học bắt đầu vào tháng 7.",
-        speechStyle: "formal",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        korean: "칠 분 기다립니다.",
-        vietnamese: "Tôi đợi 7 phút.",
-        speechStyle: "formal",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "칠월",
-        vietnamese: "tháng 7",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        korean: "칠 분",
-        vietnamese: "7 phút",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "칠 là 7 Hán Hàn; 일곱 là số thuần Hàn.",
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
       },
+      {
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-049",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: ["Số Hán Hàn biểu thị giá trị 7.", "칠 là 7 Hán Hàn; 일곱 là số thuần Hàn."],
-    memoryTips: [
+    "order": 49,
+    "word": "지난달",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng trước"
+    ],
+    "examples": [
       {
-        type: "sentence",
-        content: "칠월에 방학이 시작됩니다.",
+        "korean": "지난달에 여행을 갔습니다.",
+        "vietnamese": "Tháng trước tôi đã đi du lịch."
       },
+      {
+        "korean": "지난달에는 바빴습니다.",
+        "vietnamese": "Tháng trước tôi bận."
+      }
     ],
-    searchKeywords: ["칠", "7", "七"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
-      },
+    "relatedWords": [
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "다음 달",
+        "meaning": "tháng sau",
+        "id": "VL-04-011",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
-      },
+        "word": "이번 달",
+        "meaning": "tháng này",
+        "id": "VL-04-040",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-050",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 50,
+    "word": "지난주",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tuần trước"
+    ],
+    "examples": [
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "korean": "지난주에 도서관에 갔습니다.",
+        "vietnamese": "Tuần trước tôi đã đến thư viện."
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
-      },
+        "korean": "지난주 친구를 만났습니다.",
+        "vietnamese": "Tuần trước tôi đã gặp bạn."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "다음 주",
+        "meaning": "tuần sau",
+        "id": "VL-04-012",
+        "relation": "same-topic"
       },
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+        "word": "이번 주",
+        "meaning": "tuần này",
+        "id": "VL-04-041",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-074",
-    lesson: 4,
-    lessons: [4],
-    order: 74,
-    level: "beginner-1",
-    word: "팔",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["8"],
-    summary: "8",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["팔"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 80,
-        meaning: "8",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Số Hán Hàn biểu thị giá trị 8.",
-      "팔 là 8 Hán Hàn; 여덟 là số thuần Hàn. 팔 cũng là danh từ cánh tay trong mục từ khác.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "八",
-      origin: "Sino-Korean",
-    },
-    senses: [
+    "id": "VL-04-051",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 51,
+    "word": "지난해",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "năm ngoái"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "8",
-        explanation: "Số Hán Hàn biểu thị giá trị 8.",
+        "korean": "지난해에 한국어를 배웠습니다.",
+        "vietnamese": "Năm ngoái tôi học tiếng Hàn."
       },
+      {
+        "korean": "지난해에는 여행을 많이 했습니다.",
+        "vietnamese": "Năm ngoái tôi đi du lịch nhiều."
+      }
     ],
-    examples: [
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "팔월에 여행을 갑니다.",
-        vietnamese: "Tôi đi du lịch tháng 8.",
-        speechStyle: "formal",
+        "word": "금년",
+        "meaning": "năm nay",
+        "id": "VL-04-006",
+        "relation": "same-topic"
       },
       {
-        korean: "팔천 원입니다.",
-        vietnamese: "Giá là 8.000 won.",
-        speechStyle: "formal",
+        "word": "내년",
+        "meaning": "năm sau",
+        "id": "VL-04-009",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "팔월",
-        vietnamese: "tháng 8",
+        "word": "다음 해",
+        "meaning": "năm sau",
+        "id": "VL-04-013",
+        "relation": "same-topic"
       },
       {
-        korean: "팔천 원",
-        vietnamese: "8.000 won",
+        "word": "올해",
+        "meaning": "năm nay",
+        "id": "VL-04-036",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "팔 là 8 Hán Hàn; 여덟 là số thuần Hàn. 팔 cũng là danh từ cánh tay trong mục từ khác.",
-      },
+        "word": "작년",
+        "meaning": "năm ngoái",
+        "id": "VL-04-045",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-052",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Số Hán Hàn biểu thị giá trị 8.",
-      "팔 là 8 Hán Hàn; 여덟 là số thuần Hàn. 팔 cũng là danh từ cánh tay trong mục từ khác.",
+    "order": 52,
+    "word": "칠월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 7"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "팔월에 여행을 갑니다.",
+        "korean": "칠월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 7."
       },
+      {
+        "korean": "생일은 칠월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 7."
+      }
     ],
-    searchKeywords: ["팔", "8", "八"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "공",
-        meaning: "0 (đọc số điện thoại)",
-        id: "VL-04-061",
-        relation: "same-topic",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
       {
-        word: "구",
-        meaning: "9",
-        id: "VL-04-062",
-        relation: "same-topic",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        word: "만",
-        meaning: "10000",
-        id: "VL-04-063",
-        relation: "same-topic",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
       {
-        word: "백",
-        meaning: "100",
-        id: "VL-04-064",
-        relation: "same-topic",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        word: "사",
-        meaning: "4",
-        id: "VL-04-065",
-        relation: "same-topic",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
       {
-        word: "삼",
-        meaning: "3",
-        id: "VL-04-066",
-        relation: "same-topic",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
+      {
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-053",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 53,
+    "word": "커피숍",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "quán cà phê"
+    ],
+    "examples": [
       {
-        word: "십",
-        meaning: "10",
-        id: "VL-04-067",
-        relation: "same-topic",
+        "korean": "커피숍에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn ở quán cà phê."
       },
+      {
+        "korean": "커피숍에 갑니다.",
+        "vietnamese": "Tôi đi đến quán cà phê."
+      }
     ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-04-075",
-    lesson: 4,
-    lessons: [4],
-    order: 75,
-    level: "beginner-1",
-    word: "년",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["năm"],
-    summary: "Năm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["년"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=5683&mn_id=182",
-        scope: "Khoảng cách giữa số và danh từ đơn vị",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 81,
-        meaning: "năm",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-054",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 54,
+    "word": "크리스마스",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "Giáng sinh"
+    ],
+    "examples": [
+      {
+        "korean": "크리스마스는 12월 25일입니다.",
+        "vietnamese": "Giáng sinh là ngày 25 tháng 12."
       },
-    },
-    description: [
-      "Đơn vị năm, dùng trong năm lịch hoặc thời lượng.",
-      "Dùng số Hán Hàn. Có thể viết liền chữ số Ả Rập và đơn vị (2026년); với thời lượng viết bằng chữ Hàn nên tách 이 년.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "年",
-      origin: "Sino-Korean",
+      {
+        "korean": "크리스마스에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào Giáng sinh."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "năm",
-        explanation: "Đơn vị năm, dùng trong năm lịch hoặc thời lượng.",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "2026년에 졸업합니다.",
-        vietnamese: "Tôi tốt nghiệp năm 2026.",
-        speechStyle: "formal",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        korean: "한국어를 이 년 동안 공부합니다.",
-        vietnamese: "Tôi học tiếng Hàn trong hai năm.",
-        speechStyle: "formal",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "2026년",
-        vietnamese: "năm 2026",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        korean: "이 년 동안",
-        vietnamese: "trong hai năm",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Dùng số Hán Hàn. Có thể viết liền chữ số Ả Rập và đơn vị (2026년); với thời lượng viết bằng chữ Hàn nên tách 이 년.",
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
       },
+      {
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-055",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Đơn vị năm, dùng trong năm lịch hoặc thời lượng.",
-      "Dùng số Hán Hàn. Có thể viết liền chữ số Ả Rập và đơn vị (2026년); với thời lượng viết bằng chữ Hàn nên tách 이 년.",
+    "order": 55,
+    "word": "토요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ bảy"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "2026년에 졸업합니다.",
+        "korean": "오늘은 토요일입니다.",
+        "vietnamese": "Hôm nay là thứ bảy."
       },
+      {
+        "korean": "토요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào thứ bảy."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    searchKeywords: ["년", "năm", "年"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "시",
-        meaning: "giờ",
-        id: "VL-04-076",
-        relation: "same-topic",
+        "word": "금요일",
+        "meaning": "thứ sáu",
+        "id": "VL-04-007",
+        "relation": "same-topic"
       },
       {
-        word: "월",
-        meaning: "tháng",
-        id: "VL-04-077",
-        relation: "same-topic",
+        "word": "목요일",
+        "meaning": "thứ năm",
+        "id": "VL-04-018",
+        "relation": "same-topic"
       },
       {
-        word: "층",
-        meaning: "tầng",
-        id: "VL-04-078",
-        relation: "same-topic",
+        "word": "수요일",
+        "meaning": "thứ tư",
+        "id": "VL-04-025",
+        "relation": "same-topic"
       },
       {
-        word: "호",
-        meaning: "số hiệu phòng",
-        id: "VL-04-079",
-        relation: "same-topic",
+        "word": "월요일",
+        "meaning": "thứ hai",
+        "id": "VL-04-038",
+        "relation": "same-topic"
       },
       {
-        word: "일",
-        meaning: "ngày; 1 (Hán Hàn)",
-        id: "VL-04-080",
-        relation: "same-topic",
+        "word": "일요일",
+        "meaning": "chủ nhật",
+        "id": "VL-04-043",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
+      {
+        "word": "화요일",
+        "meaning": "thứ ba",
+        "id": "VL-04-059",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-076",
-    lesson: 4,
-    lessons: [4, 5],
-    order: 76,
-    level: "beginner-1",
-    word: "시",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["giờ"],
-    summary: "Giờ",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=5683&mn_id=182",
-        scope: "Khoảng cách giữa số và danh từ đơn vị",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 82,
-        meaning: "giờ",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 62,
-        meaning: "giờ",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-056",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 56,
+    "word": "팔월",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tháng 8"
+    ],
+    "examples": [
+      {
+        "korean": "팔월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch vào tháng 8."
       },
-    },
-    description: [
-      "Đơn vị chỉ giờ trên đồng hồ.",
-      "Giờ trong cách nói thông thường dùng số thuần Hàn (한 시, 두 시, 세 시, 네 시); phút dùng số Hán Hàn. 시 chỉ giờ, 시간 chỉ khoảng thời gian.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "時",
-      origin: "Sino-Korean",
+      {
+        "korean": "생일은 팔월입니다.",
+        "vietnamese": "Sinh nhật của tôi vào tháng 8."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "giờ",
-        explanation: "Đơn vị chỉ giờ trên đồng hồ.",
+        "word": "구월",
+        "meaning": "tháng 9",
+        "id": "VL-04-004",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "일곱 시에 일어납니다.",
-        vietnamese: "Tôi thức dậy lúc 7 giờ.",
-        speechStyle: "formal",
+        "word": "사월",
+        "meaning": "tháng 4",
+        "id": "VL-04-020",
+        "relation": "same-topic"
       },
       {
-        korean: "지금은 두 시입니다.",
-        vietnamese: "Bây giờ là 2 giờ.",
-        speechStyle: "formal",
+        "word": "삼월",
+        "meaning": "tháng 3",
+        "id": "VL-04-022",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "한 시",
-        vietnamese: "1 giờ",
+        "word": "시월",
+        "meaning": "tháng 10",
+        "id": "VL-04-027",
+        "relation": "same-topic"
       },
       {
-        korean: "세 시 반",
-        vietnamese: "3 giờ rưỡi",
+        "word": "십이월",
+        "meaning": "tháng 12",
+        "id": "VL-04-029",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Giờ trong cách nói thông thường dùng số thuần Hàn (한 시, 두 시, 세 시, 네 시); phút dùng số Hán Hàn. 시 chỉ giờ, 시간 chỉ khoảng thời gian.",
+        "word": "십일월",
+        "meaning": "tháng 11",
+        "id": "VL-04-030",
+        "relation": "same-topic"
       },
+      {
+        "word": "오월",
+        "meaning": "tháng 5",
+        "id": "VL-04-035",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-057",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Đơn vị chỉ giờ trên đồng hồ.",
-      "Giờ trong cách nói thông thường dùng số thuần Hàn (한 시, 두 시, 세 시, 네 시); phút dùng số Hán Hàn. 시 chỉ giờ, 시간 chỉ khoảng thời gian.",
+    "order": 57,
+    "word": "평일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ngày thường"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "일곱 시에 일어납니다.",
+        "korean": "평일에 일합니다.",
+        "vietnamese": "Tôi làm việc vào ngày thường."
       },
+      {
+        "korean": "평일에는 사람이 적습니다.",
+        "vietnamese": "Ngày thường ít người."
+      }
     ],
-    searchKeywords: ["시", "giờ", "時"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "년",
-        meaning: "năm",
-        id: "VL-04-075",
-        relation: "same-topic",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
       {
-        word: "월",
-        meaning: "tháng",
-        id: "VL-04-077",
-        relation: "same-topic",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        word: "층",
-        meaning: "tầng",
-        id: "VL-04-078",
-        relation: "same-topic",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
       {
-        word: "호",
-        meaning: "số hiệu phòng",
-        id: "VL-04-079",
-        relation: "same-topic",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        word: "일",
-        meaning: "ngày; 1 (Hán Hàn)",
-        id: "VL-04-080",
-        relation: "same-topic",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [
       {
-        wrong: "일곱 시 오 분 = 7 giờ 50 phút",
-        correct: "일곱 시 오 분 = 7 giờ 5 phút",
-        reason: "오 là 5; 오십 là 50.",
-        errorType: "usage",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
-    ],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
+      {
+        "word": "한글날",
+        "meaning": "ngày chữ Hangeul",
+        "id": "VL-04-058",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-077",
-    lesson: 4,
-    lessons: [4],
-    order: 77,
-    level: "beginner-1",
-    word: "월",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["tháng"],
-    summary: "Tháng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["월"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=5683&mn_id=182",
-        scope: "Khoảng cách giữa số và danh từ đơn vị",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 83,
-        meaning: "tháng",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-058",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 58,
+    "word": "한글날",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ngày chữ Hangeul"
+    ],
+    "examples": [
+      {
+        "korean": "한글날은 10월 9일입니다.",
+        "vietnamese": "Ngày Hangeul là ngày 9 tháng 10."
       },
-    },
-    description: [
-      "Đơn vị chỉ tháng trong ngày tháng theo lịch.",
-      "Dùng số Hán Hàn; 6월 đọc 유월, 10월 đọc 시월. Thời lượng dùng 달 (두 달) hoặc 개월 (이 개월).",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "月",
-      origin: "Sino-Korean",
+      {
+        "korean": "한글날에 한글을 공부합니다.",
+        "vietnamese": "Tôi học Hangeul vào ngày Hangeul."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "tháng",
-        explanation: "Đơn vị chỉ tháng trong ngày tháng theo lịch.",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "5월에 시험이 있습니다.",
-        vietnamese: "Tháng 5 có kỳ thi.",
-        speechStyle: "formal",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        korean: "오늘은 3월 2일입니다.",
-        vietnamese: "Hôm nay là ngày 2 tháng 3.",
-        speechStyle: "formal",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "3월",
-        vietnamese: "tháng 3",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        korean: "12월",
-        vietnamese: "tháng 12",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Dùng số Hán Hàn; 6월 đọc 유월, 10월 đọc 시월. Thời lượng dùng 달 (두 달) hoặc 개월 (이 개월).",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
+      {
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-059",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Đơn vị chỉ tháng trong ngày tháng theo lịch.",
-      "Dùng số Hán Hàn; 6월 đọc 유월, 10월 đọc 시월. Thời lượng dùng 달 (두 달) hoặc 개월 (이 개월).",
+    "order": 59,
+    "word": "화요일",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thứ ba"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "5월에 시험이 있습니다.",
+        "korean": "오늘은 화요일입니다.",
+        "vietnamese": "Hôm nay là thứ ba."
       },
+      {
+        "korean": "화요일에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào thứ ba."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
     ],
-    searchKeywords: ["월", "tháng", "月"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "년",
-        meaning: "năm",
-        id: "VL-04-075",
-        relation: "same-topic",
+        "word": "금요일",
+        "meaning": "thứ sáu",
+        "id": "VL-04-007",
+        "relation": "same-topic"
       },
       {
-        word: "시",
-        meaning: "giờ",
-        id: "VL-04-076",
-        relation: "same-topic",
+        "word": "목요일",
+        "meaning": "thứ năm",
+        "id": "VL-04-018",
+        "relation": "same-topic"
       },
       {
-        word: "층",
-        meaning: "tầng",
-        id: "VL-04-078",
-        relation: "same-topic",
+        "word": "수요일",
+        "meaning": "thứ tư",
+        "id": "VL-04-025",
+        "relation": "same-topic"
       },
       {
-        word: "호",
-        meaning: "số hiệu phòng",
-        id: "VL-04-079",
-        relation: "same-topic",
+        "word": "월요일",
+        "meaning": "thứ hai",
+        "id": "VL-04-038",
+        "relation": "same-topic"
       },
       {
-        word: "일",
-        meaning: "ngày; 1 (Hán Hàn)",
-        id: "VL-04-080",
-        relation: "same-topic",
+        "word": "일요일",
+        "meaning": "chủ nhật",
+        "id": "VL-04-043",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
+      {
+        "word": "토요일",
+        "meaning": "thứ bảy",
+        "id": "VL-04-055",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-078",
-    lesson: 4,
-    lessons: [4],
-    order: 78,
-    level: "beginner-1",
-    word: "층",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["tầng"],
-    summary: "Tầng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["층"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=5683&mn_id=182",
-        scope: "Khoảng cách giữa số và danh từ đơn vị",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 84,
-        meaning: "tầng",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-060",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 60,
+    "word": "휴가",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "kỳ nghỉ phép"
+    ],
+    "examples": [
+      {
+        "korean": "휴가를 갑니다.",
+        "vietnamese": "Tôi đi nghỉ phép."
       },
-    },
-    possibleRelatedEntryIds: ["VL-09-049"],
-    description: [
-      "Đơn vị chỉ tầng của một tòa nhà.",
-      "Dùng số Hán Hàn khi gọi số tầng. 지하 1층 là tầng hầm 1. 삼 층 và 삼층 đều được phép khi chỉ thứ tự.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "層",
-      origin: "Sino-Korean",
+      {
+        "korean": "휴가를 냅니다.",
+        "vietnamese": "Tôi xin nghỉ phép."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "tầng",
-        explanation: "Đơn vị chỉ tầng của một tòa nhà.",
+        "word": "공휴일",
+        "meaning": "ngày nghỉ lễ chính thức",
+        "id": "VL-04-003",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "교실은 삼 층에 있습니다.",
-        vietnamese: "Phòng học ở tầng 3.",
-        speechStyle: "formal",
+        "word": "명절",
+        "meaning": "dịp lễ truyền thống",
+        "id": "VL-04-016",
+        "relation": "same-topic"
       },
       {
-        korean: "저는 이 층에 갑니다.",
-        vietnamese: "Tôi lên tầng 2.",
-        speechStyle: "formal",
+        "word": "설날",
+        "meaning": "Tết âm lịch",
+        "id": "VL-04-024",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "3층",
-        vietnamese: "tầng 3",
+        "word": "주말",
+        "meaning": "cuối tuần",
+        "id": "VL-04-047",
+        "relation": "same-topic"
       },
       {
-        korean: "지하 1층",
-        vietnamese: "tầng hầm 1",
+        "word": "주중",
+        "meaning": "trong tuần",
+        "id": "VL-04-048",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Dùng số Hán Hàn khi gọi số tầng. 지하 1층 là tầng hầm 1. 삼 층 và 삼층 đều được phép khi chỉ thứ tự.",
+        "word": "크리스마스",
+        "meaning": "Giáng sinh",
+        "id": "VL-04-054",
+        "relation": "same-topic"
       },
+      {
+        "word": "평일",
+        "meaning": "ngày thường",
+        "id": "VL-04-057",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-061",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Đơn vị chỉ tầng của một tòa nhà.",
-      "Dùng số Hán Hàn khi gọi số tầng. 지하 1층 là tầng hầm 1. 삼 층 và 삼층 đều được phép khi chỉ thứ tự.",
+    "order": 61,
+    "word": "공",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "0 (đọc số điện thoại)"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "교실은 삼 층에 있습니다.",
+        "korean": "전화번호의 0은 공으로 읽습니다.",
+        "vietnamese": "Số 0 trong số điện thoại được đọc là 공."
       },
+      {
+        "korean": "010은 공일공으로 읽습니다.",
+        "vietnamese": "010 được đọc là 공일공."
+      }
     ],
-    searchKeywords: ["층", "tầng", "層"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "년",
-        meaning: "năm",
-        id: "VL-04-075",
-        relation: "same-topic",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        word: "시",
-        meaning: "giờ",
-        id: "VL-04-076",
-        relation: "same-topic",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        word: "월",
-        meaning: "tháng",
-        id: "VL-04-077",
-        relation: "same-topic",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        word: "호",
-        meaning: "số hiệu phòng",
-        id: "VL-04-079",
-        relation: "same-topic",
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        word: "일",
-        meaning: "ngày; 1 (Hán Hàn)",
-        id: "VL-04-080",
-        relation: "same-topic",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+      {
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      },
+      {
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-079",
-    lesson: 4,
-    lessons: [4],
-    order: 79,
-    level: "beginner-1",
-    word: "호",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["số hiệu phòng"],
-    summary: "Số hiệu phòng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["호"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=5683&mn_id=182",
-        scope: "Khoảng cách giữa số và danh từ đơn vị",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 85,
-        meaning: "số hiệu phòng",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "id": "VL-04-062",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 62,
+    "word": "구",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "9"
+    ],
+    "examples": [
+      {
+        "korean": "구월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch tháng 9."
       },
-    },
-    description: [
-      "Đơn vị chỉ số hiệu, trong bài dùng cho số phòng.",
-      "Dùng số Hán Hàn; 203호 có thể đọc 이백삼 호; cách đọc từng chữ số tùy quy ước. Không nhầm với 층.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "號",
-      origin: "Sino-Korean",
+      {
+        "korean": "구천 원입니다.",
+        "vietnamese": "Giá là 9.000 won."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "số hiệu phòng",
-        explanation: "Đơn vị chỉ số hiệu, trong bài dùng cho số phòng.",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "제 방은 203호입니다.",
-        vietnamese: "Phòng tôi là phòng 203.",
-        speechStyle: "formal",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        korean: "203호에 갑니다.",
-        vietnamese: "Tôi đến phòng 203.",
-        speechStyle: "formal",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "101호",
-        vietnamese: "phòng 101",
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        korean: "교실 번호",
-        vietnamese: "số phòng học",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Dùng số Hán Hàn; 203호 có thể đọc 이백삼 호; cách đọc từng chữ số tùy quy ước. Không nhầm với 층.",
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
       },
+      {
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-063",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Đơn vị chỉ số hiệu, trong bài dùng cho số phòng.",
-      "Dùng số Hán Hàn; 203호 có thể đọc 이백삼 호; cách đọc từng chữ số tùy quy ước. Không nhầm với 층.",
+    "order": 63,
+    "word": "만",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "10000"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "제 방은 203호입니다.",
+        "korean": "이만 원입니다.",
+        "vietnamese": "Giá là 20.000 won."
       },
+      {
+        "korean": "책이 만 원입니다.",
+        "vietnamese": "Cuốn sách giá 10.000 won."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
     ],
-    searchKeywords: ["호", "số hiệu phòng", "號"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "년",
-        meaning: "năm",
-        id: "VL-04-075",
-        relation: "same-topic",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        word: "시",
-        meaning: "giờ",
-        id: "VL-04-076",
-        relation: "same-topic",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        word: "월",
-        meaning: "tháng",
-        id: "VL-04-077",
-        relation: "same-topic",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        word: "층",
-        meaning: "tầng",
-        id: "VL-04-078",
-        relation: "same-topic",
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        word: "일",
-        meaning: "ngày; 1 (Hán Hàn)",
-        id: "VL-04-080",
-        relation: "same-topic",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001"],
-    grammarProperties: null,
+      {
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      },
+      {
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-080",
-    lesson: 4,
-    lessons: [4],
-    order: 80,
-    level: "beginner-1",
-    word: "일",
-    type: "counter-numeral",
-    typeLabel: "Đơn vị đếm / Số từ",
-    meaning: ["ngày; 1 (Hán Hàn)"],
-    summary: "Ngày; 1 (hán hàn)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "온라인 가나다 / 국어생활종합상담",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=5683&mn_id=182",
-        scope: "Khoảng cách giữa số và danh từ đơn vị",
-        verification: "Đối chiếu quy tắc chung",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 86,
-        meaning: "ngày; 1 (Hán Hàn)",
-        type: "Đơn vị đếm / Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "일 có hai mục nghĩa trong danh mục: đơn vị ngày (日) và số Hán Hàn 1 (一).",
-      "일일 trong ngày 1 gồm 일 (một) + 일 (ngày). Số 1 thuần Hàn là 하나/한. 일 còn có nghĩa công việc trong mục từ khác; không gộp vào hai nghĩa đang học.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "日 / 一",
-      origin: "Sino-Korean",
-    },
-    senses: [
+    "id": "VL-04-064",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 64,
+    "word": "백",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "100"
+    ],
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "ngày (日)",
-        explanation: "Đơn vị ngày, dùng với số Hán Hàn.",
+        "korean": "백 원입니다.",
+        "vietnamese": "Giá là 100 won."
       },
       {
-        id: "SENSE-02",
-        meaning: "1 (一)",
-        explanation: "Số một Hán Hàn.",
-      },
+        "korean": "이백 원입니다.",
+        "vietnamese": "Giá là 200 won."
+      }
     ],
-    examples: [
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "오늘은 삼월 일일입니다.",
-        vietnamese: "Hôm nay là ngày 1 tháng 3.",
-        speechStyle: "formal",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        korean: "삼 일 동안 쉽니다.",
-        vietnamese: "Tôi nghỉ trong ba ngày.",
-        speechStyle: "formal",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        korean: "일 더하기 이는 삼입니다.",
-        vietnamese: "Một cộng hai bằng ba.",
-        speechStyle: "formal",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "1일",
-        vietnamese: "ngày 1",
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        korean: "삼 일",
-        vietnamese: "ba ngày",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
       {
-        korean: "일 번",
-        vietnamese: "số 1",
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "일일 trong ngày 1 gồm 일 (một) + 일 (ngày). Số 1 thuần Hàn là 하나/한. 일 còn có nghĩa công việc trong mục từ khác; không gộp vào hai nghĩa đang học.",
-      },
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-065",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "일 có hai mục nghĩa trong danh mục: đơn vị ngày (日) và số Hán Hàn 1 (一).",
-      "일일 trong ngày 1 gồm 일 (một) + 일 (ngày). Số 1 thuần Hàn là 하나/한. 일 còn có nghĩa công việc trong mục từ khác; không gộp vào hai nghĩa đang học.",
+    "order": 65,
+    "word": "사",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "4"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "오늘은 삼월 일일입니다.",
+        "korean": "사월에 시험이 있습니다.",
+        "vietnamese": "Tháng 4 có kỳ thi."
       },
+      {
+        "korean": "사천 원입니다.",
+        "vietnamese": "Giá là 4.000 won."
+      }
     ],
-    searchKeywords: ["일", "ngày; 1 (Hán Hàn)", "日 / 一"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t", "n"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "relatedWords": [
       {
-        word: "년",
-        meaning: "năm",
-        id: "VL-04-075",
-        relation: "same-topic",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        word: "시",
-        meaning: "giờ",
-        id: "VL-04-076",
-        relation: "same-topic",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        word: "월",
-        meaning: "tháng",
-        id: "VL-04-077",
-        relation: "same-topic",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        word: "층",
-        meaning: "tầng",
-        id: "VL-04-078",
-        relation: "same-topic",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        word: "호",
-        meaning: "số hiệu phòng",
-        id: "VL-04-079",
-        relation: "same-topic",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [],
-    grammarRefs: ["GL-04-001", "GL-04-003"],
-    grammarProperties: null,
+      {
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      },
+      {
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-081",
-    lesson: 4,
-    lessons: [4, 6],
-    order: 81,
-    level: "beginner-1",
-    word: "구경하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["tham quan"],
-    summary: "Tham quan",
-    pronunciation: "구ː경하다",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["구경하다"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 62355,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62355",
-        scope: "Phát âm, từ loại, mẫu câu và nghĩa",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 87,
-        meaning: "tham quan",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "06 Cuối tuần",
-        row: 40,
-        meaning: "tham quan",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Xem, tham quan một địa điểm hoặc cảnh vật để thưởng thức hoặc tìm hiểu.",
-      "Đối tượng tham quan dùng 을/를; địa điểm diễn ra hoạt động có thể dùng 에서. 구경하다 viết liền.",
+    "id": "VL-04-066",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 66,
+    "word": "삼",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "3"
     ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "tham quan",
-        explanation: "Xem, tham quan một địa điểm hoặc cảnh vật để thưởng thức hoặc tìm hiểu.",
+        "korean": "삼월에 학교에 갑니다.",
+        "vietnamese": "Tôi đi học vào tháng 3."
       },
+      {
+        "korean": "삼천 원입니다.",
+        "vietnamese": "Giá là 3.000 won."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
     ],
-    examples: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "시장을 구경합니다.",
-        vietnamese: "Tôi tham quan chợ.",
-        speechStyle: "formal",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        korean: "주말에 서울을 구경합니다.",
-        vietnamese: "Cuối tuần tôi tham quan Seoul.",
-        speechStyle: "formal",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "시장을 구경하다",
-        vietnamese: "tham quan chợ",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        korean: "구경하러 가다",
-        vietnamese: "đi xem/tham quan",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
+      {
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
+      },
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Đối tượng tham quan dùng 을/를; địa điểm diễn ra hoạt động có thể dùng 에서. 구경하다 viết liền.",
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
       },
+      {
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-067",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Xem, tham quan một địa điểm hoặc cảnh vật để thưởng thức hoặc tìm hiểu.",
-      "Đối tượng tham quan dùng 을/를; địa điểm diễn ra hoạt động có thể dùng 에서. 구경하다 viết liền.",
+    "order": 67,
+    "word": "십",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "10"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "시장을 구경합니다.",
+        "korean": "십 분 기다립니다.",
+        "vietnamese": "Tôi đợi 10 phút."
       },
+      {
+        "korean": "십이월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch tháng 12."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
     ],
-    searchKeywords: ["구경하다", "tham quan"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [
+    "relatedWords": [
       {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "구경합니다",
-        advanced: false,
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "구경해요",
-        advanced: false,
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại thân mật",
-        formula: "-아/어",
-        result: "구경해",
-        advanced: true,
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        type: "Nghi vấn trang trọng",
-        formula: "-ㅂ니까/습니까",
-        result: "구경합니까?",
-        advanced: false,
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "구경했습니다",
-        advanced: true,
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ lịch sự",
-        formula: "-았/었어요",
-        result: "구경했어요",
-        advanced: true,
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
       {
-        type: "Tương lai trang trọng",
-        formula: "-(으)ㄹ 것입니다",
-        result: "구경할 것입니다",
-        advanced: true,
-      },
+        "word": "영",
+        "meaning": "0",
+        "id": "VL-04-068",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-068",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 68,
+    "word": "영",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "0"
+    ],
+    "examples": [
       {
-        type: "Tương lai lịch sự",
-        formula: "-(으)ㄹ 거예요",
-        result: "구경할 거예요",
-        advanced: true,
+        "korean": "오늘 기온은 영 도입니다.",
+        "vietnamese": "Nhiệt độ hôm nay là 0 độ."
       },
       {
-        type: "Phủ định dài",
-        formula: "-지 않다",
-        result: "구경하지 않습니다",
-        advanced: true,
-      },
+        "korean": "점수가 영 점입니다.",
+        "vietnamese": "Điểm số là 0 điểm."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "Phủ định ngắn",
-        formula: "안",
-        result: "구경 안 합니다",
-        advanced: true,
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        type: "Kính ngữ chủ thể",
-        formula: "-(으)시-",
-        result: "구경하십니다",
-        advanced: true,
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        type: "Yêu cầu lịch sự",
-        formula: "-(으)세요",
-        result: "구경하세요",
-        advanced: true,
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        type: "Đề nghị",
-        formula: "-(으)ㅂ시다",
-        result: "구경합시다",
-        advanced: true,
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        type: "Mong muốn",
-        formula: "-고 싶다",
-        result: "구경하고 싶습니다",
-        advanced: true,
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        type: "Khả năng",
-        formula: "-(으)ㄹ 수 있다",
-        result: "구경할 수 있습니다",
-        advanced: true,
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
       {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ/-는",
-        result: "구경하는",
-        advanced: true,
-      },
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-069",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "order": 69,
+    "word": "오",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "5"
+    ],
+    "examples": [
       {
-        word: "등산",
-        meaning: "việc leo núi",
-        id: "VL-04-015",
-        relation: "same-topic",
+        "korean": "오월에 소풍을 갑니다.",
+        "vietnamese": "Tôi đi dã ngoại tháng 5."
       },
       {
-        word: "산",
-        meaning: "núi",
-        id: "VL-04-021",
-        relation: "same-topic",
-      },
+        "korean": "오 분 기다립니다.",
+        "vietnamese": "Tôi đợi 5 phút."
+      }
     ],
-    commonMistakes: [
-      {
-        wrong: "시장을 구경하습니다.",
-        correct: "시장을 구경합니다.",
-        reason: "Thân 구경하- không có 받침.",
-        errorType: "usage",
-      },
+    "grammarRefs": [
+      "GL-04-001"
     ],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "구경하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-      irregularType: null,
-    },
-  },
-  {
-    id: "VL-04-082",
-    lesson: 4,
-    lessons: [4],
-    order: 82,
-    level: "beginner-1",
-    word: "졸업하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["tốt nghiệp"],
-    summary: "Tốt nghiệp",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["졸업하다"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 91755,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91755",
-        scope: "Nghĩa tốt nghiệp và cách dùng",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 88,
-        meaning: "tốt nghiệp",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    description: [
-      "Hoàn thành chương trình học của trường.",
-      "Trường đã tốt nghiệp thường dùng 을/를; 입학하다 là nhập học. Không nhầm 졸업 với 수료 (hoàn thành khóa học).",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "卒業",
-      origin: "mixed",
-    },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "tốt nghiệp",
-        explanation: "Hoàn thành chương trình học của trường.",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "대학교를 졸업합니다.",
-        vietnamese: "Tôi tốt nghiệp đại học.",
-        speechStyle: "formal",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        korean: "작년에 고등학교를 졸업했습니다.",
-        vietnamese: "Năm ngoái tôi tốt nghiệp trung học phổ thông.",
-        speechStyle: "formal",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "학교를 졸업하다",
-        vietnamese: "tốt nghiệp trường",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        korean: "졸업한 학생",
-        vietnamese: "học sinh đã tốt nghiệp",
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Trường đã tốt nghiệp thường dùng 을/를; 입학하다 là nhập học. Không nhầm 졸업 với 수료 (hoàn thành khóa học).",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
+      {
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-070",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Hoàn thành chương trình học của trường.",
-      "Trường đã tốt nghiệp thường dùng 을/를; 입학하다 là nhập học. Không nhầm 졸업 với 수료 (hoàn thành khóa học).",
+    "order": 70,
+    "word": "육",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "6"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "대학교를 졸업합니다.",
+        "korean": "육천 원입니다.",
+        "vietnamese": "Giá là 6.000 won."
       },
+      {
+        "korean": "육 분 기다립니다.",
+        "vietnamese": "Tôi đợi 6 phút."
+      }
     ],
-    searchKeywords: ["졸업하다", "tốt nghiệp", "卒業"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [
+    "relatedWords": [
       {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "졸업합니다",
-        advanced: false,
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "졸업해요",
-        advanced: false,
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại thân mật",
-        formula: "-아/어",
-        result: "졸업해",
-        advanced: true,
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        type: "Nghi vấn trang trọng",
-        formula: "-ㅂ니까/습니까",
-        result: "졸업합니까?",
-        advanced: false,
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "졸업했습니다",
-        advanced: true,
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ lịch sự",
-        formula: "-았/었어요",
-        result: "졸업했어요",
-        advanced: true,
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
       {
-        type: "Tương lai trang trọng",
-        formula: "-(으)ㄹ 것입니다",
-        result: "졸업할 것입니다",
-        advanced: true,
-      },
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-071",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 71,
+    "word": "이",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "2"
+    ],
+    "examples": [
       {
-        type: "Tương lai lịch sự",
-        formula: "-(으)ㄹ 거예요",
-        result: "졸업할 거예요",
-        advanced: true,
+        "korean": "이월에 방학이 끝납니다.",
+        "vietnamese": "Kỳ nghỉ học kết thúc vào tháng 2."
       },
       {
-        type: "Phủ định dài",
-        formula: "-지 않다",
-        result: "졸업하지 않습니다",
-        advanced: true,
-      },
+        "korean": "이천 원입니다.",
+        "vietnamese": "Giá là 2.000 won."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-01-051"
+    ],
+    "relatedWords": [
       {
-        type: "Phủ định ngắn",
-        formula: "안",
-        result: "졸업 안 합니다",
-        advanced: true,
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        type: "Kính ngữ chủ thể",
-        formula: "-(으)시-",
-        result: "졸업하십니다",
-        advanced: true,
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        type: "Yêu cầu lịch sự",
-        formula: "-(으)세요",
-        result: "졸업하세요",
-        advanced: true,
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        type: "Đề nghị",
-        formula: "-(으)ㅂ시다",
-        result: "졸업합시다",
-        advanced: true,
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        type: "Mong muốn",
-        formula: "-고 싶다",
-        result: "졸업하고 싶습니다",
-        advanced: true,
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        type: "Khả năng",
-        formula: "-(으)ㄹ 수 있다",
-        result: "졸업할 수 있습니다",
-        advanced: true,
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
       {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ/-는",
-        result: "졸업하는",
-        advanced: true,
-      },
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-072",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "강사",
-        meaning: "giảng viên",
-        id: "VL-04-001",
-        relation: "same-topic",
-      },
-      {
-        word: "계획표",
-        meaning: "bảng kế hoạch",
-        id: "VL-04-002",
-        relation: "same-topic",
-      },
+    "order": 72,
+    "word": "천",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "1000"
+    ],
+    "examples": [
       {
-        word: "숙제",
-        meaning: "bài tập về nhà",
-        id: "VL-04-026",
-        relation: "same-topic",
+        "korean": "천 원입니다.",
+        "vietnamese": "Giá là 1.000 won."
       },
       {
-        word: "시험",
-        meaning: "kỳ thi",
-        id: "VL-04-028",
-        relation: "same-topic",
-      },
+        "korean": "삼천 원입니다.",
+        "vietnamese": "Giá là 3.000 won."
+      }
     ],
-    commonMistakes: [
-      {
-        wrong: "대학교를 졸업하어요.",
-        correct: "대학교를 졸업해요.",
-        reason: "하다 → 해요.",
-        errorType: "usage",
-      },
+    "grammarRefs": [
+      "GL-04-001"
     ],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "졸업하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-      irregularType: null,
-    },
-  },
-  {
-    id: "VL-04-083",
-    lesson: 4,
-    lessons: [4],
-    order: 83,
-    level: "beginner-1",
-    word: "회의하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["họp"],
-    summary: "Họp",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["회의하다"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 90097,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90097",
-        scope: "Nghĩa họp và mẫu câu",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 89,
-        meaning: "họp",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    description: [
-      "Họp để trao đổi hoặc thảo luận công việc.",
-      "Nghĩa đang học là 會議하다; có từ đồng âm 懷疑하다 nghĩa là hoài nghi. Không gộp hai nghĩa.",
-    ],
-    pronunciationRules: [],
-    etymology: {
-      hanja: "會議",
-      origin: "mixed",
-    },
-    senses: [
+    "relatedWords": [
       {
-        id: "SENSE-01",
-        meaning: "họp",
-        explanation: "Họp để trao đổi hoặc thảo luận công việc.",
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
-    ],
-    examples: [
       {
-        korean: "월요일에 회의합니다.",
-        vietnamese: "Tôi họp vào thứ hai.",
-        speechStyle: "formal",
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        korean: "팀원과 회의합니다.",
-        vietnamese: "Tôi họp với thành viên nhóm.",
-        speechStyle: "formal",
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "회의를 하다",
-        vietnamese: "tổ chức/tham gia họp",
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        korean: "팀원과 회의하다",
-        vietnamese: "họp với thành viên nhóm",
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Nghĩa đang học là 會議하다; có từ đồng âm 懷疑하다 nghĩa là hoài nghi. Không gộp hai nghĩa.",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
+      {
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-073",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Họp để trao đổi hoặc thảo luận công việc.",
-      "Nghĩa đang học là 會議하다; có từ đồng âm 懷疑하다 nghĩa là hoài nghi. Không gộp hai nghĩa.",
+    "order": 73,
+    "word": "칠",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "7"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "월요일에 회의합니다.",
+        "korean": "칠월에 방학이 시작됩니다.",
+        "vietnamese": "Kỳ nghỉ học bắt đầu vào tháng 7."
       },
+      {
+        "korean": "칠 분 기다립니다.",
+        "vietnamese": "Tôi đợi 7 phút."
+      }
     ],
-    searchKeywords: ["회의하다", "họp", "會議"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "회의합니다",
-        advanced: false,
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "회의해요",
-        advanced: false,
-      },
+    "relatedWords": [
       {
-        type: "Hiện tại thân mật",
-        formula: "-아/어",
-        result: "회의해",
-        advanced: true,
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        type: "Nghi vấn trang trọng",
-        formula: "-ㅂ니까/습니까",
-        result: "회의합니까?",
-        advanced: false,
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "회의했습니다",
-        advanced: true,
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ lịch sự",
-        formula: "-았/었어요",
-        result: "회의했어요",
-        advanced: true,
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        type: "Tương lai trang trọng",
-        formula: "-(으)ㄹ 것입니다",
-        result: "회의할 것입니다",
-        advanced: true,
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
       {
-        type: "Tương lai lịch sự",
-        formula: "-(으)ㄹ 거예요",
-        result: "회의할 거예요",
-        advanced: true,
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
       {
-        type: "Phủ định dài",
-        formula: "-지 않다",
-        result: "회의하지 않습니다",
-        advanced: true,
-      },
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-074",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 74,
+    "word": "팔",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "8"
+    ],
+    "examples": [
       {
-        type: "Phủ định ngắn",
-        formula: "안",
-        result: "회의 안 합니다",
-        advanced: true,
+        "korean": "팔월에 여행을 갑니다.",
+        "vietnamese": "Tôi đi du lịch tháng 8."
       },
       {
-        type: "Kính ngữ chủ thể",
-        formula: "-(으)시-",
-        result: "회의하십니다",
-        advanced: true,
-      },
+        "korean": "팔천 원입니다.",
+        "vietnamese": "Giá là 8.000 won."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "Yêu cầu lịch sự",
-        formula: "-(으)세요",
-        result: "회의하세요",
-        advanced: true,
+        "word": "공",
+        "meaning": "0 (đọc số điện thoại)",
+        "id": "VL-04-061",
+        "relation": "same-topic"
       },
       {
-        type: "Đề nghị",
-        formula: "-(으)ㅂ시다",
-        result: "회의합시다",
-        advanced: true,
+        "word": "구",
+        "meaning": "9",
+        "id": "VL-04-062",
+        "relation": "same-topic"
       },
       {
-        type: "Mong muốn",
-        formula: "-고 싶다",
-        result: "회의하고 싶습니다",
-        advanced: true,
+        "word": "만",
+        "meaning": "10000",
+        "id": "VL-04-063",
+        "relation": "same-topic"
       },
       {
-        type: "Khả năng",
-        formula: "-(으)ㄹ 수 있다",
-        result: "회의할 수 있습니다",
-        advanced: true,
+        "word": "백",
+        "meaning": "100",
+        "id": "VL-04-064",
+        "relation": "same-topic"
       },
       {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ/-는",
-        result: "회의하는",
-        advanced: true,
+        "word": "사",
+        "meaning": "4",
+        "id": "VL-04-065",
+        "relation": "same-topic"
       },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
       {
-        word: "아르바이트",
-        meaning: "việc làm thêm",
-        id: "VL-04-031",
-        relation: "same-topic",
+        "word": "삼",
+        "meaning": "3",
+        "id": "VL-04-066",
+        "relation": "same-topic"
       },
-    ],
-    commonMistakes: [
       {
-        wrong: "회의하습니다.",
-        correct: "회의합니다.",
-        reason: "Thân 회의하- không có 받침.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-04-002"],
-    grammarProperties: {
-      stem: "회의하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-      irregularType: null,
-    },
+        "word": "십",
+        "meaning": "10",
+        "id": "VL-04-067",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-084",
-    lesson: 4,
-    lessons: [4, 11],
-    order: 84,
-    level: "beginner-1",
-    word: "아름답다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["đẹp"],
-    summary: "Đẹp",
-    pronunciation: "아름답따",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아름답다"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 71290,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71290",
-        scope: "Nghĩa, phát âm và dạng biến đổi",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 90,
-        meaning: "đẹp",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-      {
-        sheet: "11 Thời tiết",
-        row: 65,
-        meaning: "đẹp",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Có vẻ đẹp tạo cảm giác dễ chịu, có thể chỉ cảnh vật, hình thức hoặc phẩm chất.",
-      "Bất quy tắc ㅂ: 아름답다 → 아름다워요, 아름다운, 아름다우면; trước 습니다 giữ ㅂ.",
+    "id": "VL-04-075",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 75,
+    "word": "년",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "năm"
     ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "đẹp",
-        explanation: "Vẻ đẹp của cảnh vật, hình thức hoặc âm thanh.",
+        "korean": "2026년에 졸업합니다.",
+        "vietnamese": "Tôi tốt nghiệp năm 2026."
       },
       {
-        id: "SENSE-02",
-        meaning: "cao đẹp",
-        explanation: "Phẩm chất, hành vi hoặc tình cảm tốt đẹp.",
-      },
+        "korean": "한국어를 이 년 동안 공부합니다.",
+        "vietnamese": "Tôi học tiếng Hàn trong hai năm."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    examples: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "산이 아름답습니다.",
-        vietnamese: "Núi rất đẹp.",
-        speechStyle: "formal",
+        "word": "시",
+        "meaning": "giờ",
+        "id": "VL-04-076",
+        "relation": "same-topic"
       },
       {
-        korean: "꽃이 아름다워요.",
-        vietnamese: "Hoa rất đẹp.",
-        speechStyle: "formal",
+        "word": "월",
+        "meaning": "tháng",
+        "id": "VL-04-077",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "아름다운 풍경",
-        vietnamese: "phong cảnh đẹp",
+        "word": "층",
+        "meaning": "tầng",
+        "id": "VL-04-078",
+        "relation": "same-topic"
       },
       {
-        korean: "아름다운 마음",
-        vietnamese: "tấm lòng đẹp",
+        "word": "호",
+        "meaning": "số hiệu phòng",
+        "id": "VL-04-079",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "Bất quy tắc ㅂ: 아름답다 → 아름다워요, 아름다운, 아름다우면; trước 습니다 giữ ㅂ.",
-      },
+        "word": "일",
+        "meaning": "ngày; 1 (Hán Hàn)",
+        "id": "VL-04-080",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-076",
+    "lesson": 4,
+    "lessons": [
+      4,
+      5
     ],
-    keyTakeaways: [
-      "Có vẻ đẹp tạo cảm giác dễ chịu, có thể chỉ cảnh vật, hình thức hoặc phẩm chất.",
-      "Bất quy tắc ㅂ: 아름답다 → 아름다워요, 아름다운, 아름다우면; trước 습니다 giữ ㅂ.",
+    "order": 76,
+    "word": "시",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "giờ"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "산이 아름답습니다.",
+        "korean": "일곱 시에 일어납니다.",
+        "vietnamese": "Tôi thức dậy lúc 7 giờ."
       },
+      {
+        "korean": "지금은 두 시입니다.",
+        "vietnamese": "Bây giờ là 2 giờ."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    searchKeywords: ["아름답다", "đẹp"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [
+    "relatedWords": [
       {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "아름답습니다",
-        advanced: false,
+        "word": "년",
+        "meaning": "năm",
+        "id": "VL-04-075",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "아름다워요",
-        advanced: false,
+        "word": "월",
+        "meaning": "tháng",
+        "id": "VL-04-077",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại thân mật",
-        formula: "-아/어",
-        result: "아름다워",
-        advanced: true,
+        "word": "층",
+        "meaning": "tầng",
+        "id": "VL-04-078",
+        "relation": "same-topic"
       },
       {
-        type: "Nghi vấn trang trọng",
-        formula: "-ㅂ니까/습니까",
-        result: "아름답습니까?",
-        advanced: false,
+        "word": "호",
+        "meaning": "số hiệu phòng",
+        "id": "VL-04-079",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "아름다웠습니다",
-        advanced: true,
-      },
-      {
-        type: "Quá khứ lịch sự",
-        formula: "-았/었어요",
-        result: "아름다웠어요",
-        advanced: true,
-      },
+        "word": "일",
+        "meaning": "ngày; 1 (Hán Hàn)",
+        "id": "VL-04-080",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-077",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 77,
+    "word": "월",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "tháng"
+    ],
+    "examples": [
       {
-        type: "Tương lai trang trọng",
-        formula: "-(으)ㄹ 것입니다",
-        result: "아름다울 것입니다",
-        advanced: true,
+        "korean": "5월에 시험이 있습니다.",
+        "vietnamese": "Tháng 5 có kỳ thi."
       },
       {
-        type: "Tương lai lịch sự",
-        formula: "-(으)ㄹ 거예요",
-        result: "아름다울 거예요",
-        advanced: true,
-      },
+        "korean": "오늘은 3월 2일입니다.",
+        "vietnamese": "Hôm nay là ngày 2 tháng 3."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "Phủ định dài",
-        formula: "-지 않다",
-        result: "아름답지 않습니다",
-        advanced: true,
+        "word": "년",
+        "meaning": "năm",
+        "id": "VL-04-075",
+        "relation": "same-topic"
       },
       {
-        type: "Phủ định ngắn",
-        formula: "안",
-        result: "안 아름답습니다",
-        advanced: true,
+        "word": "시",
+        "meaning": "giờ",
+        "id": "VL-04-076",
+        "relation": "same-topic"
       },
       {
-        type: "Kính ngữ chủ thể",
-        formula: "-(으)시-",
-        result: "아름다우십니다",
-        advanced: true,
+        "word": "층",
+        "meaning": "tầng",
+        "id": "VL-04-078",
+        "relation": "same-topic"
       },
       {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "아름다운",
-        advanced: true,
+        "word": "호",
+        "meaning": "số hiệu phòng",
+        "id": "VL-04-079",
+        "relation": "same-topic"
       },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
       {
-        wrong: "아름답어요.",
-        correct: "아름다워요.",
-        reason: "Bất quy tắc ㅂ trước -어요.",
-        errorType: "usage",
-      },
-    ],
-    grammarRefs: ["GL-11-004"],
-    grammarProperties: {
-      stem: "아름답",
-      ending: "다",
-      batchim: true,
-      conjugationType: "ㅂ-irregular",
-      irregularType: "ㅂ",
-    },
+        "word": "일",
+        "meaning": "ngày; 1 (Hán Hàn)",
+        "id": "VL-04-080",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-085",
-    lesson: 4,
-    lessons: [4],
-    order: 85,
-    level: "beginner-1",
-    word: "그리고",
-    type: "adverb",
-    typeLabel: "Trạng từ nối",
-    meaning: ["và, rồi"],
-    summary: "Và, rồi",
-    pronunciation: "그리고",
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["그리고"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        entryId: 62240,
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62240",
-        scope: "Từ loại và chức năng nối",
-        verification: "Đối chiếu nguồn trong lượt này, không bao gồm mọi trường",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 91,
-        meaning: "và, rồi",
-        type: "Liên từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Từ nối bổ sung thông tin hoặc nối các hành động theo trình tự.",
-      "그리고 là trạng từ nối (접속 부사), có thể nối từ, cụm từ hoặc câu; không gắn trực tiếp vào thân động từ như -고. 와/과 thường nối danh từ.",
+    "id": "VL-04-078",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "và, rồi",
-        explanation: "Từ nối bổ sung thông tin hoặc nối các hành động theo trình tự.",
-      },
+    "order": 78,
+    "word": "층",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "tầng"
     ],
-    examples: [
+    "examples": [
       {
-        korean: "책을 읽습니다. 그리고 음악을 듣습니다.",
-        vietnamese: "Tôi đọc sách. Và tôi nghe nhạc.",
-        speechStyle: "formal",
+        "korean": "교실은 삼 층에 있습니다.",
+        "vietnamese": "Phòng học ở tầng 3."
       },
       {
-        korean: "저는 학생입니다. 그리고 제 친구는 회사원입니다.",
-        vietnamese: "Tôi là sinh viên. Còn bạn tôi là nhân viên công ty.",
-        speechStyle: "formal",
-      },
+        "korean": "저는 이 층에 갑니다.",
+        "vietnamese": "Tôi lên tầng 2."
+      }
     ],
-    collocations: [
+    "grammarRefs": [
+      "GL-04-001"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-09-049"
+    ],
+    "relatedWords": [
       {
-        korean: "그리고 나서",
-        vietnamese: "và sau đó",
+        "word": "년",
+        "meaning": "năm",
+        "id": "VL-04-075",
+        "relation": "same-topic"
       },
       {
-        korean: "그리고 또",
-        vietnamese: "và còn",
+        "word": "시",
+        "meaning": "giờ",
+        "id": "VL-04-076",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "그리고 là trạng từ nối (접속 부사), có thể nối từ, cụm từ hoặc câu; không gắn trực tiếp vào thân động từ như -고. 와/과 thường nối danh từ.",
+        "word": "월",
+        "meaning": "tháng",
+        "id": "VL-04-077",
+        "relation": "same-topic"
       },
-    ],
-    keyTakeaways: [
-      "Từ nối bổ sung thông tin hoặc nối các hành động theo trình tự.",
-      "그리고 là trạng từ nối (접속 부사), có thể nối từ, cụm từ hoặc câu; không gắn trực tiếp vào thân động từ như -고. 와/과 thường nối danh từ.",
-    ],
-    memoryTips: [
       {
-        type: "sentence",
-        content: "책을 읽습니다. 그리고 음악을 듣습니다.",
+        "word": "호",
+        "meaning": "số hiệu phòng",
+        "id": "VL-04-079",
+        "relation": "same-topic"
       },
-    ],
-    searchKeywords: ["그리고", "và, rồi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "부사",
+      {
+        "word": "일",
+        "meaning": "ngày; 1 (Hán Hàn)",
+        "id": "VL-04-080",
+        "relation": "same-topic"
+      }
+    ]
   },
   {
-    id: "VL-04-086",
-    lesson: 4,
-    lessons: [4],
-    order: 86,
-    level: "beginner-1",
-    word: "파티를 하다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["tổ chức tiệc"],
-    summary: "Tổ chức tiệc",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["파티를 하다"],
-        verification: "Địa chỉ tra cứu, chưa đối chiếu mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "04 Ngày và thứ",
-        row: 92,
-        meaning: "tổ chức tiệc",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/4",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung tự biên soạn, đối chiếu danh mục Excel, kiểm tra schema; nguồn chính thống chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Cụm danh từ 파티 kết hợp với 하다 để diễn đạt việc tổ chức tiệc.",
-      "파티를 하다 là cụm từ, không phải một động từ đơn; trợ từ 를 viết liền với 파티, 하다 viết tách.",
+    "id": "VL-04-079",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 79,
+    "word": "호",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "số hiệu phòng"
     ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
+    "examples": [
       {
-        id: "SENSE-01",
-        meaning: "tổ chức tiệc",
-        explanation: "Cụm danh từ 파티 kết hợp với 하다 để diễn đạt việc tổ chức tiệc.",
+        "korean": "제 방은 203호입니다.",
+        "vietnamese": "Phòng tôi là phòng 203."
       },
+      {
+        "korean": "203호에 갑니다.",
+        "vietnamese": "Tôi đến phòng 203."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001"
     ],
-    examples: [
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        korean: "토요일에 파티를 합니다.",
-        vietnamese: "Tôi tổ chức tiệc vào thứ bảy.",
-        speechStyle: "formal",
+        "word": "년",
+        "meaning": "năm",
+        "id": "VL-04-075",
+        "relation": "same-topic"
       },
       {
-        korean: "친구와 같이 파티를 합니다.",
-        vietnamese: "Tôi tổ chức tiệc cùng bạn.",
-        speechStyle: "formal",
+        "word": "시",
+        "meaning": "giờ",
+        "id": "VL-04-076",
+        "relation": "same-topic"
       },
-    ],
-    collocations: [
       {
-        korean: "생일 파티를 하다",
-        vietnamese: "tổ chức tiệc sinh nhật",
+        "word": "월",
+        "meaning": "tháng",
+        "id": "VL-04-077",
+        "relation": "same-topic"
       },
       {
-        korean: "파티를 열다",
-        vietnamese: "mở tiệc",
+        "word": "층",
+        "meaning": "tầng",
+        "id": "VL-04-078",
+        "relation": "same-topic"
       },
-    ],
-    notes: [
       {
-        type: "important",
-        title: "Cách dùng và lưu ý",
-        content: "파티를 하다 là cụm từ, không phải một động từ đơn; trợ từ 를 viết liền với 파티, 하다 viết tách.",
-      },
+        "word": "일",
+        "meaning": "ngày; 1 (Hán Hàn)",
+        "id": "VL-04-080",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-080",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    keyTakeaways: [
-      "Cụm danh từ 파티 kết hợp với 하다 để diễn đạt việc tổ chức tiệc.",
-      "파티를 하다 là cụm từ, không phải một động từ đơn; trợ từ 를 viết liền với 파티, 하다 viết tách.",
+    "order": 80,
+    "word": "일",
+    "type": "counter-numeral",
+    "typeLabel": "Đơn vị đếm / Số từ",
+    "meaning": [
+      "ngày; 1 (Hán Hàn)"
     ],
-    memoryTips: [
+    "examples": [
       {
-        type: "sentence",
-        content: "토요일에 파티를 합니다.",
+        "korean": "오늘은 삼월 일일입니다.",
+        "vietnamese": "Hôm nay là ngày 1 tháng 3."
       },
+      {
+        "korean": "삼 일 동안 쉽니다.",
+        "vietnamese": "Tôi nghỉ trong ba ngày."
+      },
+      {
+        "korean": "일 더하기 이는 삼입니다.",
+        "vietnamese": "Một cộng hai bằng ba."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-001",
+      "GL-04-003"
     ],
-    searchKeywords: ["파티를 하다", "tổ chức tiệc"],
-    audio: null,
-    practiceRefs: {
-      lesson: 4,
-      sections: ["v", "t"],
-      questionIds: [],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
     },
-    tags: ["ngày và thứ"],
-    sentencePatterns: [],
-    conjugations: [
+    "relatedWords": [
       {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "파티를 합니다",
-        advanced: false,
+        "word": "년",
+        "meaning": "năm",
+        "id": "VL-04-075",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "파티를 해요",
-        advanced: false,
+        "word": "시",
+        "meaning": "giờ",
+        "id": "VL-04-076",
+        "relation": "same-topic"
       },
       {
-        type: "Hiện tại thân mật",
-        formula: "-아/어",
-        result: "파티를 해",
-        advanced: true,
+        "word": "월",
+        "meaning": "tháng",
+        "id": "VL-04-077",
+        "relation": "same-topic"
       },
       {
-        type: "Nghi vấn trang trọng",
-        formula: "-ㅂ니까/습니까",
-        result: "파티를 합니까?",
-        advanced: false,
+        "word": "층",
+        "meaning": "tầng",
+        "id": "VL-04-078",
+        "relation": "same-topic"
       },
       {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "파티를 했습니다",
-        advanced: true,
-      },
+        "word": "호",
+        "meaning": "số hiệu phòng",
+        "id": "VL-04-079",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-081",
+    "lesson": 4,
+    "lessons": [
+      4,
+      6
+    ],
+    "order": 81,
+    "word": "구경하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "tham quan"
+    ],
+    "examples": [
       {
-        type: "Quá khứ lịch sự",
-        formula: "-았/었어요",
-        result: "파티를 했어요",
-        advanced: true,
+        "korean": "시장을 구경합니다.",
+        "vietnamese": "Tôi tham quan chợ."
       },
       {
-        type: "Tương lai trang trọng",
-        formula: "-(으)ㄹ 것입니다",
-        result: "파티를 할 것입니다",
-        advanced: true,
-      },
+        "korean": "주말에 서울을 구경합니다.",
+        "vietnamese": "Cuối tuần tôi tham quan Seoul."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "Tương lai lịch sự",
-        formula: "-(으)ㄹ 거예요",
-        result: "파티를 할 거예요",
-        advanced: true,
+        "word": "등산",
+        "meaning": "việc leo núi",
+        "id": "VL-04-015",
+        "relation": "same-topic"
       },
       {
-        type: "Phủ định dài",
-        formula: "-지 않다",
-        result: "파티를 하지 않습니다",
-        advanced: true,
-      },
+        "word": "산",
+        "meaning": "núi",
+        "id": "VL-04-021",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-082",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 82,
+    "word": "졸업하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "tốt nghiệp"
+    ],
+    "examples": [
       {
-        type: "Phủ định ngắn",
-        formula: "안",
-        result: "파티를 안 합니다",
-        advanced: true,
+        "korean": "대학교를 졸업합니다.",
+        "vietnamese": "Tôi tốt nghiệp đại học."
       },
       {
-        type: "Kính ngữ chủ thể",
-        formula: "-(으)시-",
-        result: "파티를 하십니다",
-        advanced: true,
-      },
+        "korean": "작년에 고등학교를 졸업했습니다.",
+        "vietnamese": "Năm ngoái tôi tốt nghiệp trung học phổ thông."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "Yêu cầu lịch sự",
-        formula: "-(으)세요",
-        result: "파티를 하세요",
-        advanced: true,
+        "word": "강사",
+        "meaning": "giảng viên",
+        "id": "VL-04-001",
+        "relation": "same-topic"
       },
       {
-        type: "Đề nghị",
-        formula: "-(으)ㅂ시다",
-        result: "파티를 합시다",
-        advanced: true,
+        "word": "계획표",
+        "meaning": "bảng kế hoạch",
+        "id": "VL-04-002",
+        "relation": "same-topic"
       },
       {
-        type: "Mong muốn",
-        formula: "-고 싶다",
-        result: "파티를 하고 싶습니다",
-        advanced: true,
+        "word": "숙제",
+        "meaning": "bài tập về nhà",
+        "id": "VL-04-026",
+        "relation": "same-topic"
       },
+      {
+        "word": "시험",
+        "meaning": "kỳ thi",
+        "id": "VL-04-028",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-083",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 83,
+    "word": "회의하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "họp"
+    ],
+    "examples": [
       {
-        type: "Khả năng",
-        formula: "-(으)ㄹ 수 있다",
-        result: "파티를 할 수 있습니다",
-        advanced: true,
+        "korean": "월요일에 회의합니다.",
+        "vietnamese": "Tôi họp vào thứ hai."
       },
+      {
+        "korean": "팀원과 회의합니다.",
+        "vietnamese": "Tôi họp với thành viên nhóm."
+      }
+    ],
+    "grammarRefs": [
+      "GL-04-002"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "아르바이트",
+        "meaning": "việc làm thêm",
+        "id": "VL-04-031",
+        "relation": "same-topic"
+      }
+    ]
+  },
+  {
+    "id": "VL-04-084",
+    "lesson": 4,
+    "lessons": [
+      4,
+      11
+    ],
+    "order": 84,
+    "word": "아름답다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "đẹp"
+    ],
+    "examples": [
       {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ/-는",
-        result: "파티를 하는",
-        advanced: true,
+        "korean": "산이 아름답습니다.",
+        "vietnamese": "Núi rất đẹp."
       },
+      {
+        "korean": "꽃이 아름다워요.",
+        "vietnamese": "Hoa rất đẹp."
+      }
+    ],
+    "grammarRefs": [
+      "GL-11-004"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-04-085",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "order": 85,
+    "word": "그리고",
+    "type": "adverb",
+    "typeLabel": "Trạng từ nối",
+    "meaning": [
+      "và, rồi"
     ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
+    "examples": [
       {
-        word: "생일 파티",
-        meaning: "tiệc sinh nhật",
-        id: "VL-04-023",
-        relation: "same-topic",
+        "korean": "책을 읽습니다. 그리고 음악을 듣습니다.",
+        "vietnamese": "Tôi đọc sách. Và tôi nghe nhạc."
       },
+      {
+        "korean": "저는 학생입니다. 그리고 제 친구는 회사원입니다.",
+        "vietnamese": "Tôi là sinh viên. Còn bạn tôi là nhân viên công ty."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-04-086",
+    "lesson": 4,
+    "lessons": [
+      4
     ],
-    commonMistakes: [
+    "order": 86,
+    "word": "파티를 하다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "tổ chức tiệc"
+    ],
+    "examples": [
       {
-        wrong: "파티 를합니다.",
-        correct: "파티를 합니다.",
-        reason: "Trợ từ gắn vào danh từ; 합니다 viết tách.",
-        errorType: "usage",
+        "korean": "토요일에 파티를 합니다.",
+        "vietnamese": "Tôi tổ chức tiệc vào thứ bảy."
       },
+      {
+        "korean": "친구와 같이 파티를 합니다.",
+        "vietnamese": "Tôi tổ chức tiệc cùng bạn."
+      }
     ],
-    grammarRefs: ["GL-04-002"],
-    grammarProperties: {
-      stem: "하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-      irregularType: null,
-      expression: "파티를 + 하다",
+    "grammarRefs": [
+      "GL-04-002"
+    ],
+    "practiceRefs": {
+      "lesson": 4,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-  },
+    "relatedWords": [
+      {
+        "word": "생일 파티",
+        "meaning": "tiệc sinh nhật",
+        "id": "VL-04-023",
+        "relation": "same-topic"
+      }
+    ]
+  }
 ];

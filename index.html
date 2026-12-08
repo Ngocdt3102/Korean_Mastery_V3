@@ -7,6 +7,8 @@
   <meta content="width=device-width,initial-scale=1" name="viewport" />
   <title>Korean Mastery 3.0 | Không gian học tiếng Hàn</title>
   <link href="./css/style.css" rel="stylesheet" />
+
+<link rel="stylesheet" href="./css/listening-progress.css?v=1.1">
 </head>
 
 <body>
@@ -14,7 +16,7 @@
           1</small></span></a>
     <nav aria-label="Chức năng chính" class="mainnav"><a data-view="home" href="#home">Tổng quan</a><a data-view="vocab"
         href="#vocab">Từ vựng</a><a data-view="grammar" href="#grammar">Ngữ pháp</a><a data-view="practice"
-        href="#practice">Luyện tập</a><a data-view="progress-view" href="#progress-view">Tiến độ</a></nav>
+        href="#practice">Luyện tập</a><a href="./listening.html">Luyện nghe</a><a data-view="progress-view" href="#progress-view">Tiến độ</a></nav>
   </header>
   <main>
     <section class="hero view" id="home">
@@ -26,7 +28,7 @@
       <div class="learning-list" id="vocab-list">
         <div class="eyebrow">THƯ VIỆN KIẾN THỨC · SƠ CẤP 1</div>
         <h1>Học từ vựng</h1>
-        <p class="muted">Khám phá từ, nghĩa, cách sử dụng và ví dụ theo từng bài.</p>
+        <p class="muted">Học từ vựng, loại từ, nghĩa tiếng Việt và câu ví dụ theo từng bài.</p>
         <details class="lesson-picker" open><summary>Danh sách bài học</summary><div aria-label="Chọn bài học" class="lesson-grid" id="vocab-lessons"></div></details>
         <div class="study-controls"><label>Bài học<select id="vocab-lesson">
               <option value="0">Tất cả bài</option>
@@ -39,7 +41,6 @@
         <div class="bottom"><button id="vocab-prev">← Trang trước</button><button id="vocab-next">Trang sau →</button>
         </div>
       </div>
-      <div class="learning-detail" hidden="" id="vocab-detail"></div>
     </section>
     <section class="view study-panel" hidden="" id="grammar">
       <div class="learning-list" id="grammar-list">
@@ -50,7 +51,7 @@
         <div class="study-controls"><label>Bài học<select id="grammar-lesson">
               <option value="0">Tất cả bài</option>
             </select></label><label>Tìm kiếm<input id="grammar-search" placeholder="Tìm tiếng Hàn hoặc tiếng Việt"
-              type="search" /></label><label>Phân loại<select id="grammar-category">
+              type="search" autocomplete="off" /></label><label>Phân loại<select id="grammar-category">
               <option value="">Tất cả</option>
             </select></label></div>
         <p aria-live="polite" class="muted" id="grammar-count"></p>
@@ -188,6 +189,12 @@
   <script src="./data/learning/vocabulary-learning.js"></script>
   <script src="./js/study-dashboard.js"></script>
   <script src="./js/study-ui.js"></script>
+
+<script src="./js/listening/listen-catalog.js?v=1.0"></script>
+
+<script src="./js/listening/listen-engine.js?v=1.1"></script>
+
+<script src="./js/listening/listen-progress.js?v=1.1"></script>
 </body>
 
 </html>

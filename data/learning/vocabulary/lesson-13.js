@@ -1,7049 +1,2015 @@
-// Bài 13 – Sinh nhật. Rà soát vòng đầu; chưa kiểm chứng từng mục từ.
+// Korean Mastery V3 | Compact Vocabulary | Bài 13
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_13 = [
   {
-    id: "VL-13-001",
-    lesson: 13,
-    lessons: [13],
-    order: 1,
-    level: "beginner-1",
-    word: "귀걸이",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hoa tai"],
-    summary: "Khuyên tai; thường dùng với 하다 hoặc 끼다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-001",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 7,
-        meaning: "hoa tai",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 1,
+    "word": "귀걸이",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hoa tai"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khuyên tai; thường dùng với 하다 hoặc 끼다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "귀걸이를 합니다.",
-        vietnamese: "Tôi đeo khuyên tai.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "귀걸이를 합니다.",
+        "vietnamese": "Tôi đeo khuyên tai."
       },
       {
-        id: "EX-02",
-        korean: "귀걸이를 선물합니다.",
-        vietnamese: "Tôi tặng khuyên tai.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "귀걸이를 선물합니다.",
+        "vietnamese": "Tôi tặng khuyên tai."
+      }
     ],
-    collocations: [
-      {
-        korean: "귀걸이를 하다",
-        vietnamese: "đeo khuyên tai",
-      },
-      {
-        korean: "귀걸이를 사다",
-        vietnamese: "mua khuyên tai",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khuyên tai; thường dùng với 하다 hoặc 끼다.",
-      },
-    ],
-    keyTakeaways: ["Khuyên tai; thường dùng với 하다 hoặc 끼다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "귀걸이를 합니다. — Tôi đeo khuyên tai.",
-      },
-    ],
-    searchKeywords: ["귀걸이", "hoa tai"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hoa tai",
-        explanation: "Khuyên tai; thường dùng với 하다 hoặc 끼다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-002",
-    lesson: 13,
-    lessons: [13],
-    order: 2,
-    level: "beginner-1",
-    word: "금반지",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhẫn vàng"],
-    summary: "Nhẫn làm bằng vàng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-002",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 8,
-        meaning: "nhẫn vàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 2,
+    "word": "금반지",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhẫn vàng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhẫn làm bằng vàng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "금반지를 삽니다.",
-        vietnamese: "Tôi mua nhẫn vàng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "금반지를 삽니다.",
+        "vietnamese": "Tôi mua nhẫn vàng."
       },
       {
-        id: "EX-02",
-        korean: "금반지를 끼고 있습니다.",
-        vietnamese: "Tôi đang đeo nhẫn vàng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "금반지를 끼고 있습니다.",
+        "vietnamese": "Tôi đang đeo nhẫn vàng."
+      }
     ],
-    collocations: [
-      {
-        korean: "금반지를 끼다",
-        vietnamese: "đeo nhẫn vàng",
-      },
-      {
-        korean: "금반지를 선물하다",
-        vietnamese: "tặng nhẫn vàng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhẫn làm bằng vàng.",
-      },
-    ],
-    keyTakeaways: ["Nhẫn làm bằng vàng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "금반지를 삽니다. — Tôi mua nhẫn vàng.",
-      },
-    ],
-    searchKeywords: ["금반지", "nhẫn vàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhẫn vàng",
-        explanation: "Nhẫn làm bằng vàng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-003",
-    lesson: 13,
-    lessons: [13],
-    order: 3,
-    level: "beginner-1",
-    word: "꽃다발",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bó hoa"],
-    summary: "Hoa được bó thành bó.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-003",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 9,
-        meaning: "bó hoa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 3,
+    "word": "꽃다발",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bó hoa"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hoa được bó thành bó."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "꽃다발을 준비합니다.",
-        vietnamese: "Tôi chuẩn bị bó hoa.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "꽃다발을 준비합니다.",
+        "vietnamese": "Tôi chuẩn bị bó hoa."
       },
       {
-        id: "EX-02",
-        korean: "친구에게 꽃다발을 줍니다.",
-        vietnamese: "Tôi tặng bạn một bó hoa.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "친구에게 꽃다발을 줍니다.",
+        "vietnamese": "Tôi tặng bạn một bó hoa."
+      }
     ],
-    collocations: [
-      {
-        korean: "꽃다발을 받다",
-        vietnamese: "nhận bó hoa",
-      },
-      {
-        korean: "꽃다발을 만들다",
-        vietnamese: "bó hoa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hoa được bó thành bó.",
-      },
-    ],
-    keyTakeaways: ["Hoa được bó thành bó."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "꽃다발을 준비합니다. — Tôi chuẩn bị bó hoa.",
-      },
-    ],
-    searchKeywords: ["꽃다발", "bó hoa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bó hoa",
-        explanation: "Hoa được bó thành bó.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-004",
-    lesson: 13,
-    lessons: [13],
-    order: 4,
-    level: "beginner-1",
-    word: "넥타이",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cà vạt"],
-    summary: "Cà vạt; dùng 매다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-004",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 11,
-        meaning: "cà vạt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 4,
+    "word": "넥타이",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cà vạt"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cà vạt; dùng 매다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "넥타이를 맵니다.",
-        vietnamese: "Tôi thắt cà vạt.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "넥타이를 맵니다.",
+        "vietnamese": "Tôi thắt cà vạt."
       },
       {
-        id: "EX-02",
-        korean: "아버지께 넥타이를 드립니다.",
-        vietnamese: "Tôi tặng bố cà vạt.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "아버지께 넥타이를 드립니다.",
+        "vietnamese": "Tôi tặng bố cà vạt."
+      }
     ],
-    collocations: [
-      {
-        korean: "넥타이를 매다",
-        vietnamese: "thắt cà vạt",
-      },
-      {
-        korean: "넥타이를 풀다",
-        vietnamese: "tháo cà vạt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cà vạt; dùng 매다.",
-      },
-    ],
-    keyTakeaways: ["Cà vạt; dùng 매다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "넥타이를 맵니다. — Tôi thắt cà vạt.",
-      },
-    ],
-    searchKeywords: ["넥타이", "cà vạt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cà vạt",
-        explanation: "Cà vạt; dùng 매다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "넥타이를 입습니다.",
-        correct: "넥타이를 맵니다.",
-        reason: "Cà vạt dùng 매다.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-005",
-    lesson: 13,
-    lessons: [13],
-    order: 5,
-    level: "beginner-1",
-    word: "레스토랑",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà hàng"],
-    summary: "Nhà hàng, thường gợi nhà hàng kiểu phương Tây.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-005",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 12,
-        meaning: "nhà hàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 5,
+    "word": "레스토랑",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà hàng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhà hàng, thường gợi nhà hàng kiểu phương Tây."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "레스토랑에서 식사합니다.",
-        vietnamese: "Tôi ăn ở nhà hàng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "레스토랑에서 식사합니다.",
+        "vietnamese": "Tôi ăn ở nhà hàng."
       },
       {
-        id: "EX-02",
-        korean: "레스토랑을 예약합니다.",
-        vietnamese: "Tôi đặt chỗ ở nhà hàng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "레스토랑을 예약합니다.",
+        "vietnamese": "Tôi đặt chỗ ở nhà hàng."
+      }
     ],
-    collocations: [
-      {
-        korean: "레스토랑에 가다",
-        vietnamese: "đi nhà hàng",
-      },
-      {
-        korean: "레스토랑을 예약하다",
-        vietnamese: "đặt chỗ nhà hàng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà hàng, thường gợi nhà hàng kiểu phương Tây.",
-      },
-    ],
-    keyTakeaways: ["Nhà hàng, thường gợi nhà hàng kiểu phương Tây."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "레스토랑에서 식사합니다. — Tôi ăn ở nhà hàng.",
-      },
-    ],
-    searchKeywords: ["레스토랑", "nhà hàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà hàng",
-        explanation: "Nhà hàng, thường gợi nhà hàng kiểu phương Tây.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-006",
-    lesson: 13,
-    lessons: [13],
-    order: 6,
-    level: "beginner-1",
-    word: "마음",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tấm lòng, tâm trí"],
-    summary: "Tâm trí, tấm lòng; trong 마음에 들다 nghĩa là vừa ý.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-006",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 13,
-        meaning: "tấm lòng, tâm trí",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 6,
+    "word": "마음",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tấm lòng, tâm trí"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tâm trí, tấm lòng; trong 마음에 들다 nghĩa là vừa ý."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "마음이 따뜻합니다.",
-        vietnamese: "Tấm lòng thật ấm áp.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "마음이 따뜻합니다.",
+        "vietnamese": "Tấm lòng thật ấm áp."
       },
       {
-        id: "EX-02",
-        korean: "마음을 전합니다.",
-        vietnamese: "Tôi bày tỏ tấm lòng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "마음을 전합니다.",
+        "vietnamese": "Tôi bày tỏ tấm lòng."
+      }
     ],
-    collocations: [
-      {
-        korean: "마음에 들다",
-        vietnamese: "vừa ý",
-      },
-      {
-        korean: "마음을 전하다",
-        vietnamese: "bày tỏ tấm lòng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tâm trí, tấm lòng; trong 마음에 들다 nghĩa là vừa ý.",
-      },
-    ],
-    keyTakeaways: ["Tâm trí, tấm lòng; trong 마음에 들다 nghĩa là vừa ý."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "마음이 따뜻합니다. — Tấm lòng thật ấm áp.",
-      },
-    ],
-    searchKeywords: ["마음", "tấm lòng, tâm trí"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tấm lòng, tâm trí",
-        explanation: "Tâm trí, tấm lòng; trong 마음에 들다 nghĩa là vừa ý.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-007",
-    lesson: 13,
-    lessons: [13],
-    order: 7,
-    level: "beginner-1",
-    word: "맏딸",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["con gái đầu"],
-    summary: "Con gái lớn nhất trong số các con gái.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-007",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 14,
-        meaning: "con gái đầu",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 7,
+    "word": "맏딸",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "con gái đầu"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Con gái lớn nhất trong số các con gái."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "맏딸은 대학생입니다.",
-        vietnamese: "Con gái cả là sinh viên.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "맏딸은 대학생입니다.",
+        "vietnamese": "Con gái cả là sinh viên."
       },
       {
-        id: "EX-02",
-        korean: "맏딸과 함께 삽니다.",
-        vietnamese: "Tôi sống cùng con gái cả.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "맏딸과 함께 삽니다.",
+        "vietnamese": "Tôi sống cùng con gái cả."
+      }
     ],
-    collocations: [
-      {
-        korean: "맏딸의 생일",
-        vietnamese: "sinh nhật con gái cả",
-      },
-      {
-        korean: "맏딸과 살다",
-        vietnamese: "sống cùng con gái cả",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Con gái lớn nhất trong số các con gái.",
-      },
-    ],
-    keyTakeaways: ["Con gái lớn nhất trong số các con gái."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "맏딸은 대학생입니다. — Con gái cả là sinh viên.",
-      },
-    ],
-    searchKeywords: ["맏딸", "con gái đầu"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "con gái đầu",
-        explanation: "Con gái lớn nhất trong số các con gái.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-008",
-    lesson: 13,
-    lessons: [13],
-    order: 8,
-    level: "beginner-1",
-    word: "맏아들",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["con trai đầu"],
-    summary: "Con trai lớn nhất trong số các con trai.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-008",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 15,
-        meaning: "con trai đầu",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 8,
+    "word": "맏아들",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "con trai đầu"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Con trai lớn nhất trong số các con trai."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "맏아들은 회사원입니다.",
-        vietnamese: "Con trai cả là nhân viên công ty.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "맏아들은 회사원입니다.",
+        "vietnamese": "Con trai cả là nhân viên công ty."
       },
       {
-        id: "EX-02",
-        korean: "맏아들이 집에 옵니다.",
-        vietnamese: "Con trai cả về nhà.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "맏아들이 집에 옵니다.",
+        "vietnamese": "Con trai cả về nhà."
+      }
     ],
-    collocations: [
-      {
-        korean: "맏아들의 결혼",
-        vietnamese: "việc kết hôn của con trai cả",
-      },
-      {
-        korean: "맏아들과 살다",
-        vietnamese: "sống cùng con trai cả",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Con trai lớn nhất trong số các con trai.",
-      },
-    ],
-    keyTakeaways: ["Con trai lớn nhất trong số các con trai."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "맏아들은 회사원입니다. — Con trai cả là nhân viên công ty.",
-      },
-    ],
-    searchKeywords: ["맏아들", "con trai đầu"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "con trai đầu",
-        explanation: "Con trai lớn nhất trong số các con trai.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-009",
-    lesson: 13,
-    lessons: [13],
-    order: 9,
-    level: "beginner-1",
-    word: "목걸이",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["dây chuyền"],
-    summary: "Dây chuyền đeo cổ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-009",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 16,
-        meaning: "dây chuyền",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 9,
+    "word": "목걸이",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "dây chuyền"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Dây chuyền đeo cổ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "목걸이를 합니다.",
-        vietnamese: "Tôi đeo dây chuyền.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "목걸이를 합니다.",
+        "vietnamese": "Tôi đeo dây chuyền."
       },
       {
-        id: "EX-02",
-        korean: "목걸이를 선물로 받았습니다.",
-        vietnamese: "Tôi nhận dây chuyền làm quà.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "목걸이를 선물로 받았습니다.",
+        "vietnamese": "Tôi nhận dây chuyền làm quà."
+      }
     ],
-    collocations: [
-      {
-        korean: "목걸이를 하다",
-        vietnamese: "đeo dây chuyền",
-      },
-      {
-        korean: "목걸이를 사다",
-        vietnamese: "mua dây chuyền",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dây chuyền đeo cổ.",
-      },
-    ],
-    keyTakeaways: ["Dây chuyền đeo cổ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "목걸이를 합니다. — Tôi đeo dây chuyền.",
-      },
-    ],
-    searchKeywords: ["목걸이", "dây chuyền"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dây chuyền",
-        explanation: "Dây chuyền đeo cổ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-010",
-    lesson: 13,
-    lessons: [13],
-    order: 10,
-    level: "beginner-1",
-    word: "반지",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhẫn"],
-    summary: "Nhẫn; dùng 끼다 khi đeo.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-010",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 17,
-        meaning: "nhẫn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 10,
+    "word": "반지",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhẫn"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhẫn; dùng 끼다 khi đeo."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "반지를 낍니다.",
-        vietnamese: "Tôi đeo nhẫn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "반지를 낍니다.",
+        "vietnamese": "Tôi đeo nhẫn."
       },
       {
-        id: "EX-02",
-        korean: "반지를 골랐습니다.",
-        vietnamese: "Tôi đã chọn nhẫn.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "반지를 골랐습니다.",
+        "vietnamese": "Tôi đã chọn nhẫn."
+      }
     ],
-    collocations: [
-      {
-        korean: "반지를 끼다",
-        vietnamese: "đeo nhẫn",
-      },
-      {
-        korean: "반지를 빼다",
-        vietnamese: "tháo nhẫn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhẫn; dùng 끼다 khi đeo.",
-      },
-    ],
-    keyTakeaways: ["Nhẫn; dùng 끼다 khi đeo."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "반지를 낍니다. — Tôi đeo nhẫn.",
-      },
-    ],
-    searchKeywords: ["반지", "nhẫn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhẫn",
-        explanation: "Nhẫn; dùng 끼다 khi đeo.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-011",
-    lesson: 13,
-    lessons: [13],
-    order: 11,
-    level: "beginner-1",
-    word: "뷔페",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["buffet"],
-    summary: "Hình thức ăn tự chọn hoặc nơi phục vụ kiểu này.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-011",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 18,
-        meaning: "buffet",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 11,
+    "word": "뷔페",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "buffet"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hình thức ăn tự chọn hoặc nơi phục vụ kiểu này."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "뷔페에서 먹습니다.",
-        vietnamese: "Tôi ăn buffet.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "뷔페에서 먹습니다.",
+        "vietnamese": "Tôi ăn buffet."
       },
       {
-        id: "EX-02",
-        korean: "뷔페에 갑니다.",
-        vietnamese: "Tôi đi ăn buffet.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "뷔페에 갑니다.",
+        "vietnamese": "Tôi đi ăn buffet."
+      }
     ],
-    collocations: [
-      {
-        korean: "뷔페에 가다",
-        vietnamese: "đi ăn buffet",
-      },
-      {
-        korean: "뷔페에서 먹다",
-        vietnamese: "ăn buffet",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hình thức ăn tự chọn hoặc nơi phục vụ kiểu này.",
-      },
-    ],
-    keyTakeaways: ["Hình thức ăn tự chọn hoặc nơi phục vụ kiểu này."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "뷔페에서 먹습니다. — Tôi ăn buffet.",
-      },
-    ],
-    searchKeywords: ["뷔페", "buffet"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "buffet",
-        explanation: "Hình thức ăn tự chọn hoặc nơi phục vụ kiểu này.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-012",
-    lesson: 13,
-    lessons: [13],
-    order: 12,
-    level: "beginner-1",
-    word: "생활",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sinh hoạt"],
-    summary: "Sinh hoạt, đời sống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-012",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 22,
-        meaning: "sinh hoạt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 12,
+    "word": "생활",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sinh hoạt"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sinh hoạt, đời sống."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "한국 생활이 즐겁습니다.",
-        vietnamese: "Cuộc sống ở Hàn Quốc rất vui.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "한국 생활이 즐겁습니다.",
+        "vietnamese": "Cuộc sống ở Hàn Quốc rất vui."
       },
       {
-        id: "EX-02",
-        korean: "학교생활을 합니다.",
-        vietnamese: "Tôi sinh hoạt ở trường.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "학교생활을 합니다.",
+        "vietnamese": "Tôi sinh hoạt ở trường."
+      }
     ],
-    collocations: [
-      {
-        korean: "한국 생활",
-        vietnamese: "cuộc sống ở Hàn Quốc",
-      },
-      {
-        korean: "학교생활",
-        vietnamese: "đời sống học đường",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sinh hoạt, đời sống.",
-      },
-    ],
-    keyTakeaways: ["Sinh hoạt, đời sống."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국 생활이 즐겁습니다. — Cuộc sống ở Hàn Quốc rất vui.",
-      },
-    ],
-    searchKeywords: ["생활", "sinh hoạt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sinh hoạt",
-        explanation: "Sinh hoạt, đời sống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-013",
-    lesson: 13,
-    lessons: [13],
-    order: 13,
-    level: "beginner-1",
-    word: "선물",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["quà tặng"],
-    summary: "Quà tặng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-013",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 23,
-        meaning: "quà tặng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 13,
+    "word": "선물",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "quà tặng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Quà tặng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "선물을 준비합니다.",
-        vietnamese: "Tôi chuẩn bị quà.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "선물을 준비합니다.",
+        "vietnamese": "Tôi chuẩn bị quà."
       },
       {
-        id: "EX-02",
-        korean: "선물을 받았습니다.",
-        vietnamese: "Tôi đã nhận quà.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "선물을 받았습니다.",
+        "vietnamese": "Tôi đã nhận quà."
+      }
     ],
-    collocations: [
-      {
-        korean: "선물을 받다",
-        vietnamese: "nhận quà",
-      },
-      {
-        korean: "선물을 주다",
-        vietnamese: "tặng quà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Quà tặng.",
-      },
-    ],
-    keyTakeaways: ["Quà tặng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "선물을 준비합니다. — Tôi chuẩn bị quà.",
-      },
-    ],
-    searchKeywords: ["선물", "quà tặng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quà tặng",
-        explanation: "Quà tặng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-014",
-    lesson: 13,
-    lessons: [13],
-    order: 14,
-    level: "beginner-1",
-    word: "손수건",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["khăn tay"],
-    summary: "Khăn tay.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-014",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 24,
-        meaning: "khăn tay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 14,
+    "word": "손수건",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "khăn tay"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khăn tay."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "손수건을 씁니다.",
-        vietnamese: "Tôi dùng khăn tay.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "손수건을 씁니다.",
+        "vietnamese": "Tôi dùng khăn tay."
       },
       {
-        id: "EX-02",
-        korean: "손수건을 가지고 다닙니다.",
-        vietnamese: "Tôi mang theo khăn tay.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "손수건을 가지고 다닙니다.",
+        "vietnamese": "Tôi mang theo khăn tay."
+      }
     ],
-    collocations: [
-      {
-        korean: "손수건을 쓰다",
-        vietnamese: "dùng khăn tay",
-      },
-      {
-        korean: "손수건을 빨다",
-        vietnamese: "giặt khăn tay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khăn tay.",
-      },
-    ],
-    keyTakeaways: ["Khăn tay."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "손수건을 씁니다. — Tôi dùng khăn tay.",
-      },
-    ],
-    searchKeywords: ["손수건", "khăn tay"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khăn tay",
-        explanation: "Khăn tay.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-015",
-    lesson: 13,
-    lessons: [13],
-    order: 15,
-    level: "beginner-1",
-    word: "스웨터",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["áo len"],
-    summary: "Áo len kiểu sweater.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-015",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 25,
-        meaning: "áo len",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 15,
+    "word": "스웨터",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "áo len"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Áo len kiểu sweater."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "스웨터를 입습니다.",
-        vietnamese: "Tôi mặc áo len.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "스웨터를 입습니다.",
+        "vietnamese": "Tôi mặc áo len."
       },
       {
-        id: "EX-02",
-        korean: "스웨터를 샀습니다.",
-        vietnamese: "Tôi đã mua áo len.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "스웨터를 샀습니다.",
+        "vietnamese": "Tôi đã mua áo len."
+      }
     ],
-    collocations: [
-      {
-        korean: "스웨터를 입다",
-        vietnamese: "mặc áo len",
-      },
-      {
-        korean: "스웨터를 벗다",
-        vietnamese: "cởi áo len",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Áo len kiểu sweater.",
-      },
-    ],
-    keyTakeaways: ["Áo len kiểu sweater."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "스웨터를 입습니다. — Tôi mặc áo len.",
-      },
-    ],
-    searchKeywords: ["스웨터", "áo len"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "áo len",
-        explanation: "Áo len kiểu sweater.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-016",
-    lesson: 13,
-    lessons: [13],
-    order: 16,
-    level: "beginner-1",
-    word: "스파게티",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mì Ý"],
-    summary: "Mì spaghetti.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-016",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 26,
-        meaning: "mì Ý",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 16,
+    "word": "스파게티",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mì Ý"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mì spaghetti."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "스파게티를 먹습니다.",
-        vietnamese: "Tôi ăn mì spaghetti.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "스파게티를 먹습니다.",
+        "vietnamese": "Tôi ăn mì spaghetti."
       },
       {
-        id: "EX-02",
-        korean: "스파게티를 만듭니다.",
-        vietnamese: "Tôi làm mì spaghetti.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "스파게티를 만듭니다.",
+        "vietnamese": "Tôi làm mì spaghetti."
+      }
     ],
-    collocations: [
-      {
-        korean: "스파게티를 먹다",
-        vietnamese: "ăn spaghetti",
-      },
-      {
-        korean: "스파게티를 주문하다",
-        vietnamese: "gọi spaghetti",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mì spaghetti.",
-      },
-    ],
-    keyTakeaways: ["Mì spaghetti."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "스파게티를 먹습니다. — Tôi ăn mì spaghetti.",
-      },
-    ],
-    searchKeywords: ["스파게티", "mì Ý"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mì Ý",
-        explanation: "Mì spaghetti.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-017",
-    lesson: 13,
-    lessons: [13],
-    order: 17,
-    level: "beginner-1",
-    word: "시청",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tòa thị chính"],
-    summary: "Tòa thị chính; đồng âm với danh từ chỉ việc xem chương trình.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-017",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 27,
-        meaning: "tòa thị chính",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 17,
+    "word": "시청",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tòa thị chính"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tòa thị chính; đồng âm với danh từ chỉ việc xem chương trình."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "시청에 갑니다.",
-        vietnamese: "Tôi đến tòa thị chính.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "시청에 갑니다.",
+        "vietnamese": "Tôi đến tòa thị chính."
       },
       {
-        id: "EX-02",
-        korean: "시청 앞에서 만납니다.",
-        vietnamese: "Chúng tôi gặp nhau trước tòa thị chính.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "시청 앞에서 만납니다.",
+        "vietnamese": "Chúng tôi gặp nhau trước tòa thị chính."
+      }
     ],
-    collocations: [
-      {
-        korean: "시청 앞",
-        vietnamese: "trước tòa thị chính",
-      },
-      {
-        korean: "시청에 가다",
-        vietnamese: "đến tòa thị chính",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tòa thị chính; đồng âm với danh từ chỉ việc xem chương trình.",
-      },
-    ],
-    keyTakeaways: ["Tòa thị chính; đồng âm với danh từ chỉ việc xem chương trình."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "시청에 갑니다. — Tôi đến tòa thị chính.",
-      },
-    ],
-    searchKeywords: ["시청", "tòa thị chính"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tòa thị chính",
-        explanation: "Tòa thị chính; đồng âm với danh từ chỉ việc xem chương trình.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-018",
-    lesson: 13,
-    lessons: [13],
-    order: 18,
-    level: "beginner-1",
-    word: "오래간만",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lâu lắm mới gặp"],
-    summary: "Khoảng thời gian dài kể từ lần trước; thường dùng 오래간만에, 오래간만입니다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-018",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 31,
-        meaning: "lâu lắm mới gặp",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 18,
+    "word": "오래간만",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lâu lắm mới gặp"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khoảng thời gian dài kể từ lần trước; thường dùng 오래간만에, 오래간만입니다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "오래간만입니다.",
-        vietnamese: "Lâu lắm mới gặp.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "오래간만입니다.",
+        "vietnamese": "Lâu lắm mới gặp."
       },
       {
-        id: "EX-02",
-        korean: "오래간만에 친구를 만납니다.",
-        vietnamese: "Lâu rồi tôi mới gặp bạn.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "오래간만에 친구를 만납니다.",
+        "vietnamese": "Lâu rồi tôi mới gặp bạn."
+      }
     ],
-    collocations: [
-      {
-        korean: "오래간만에 만나다",
-        vietnamese: "lâu rồi mới gặp",
-      },
-      {
-        korean: "오래간만에 전화하다",
-        vietnamese: "lâu rồi mới gọi điện",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khoảng thời gian dài kể từ lần trước; thường dùng 오래간만에, 오래간만입니다.",
-      },
-    ],
-    keyTakeaways: ["Khoảng thời gian dài kể từ lần trước; thường dùng 오래간만에, 오래간만입니다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오래간만입니다. — Lâu lắm mới gặp.",
-      },
-    ],
-    searchKeywords: ["오래간만", "lâu lắm mới gặp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lâu lắm mới gặp",
-        explanation: "Khoảng thời gian dài kể từ lần trước; thường dùng 오래간만에, 오래간만입니다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-019",
-    lesson: 13,
-    lessons: [13],
-    order: 19,
-    level: "beginner-1",
-    word: "이탈리아",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["Ý"],
-    summary: "Nước Ý.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-019",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 32,
-        meaning: "Ý",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 19,
+    "word": "이탈리아",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "Ý"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nước Ý."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "이탈리아에 갑니다.",
-        vietnamese: "Tôi đi Ý.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "이탈리아에 갑니다.",
+        "vietnamese": "Tôi đi Ý."
       },
       {
-        id: "EX-02",
-        korean: "이탈리아 음식을 좋아합니다.",
-        vietnamese: "Tôi thích món ăn Ý.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "이탈리아 음식을 좋아합니다.",
+        "vietnamese": "Tôi thích món ăn Ý."
+      }
     ],
-    collocations: [
-      {
-        korean: "이탈리아 음식",
-        vietnamese: "món Ý",
-      },
-      {
-        korean: "이탈리아 여행",
-        vietnamese: "du lịch Ý",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nước Ý.",
-      },
-    ],
-    keyTakeaways: ["Nước Ý."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이탈리아에 갑니다. — Tôi đi Ý.",
-      },
-    ],
-    searchKeywords: ["이탈리아", "Ý"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "Ý",
-        explanation: "Nước Ý.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-020",
-    lesson: 13,
-    lessons: [13],
-    order: 20,
-    level: "beginner-1",
-    word: "잔치",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bữa tiệc"],
-    summary: "Tiệc, lễ ăn mừng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-020",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 33,
-        meaning: "bữa tiệc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 20,
+    "word": "잔치",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bữa tiệc"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tiệc, lễ ăn mừng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "잔치를 합니다.",
-        vietnamese: "Chúng tôi tổ chức tiệc.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "잔치를 합니다.",
+        "vietnamese": "Chúng tôi tổ chức tiệc."
       },
       {
-        id: "EX-02",
-        korean: "잔치에 갑니다.",
-        vietnamese: "Tôi đi dự tiệc.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "잔치에 갑니다.",
+        "vietnamese": "Tôi đi dự tiệc."
+      }
     ],
-    collocations: [
-      {
-        korean: "잔치를 열다",
-        vietnamese: "mở tiệc",
-      },
-      {
-        korean: "잔치에 가다",
-        vietnamese: "đi dự tiệc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tiệc, lễ ăn mừng.",
-      },
-    ],
-    keyTakeaways: ["Tiệc, lễ ăn mừng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "잔치를 합니다. — Chúng tôi tổ chức tiệc.",
-      },
-    ],
-    searchKeywords: ["잔치", "bữa tiệc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bữa tiệc",
-        explanation: "Tiệc, lễ ăn mừng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-021",
-    lesson: 13,
-    lessons: [13],
-    order: 21,
-    level: "beginner-1",
-    word: "장미",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hoa hồng"],
-    summary: "Hoa hồng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-021",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 34,
-        meaning: "hoa hồng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 21,
+    "word": "장미",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hoa hồng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hoa hồng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "장미를 좋아합니다.",
-        vietnamese: "Tôi thích hoa hồng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "장미를 좋아합니다.",
+        "vietnamese": "Tôi thích hoa hồng."
       },
       {
-        id: "EX-02",
-        korean: "장미 세 송이를 삽니다.",
-        vietnamese: "Tôi mua ba bông hồng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "장미 세 송이를 삽니다.",
+        "vietnamese": "Tôi mua ba bông hồng."
+      }
     ],
-    collocations: [
-      {
-        korean: "장미 한 송이",
-        vietnamese: "một bông hồng",
-      },
-      {
-        korean: "장미 꽃다발",
-        vietnamese: "bó hoa hồng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hoa hồng.",
-      },
-    ],
-    keyTakeaways: ["Hoa hồng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "장미를 좋아합니다. — Tôi thích hoa hồng.",
-      },
-    ],
-    searchKeywords: ["장미", "hoa hồng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hoa hồng",
-        explanation: "Hoa hồng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-022",
-    lesson: 13,
-    lessons: [13],
-    order: 22,
-    level: "beginner-1",
-    word: "지갑",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ví"],
-    summary: "Ví đựng tiền.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-022",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 35,
-        meaning: "ví",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 22,
+    "word": "지갑",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ví"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ví đựng tiền."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "지갑을 찾습니다.",
-        vietnamese: "Tôi tìm ví.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "지갑을 찾습니다.",
+        "vietnamese": "Tôi tìm ví."
       },
       {
-        id: "EX-02",
-        korean: "지갑을 선물로 받았습니다.",
-        vietnamese: "Tôi nhận ví làm quà.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "지갑을 선물로 받았습니다.",
+        "vietnamese": "Tôi nhận ví làm quà."
+      }
     ],
-    collocations: [
-      {
-        korean: "지갑을 잃어버리다",
-        vietnamese: "làm mất ví",
-      },
-      {
-        korean: "지갑을 찾다",
-        vietnamese: "tìm ví",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ví đựng tiền.",
-      },
-    ],
-    keyTakeaways: ["Ví đựng tiền."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지갑을 찾습니다. — Tôi tìm ví.",
-      },
-    ],
-    searchKeywords: ["지갑", "ví"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ví",
-        explanation: "Ví đựng tiền.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-023",
-    lesson: 13,
-    lessons: [13],
-    order: 23,
-    level: "beginner-1",
-    word: "초대",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lời mời"],
-    summary: "Việc mời ai đến; không nhất thiết là thư mời.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-023",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 36,
-        meaning: "lời mời",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 23,
+    "word": "초대",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lời mời"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Việc mời ai đến; không nhất thiết là thư mời."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "초대를 받았습니다.",
-        vietnamese: "Tôi đã nhận lời mời.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "초대를 받았습니다.",
+        "vietnamese": "Tôi đã nhận lời mời."
       },
       {
-        id: "EX-02",
-        korean: "초대에 감사합니다.",
-        vietnamese: "Cảm ơn vì lời mời.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "초대에 감사합니다.",
+        "vietnamese": "Cảm ơn vì lời mời."
+      }
     ],
-    collocations: [
-      {
-        korean: "초대를 받다",
-        vietnamese: "nhận lời mời",
-      },
-      {
-        korean: "초대에 응하다",
-        vietnamese: "đáp lời mời",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Việc mời ai đến; không nhất thiết là thư mời.",
-      },
-    ],
-    keyTakeaways: ["Việc mời ai đến; không nhất thiết là thư mời."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "초대를 받았습니다. — Tôi đã nhận lời mời.",
-      },
-    ],
-    searchKeywords: ["초대", "lời mời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lời mời",
-        explanation: "Việc mời ai đến; không nhất thiết là thư mời.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-024",
-    lesson: 13,
-    lessons: [13],
-    order: 24,
-    level: "beginner-1",
-    word: "초대장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thiệp mời"],
-    summary: "Thiệp hoặc thư mời.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-024",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 37,
-        meaning: "thiệp mời",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 24,
+    "word": "초대장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thiệp mời"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thiệp hoặc thư mời."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "초대장을 보냅니다.",
-        vietnamese: "Tôi gửi thiệp mời.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "초대장을 보냅니다.",
+        "vietnamese": "Tôi gửi thiệp mời."
       },
       {
-        id: "EX-02",
-        korean: "초대장을 받았습니다.",
-        vietnamese: "Tôi đã nhận thiệp mời.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "초대장을 받았습니다.",
+        "vietnamese": "Tôi đã nhận thiệp mời."
+      }
     ],
-    collocations: [
-      {
-        korean: "초대장을 보내다",
-        vietnamese: "gửi thiệp mời",
-      },
-      {
-        korean: "초대장을 받다",
-        vietnamese: "nhận thiệp mời",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thiệp hoặc thư mời.",
-      },
-    ],
-    keyTakeaways: ["Thiệp hoặc thư mời."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "초대장을 보냅니다. — Tôi gửi thiệp mời.",
-      },
-    ],
-    searchKeywords: ["초대장", "thiệp mời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thiệp mời",
-        explanation: "Thiệp hoặc thư mời.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-025",
-    lesson: 13,
-    lessons: [13],
-    order: 25,
-    level: "beginner-1",
-    word: "축하",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lời chúc mừng"],
-    summary: "Sự chúc mừng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-025",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 38,
-        meaning: "lời chúc mừng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 25,
+    "word": "축하",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lời chúc mừng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sự chúc mừng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "축하의 말을 전합니다.",
-        vietnamese: "Tôi gửi lời chúc mừng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "축하의 말을 전합니다.",
+        "vietnamese": "Tôi gửi lời chúc mừng."
       },
       {
-        id: "EX-02",
-        korean: "축하를 받았습니다.",
-        vietnamese: "Tôi đã nhận lời chúc mừng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "축하를 받았습니다.",
+        "vietnamese": "Tôi đã nhận lời chúc mừng."
+      }
     ],
-    collocations: [
-      {
-        korean: "축하의 말",
-        vietnamese: "lời chúc mừng",
-      },
-      {
-        korean: "축하 인사",
-        vietnamese: "lời chúc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sự chúc mừng.",
-      },
-    ],
-    keyTakeaways: ["Sự chúc mừng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "축하의 말을 전합니다. — Tôi gửi lời chúc mừng.",
-      },
-    ],
-    searchKeywords: ["축하", "lời chúc mừng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lời chúc mừng",
-        explanation: "Sự chúc mừng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-026",
-    lesson: 13,
-    lessons: [13],
-    order: 26,
-    level: "beginner-1",
-    word: "축하 노래",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bài hát chúc mừng"],
-    summary: "Bài hát dùng để chúc mừng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-026",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 39,
-        meaning: "bài hát chúc mừng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 26,
+    "word": "축하 노래",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bài hát chúc mừng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bài hát dùng để chúc mừng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "축하 노래를 부릅니다.",
-        vietnamese: "Chúng tôi hát bài chúc mừng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "축하 노래를 부릅니다.",
+        "vietnamese": "Chúng tôi hát bài chúc mừng."
       },
       {
-        id: "EX-02",
-        korean: "축하 노래를 준비합니다.",
-        vietnamese: "Chúng tôi chuẩn bị bài hát chúc mừng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "축하 노래를 준비합니다.",
+        "vietnamese": "Chúng tôi chuẩn bị bài hát chúc mừng."
+      }
     ],
-    collocations: [
-      {
-        korean: "축하 노래를 부르다",
-        vietnamese: "hát bài chúc mừng",
-      },
-      {
-        korean: "축하 노래를 준비하다",
-        vietnamese: "chuẩn bị bài hát chúc mừng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bài hát dùng để chúc mừng.",
-      },
-    ],
-    keyTakeaways: ["Bài hát dùng để chúc mừng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "축하 노래를 부릅니다. — Chúng tôi hát bài chúc mừng.",
-      },
-    ],
-    searchKeywords: ["축하 노래", "bài hát chúc mừng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bài hát chúc mừng",
-        explanation: "Bài hát dùng để chúc mừng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-027",
-    lesson: 13,
-    lessons: [13],
-    order: 27,
-    level: "beginner-1",
-    word: "카드",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thiệp"],
-    summary: "Thiệp hoặc thẻ tùy ngữ cảnh; ở bài này là thiệp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-027",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 40,
-        meaning: "thiệp",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 27,
+    "word": "카드",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thiệp"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thiệp hoặc thẻ tùy ngữ cảnh; ở bài này là thiệp."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "카드를 씁니다.",
-        vietnamese: "Tôi viết thiệp.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "카드를 씁니다.",
+        "vietnamese": "Tôi viết thiệp."
       },
       {
-        id: "EX-02",
-        korean: "생일 카드를 보냅니다.",
-        vietnamese: "Tôi gửi thiệp sinh nhật.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "생일 카드를 보냅니다.",
+        "vietnamese": "Tôi gửi thiệp sinh nhật."
+      }
     ],
-    collocations: [
-      {
-        korean: "생일 카드",
-        vietnamese: "thiệp sinh nhật",
-      },
-      {
-        korean: "카드를 쓰다",
-        vietnamese: "viết thiệp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thiệp hoặc thẻ tùy ngữ cảnh; ở bài này là thiệp.",
-      },
-    ],
-    keyTakeaways: ["Thiệp hoặc thẻ tùy ngữ cảnh; ở bài này là thiệp."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "카드를 씁니다. — Tôi viết thiệp.",
-      },
-    ],
-    searchKeywords: ["카드", "thiệp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thiệp",
-        explanation: "Thiệp hoặc thẻ tùy ngữ cảnh; ở bài này là thiệp.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-028",
-    lesson: 13,
-    lessons: [13],
-    order: 28,
-    level: "beginner-1",
-    word: "풍선",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bóng bay"],
-    summary: "Bóng bay.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-028",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 42,
-        meaning: "bóng bay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 28,
+    "word": "풍선",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bóng bay"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bóng bay."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "풍선을 붑니다.",
-        vietnamese: "Tôi thổi bóng bay.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "풍선을 붑니다.",
+        "vietnamese": "Tôi thổi bóng bay."
       },
       {
-        id: "EX-02",
-        korean: "풍선을 준비합니다.",
-        vietnamese: "Tôi chuẩn bị bóng bay.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "풍선을 준비합니다.",
+        "vietnamese": "Tôi chuẩn bị bóng bay."
+      }
     ],
-    collocations: [
-      {
-        korean: "풍선을 불다",
-        vietnamese: "thổi bóng bay",
-      },
-      {
-        korean: "풍선을 달다",
-        vietnamese: "treo bóng bay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bóng bay.",
-      },
-    ],
-    keyTakeaways: ["Bóng bay."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "풍선을 붑니다. — Tôi thổi bóng bay.",
-      },
-    ],
-    searchKeywords: ["풍선", "bóng bay"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bóng bay",
-        explanation: "Bóng bay.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-029",
-    lesson: 13,
-    lessons: [13],
-    order: 29,
-    level: "beginner-1",
-    word: "피자",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["pizza"],
-    summary: "Pizza.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-029",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 43,
-        meaning: "pizza",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 29,
+    "word": "피자",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "pizza"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Pizza."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "피자를 먹습니다.",
-        vietnamese: "Tôi ăn pizza.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "피자를 먹습니다.",
+        "vietnamese": "Tôi ăn pizza."
       },
       {
-        id: "EX-02",
-        korean: "피자를 주문합니다.",
-        vietnamese: "Tôi gọi pizza.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "피자를 주문합니다.",
+        "vietnamese": "Tôi gọi pizza."
+      }
     ],
-    collocations: [
-      {
-        korean: "피자를 주문하다",
-        vietnamese: "gọi pizza",
-      },
-      {
-        korean: "피자를 먹다",
-        vietnamese: "ăn pizza",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Pizza.",
-      },
-    ],
-    keyTakeaways: ["Pizza."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "피자를 먹습니다. — Tôi ăn pizza.",
-      },
-    ],
-    searchKeywords: ["피자", "pizza"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "pizza",
-        explanation: "Pizza.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-030",
-    lesson: 13,
-    lessons: [13],
-    order: 30,
-    level: "beginner-1",
-    word: "한식당",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà hàng Hàn"],
-    summary: "Nhà hàng phục vụ món Hàn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-030",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 44,
-        meaning: "nhà hàng Hàn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 30,
+    "word": "한식당",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà hàng Hàn"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhà hàng phục vụ món Hàn."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "한식당에 갑니다.",
-        vietnamese: "Tôi đến nhà hàng Hàn Quốc.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "한식당에 갑니다.",
+        "vietnamese": "Tôi đến nhà hàng Hàn Quốc."
       },
       {
-        id: "EX-02",
-        korean: "한식당에서 만납니다.",
-        vietnamese: "Chúng tôi gặp nhau ở nhà hàng Hàn Quốc.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "한식당에서 만납니다.",
+        "vietnamese": "Chúng tôi gặp nhau ở nhà hàng Hàn Quốc."
+      }
     ],
-    collocations: [
-      {
-        korean: "한식당에 가다",
-        vietnamese: "đi nhà hàng Hàn",
-      },
-      {
-        korean: "한식당에서 식사하다",
-        vietnamese: "ăn ở nhà hàng Hàn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhà hàng phục vụ món Hàn.",
-      },
-    ],
-    keyTakeaways: ["Nhà hàng phục vụ món Hàn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한식당에 갑니다. — Tôi đến nhà hàng Hàn Quốc.",
-      },
-    ],
-    searchKeywords: ["한식당", "nhà hàng Hàn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà hàng Hàn",
-        explanation: "Nhà hàng phục vụ món Hàn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-031",
-    lesson: 13,
-    lessons: [13],
-    order: 31,
-    level: "beginner-1",
-    word: "향수",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nước hoa"],
-    summary: "Nước hoa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-031",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 45,
-        meaning: "nước hoa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 31,
+    "word": "향수",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nước hoa"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nước hoa."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "향수를 뿌립니다.",
-        vietnamese: "Tôi xịt nước hoa.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "향수를 뿌립니다.",
+        "vietnamese": "Tôi xịt nước hoa."
       },
       {
-        id: "EX-02",
-        korean: "향수를 선물합니다.",
-        vietnamese: "Tôi tặng nước hoa.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "향수를 선물합니다.",
+        "vietnamese": "Tôi tặng nước hoa."
+      }
     ],
-    collocations: [
-      {
-        korean: "향수를 뿌리다",
-        vietnamese: "xịt nước hoa",
-      },
-      {
-        korean: "향수를 사다",
-        vietnamese: "mua nước hoa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nước hoa.",
-      },
-    ],
-    keyTakeaways: ["Nước hoa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "향수를 뿌립니다. — Tôi xịt nước hoa.",
-      },
-    ],
-    searchKeywords: ["향수", "nước hoa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nước hoa",
-        explanation: "Nước hoa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-032",
-    lesson: 13,
-    lessons: [13],
-    order: 32,
-    level: "beginner-1",
-    word: "화장품",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mỹ phẩm"],
-    summary: "Mỹ phẩm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-032",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 46,
-        meaning: "mỹ phẩm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 32,
+    "word": "화장품",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mỹ phẩm"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mỹ phẩm."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "화장품을 삽니다.",
-        vietnamese: "Tôi mua mỹ phẩm.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "화장품을 삽니다.",
+        "vietnamese": "Tôi mua mỹ phẩm."
       },
       {
-        id: "EX-02",
-        korean: "화장품을 사용합니다.",
-        vietnamese: "Tôi sử dụng mỹ phẩm.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "화장품을 사용합니다.",
+        "vietnamese": "Tôi sử dụng mỹ phẩm."
+      }
     ],
-    collocations: [
-      {
-        korean: "화장품을 쓰다",
-        vietnamese: "dùng mỹ phẩm",
-      },
-      {
-        korean: "화장품을 사다",
-        vietnamese: "mua mỹ phẩm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mỹ phẩm.",
-      },
-    ],
-    keyTakeaways: ["Mỹ phẩm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "화장품을 삽니다. — Tôi mua mỹ phẩm.",
-      },
-    ],
-    searchKeywords: ["화장품", "mỹ phẩm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mỹ phẩm",
-        explanation: "Mỹ phẩm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-033",
-    lesson: 13,
-    lessons: [13],
-    order: 33,
-    level: "beginner-1",
-    word: "환갑",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mừng thọ 60 tuổi"],
-    summary: "Mốc tròn 60 năm kể từ khi sinh, tức tuổi đủ 60 (61 theo cách tính tuổi truyền thống).",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-033",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 47,
-        meaning: "mừng thọ 60 tuổi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 33,
+    "word": "환갑",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mừng thọ 60 tuổi"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Mốc tròn 60 năm kể từ khi sinh, tức tuổi đủ 60 (61 theo cách tính tuổi truyền thống).",
-    ],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "아버지의 환갑을 축하합니다.",
-        vietnamese: "Tôi chúc mừng bố tròn 60 tuổi.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "아버지의 환갑을 축하합니다.",
+        "vietnamese": "Tôi chúc mừng bố tròn 60 tuổi."
       },
       {
-        id: "EX-02",
-        korean: "환갑잔치를 준비합니다.",
-        vietnamese: "Tôi chuẩn bị tiệc mừng thọ 60 tuổi.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "환갑잔치를 준비합니다.",
+        "vietnamese": "Tôi chuẩn bị tiệc mừng thọ 60 tuổi."
+      }
     ],
-    collocations: [
-      {
-        korean: "환갑잔치",
-        vietnamese: "tiệc mừng thọ 60 tuổi",
-      },
-      {
-        korean: "환갑을 맞다",
-        vietnamese: "tròn 60 tuổi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mốc tròn 60 năm kể từ khi sinh, tức tuổi đủ 60 (61 theo cách tính tuổi truyền thống).",
-      },
-    ],
-    keyTakeaways: [
-      "Mốc tròn 60 năm kể từ khi sinh, tức tuổi đủ 60 (61 theo cách tính tuổi truyền thống).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아버지의 환갑을 축하합니다. — Tôi chúc mừng bố tròn 60 tuổi.",
-      },
-    ],
-    searchKeywords: ["환갑", "mừng thọ 60 tuổi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mừng thọ 60 tuổi",
-        explanation: "Mốc tròn 60 năm kể từ khi sinh, tức tuổi đủ 60 (61 theo cách tính tuổi truyền thống).",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-034",
-    lesson: 13,
-    lessons: [13],
-    order: 34,
-    level: "beginner-1",
-    word: "첫",
-    type: "determiner",
-    typeLabel: "Định từ",
-    meaning: ["đầu tiên"],
-    summary: "Định từ chỉ thứ đầu tiên, đứng trước danh từ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-034",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 48,
-        meaning: "đầu tiên",
-        type: "Định từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 34,
+    "word": "첫",
+    "type": "determiner",
+    "typeLabel": "Định từ",
+    "meaning": [
+      "đầu tiên"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Định từ chỉ thứ đầu tiên, đứng trước danh từ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "첫 선물을 받았습니다.",
-        vietnamese: "Tôi đã nhận món quà đầu tiên.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "첫 선물을 받았습니다.",
+        "vietnamese": "Tôi đã nhận món quà đầu tiên."
       },
       {
-        id: "EX-02",
-        korean: "첫 만남을 기억합니다.",
-        vietnamese: "Tôi nhớ lần gặp đầu tiên.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "첫 만남을 기억합니다.",
+        "vietnamese": "Tôi nhớ lần gặp đầu tiên."
+      }
     ],
-    collocations: [
-      {
-        korean: "첫 만남",
-        vietnamese: "lần gặp đầu tiên",
-      },
-      {
-        korean: "첫 선물",
-        vietnamese: "món quà đầu tiên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Định từ chỉ thứ đầu tiên, đứng trước danh từ.",
-      },
-    ],
-    keyTakeaways: ["Định từ chỉ thứ đầu tiên, đứng trước danh từ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "첫 선물을 받았습니다. — Tôi đã nhận món quà đầu tiên.",
-      },
-    ],
-    searchKeywords: ["첫", "đầu tiên"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đầu tiên",
-        explanation: "Định từ chỉ thứ đầu tiên, đứng trước danh từ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-035",
-    lesson: 13,
-    lessons: [13],
-    order: 35,
-    level: "beginner-1",
-    word: "번째",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["lần thứ"],
-    summary: "Danh từ phụ thuộc chỉ thứ tự; 첫 번째, 두 번째.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-035",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 49,
-        meaning: "lần thứ",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 35,
+    "word": "번째",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "lần thứ"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Danh từ phụ thuộc chỉ thứ tự; 첫 번째, 두 번째."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "첫 번째 선물입니다.",
-        vietnamese: "Đây là món quà thứ nhất.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "첫 번째 선물입니다.",
+        "vietnamese": "Đây là món quà thứ nhất."
       },
       {
-        id: "EX-02",
-        korean: "두 번째 질문입니다.",
-        vietnamese: "Đây là câu hỏi thứ hai.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "두 번째 질문입니다.",
+        "vietnamese": "Đây là câu hỏi thứ hai."
+      }
     ],
-    collocations: [
-      {
-        korean: "첫 번째",
-        vietnamese: "thứ nhất",
-      },
-      {
-        korean: "두 번째",
-        vietnamese: "thứ hai",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Danh từ phụ thuộc chỉ thứ tự; 첫 번째, 두 번째.",
-      },
-    ],
-    keyTakeaways: ["Danh từ phụ thuộc chỉ thứ tự; 첫 번째, 두 번째."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "첫 번째 선물입니다. — Đây là món quà thứ nhất.",
-      },
-    ],
-    searchKeywords: ["번째", "lần thứ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lần thứ",
-        explanation: "Danh từ phụ thuộc chỉ thứ tự; 첫 번째, 두 번째.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "첫번째",
-        correct: "첫 번째",
-        reason: "Danh từ phụ thuộc 번째 viết cách.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-036",
-    lesson: 13,
-    lessons: [13],
-    order: 36,
-    level: "beginner-1",
-    word: "송이",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["bông (hoa)"],
-    summary: "Đơn vị đếm bông hoa.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-036",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 52,
-        meaning: "bông (hoa)",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 36,
+    "word": "송이",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "bông (hoa)"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đơn vị đếm bông hoa."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "장미 한 송이를 줍니다.",
-        vietnamese: "Tôi tặng một bông hồng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "장미 한 송이를 줍니다.",
+        "vietnamese": "Tôi tặng một bông hồng."
       },
       {
-        id: "EX-02",
-        korean: "꽃 세 송이를 삽니다.",
-        vietnamese: "Tôi mua ba bông hoa.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "꽃 세 송이를 삽니다.",
+        "vietnamese": "Tôi mua ba bông hoa."
+      }
     ],
-    collocations: [
-      {
-        korean: "꽃 한 송이",
-        vietnamese: "một bông hoa",
-      },
-      {
-        korean: "장미 세 송이",
-        vietnamese: "ba bông hồng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đơn vị đếm bông hoa.",
-      },
-    ],
-    keyTakeaways: ["Đơn vị đếm bông hoa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "장미 한 송이를 줍니다. — Tôi tặng một bông hồng.",
-      },
-    ],
-    searchKeywords: ["송이", "bông (hoa)"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bông (hoa)",
-        explanation: "Đơn vị đếm bông hoa.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "꽃 세송이",
-        correct: "꽃 세 송이",
-        reason: "Viết cách số bằng chữ và đơn vị đếm.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-037",
-    lesson: 13,
-    lessons: [13],
-    order: 37,
-    level: "beginner-1",
-    word: "들다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["cầm, đi vào"],
-    summary: "Cầm, nâng, mang; cũng có nghĩa đi vào trong một số ngữ cảnh, như 방에 들다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-037",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 55,
-        meaning: "cầm, đi vào",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 37,
+    "word": "들다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "cầm, đi vào"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cầm, nâng, mang; cũng có nghĩa đi vào trong một số ngữ cảnh, như 방에 들다."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "가방을 듭니다.",
-        vietnamese: "Tôi cầm túi.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "가방을 듭니다.",
+        "vietnamese": "Tôi cầm túi."
       },
       {
-        id: "EX-02",
-        korean: "방에 들었습니다.",
-        vietnamese: "Tôi đã vào phòng.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "방에 들었습니다.",
+        "vietnamese": "Tôi đã vào phòng."
+      }
     ],
-    collocations: [
-      {
-        korean: "가방을 들다",
-        vietnamese: "cầm túi",
-      },
-      {
-        korean: "손을 들다",
-        vietnamese: "giơ tay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cầm, nâng, mang; cũng có nghĩa đi vào trong một số ngữ cảnh, như 방에 들다.",
-      },
-    ],
-    keyTakeaways: ["Cầm, nâng, mang; cũng có nghĩa đi vào trong một số ngữ cảnh, như 방에 들다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가방을 듭니다. — Tôi cầm túi.",
-      },
-    ],
-    searchKeywords: ["들다", "cầm, đi vào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cầm, đi vào",
-        explanation: "Cầm, nâng, mang; cũng có nghĩa đi vào trong một số ngữ cảnh, như 방에 들다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "듭니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "들어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "들었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "드는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "들 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "들습니다",
-        correct: "듭니다",
-        reason: "Giản lược ㄹ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "들",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-038",
-    lesson: 13,
-    lessons: [13],
-    order: 38,
-    level: "beginner-1",
-    word: "부르다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["gọi, hát"],
-    summary: "Gọi ai hoặc hát bài hát; bất quy tắc 르.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-038",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 56,
-        meaning: "gọi, hát",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 38,
+    "word": "부르다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "gọi, hát"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gọi ai hoặc hát bài hát; bất quy tắc 르."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "이름을 부릅니다.",
-        vietnamese: "Tôi gọi tên.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "이름을 부릅니다.",
+        "vietnamese": "Tôi gọi tên."
       },
       {
-        id: "EX-02",
-        korean: "노래를 불렀습니다.",
-        vietnamese: "Tôi đã hát.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "노래를 불렀습니다.",
+        "vietnamese": "Tôi đã hát."
+      }
     ],
-    collocations: [
-      {
-        korean: "노래를 부르다",
-        vietnamese: "hát",
-      },
-      {
-        korean: "이름을 부르다",
-        vietnamese: "gọi tên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gọi ai hoặc hát bài hát; bất quy tắc 르.",
-      },
-    ],
-    keyTakeaways: ["Gọi ai hoặc hát bài hát; bất quy tắc 르."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이름을 부릅니다. — Tôi gọi tên.",
-      },
-    ],
-    searchKeywords: ["부르다", "gọi, hát"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gọi, hát",
-        explanation: "Gọi ai hoặc hát bài hát; bất quy tắc 르.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "부릅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "불러요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "불렀습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "부르는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "부를 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "부러요",
-        correct: "불러요",
-        reason: "Bất quy tắc 르.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "부르",
-      batchim: false,
-      irregularType: "르",
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-039",
-    lesson: 13,
-    lessons: [13],
-    order: 39,
-    level: "beginner-1",
-    word: "웃다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["cười"],
-    summary: "Cười; chia thông thường, giữ ㅅ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-039",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 57,
-        meaning: "cười",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 39,
+    "word": "웃다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "cười"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cười; chia thông thường, giữ ㅅ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구가 웃습니다.",
-        vietnamese: "Bạn tôi cười.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구가 웃습니다.",
+        "vietnamese": "Bạn tôi cười."
       },
       {
-        id: "EX-02",
-        korean: "아이가 웃었습니다.",
-        vietnamese: "Đứa trẻ đã cười.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "아이가 웃었습니다.",
+        "vietnamese": "Đứa trẻ đã cười."
+      }
     ],
-    collocations: [
-      {
-        korean: "크게 웃다",
-        vietnamese: "cười to",
-      },
-      {
-        korean: "함께 웃다",
-        vietnamese: "cùng cười",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cười; chia thông thường, giữ ㅅ.",
-      },
-    ],
-    keyTakeaways: ["Cười; chia thông thường, giữ ㅅ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구가 웃습니다. — Bạn tôi cười.",
-      },
-    ],
-    searchKeywords: ["웃다", "cười"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cười",
-        explanation: "Cười; chia thông thường, giữ ㅅ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "웃습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "웃어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "웃었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "웃는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "웃을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "우어요",
-        correct: "웃어요",
-        reason: "웃다 giữ ㅅ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "웃",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-040",
-    lesson: 13,
-    lessons: [13],
-    order: 40,
-    level: "beginner-1",
-    word: "준비하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["chuẩn bị"],
-    summary: "Chuẩn bị.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-040",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 58,
-        meaning: "chuẩn bị",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 40,
+    "word": "준비하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "chuẩn bị"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chuẩn bị."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "생일 파티를 준비합니다.",
-        vietnamese: "Tôi chuẩn bị tiệc sinh nhật.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "생일 파티를 준비합니다.",
+        "vietnamese": "Tôi chuẩn bị tiệc sinh nhật."
       },
       {
-        id: "EX-02",
-        korean: "선물을 준비했습니다.",
-        vietnamese: "Tôi đã chuẩn bị quà.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "선물을 준비했습니다.",
+        "vietnamese": "Tôi đã chuẩn bị quà."
+      }
     ],
-    collocations: [
-      {
-        korean: "선물을 준비하다",
-        vietnamese: "chuẩn bị quà",
-      },
-      {
-        korean: "파티를 준비하다",
-        vietnamese: "chuẩn bị tiệc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chuẩn bị.",
-      },
-    ],
-    keyTakeaways: ["Chuẩn bị."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "생일 파티를 준비합니다. — Tôi chuẩn bị tiệc sinh nhật.",
-      },
-    ],
-    searchKeywords: ["준비하다", "chuẩn bị"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chuẩn bị",
-        explanation: "Chuẩn bị.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "준비합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "준비해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "준비했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "준비하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "준비할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "준비하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-041",
-    lesson: 13,
-    lessons: [13],
-    order: 41,
-    level: "beginner-1",
-    word: "초대하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["mời"],
-    summary: "Mời ai đến sự kiện hoặc địa điểm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-041",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 59,
-        meaning: "mời",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 41,
+    "word": "초대하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "mời"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mời ai đến sự kiện hoặc địa điểm."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구를 집에 초대합니다.",
-        vietnamese: "Tôi mời bạn đến nhà.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구를 집에 초대합니다.",
+        "vietnamese": "Tôi mời bạn đến nhà."
       },
       {
-        id: "EX-02",
-        korean: "친구를 파티에 초대했습니다.",
-        vietnamese: "Tôi đã mời bạn dự tiệc.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "친구를 파티에 초대했습니다.",
+        "vietnamese": "Tôi đã mời bạn dự tiệc."
+      }
     ],
-    collocations: [
-      {
-        korean: "친구를 초대하다",
-        vietnamese: "mời bạn",
-      },
-      {
-        korean: "집에 초대하다",
-        vietnamese: "mời đến nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mời ai đến sự kiện hoặc địa điểm.",
-      },
-    ],
-    keyTakeaways: ["Mời ai đến sự kiện hoặc địa điểm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구를 집에 초대합니다. — Tôi mời bạn đến nhà.",
-      },
-    ],
-    searchKeywords: ["초대하다", "mời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mời",
-        explanation: "Mời ai đến sự kiện hoặc địa điểm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "초대합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "초대해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "초대했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "초대하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "초대할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "초대하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-042",
-    lesson: 13,
-    lessons: [13],
-    order: 42,
-    level: "beginner-1",
-    word: "축하하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["chúc mừng"],
-    summary: "Chúc mừng một sự kiện hoặc thành tựu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-042",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 60,
-        meaning: "chúc mừng",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 42,
+    "word": "축하하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "chúc mừng"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chúc mừng một sự kiện hoặc thành tựu."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "생일을 축하합니다.",
-        vietnamese: "Tôi chúc mừng sinh nhật.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "생일을 축하합니다.",
+        "vietnamese": "Tôi chúc mừng sinh nhật."
       },
       {
-        id: "EX-02",
-        korean: "졸업을 축하합니다.",
-        vietnamese: "Tôi chúc mừng tốt nghiệp.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "졸업을 축하합니다.",
+        "vietnamese": "Tôi chúc mừng tốt nghiệp."
+      }
     ],
-    collocations: [
-      {
-        korean: "생일을 축하하다",
-        vietnamese: "chúc mừng sinh nhật",
-      },
-      {
-        korean: "졸업을 축하하다",
-        vietnamese: "chúc mừng tốt nghiệp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chúc mừng một sự kiện hoặc thành tựu.",
-      },
-    ],
-    keyTakeaways: ["Chúc mừng một sự kiện hoặc thành tựu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "생일을 축하합니다. — Tôi chúc mừng sinh nhật.",
-      },
-    ],
-    searchKeywords: ["축하하다", "chúc mừng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chúc mừng",
-        explanation: "Chúc mừng một sự kiện hoặc thành tựu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "축하합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "축하해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "축하했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "축하하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "축하할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "축하하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-043",
-    lesson: 13,
-    lessons: [13, 15],
-    order: 43,
-    level: "beginner-1",
-    word: "타다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["lên xe"],
-    summary: "Lên hoặc đi bằng phương tiện.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-043",
+    "lesson": 13,
+    "lessons": [
+      13,
+      15
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 61,
-        meaning: "lên xe",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 72,
-        meaning: "lên xe",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
+    "order": 43,
+    "word": "타다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "lên xe"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "버스를 탑니다.",
+        "vietnamese": "Tôi đi xe buýt."
       },
+      {
+        "id": "EX-02",
+        "korean": "택시를 탔습니다.",
+        "vietnamese": "Tôi đã đi taxi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
     },
-    possibleRelatedEntryIds: ["VL-06-039", "VL-14-055"],
-    description: ["Lên hoặc đi bằng phương tiện."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "버스를 탑니다.",
-        vietnamese: "Tôi đi xe buýt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "택시를 탔습니다.",
-        vietnamese: "Tôi đã đi taxi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "버스를 타다",
-        vietnamese: "đi xe buýt",
-      },
-      {
-        korean: "택시를 타다",
-        vietnamese: "đi taxi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lên hoặc đi bằng phương tiện.",
-      },
-    ],
-    keyTakeaways: ["Lên hoặc đi bằng phương tiện."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "버스를 탑니다. — Tôi đi xe buýt.",
-      },
-    ],
-    searchKeywords: ["타다", "lên xe"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lên xe",
-        explanation: "Lên hoặc đi bằng phương tiện.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "탑니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "타요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "탔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "타는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "탈 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "타",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "possibleRelatedEntryIds": [
+      "VL-06-039",
+      "VL-14-055"
+    ]
   },
   {
-    id: "VL-13-044",
-    lesson: 13,
-    lessons: [13],
-    order: 44,
-    level: "beginner-1",
-    word: "화장하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["trang điểm"],
-    summary: "Trang điểm; đồng âm với động từ chỉ hỏa táng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-044",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 62,
-        meaning: "trang điểm",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 44,
+    "word": "화장하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "trang điểm"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trang điểm; đồng âm với động từ chỉ hỏa táng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "아침에 화장합니다.",
-        vietnamese: "Tôi trang điểm vào buổi sáng.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "아침에 화장합니다.",
+        "vietnamese": "Tôi trang điểm vào buổi sáng."
       },
       {
-        id: "EX-02",
-        korean: "파티에 가기 전에 화장합니다.",
-        vietnamese: "Tôi trang điểm trước khi đi dự tiệc.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "파티에 가기 전에 화장합니다.",
+        "vietnamese": "Tôi trang điểm trước khi đi dự tiệc."
+      }
     ],
-    collocations: [
-      {
-        korean: "예쁘게 화장하다",
-        vietnamese: "trang điểm đẹp",
-      },
-      {
-        korean: "가볍게 화장하다",
-        vietnamese: "trang điểm nhẹ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trang điểm; đồng âm với động từ chỉ hỏa táng.",
-      },
-    ],
-    keyTakeaways: ["Trang điểm; đồng âm với động từ chỉ hỏa táng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 화장합니다. — Tôi trang điểm vào buổi sáng.",
-      },
-    ],
-    searchKeywords: ["화장하다", "trang điểm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trang điểm",
-        explanation: "Trang điểm; đồng âm với động từ chỉ hỏa táng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "화장합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "화장해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "화장했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "화장하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "화장할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "화장하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-045",
-    lesson: 13,
-    lessons: [13],
-    order: 45,
-    level: "beginner-1",
-    word: "길다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["dài"],
-    summary: "Dài về kích thước hoặc thời gian; giản lược ㄹ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-045",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 64,
-        meaning: "dài",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 45,
+    "word": "길다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "dài"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Dài về kích thước hoặc thời gian; giản lược ㄹ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "머리가 깁니다.",
-        vietnamese: "Tóc dài.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "머리가 깁니다.",
+        "vietnamese": "Tóc dài."
       },
       {
-        id: "EX-02",
-        korean: "길이가 길어요.",
-        vietnamese: "Chiều dài lớn.",
-        speechStyle: "polite",
-      },
+        "id": "EX-02",
+        "korean": "길이가 길어요.",
+        "vietnamese": "Chiều dài lớn."
+      }
     ],
-    collocations: [
-      {
-        korean: "긴 머리",
-        vietnamese: "tóc dài",
-      },
-      {
-        korean: "긴 시간",
-        vietnamese: "thời gian dài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dài về kích thước hoặc thời gian; giản lược ㄹ.",
-      },
-    ],
-    keyTakeaways: ["Dài về kích thước hoặc thời gian; giản lược ㄹ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "머리가 깁니다. — Tóc dài.",
-      },
-    ],
-    searchKeywords: ["길다", "dài"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dài",
-        explanation: "Dài về kích thước hoặc thời gian; giản lược ㄹ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "깁니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "길어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "길었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "긴",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "길 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "길습니다",
-        correct: "깁니다",
-        reason: "Giản lược ㄹ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "길",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-046",
-    lesson: 13,
-    lessons: [13],
-    order: 46,
-    level: "beginner-1",
-    word: "행복하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["hạnh phúc"],
-    summary: "Hạnh phúc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-046",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 68,
-        meaning: "hạnh phúc",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 46,
+    "word": "행복하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "hạnh phúc"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hạnh phúc."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "오늘은 행복합니다.",
-        vietnamese: "Hôm nay tôi hạnh phúc.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "오늘은 행복합니다.",
+        "vietnamese": "Hôm nay tôi hạnh phúc."
       },
       {
-        id: "EX-02",
-        korean: "가족과 함께 있어서 행복합니다.",
-        vietnamese: "Tôi hạnh phúc vì ở cùng gia đình.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "가족과 함께 있어서 행복합니다.",
+        "vietnamese": "Tôi hạnh phúc vì ở cùng gia đình."
+      }
     ],
-    collocations: [
-      {
-        korean: "행복한 가족",
-        vietnamese: "gia đình hạnh phúc",
-      },
-      {
-        korean: "행복한 하루",
-        vietnamese: "một ngày hạnh phúc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hạnh phúc.",
-      },
-    ],
-    keyTakeaways: ["Hạnh phúc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 행복합니다. — Hôm nay tôi hạnh phúc.",
-      },
-    ],
-    searchKeywords: ["행복하다", "hạnh phúc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hạnh phúc",
-        explanation: "Hạnh phúc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "행복합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "행복해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "행복했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "행복한",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "행복할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "행복하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-047",
-    lesson: 13,
-    lessons: [13],
-    order: 47,
-    level: "beginner-1",
-    word: "꼭",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["nhất định"],
-    summary: "Nhất định, chắc chắn; cũng có nghĩa chặt trong ngữ cảnh khác.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-047",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 69,
-        meaning: "nhất định",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 47,
+    "word": "꼭",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "nhất định"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhất định, chắc chắn; cũng có nghĩa chặt trong ngữ cảnh khác."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "꼭 오십시오.",
-        vietnamese: "Nhất định hãy đến nhé.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "꼭 오십시오.",
+        "vietnamese": "Nhất định hãy đến nhé."
       },
       {
-        id: "EX-02",
-        korean: "꼭 만나고 싶습니다.",
-        vietnamese: "Tôi rất muốn nhất định gặp bạn.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "꼭 만나고 싶습니다.",
+        "vietnamese": "Tôi rất muốn nhất định gặp bạn."
+      }
     ],
-    collocations: [
-      {
-        korean: "꼭 오다",
-        vietnamese: "nhất định đến",
-      },
-      {
-        korean: "꼭 만나다",
-        vietnamese: "nhất định gặp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhất định, chắc chắn; cũng có nghĩa chặt trong ngữ cảnh khác.",
-      },
-    ],
-    keyTakeaways: ["Nhất định, chắc chắn; cũng có nghĩa chặt trong ngữ cảnh khác."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "꼭 오십시오. — Nhất định hãy đến nhé.",
-      },
-    ],
-    searchKeywords: ["꼭", "nhất định"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhất định",
-        explanation: "Nhất định, chắc chắn; cũng có nghĩa chặt trong ngữ cảnh khác.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-048",
-    lesson: 13,
-    lessons: [13],
-    order: 48,
-    level: "beginner-1",
-    word: "먼저",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["trước"],
-    summary: "Trước, trước tiên.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-048",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 70,
-        meaning: "trước",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 48,
+    "word": "먼저",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "trước"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trước, trước tiên."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "먼저 갑니다.",
-        vietnamese: "Tôi đi trước.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "먼저 갑니다.",
+        "vietnamese": "Tôi đi trước."
       },
       {
-        id: "EX-02",
-        korean: "먼저 선물을 준비합니다.",
-        vietnamese: "Tôi chuẩn bị quà trước.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "먼저 선물을 준비합니다.",
+        "vietnamese": "Tôi chuẩn bị quà trước."
+      }
     ],
-    collocations: [
-      {
-        korean: "먼저 가다",
-        vietnamese: "đi trước",
-      },
-      {
-        korean: "먼저 먹다",
-        vietnamese: "ăn trước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trước, trước tiên.",
-      },
-    ],
-    keyTakeaways: ["Trước, trước tiên."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "먼저 갑니다. — Tôi đi trước.",
-      },
-    ],
-    searchKeywords: ["먼저", "trước"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trước",
-        explanation: "Trước, trước tiên.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-049",
-    lesson: 13,
-    lessons: [13],
-    order: 49,
-    level: "beginner-1",
-    word: "요즘",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["gần đây"],
-    summary: "Dạo này, thời gian gần hiện tại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-049",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 71,
-        meaning: "gần đây",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 49,
+    "word": "요즘",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "gần đây"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Dạo này, thời gian gần hiện tại."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "요즘 바쁩니다.",
-        vietnamese: "Dạo này tôi bận.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "요즘 바쁩니다.",
+        "vietnamese": "Dạo này tôi bận."
       },
       {
-        id: "EX-02",
-        korean: "요즘 한국어를 공부합니다.",
-        vietnamese: "Dạo này tôi học tiếng Hàn.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "요즘 한국어를 공부합니다.",
+        "vietnamese": "Dạo này tôi học tiếng Hàn."
+      }
     ],
-    collocations: [
-      {
-        korean: "요즘 날씨",
-        vietnamese: "thời tiết dạo này",
-      },
-      {
-        korean: "요즘 생활",
-        vietnamese: "cuộc sống dạo này",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dạo này, thời gian gần hiện tại.",
-      },
-    ],
-    keyTakeaways: ["Dạo này, thời gian gần hiện tại."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "요즘 바쁩니다. — Dạo này tôi bận.",
-      },
-    ],
-    searchKeywords: ["요즘", "gần đây"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gần đây",
-        explanation: "Dạo này, thời gian gần hiện tại.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-050",
-    lesson: 13,
-    lessons: [13],
-    order: 50,
-    level: "beginner-1",
-    word: "조금",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["một chút"],
-    summary: "Một chút; bổ nghĩa mức độ hoặc lượng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-050",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 72,
-        meaning: "một chút",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 50,
+    "word": "조금",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "một chút"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Một chút; bổ nghĩa mức độ hoặc lượng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "조금 기다려 주십시오.",
-        vietnamese: "Xin chờ một chút.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "조금 기다려 주십시오.",
+        "vietnamese": "Xin chờ một chút."
       },
       {
-        id: "EX-02",
-        korean: "조금 비쌉니다.",
-        vietnamese: "Hơi đắt.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "조금 비쌉니다.",
+        "vietnamese": "Hơi đắt."
+      }
     ],
-    collocations: [
-      {
-        korean: "조금 기다리다",
-        vietnamese: "chờ một chút",
-      },
-      {
-        korean: "조금 비싸다",
-        vietnamese: "hơi đắt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Một chút; bổ nghĩa mức độ hoặc lượng.",
-      },
-    ],
-    keyTakeaways: ["Một chút; bổ nghĩa mức độ hoặc lượng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "조금 기다려 주십시오. — Xin chờ một chút.",
-      },
-    ],
-    searchKeywords: ["조금", "một chút"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một chút",
-        explanation: "Một chút; bổ nghĩa mức độ hoặc lượng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-051",
-    lesson: 13,
-    lessons: [13],
-    order: 51,
-    level: "beginner-1",
-    word: "참",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["rất, thật"],
-    summary: "Thật, rất; nhấn mạnh cảm nhận.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-051",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 73,
-        meaning: "rất, thật",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 51,
+    "word": "참",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "rất, thật"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thật, rất; nhấn mạnh cảm nhận."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "참 예쁩니다.",
-        vietnamese: "Thật đẹp.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "참 예쁩니다.",
+        "vietnamese": "Thật đẹp."
       },
       {
-        id: "EX-02",
-        korean: "참 좋습니다.",
-        vietnamese: "Thật tốt.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "참 좋습니다.",
+        "vietnamese": "Thật tốt."
+      }
     ],
-    collocations: [
-      {
-        korean: "참 좋다",
-        vietnamese: "thật tốt",
-      },
-      {
-        korean: "참 예쁘다",
-        vietnamese: "thật đẹp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thật, rất; nhấn mạnh cảm nhận.",
-      },
-    ],
-    keyTakeaways: ["Thật, rất; nhấn mạnh cảm nhận."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "참 예쁩니다. — Thật đẹp.",
-      },
-    ],
-    searchKeywords: ["참", "rất, thật"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rất, thật",
-        explanation: "Thật, rất; nhấn mạnh cảm nhận.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-052",
-    lesson: 13,
-    lessons: [13],
-    order: 52,
-    level: "beginner-1",
-    word: "마음에 들다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["vừa ý"],
-    summary: "Vừa ý, thích; vật được thích thường làm chủ ngữ với 이/가.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-052",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 74,
-        meaning: "vừa ý",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 52,
+    "word": "마음에 들다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "vừa ý"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Vừa ý, thích; vật được thích thường làm chủ ngữ với 이/가."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "이 선물이 마음에 듭니다.",
-        vietnamese: "Tôi thích món quà này.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "이 선물이 마음에 듭니다.",
+        "vietnamese": "Tôi thích món quà này."
       },
       {
-        id: "EX-02",
-        korean: "그 옷이 마음에 들었습니다.",
-        vietnamese: "Tôi đã rất vừa ý bộ đồ đó.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "그 옷이 마음에 들었습니다.",
+        "vietnamese": "Tôi đã rất vừa ý bộ đồ đó."
+      }
     ],
-    collocations: [
-      {
-        korean: "선물이 마음에 들다",
-        vietnamese: "thích món quà",
-      },
-      {
-        korean: "옷이 마음에 들다",
-        vietnamese: "thích bộ đồ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Vừa ý, thích; vật được thích thường làm chủ ngữ với 이/가.",
-      },
-    ],
-    keyTakeaways: ["Vừa ý, thích; vật được thích thường làm chủ ngữ với 이/가."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 선물이 마음에 듭니다. — Tôi thích món quà này.",
-      },
-    ],
-    searchKeywords: ["마음에 들다", "vừa ý"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vừa ý",
-        explanation: "Vừa ý, thích; vật được thích thường làm chủ ngữ với 이/가.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "마음에 듭니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "마음에 들어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "마음에 들었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "마음에 드는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "마음에 들 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "이 선물을 마음에 듭니다.",
-        correct: "이 선물이 마음에 듭니다.",
-        reason: "Vật vừa ý thường là chủ ngữ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "들",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-053",
-    lesson: 13,
-    lessons: [13],
-    order: 53,
-    level: "beginner-1",
-    word: "생일을 축하하다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["chúc mừng sinh nhật"],
-    summary: "Chúc mừng sinh nhật; 생일 là tân ngữ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-053",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 75,
-        meaning: "chúc mừng sinh nhật",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 53,
+    "word": "생일을 축하하다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "chúc mừng sinh nhật"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chúc mừng sinh nhật; 생일 là tân ngữ."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구의 생일을 축하합니다.",
-        vietnamese: "Tôi chúc mừng sinh nhật bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구의 생일을 축하합니다.",
+        "vietnamese": "Tôi chúc mừng sinh nhật bạn."
       },
       {
-        id: "EX-02",
-        korean: "함께 생일을 축하했습니다.",
-        vietnamese: "Chúng tôi đã cùng chúc mừng sinh nhật.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "함께 생일을 축하했습니다.",
+        "vietnamese": "Chúng tôi đã cùng chúc mừng sinh nhật."
+      }
     ],
-    collocations: [
-      {
-        korean: "친구의 생일을 축하하다",
-        vietnamese: "chúc sinh nhật bạn",
-      },
-      {
-        korean: "함께 생일을 축하하다",
-        vietnamese: "cùng chúc mừng sinh nhật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chúc mừng sinh nhật; 생일 là tân ngữ.",
-      },
-    ],
-    keyTakeaways: ["Chúc mừng sinh nhật; 생일 là tân ngữ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구의 생일을 축하합니다. — Tôi chúc mừng sinh nhật bạn.",
-      },
-    ],
-    searchKeywords: ["생일을 축하하다", "chúc mừng sinh nhật"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chúc mừng sinh nhật",
-        explanation: "Chúc mừng sinh nhật; 생일 là tân ngữ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "생일을 축하합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "생일을 축하해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "생일을 축하했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "생일을 축하하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "생일을 축하할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "축하하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-054",
-    lesson: 13,
-    lessons: [13],
-    order: 54,
-    level: "beginner-1",
-    word: "선물을 고르다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["chọn quà"],
-    summary: "Chọn quà; 고르다 bất quy tắc 르.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-054",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 76,
-        meaning: "chọn quà",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 54,
+    "word": "선물을 고르다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "chọn quà"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chọn quà; 고르다 bất quy tắc 르."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "선물을 고릅니다.",
-        vietnamese: "Tôi chọn quà.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "선물을 고릅니다.",
+        "vietnamese": "Tôi chọn quà."
       },
       {
-        id: "EX-02",
-        korean: "친구에게 줄 선물을 골랐습니다.",
-        vietnamese: "Tôi đã chọn quà để tặng bạn.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "친구에게 줄 선물을 골랐습니다.",
+        "vietnamese": "Tôi đã chọn quà để tặng bạn."
+      }
     ],
-    collocations: [
-      {
-        korean: "친구의 선물을 고르다",
-        vietnamese: "chọn quà cho bạn",
-      },
-      {
-        korean: "생일 선물을 고르다",
-        vietnamese: "chọn quà sinh nhật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chọn quà; 고르다 bất quy tắc 르.",
-      },
-    ],
-    keyTakeaways: ["Chọn quà; 고르다 bất quy tắc 르."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "선물을 고릅니다. — Tôi chọn quà.",
-      },
-    ],
-    searchKeywords: ["선물을 고르다", "chọn quà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chọn quà",
-        explanation: "Chọn quà; 고르다 bất quy tắc 르.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "선물을 고릅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "선물을 골라요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "선물을 골랐습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "선물을 고르는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "선물을 고를 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "선물을 고러요",
-        correct: "선물을 골라요",
-        reason: "Bất quy tắc 르.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "고르",
-      batchim: false,
-      irregularType: "르",
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-055",
-    lesson: 13,
-    lessons: [13],
-    order: 55,
-    level: "beginner-1",
-    word: "선물을 드리다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["kính tặng quà"],
-    summary: "Kính tặng quà cho người được tôn trọng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-055",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 77,
-        meaning: "kính tặng quà",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 55,
+    "word": "선물을 드리다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "kính tặng quà"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Kính tặng quà cho người được tôn trọng."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "부모님께 선물을 드립니다.",
-        vietnamese: "Tôi biếu quà bố mẹ.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "부모님께 선물을 드립니다.",
+        "vietnamese": "Tôi biếu quà bố mẹ."
       },
       {
-        id: "EX-02",
-        korean: "선생님께 선물을 드렸습니다.",
-        vietnamese: "Tôi đã tặng quà thầy cô.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "선생님께 선물을 드렸습니다.",
+        "vietnamese": "Tôi đã tặng quà thầy cô."
+      }
     ],
-    collocations: [
-      {
-        korean: "부모님께 선물을 드리다",
-        vietnamese: "biếu quà bố mẹ",
-      },
-      {
-        korean: "선생님께 선물을 드리다",
-        vietnamese: "tặng quà thầy cô",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Kính tặng quà cho người được tôn trọng.",
-      },
-    ],
-    keyTakeaways: ["Kính tặng quà cho người được tôn trọng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "부모님께 선물을 드립니다. — Tôi biếu quà bố mẹ.",
-      },
-    ],
-    searchKeywords: ["선물을 드리다", "kính tặng quà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kính tặng quà",
-        explanation: "Kính tặng quà cho người được tôn trọng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "선물을 드립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "선물을 드려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "선물을 드렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "선물을 드리는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "선물을 드릴 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "드리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-056",
-    lesson: 13,
-    lessons: [13],
-    order: 56,
-    level: "beginner-1",
-    word: "선물을 받다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["nhận quà"],
-    summary: "Nhận quà; người trao thường dùng 에게서 hoặc 한테서.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-056",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 78,
-        meaning: "nhận quà",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 56,
+    "word": "선물을 받다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "nhận quà"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhận quà; người trao thường dùng 에게서 hoặc 한테서."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구에게서 선물을 받습니다.",
-        vietnamese: "Tôi nhận quà từ bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구에게서 선물을 받습니다.",
+        "vietnamese": "Tôi nhận quà từ bạn."
       },
       {
-        id: "EX-02",
-        korean: "생일에 선물을 받았습니다.",
-        vietnamese: "Tôi đã nhận quà vào sinh nhật.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "생일에 선물을 받았습니다.",
+        "vietnamese": "Tôi đã nhận quà vào sinh nhật."
+      }
     ],
-    collocations: [
-      {
-        korean: "친구에게서 선물을 받다",
-        vietnamese: "nhận quà từ bạn",
-      },
-      {
-        korean: "생일에 선물을 받다",
-        vietnamese: "nhận quà vào sinh nhật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhận quà; người trao thường dùng 에게서 hoặc 한테서.",
-      },
-    ],
-    keyTakeaways: ["Nhận quà; người trao thường dùng 에게서 hoặc 한테서."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게서 선물을 받습니다. — Tôi nhận quà từ bạn.",
-      },
-    ],
-    searchKeywords: ["선물을 받다", "nhận quà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhận quà",
-        explanation: "Nhận quà; người trao thường dùng 에게서 hoặc 한테서.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "선물을 받습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "선물을 받아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "선물을 받았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "선물을 받는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "선물을 받을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "받",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-057",
-    lesson: 13,
-    lessons: [13],
-    order: 57,
-    level: "beginner-1",
-    word: "선물을 주다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["tặng quà"],
-    summary: "Tặng quà cho ai; dùng 드리다 khi cần kính trọng người nhận.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-057",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 79,
-        meaning: "tặng quà",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 57,
+    "word": "선물을 주다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "tặng quà"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tặng quà cho ai; dùng 드리다 khi cần kính trọng người nhận."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "친구에게 선물을 줍니다.",
-        vietnamese: "Tôi tặng quà cho bạn.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "친구에게 선물을 줍니다.",
+        "vietnamese": "Tôi tặng quà cho bạn."
       },
       {
-        id: "EX-02",
-        korean: "동생에게 선물을 줬습니다.",
-        vietnamese: "Tôi đã tặng quà cho em.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "동생에게 선물을 줬습니다.",
+        "vietnamese": "Tôi đã tặng quà cho em."
+      }
     ],
-    collocations: [
-      {
-        korean: "친구에게 선물을 주다",
-        vietnamese: "tặng quà bạn",
-      },
-      {
-        korean: "동생에게 선물을 주다",
-        vietnamese: "tặng quà em",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tặng quà cho ai; dùng 드리다 khi cần kính trọng người nhận.",
-      },
-    ],
-    keyTakeaways: ["Tặng quà cho ai; dùng 드리다 khi cần kính trọng người nhận."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 선물을 줍니다. — Tôi tặng quà cho bạn.",
-      },
-    ],
-    searchKeywords: ["선물을 주다", "tặng quà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tặng quà",
-        explanation: "Tặng quà cho ai; dùng 드리다 khi cần kính trọng người nhận.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "선물을 줍니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "선물을 줘요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "선물을 줬습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "선물을 주는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "선물을 줄 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "주",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-058",
-    lesson: 13,
-    lessons: [13],
-    order: 58,
-    level: "beginner-1",
-    word: "생신 축하드려요",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["kính chúc mừng sinh nhật"],
-    summary: "Lời chúc sinh nhật kính trọng; đuôi 해요체. Cũng viết 생신 축하드려요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-058",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 80,
-        meaning: "kính chúc mừng sinh nhật",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 58,
+    "word": "생신 축하드려요",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "kính chúc mừng sinh nhật"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời chúc sinh nhật kính trọng; đuôi 해요체. Cũng viết 생신 축하드려요."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "어머니, 생신 축하드려요.",
-        vietnamese: "Mẹ ơi, con kính chúc mừng sinh nhật mẹ.",
-        speechStyle: "polite",
+        "id": "EX-01",
+        "korean": "어머니, 생신 축하드려요.",
+        "vietnamese": "Mẹ ơi, con kính chúc mừng sinh nhật mẹ."
       },
       {
-        id: "EX-02",
-        korean: "할아버지, 생신을 축하드립니다.",
-        vietnamese: "Ông ơi, cháu kính chúc mừng sinh nhật ông.",
-        speechStyle: "formal",
-      },
+        "id": "EX-02",
+        "korean": "할아버지, 생신을 축하드립니다.",
+        "vietnamese": "Ông ơi, cháu kính chúc mừng sinh nhật ông."
+      }
     ],
-    collocations: [
-      {
-        korean: "어머니, 생신 축하드려요",
-        vietnamese: "mẹ ơi, con kính chúc mừng sinh nhật",
-      },
-      {
-        korean: "생신을 축하드립니다",
-        vietnamese: "kính chúc mừng sinh nhật",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời chúc sinh nhật kính trọng; đuôi 해요체. Cũng viết 생신 축하드려요.",
-      },
-    ],
-    keyTakeaways: ["Lời chúc sinh nhật kính trọng; đuôi 해요체. Cũng viết 생신 축하드려요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어머니, 생신 축하드려요. — Mẹ ơi, con kính chúc mừng sinh nhật mẹ.",
-      },
-    ],
-    searchKeywords: ["생신 축하드려요", "kính chúc mừng sinh nhật"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kính chúc mừng sinh nhật",
-        explanation: "Lời chúc sinh nhật kính trọng; đuôi 해요체. Cũng viết 생신 축하드려요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
   {
-    id: "VL-13-059",
-    lesson: 13,
-    lessons: [13],
-    order: 59,
-    level: "beginner-1",
-    word: "생일 축하합니다",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["chúc mừng sinh nhật"],
-    summary: "Lời chúc sinh nhật trang trọng; có thể thêm 을 sau 생일.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
+    "id": "VL-13-059",
+    "lesson": 13,
+    "lessons": [
+      13
     ],
-    sourceRows: [
-      {
-        sheet: "13 Sinh nhật",
-        row: 81,
-        meaning: "chúc mừng sinh nhật",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
+    "order": 59,
+    "word": "생일 축하합니다",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "chúc mừng sinh nhật"
     ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu nội dung và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời chúc sinh nhật trang trọng; có thể thêm 을 sau 생일."],
-    examples: [
+    "examples": [
       {
-        id: "EX-01",
-        korean: "민수 씨, 생일 축하합니다.",
-        vietnamese: "Minsu, chúc mừng sinh nhật.",
-        speechStyle: "formal",
+        "id": "EX-01",
+        "korean": "민수 씨, 생일 축하합니다.",
+        "vietnamese": "Minsu, chúc mừng sinh nhật."
       },
       {
-        id: "EX-02",
-        korean: "친구야, 생일 축하해.",
-        vietnamese: "Bạn ơi, chúc mừng sinh nhật nhé.",
-        speechStyle: "informal",
-      },
+        "id": "EX-02",
+        "korean": "친구야, 생일 축하해.",
+        "vietnamese": "Bạn ơi, chúc mừng sinh nhật nhé."
+      }
     ],
-    collocations: [
-      {
-        korean: "생일 축하합니다",
-        vietnamese: "chúc mừng sinh nhật",
-      },
-      {
-        korean: "생일 축하해요",
-        vietnamese: "chúc mừng sinh nhật lịch sự",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời chúc sinh nhật trang trọng; có thể thêm 을 sau 생일.",
-      },
-    ],
-    keyTakeaways: ["Lời chúc sinh nhật trang trọng; có thể thêm 을 sau 생일."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "민수 씨, 생일 축하합니다. — Minsu, chúc mừng sinh nhật.",
-      },
-    ],
-    searchKeywords: ["생일 축하합니다", "chúc mừng sinh nhật"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chúc mừng sinh nhật",
-        explanation: "Lời chúc sinh nhật trang trọng; có thể thêm 을 sau 생일.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["sinh nhật"],
-    practiceRefs: {
-      lesson: 13,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "practiceRefs": {
+      "lesson": 13,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  }
 ];

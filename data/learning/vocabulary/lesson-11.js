@@ -1,9601 +1,2527 @@
+// Korean Mastery V3 | Compact Vocabulary | Bài 11
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_11 = [
   {
-    id: "VL-11-001",
-    lesson: 11,
-    lessons: [11],
-    order: 1,
-    level: "beginner-1",
-    word: "가을",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mùa thu"],
-    summary: "Mùa thu; dùng 가을에 để chỉ thời điểm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["가을"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 7,
-        meaning: "mùa thu",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mùa thu; dùng 가을에 để chỉ thời điểm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가을에 단풍을 봅니다.",
-        vietnamese: "Tôi ngắm lá thu vào mùa thu.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가을에는 날씨가 시원합니다.",
-        vietnamese: "Mùa thu thời tiết mát mẻ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가을 날씨",
-        vietnamese: "thời tiết mùa thu",
-      },
-      {
-        korean: "가을 여행",
-        vietnamese: "du lịch mùa thu",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mùa thu; dùng 가을에 để chỉ thời điểm.",
-      },
-    ],
-    keyTakeaways: ["Mùa thu; dùng 가을에 để chỉ thời điểm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가을에 단풍을 봅니다. — Tôi ngắm lá thu vào mùa thu.",
-      },
-    ],
-    searchKeywords: ["가을", "mùa thu"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mùa thu",
-        explanation: "Mùa thu; dùng 가을에 để chỉ thời điểm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-002",
-    lesson: 11,
-    lessons: [11],
-    order: 2,
-    level: "beginner-1",
-    word: "계절",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mùa"],
-    summary: "Một trong các mùa trong năm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["계절"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 9,
-        meaning: "mùa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Một trong các mùa trong năm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국에는 네 계절이 있습니다.",
-        vietnamese: "Hàn Quốc có bốn mùa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어느 계절을 좋아합니까?",
-        vietnamese: "Bạn thích mùa nào?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "네 계절",
-        vietnamese: "bốn mùa",
-      },
-      {
-        korean: "계절이 바뀌다",
-        vietnamese: "mùa thay đổi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Một trong các mùa trong năm.",
-      },
-    ],
-    keyTakeaways: ["Một trong các mùa trong năm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국에는 네 계절이 있습니다. — Hàn Quốc có bốn mùa.",
-      },
-    ],
-    searchKeywords: ["계절", "mùa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mùa",
-        explanation: "Một trong các mùa trong năm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-003",
-    lesson: 11,
-    lessons: [11],
-    order: 3,
-    level: "beginner-1",
-    word: "구름",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mây"],
-    summary: "Mây; 구름이 끼다 là trời có mây.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["구름"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 10,
-        meaning: "mây",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mây; 구름이 끼다 là trời có mây."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "하늘에 구름이 많습니다.",
-        vietnamese: "Trên trời có nhiều mây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "구름이 태양을 가립니다.",
-        vietnamese: "Mây che mặt trời.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "흰 구름",
-        vietnamese: "mây trắng",
-      },
-      {
-        korean: "구름이 끼다",
-        vietnamese: "trời có mây",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mây; 구름이 끼다 là trời có mây.",
-      },
-    ],
-    keyTakeaways: ["Mây; 구름이 끼다 là trời có mây."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "하늘에 구름이 많습니다. — Trên trời có nhiều mây.",
-      },
-    ],
-    searchKeywords: ["구름", "mây"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mây",
-        explanation: "Mây; 구름이 끼다 là trời có mây.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-004",
-    lesson: 11,
-    lessons: [11],
-    order: 4,
-    level: "beginner-1",
-    word: "기온",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhiệt độ không khí"],
-    summary: "Nhiệt độ của không khí, khác 온도 có phạm vi rộng hơn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["기온"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 11,
-        meaning: "nhiệt độ không khí",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhiệt độ của không khí, khác 온도 có phạm vi rộng hơn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 기온은 이십 도입니다.",
-        vietnamese: "Nhiệt độ không khí hôm nay là 20 độ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "내일은 기온이 올라갑니다.",
-        vietnamese: "Ngày mai nhiệt độ tăng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "기온이 높다",
-        vietnamese: "nhiệt độ không khí cao",
-      },
-      {
-        korean: "기온이 내려가다",
-        vietnamese: "nhiệt độ giảm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhiệt độ của không khí, khác 온도 có phạm vi rộng hơn.",
-      },
-    ],
-    keyTakeaways: ["Nhiệt độ của không khí, khác 온도 có phạm vi rộng hơn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 기온은 이십 도입니다. — Nhiệt độ không khí hôm nay là 20 độ.",
-      },
-    ],
-    searchKeywords: ["기온", "nhiệt độ không khí"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhiệt độ không khí",
-        explanation: "Nhiệt độ của không khí, khác 온도 có phạm vi rộng hơn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "온도",
-        meaning: "nhiệt độ",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-005",
-    lesson: 11,
-    lessons: [11],
-    order: 5,
-    level: "beginner-1",
-    word: "긴팔 옷",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["áo dài tay"],
-    summary: "Quần áo có tay dài; đối lập 반팔 옷.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["긴팔 옷"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 12,
-        meaning: "áo dài tay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Quần áo có tay dài; đối lập 반팔 옷."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가을에는 긴팔 옷을 입습니다.",
-        vietnamese: "Mùa thu tôi mặc áo dài tay.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "긴팔 옷을 샀습니다.",
-        vietnamese: "Tôi đã mua áo dài tay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "긴팔 옷을 입다",
-        vietnamese: "mặc áo dài tay",
-      },
-      {
-        korean: "긴팔 옷을 준비하다",
-        vietnamese: "chuẩn bị áo dài tay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Quần áo có tay dài; đối lập 반팔 옷.",
-      },
-    ],
-    keyTakeaways: ["Quần áo có tay dài; đối lập 반팔 옷."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가을에는 긴팔 옷을 입습니다. — Mùa thu tôi mặc áo dài tay.",
-      },
-    ],
-    searchKeywords: ["긴팔 옷", "áo dài tay"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "áo dài tay",
-        explanation: "Quần áo có tay dài; đối lập 반팔 옷.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "반팔 옷",
-        meaning: "áo ngắn tay",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-006",
-    lesson: 11,
-    lessons: [11],
-    order: 6,
-    level: "beginner-1",
-    word: "날씨",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thời tiết"],
-    summary: "Thời tiết tại một thời điểm hoặc nơi chốn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["날씨"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 13,
-        meaning: "thời tiết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thời tiết tại một thời điểm hoặc nơi chốn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 날씨가 좋습니다.",
-        vietnamese: "Hôm nay thời tiết đẹp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "한국의 날씨는 어떻습니까?",
-        vietnamese: "Thời tiết Hàn Quốc thế nào?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "날씨가 좋다",
-        vietnamese: "thời tiết đẹp",
-      },
-      {
-        korean: "날씨가 흐리다",
-        vietnamese: "trời âm u",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thời tiết tại một thời điểm hoặc nơi chốn.",
-      },
-    ],
-    keyTakeaways: ["Thời tiết tại một thời điểm hoặc nơi chốn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 날씨가 좋습니다. — Hôm nay thời tiết đẹp.",
-      },
-    ],
-    searchKeywords: ["날씨", "thời tiết"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thời tiết",
-        explanation: "Thời tiết tại một thời điểm hoặc nơi chốn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-007",
-    lesson: 11,
-    lessons: [11],
-    order: 7,
-    level: "beginner-1",
-    word: "노란색",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["màu vàng"],
-    summary: "Màu vàng; dạng định ngữ 노란 bổ nghĩa danh từ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["노란색"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 14,
-        meaning: "màu vàng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Màu vàng; dạng định ngữ 노란 bổ nghĩa danh từ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "노란색 우산을 샀습니다.",
-        vietnamese: "Tôi mua ô màu vàng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "저는 노란색을 좋아합니다.",
-        vietnamese: "Tôi thích màu vàng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "노란색 꽃",
-        vietnamese: "hoa màu vàng",
-      },
-      {
-        korean: "노란색 옷",
-        vietnamese: "áo màu vàng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Màu vàng; dạng định ngữ 노란 bổ nghĩa danh từ.",
-      },
-    ],
-    keyTakeaways: ["Màu vàng; dạng định ngữ 노란 bổ nghĩa danh từ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "노란색 우산을 샀습니다. — Tôi mua ô màu vàng.",
-      },
-    ],
-    searchKeywords: ["노란색", "màu vàng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "màu vàng",
-        explanation: "Màu vàng; dạng định ngữ 노란 bổ nghĩa danh từ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-008",
-    lesson: 11,
-    lessons: [11],
-    order: 8,
-    level: "beginner-1",
-    word: "눈",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tuyết"],
-    summary: "Tuyết; phân biệt từ đồng âm nghĩa mắt.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["눈"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 15,
-        meaning: "tuyết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tuyết; phân biệt từ đồng âm nghĩa mắt."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "어제 눈이 많이 왔습니다.",
-        vietnamese: "Hôm qua tuyết rơi nhiều.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아이들이 눈을 봅니다.",
-        vietnamese: "Các em nhỏ nhìn tuyết.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "눈이 내리다",
-        vietnamese: "tuyết rơi",
-      },
-      {
-        korean: "눈이 쌓이다",
-        vietnamese: "tuyết tích tụ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tuyết; phân biệt từ đồng âm nghĩa mắt.",
-      },
-    ],
-    keyTakeaways: ["Tuyết; phân biệt từ đồng âm nghĩa mắt."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어제 눈이 많이 왔습니다. — Hôm qua tuyết rơi nhiều.",
-      },
-    ],
-    searchKeywords: ["눈", "tuyết"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuyết",
-        explanation: "Tuyết; phân biệt từ đồng âm nghĩa mắt.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-009",
-    lesson: 11,
-    lessons: [11],
-    order: 9,
-    level: "beginner-1",
-    word: "단풍",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lá đổi màu mùa thu", "hiện tượng lá đổi màu mùa thu"],
-    summary: "Lá đổi màu vào mùa thu hoặc hiện tượng lá đổi màu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["단풍"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 16,
-        meaning: "lá đổi màu mùa thu",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lá đổi màu vào mùa thu hoặc hiện tượng lá đổi màu."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "산에 단풍이 들었습니다.",
-        vietnamese: "Lá trên núi đã đổi màu.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 단풍을 구경합니다.",
-        vietnamese: "Tôi ngắm lá thu cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "단풍이 들다",
-        vietnamese: "lá đổi màu",
-      },
-      {
-        korean: "단풍 구경",
-        vietnamese: "ngắm lá thu",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lá đổi màu vào mùa thu hoặc hiện tượng lá đổi màu.",
-      },
-    ],
-    keyTakeaways: ["Lá đổi màu vào mùa thu hoặc hiện tượng lá đổi màu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "산에 단풍이 들었습니다. — Lá trên núi đã đổi màu.",
-      },
-    ],
-    searchKeywords: ["단풍", "lá đổi màu mùa thu", "hiện tượng lá đổi màu mùa thu"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lá đổi màu mùa thu, hiện tượng lá đổi màu mùa thu",
-        explanation: "Lá đổi màu vào mùa thu hoặc hiện tượng lá đổi màu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-010",
-    lesson: 11,
-    lessons: [11],
-    order: 10,
-    level: "beginner-1",
-    word: "답장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thư hồi âm"],
-    summary: "Thư hoặc tin nhắn hồi đáp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["답장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 17,
-        meaning: "thư hồi âm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-12-007"],
-    description: ["Thư hoặc tin nhắn hồi đáp."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 답장을 보냈습니다.",
-        vietnamese: "Tôi đã gửi thư hồi âm cho bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아직 답장이 없습니다.",
-        vietnamese: "Vẫn chưa có hồi âm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "답장을 쓰다",
-        vietnamese: "viết thư hồi âm",
-      },
-      {
-        korean: "답장을 받다",
-        vietnamese: "nhận hồi âm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thư hoặc tin nhắn hồi đáp.",
-      },
-    ],
-    keyTakeaways: ["Thư hoặc tin nhắn hồi đáp."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 답장을 보냈습니다. — Tôi đã gửi thư hồi âm cho bạn.",
-      },
-    ],
-    searchKeywords: ["답장", "thư hồi âm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thư hồi âm",
-        explanation: "Thư hoặc tin nhắn hồi đáp.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-011",
-    lesson: 11,
-    lessons: [11],
-    order: 11,
-    level: "beginner-1",
-    word: "머리",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["đầu, tóc"],
-    summary: "Đầu hoặc tóc tùy ngữ cảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["머리"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 18,
-        meaning: "đầu, tóc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đầu hoặc tóc tùy ngữ cảnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "머리가 아픕니다.",
-        vietnamese: "Tôi đau đầu.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "머리를 짧게 잘랐습니다.",
-        vietnamese: "Tôi đã cắt tóc ngắn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "머리가 아프다",
-        vietnamese: "đau đầu",
-      },
-      {
-        korean: "머리를 감다",
-        vietnamese: "gội đầu",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đầu hoặc tóc tùy ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: ["Đầu hoặc tóc tùy ngữ cảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "머리가 아픕니다. — Tôi đau đầu.",
-      },
-    ],
-    searchKeywords: ["머리", "đầu, tóc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đầu, tóc",
-        explanation: "Đầu hoặc tóc tùy ngữ cảnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-012",
-    lesson: 11,
-    lessons: [11],
-    order: 12,
-    level: "beginner-1",
-    word: "목도리",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["khăn quàng cổ"],
-    summary: "Khăn quàng quanh cổ để giữ ấm.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["목도리"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 19,
-        meaning: "khăn quàng cổ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khăn quàng quanh cổ để giữ ấm."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "목도리를 하고 나갑니다.",
-        vietnamese: "Tôi quàng khăn rồi ra ngoài.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "따뜻한 목도리를 샀습니다.",
-        vietnamese: "Tôi mua khăn quàng ấm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "목도리를 하다",
-        vietnamese: "quàng khăn",
-      },
-      {
-        korean: "목도리를 두르다",
-        vietnamese: "quấn khăn quanh cổ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khăn quàng quanh cổ để giữ ấm.",
-      },
-    ],
-    keyTakeaways: ["Khăn quàng quanh cổ để giữ ấm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "목도리를 하고 나갑니다. — Tôi quàng khăn rồi ra ngoài.",
-      },
-    ],
-    searchKeywords: ["목도리", "khăn quàng cổ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khăn quàng cổ",
-        explanation: "Khăn quàng quanh cổ để giữ ấm.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-013",
-    lesson: 11,
-    lessons: [11],
-    order: 13,
-    level: "beginner-1",
-    word: "바람",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["gió"],
-    summary: "Gió; dùng 바람이 불다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["바람"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 20,
-        meaning: "gió",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gió; dùng 바람이 불다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 바람이 많이 붑니다.",
-        vietnamese: "Hôm nay gió thổi nhiều.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "시원한 바람이 붑니다.",
-        vietnamese: "Gió mát thổi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "바람이 불다",
-        vietnamese: "gió thổi",
-      },
-      {
-        korean: "강한 바람",
-        vietnamese: "gió mạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gió; dùng 바람이 불다.",
-      },
-    ],
-    keyTakeaways: ["Gió; dùng 바람이 불다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 바람이 많이 붑니다. — Hôm nay gió thổi nhiều.",
-      },
-    ],
-    searchKeywords: ["바람", "gió"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gió",
-        explanation: "Gió; dùng 바람이 불다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-014",
-    lesson: 11,
-    lessons: [11],
-    order: 14,
-    level: "beginner-1",
-    word: "반바지",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["quần soóc"],
-    summary: "Quần ngắn; mặc với 입다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["반바지"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 21,
-        meaning: "quần soóc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Quần ngắn; mặc với 입다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여름에는 반바지를 입습니다.",
-        vietnamese: "Mùa hè tôi mặc quần soóc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "반바지 한 벌을 샀습니다.",
-        vietnamese: "Tôi mua một chiếc quần soóc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "반바지를 입다",
-        vietnamese: "mặc quần soóc",
-      },
-      {
-        korean: "짧은 반바지",
-        vietnamese: "quần soóc ngắn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Quần ngắn; mặc với 입다.",
-      },
-    ],
-    keyTakeaways: ["Quần ngắn; mặc với 입다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여름에는 반바지를 입습니다. — Mùa hè tôi mặc quần soóc.",
-      },
-    ],
-    searchKeywords: ["반바지", "quần soóc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quần soóc",
-        explanation: "Quần ngắn; mặc với 입다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-015",
-    lesson: 11,
-    lessons: [11],
-    order: 15,
-    level: "beginner-1",
-    word: "반팔 옷",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["áo ngắn tay"],
-    summary: "Áo ngắn tay, đối lập 긴팔 옷.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["반팔 옷"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 22,
-        meaning: "áo ngắn tay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Áo ngắn tay, đối lập 긴팔 옷."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "날씨가 더워서 반팔 옷을 입습니다.",
-        vietnamese: "Vì trời nóng nên tôi mặc áo ngắn tay.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "반팔 옷이 필요합니다.",
-        vietnamese: "Tôi cần áo ngắn tay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "반팔 옷을 입다",
-        vietnamese: "mặc áo ngắn tay",
-      },
-      {
-        korean: "반팔 옷을 사다",
-        vietnamese: "mua áo ngắn tay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Áo ngắn tay, đối lập 긴팔 옷.",
-      },
-    ],
-    keyTakeaways: ["Áo ngắn tay, đối lập 긴팔 옷."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "날씨가 더워서 반팔 옷을 입습니다. — Vì trời nóng nên tôi mặc áo ngắn tay.",
-      },
-    ],
-    searchKeywords: ["반팔 옷", "áo ngắn tay"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "áo ngắn tay",
-        explanation: "Áo ngắn tay, đối lập 긴팔 옷.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "긴팔 옷",
-        meaning: "áo dài tay",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-016",
-    lesson: 11,
-    lessons: [11],
-    order: 16,
-    level: "beginner-1",
-    word: "봄",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mùa xuân"],
-    summary: "Mùa xuân.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["봄"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 23,
-        meaning: "mùa xuân",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mùa xuân."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "봄에 꽃이 핍니다.",
-        vietnamese: "Hoa nở vào mùa xuân.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "봄에는 날씨가 따뜻합니다.",
-        vietnamese: "Mùa xuân thời tiết ấm áp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "봄 날씨",
-        vietnamese: "thời tiết mùa xuân",
-      },
-      {
-        korean: "봄이 오다",
-        vietnamese: "mùa xuân đến",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mùa xuân.",
-      },
-    ],
-    keyTakeaways: ["Mùa xuân."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "봄에 꽃이 핍니다. — Hoa nở vào mùa xuân.",
-      },
-    ],
-    searchKeywords: ["봄", "mùa xuân"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mùa xuân",
-        explanation: "Mùa xuân.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-017",
-    lesson: 11,
-    lessons: [11],
-    order: 17,
-    level: "beginner-1",
-    word: "부츠",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["giày bốt"],
-    summary: "Giày bốt; dùng 신다 khi mang giày.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["부츠"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 24,
-        meaning: "giày bốt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Giày bốt; dùng 신다 khi mang giày."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "겨울에 부츠를 신습니다.",
-        vietnamese: "Mùa đông tôi mang bốt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "검은색 부츠를 샀습니다.",
-        vietnamese: "Tôi mua bốt màu đen.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "부츠를 신다",
-        vietnamese: "mang bốt",
-      },
-      {
-        korean: "겨울 부츠",
-        vietnamese: "bốt mùa đông",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Giày bốt; dùng 신다 khi mang giày.",
-      },
-    ],
-    keyTakeaways: ["Giày bốt; dùng 신다 khi mang giày."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "겨울에 부츠를 신습니다. — Mùa đông tôi mang bốt.",
-      },
-    ],
-    searchKeywords: ["부츠", "giày bốt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giày bốt",
-        explanation: "Giày bốt; dùng 신다 khi mang giày.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "부츠를 입습니다.",
-        correct: "부츠를 신습니다.",
-        reason: "Dùng 신다 với giày.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-018",
-    lesson: 11,
-    lessons: [11],
-    order: 18,
-    level: "beginner-1",
-    word: "비",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mưa"],
-    summary: "Mưa; dùng 비가 오다 hoặc 비가 내리다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["비"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 25,
-        meaning: "mưa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mưa; dùng 비가 오다 hoặc 비가 내리다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 비가 옵니다.",
-        vietnamese: "Hôm nay trời mưa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "비가 많이 내립니다.",
-        vietnamese: "Mưa rơi nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "비가 오다",
-        vietnamese: "trời mưa",
-      },
-      {
-        korean: "비가 그치다",
-        vietnamese: "mưa tạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mưa; dùng 비가 오다 hoặc 비가 내리다.",
-      },
-    ],
-    keyTakeaways: ["Mưa; dùng 비가 오다 hoặc 비가 내리다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 비가 옵니다. — Hôm nay trời mưa.",
-      },
-    ],
-    searchKeywords: ["비", "mưa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mưa",
-        explanation: "Mưa; dùng 비가 오다 hoặc 비가 내리다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-019",
-    lesson: 11,
-    lessons: [11],
-    order: 19,
-    level: "beginner-1",
-    word: "빨간색",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["màu đỏ"],
-    summary: "Màu đỏ; 빨간 là dạng định ngữ của 빨갛다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["빨간색"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 26,
-        meaning: "màu đỏ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Màu đỏ; 빨간 là dạng định ngữ của 빨갛다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "빨간색 모자를 씁니다.",
-        vietnamese: "Tôi đội mũ màu đỏ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "빨간색 가방이 있습니다.",
-        vietnamese: "Có một chiếc túi màu đỏ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "빨간색 꽃",
-        vietnamese: "hoa đỏ",
-      },
-      {
-        korean: "빨간색 옷",
-        vietnamese: "áo màu đỏ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Màu đỏ; 빨간 là dạng định ngữ của 빨갛다.",
-      },
-    ],
-    keyTakeaways: ["Màu đỏ; 빨간 là dạng định ngữ của 빨갛다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "빨간색 모자를 씁니다. — Tôi đội mũ màu đỏ.",
-      },
-    ],
-    searchKeywords: ["빨간색", "màu đỏ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "màu đỏ",
-        explanation: "Màu đỏ; 빨간 là dạng định ngữ của 빨갛다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-020",
-    lesson: 11,
-    lessons: [11],
-    order: 20,
-    level: "beginner-1",
-    word: "스노보드",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ván trượt tuyết", "môn trượt ván tuyết"],
-    summary: "Ván trượt tuyết hoặc môn trượt ván tuyết.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["스노보드"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 28,
-        meaning: "ván trượt tuyết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ván trượt tuyết hoặc môn trượt ván tuyết."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "겨울에 스노보드를 탑니다.",
-        vietnamese: "Mùa đông tôi trượt ván tuyết.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "스노보드를 배우고 싶습니다.",
-        vietnamese: "Tôi muốn học trượt ván tuyết.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "스노보드를 타다",
-        vietnamese: "trượt ván tuyết",
-      },
-      {
-        korean: "스노보드를 배우다",
-        vietnamese: "học trượt ván tuyết",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ván trượt tuyết hoặc môn trượt ván tuyết.",
-      },
-    ],
-    keyTakeaways: ["Ván trượt tuyết hoặc môn trượt ván tuyết."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "겨울에 스노보드를 탑니다. — Mùa đông tôi trượt ván tuyết.",
-      },
-    ],
-    searchKeywords: ["스노보드", "ván trượt tuyết", "môn trượt ván tuyết"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ván trượt tuyết, môn trượt ván tuyết",
-        explanation: "Ván trượt tuyết hoặc môn trượt ván tuyết.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-021",
-    lesson: 11,
-    lessons: [11, 14],
-    order: 21,
-    level: "beginner-1",
-    word: "스키",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["trượt tuyết", "ván trượt tuyết (ski)"],
-    summary: "Môn trượt tuyết hoặc dụng cụ trượt tuyết.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["스키"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 29,
-        meaning: "trượt tuyết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 34,
-        meaning: "trượt tuyết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Môn trượt tuyết hoặc dụng cụ trượt tuyết."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 스키를 좋아합니다.",
-        vietnamese: "Tôi thích trượt tuyết.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 스키를 탑니다.",
-        vietnamese: "Tôi trượt tuyết cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "스키를 타다",
-        vietnamese: "trượt tuyết",
-      },
-      {
-        korean: "스키를 배우다",
-        vietnamese: "học trượt tuyết",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Môn trượt tuyết hoặc dụng cụ trượt tuyết.",
-      },
-    ],
-    keyTakeaways: ["Môn trượt tuyết hoặc dụng cụ trượt tuyết."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 스키를 좋아합니다. — Tôi thích trượt tuyết.",
-      },
-    ],
-    searchKeywords: ["스키", "trượt tuyết", "ván trượt tuyết (ski)"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trượt tuyết, ván trượt tuyết (ski)",
-        explanation: "Môn trượt tuyết hoặc dụng cụ trượt tuyết.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-022",
-    lesson: 11,
-    lessons: [11],
-    order: 22,
-    level: "beginner-1",
-    word: "스키장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["khu trượt tuyết"],
-    summary: "Khu vực dành cho trượt tuyết.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["스키장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 30,
-        meaning: "khu trượt tuyết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khu vực dành cho trượt tuyết."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "주말에 스키장에 갑니다.",
-        vietnamese: "Cuối tuần tôi đi khu trượt tuyết.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "스키장에 사람이 많습니다.",
-        vietnamese: "Khu trượt tuyết có nhiều người.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "스키장에 가다",
-        vietnamese: "đi khu trượt tuyết",
-      },
-      {
-        korean: "스키장에서 놀다",
-        vietnamese: "chơi ở khu trượt tuyết",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khu vực dành cho trượt tuyết.",
-      },
-    ],
-    keyTakeaways: ["Khu vực dành cho trượt tuyết."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 스키장에 갑니다. — Cuối tuần tôi đi khu trượt tuyết.",
-      },
-    ],
-    searchKeywords: ["스키장", "khu trượt tuyết"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khu trượt tuyết",
-        explanation: "Khu vực dành cho trượt tuyết.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-023",
-    lesson: 11,
-    lessons: [11],
-    order: 23,
-    level: "beginner-1",
-    word: "안개",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sương mù"],
-    summary: "Sương mù; thường dùng 안개가 끼다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["안개"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 31,
-        meaning: "sương mù",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sương mù; thường dùng 안개가 끼다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 안개가 끼었습니다.",
-        vietnamese: "Buổi sáng có sương mù.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "안개가 짙습니다.",
-        vietnamese: "Sương mù dày đặc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "안개가 끼다",
-        vietnamese: "có sương mù",
-      },
-      {
-        korean: "짙은 안개",
-        vietnamese: "sương mù dày",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sương mù; thường dùng 안개가 끼다.",
-      },
-    ],
-    keyTakeaways: ["Sương mù; thường dùng 안개가 끼다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 안개가 끼었습니다. — Buổi sáng có sương mù.",
-      },
-    ],
-    searchKeywords: ["안개", "sương mù"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sương mù",
-        explanation: "Sương mù; thường dùng 안개가 끼다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-024",
-    lesson: 11,
-    lessons: [11],
-    order: 24,
-    level: "beginner-1",
-    word: "얼굴",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["khuôn mặt"],
-    summary: "Khuôn mặt.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["얼굴"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 32,
-        meaning: "khuôn mặt",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Khuôn mặt."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "추워서 얼굴이 빨갛습니다.",
-        vietnamese: "Vì lạnh nên mặt đỏ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아침에 얼굴을 씻습니다.",
-        vietnamese: "Buổi sáng tôi rửa mặt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "얼굴을 씻다",
-        vietnamese: "rửa mặt",
-      },
-      {
-        korean: "밝은 얼굴",
-        vietnamese: "gương mặt rạng rỡ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Khuôn mặt.",
-      },
-    ],
-    keyTakeaways: ["Khuôn mặt."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "추워서 얼굴이 빨갛습니다. — Vì lạnh nên mặt đỏ.",
-      },
-    ],
-    searchKeywords: ["얼굴", "khuôn mặt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khuôn mặt",
-        explanation: "Khuôn mặt.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-025",
-    lesson: 11,
-    lessons: [11],
-    order: 25,
-    level: "beginner-1",
-    word: "여름",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mùa hè"],
-    summary: "Mùa hè.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["여름"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 33,
-        meaning: "mùa hè",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mùa hè."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여름에는 날씨가 덥습니다.",
-        vietnamese: "Mùa hè thời tiết nóng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "여름에 바다에 갑니다.",
-        vietnamese: "Tôi đi biển vào mùa hè.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여름 방학",
-        vietnamese: "kỳ nghỉ hè",
-      },
-      {
-        korean: "여름 날씨",
-        vietnamese: "thời tiết mùa hè",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mùa hè.",
-      },
-    ],
-    keyTakeaways: ["Mùa hè."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여름에는 날씨가 덥습니다. — Mùa hè thời tiết nóng.",
-      },
-    ],
-    searchKeywords: ["여름", "mùa hè"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mùa hè",
-        explanation: "Mùa hè.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-026",
-    lesson: 11,
-    lessons: [11],
-    order: 26,
-    level: "beginner-1",
-    word: "영상",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["trên 0 độ"],
-    summary: "Nhiệt độ trên 0 độ trong ngữ cảnh thời tiết; khác từ đồng âm nghĩa hình ảnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["영상"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 34,
-        meaning: "trên 0 độ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhiệt độ trên 0 độ trong ngữ cảnh thời tiết; khác từ đồng âm nghĩa hình ảnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 영상 오 도입니다.",
-        vietnamese: "Hôm nay là 5 độ trên 0.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "낮 기온은 영상 십 도입니다.",
-        vietnamese: "Nhiệt độ ban ngày là 10 độ trên 0.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "영상 오 도",
-        vietnamese: "5 độ trên 0",
-      },
-      {
-        korean: "영상의 기온",
-        vietnamese: "nhiệt độ trên 0",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhiệt độ trên 0 độ trong ngữ cảnh thời tiết; khác từ đồng âm nghĩa hình ảnh.",
-      },
-    ],
-    keyTakeaways: ["Nhiệt độ trên 0 độ trong ngữ cảnh thời tiết; khác từ đồng âm nghĩa hình ảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 영상 오 도입니다. — Hôm nay là 5 độ trên 0.",
-      },
-    ],
-    searchKeywords: ["영상", "trên 0 độ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trên 0 độ",
-        explanation: "Nhiệt độ trên 0 độ trong ngữ cảnh thời tiết; khác từ đồng âm nghĩa hình ảnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "영하",
-        meaning: "dưới 0 độ",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-027",
-    lesson: 11,
-    lessons: [11],
-    order: 27,
-    level: "beginner-1",
-    word: "영하",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["dưới 0 độ"],
-    summary: "Nhiệt độ dưới 0 độ; đặt trước số chỉ độ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["영하"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 35,
-        meaning: "dưới 0 độ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhiệt độ dưới 0 độ; đặt trước số chỉ độ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 영하 삼 도입니다.",
-        vietnamese: "Hôm nay âm 3 độ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밤에는 기온이 영하로 내려갑니다.",
-        vietnamese: "Ban đêm nhiệt độ giảm xuống dưới 0.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "영하 십 도",
-        vietnamese: "âm 10 độ",
-      },
-      {
-        korean: "영하로 떨어지다",
-        vietnamese: "giảm xuống dưới 0",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhiệt độ dưới 0 độ; đặt trước số chỉ độ.",
-      },
-    ],
-    keyTakeaways: ["Nhiệt độ dưới 0 độ; đặt trước số chỉ độ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 영하 삼 도입니다. — Hôm nay âm 3 độ.",
-      },
-    ],
-    searchKeywords: ["영하", "dưới 0 độ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dưới 0 độ",
-        explanation: "Nhiệt độ dưới 0 độ; đặt trước số chỉ độ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "영상",
-        meaning: "trên 0 độ",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-028",
-    lesson: 11,
-    lessons: [11],
-    order: 28,
-    level: "beginner-1",
-    word: "온도",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhiệt độ"],
-    summary: "Nhiệt độ nói chung, không chỉ không khí.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["온도"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 36,
-        meaning: "nhiệt độ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhiệt độ nói chung, không chỉ không khí."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "물의 온도가 높습니다.",
-        vietnamese: "Nhiệt độ nước cao.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "방의 온도를 확인합니다.",
-        vietnamese: "Tôi kiểm tra nhiệt độ phòng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "온도를 재다",
-        vietnamese: "đo nhiệt độ",
-      },
-      {
-        korean: "물의 온도",
-        vietnamese: "nhiệt độ nước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhiệt độ nói chung, không chỉ không khí.",
-      },
-    ],
-    keyTakeaways: ["Nhiệt độ nói chung, không chỉ không khí."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "물의 온도가 높습니다. — Nhiệt độ nước cao.",
-      },
-    ],
-    searchKeywords: ["온도", "nhiệt độ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhiệt độ",
-        explanation: "Nhiệt độ nói chung, không chỉ không khí.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "기온",
-        meaning: "nhiệt độ không khí",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-029",
-    lesson: 11,
-    lessons: [11],
-    order: 29,
-    level: "beginner-1",
-    word: "우산",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ô, dù"],
-    summary: "Ô, dù; thường dùng 우산을 쓰다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["우산"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 37,
-        meaning: "ô, dù",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ô, dù; thường dùng 우산을 쓰다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "비가 와서 우산을 씁니다.",
-        vietnamese: "Vì trời mưa nên tôi che ô.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "우산을 가져갑니다.",
-        vietnamese: "Tôi mang ô đi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "우산을 쓰다",
-        vietnamese: "che ô",
-      },
-      {
-        korean: "우산을 펴다",
-        vietnamese: "mở ô",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ô, dù; thường dùng 우산을 쓰다.",
-      },
-    ],
-    keyTakeaways: ["Ô, dù; thường dùng 우산을 쓰다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "비가 와서 우산을 씁니다. — Vì trời mưa nên tôi che ô.",
-      },
-    ],
-    searchKeywords: ["우산", "ô, dù"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ô, dù",
-        explanation: "Ô, dù; thường dùng 우산을 쓰다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "우산을 입습니다.",
-        correct: "우산을 씁니다.",
-        reason: "Dùng 쓰다 với ô, không dùng 입다.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-030",
-    lesson: 11,
-    lessons: [11],
-    order: 30,
-    level: "beginner-1",
-    word: "일기예보",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["dự báo thời tiết"],
-    summary: "Dự báo tình trạng thời tiết.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["일기예보"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 38,
-        meaning: "dự báo thời tiết",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Dự báo tình trạng thời tiết."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 일기예보를 봅니다.",
-        vietnamese: "Buổi sáng tôi xem dự báo thời tiết.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "일기예보를 듣습니다.",
-        vietnamese: "Tôi nghe dự báo thời tiết.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일기예보를 보다",
-        vietnamese: "xem dự báo thời tiết",
-      },
-      {
-        korean: "일기예보를 듣다",
-        vietnamese: "nghe dự báo thời tiết",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dự báo tình trạng thời tiết.",
-      },
-    ],
-    keyTakeaways: ["Dự báo tình trạng thời tiết."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 일기예보를 봅니다. — Buổi sáng tôi xem dự báo thời tiết.",
-      },
-    ],
-    searchKeywords: ["일기예보", "dự báo thời tiết"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dự báo thời tiết",
-        explanation: "Dự báo tình trạng thời tiết.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-031",
-    lesson: 11,
-    lessons: [11],
-    order: 31,
-    level: "beginner-1",
-    word: "장갑",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["găng tay"],
-    summary: "Găng tay; dùng 끼다 hoặc 착용하다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["장갑"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 39,
-        meaning: "găng tay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Găng tay; dùng 끼다 hoặc 착용하다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "추워서 장갑을 낍니다.",
-        vietnamese: "Vì lạnh nên tôi đeo găng tay.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "장갑 한 켤레를 샀습니다.",
-        vietnamese: "Tôi mua một đôi găng tay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "장갑을 끼다",
-        vietnamese: "đeo găng",
-      },
-      {
-        korean: "장갑 한 켤레",
-        vietnamese: "một đôi găng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Găng tay; dùng 끼다 hoặc 착용하다.",
-      },
-    ],
-    keyTakeaways: ["Găng tay; dùng 끼다 hoặc 착용하다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "추워서 장갑을 낍니다. — Vì lạnh nên tôi đeo găng tay.",
-      },
-    ],
-    searchKeywords: ["장갑", "găng tay"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "găng tay",
-        explanation: "Găng tay; dùng 끼다 hoặc 착용하다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "장갑을 신습니다.",
-        correct: "장갑을 낍니다.",
-        reason: "Dùng 끼다 với găng tay.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-032",
-    lesson: 11,
-    lessons: [11],
-    order: 32,
-    level: "beginner-1",
-    word: "장마",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mùa mưa"],
-    summary: "Thời kỳ mưa kéo dài theo mùa, nhất là mùa hè ở Hàn Quốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["장마"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 40,
-        meaning: "mùa mưa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thời kỳ mưa kéo dài theo mùa, nhất là mùa hè ở Hàn Quốc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "장마가 시작되었습니다.",
-        vietnamese: "Mùa mưa kéo dài đã bắt đầu.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "장마 때 비가 많이 옵니다.",
-        vietnamese: "Trong mùa mưa kéo dài, mưa rất nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "장마가 시작되다",
-        vietnamese: "mùa mưa bắt đầu",
-      },
-      {
-        korean: "장마철",
-        vietnamese: "mùa mưa kéo dài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thời kỳ mưa kéo dài theo mùa, nhất là mùa hè ở Hàn Quốc.",
-      },
-    ],
-    keyTakeaways: ["Thời kỳ mưa kéo dài theo mùa, nhất là mùa hè ở Hàn Quốc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "장마가 시작되었습니다. — Mùa mưa kéo dài đã bắt đầu.",
-      },
-    ],
-    searchKeywords: ["장마", "mùa mưa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mùa mưa",
-        explanation: "Thời kỳ mưa kéo dài theo mùa, nhất là mùa hè ở Hàn Quốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-033",
-    lesson: 11,
-    lessons: [11],
-    order: 33,
-    level: "beginner-1",
-    word: "추억",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["kỷ niệm"],
-    summary: "Kỷ niệm về những việc đã trải qua.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["추억"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 41,
-        meaning: "kỷ niệm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Kỷ niệm về những việc đã trải qua."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "좋은 추억이 많습니다.",
-        vietnamese: "Tôi có nhiều kỷ niệm đẹp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 추억을 만들었습니다.",
-        vietnamese: "Tôi đã tạo kỷ niệm cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "좋은 추억",
-        vietnamese: "kỷ niệm đẹp",
-      },
-      {
-        korean: "추억을 떠올리다",
-        vietnamese: "nhớ lại kỷ niệm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Kỷ niệm về những việc đã trải qua.",
-      },
-    ],
-    keyTakeaways: ["Kỷ niệm về những việc đã trải qua."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "좋은 추억이 많습니다. — Tôi có nhiều kỷ niệm đẹp.",
-      },
-    ],
-    searchKeywords: ["추억", "kỷ niệm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kỷ niệm",
-        explanation: "Kỷ niệm về những việc đã trải qua.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-034",
-    lesson: 11,
-    lessons: [11],
-    order: 34,
-    level: "beginner-1",
-    word: "태양",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mặt trời"],
-    summary: "Mặt trời, thường dùng trong ngữ cảnh khoa học hoặc văn viết.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["태양"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 42,
-        meaning: "mặt trời",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mặt trời, thường dùng trong ngữ cảnh khoa học hoặc văn viết."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "태양이 밝게 빛납니다.",
-        vietnamese: "Mặt trời chiếu sáng rực rỡ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "태양은 지구보다 큽니다.",
-        vietnamese: "Mặt trời lớn hơn Trái Đất.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "태양 에너지",
-        vietnamese: "năng lượng mặt trời",
-      },
-      {
-        korean: "태양이 빛나다",
-        vietnamese: "mặt trời chiếu sáng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mặt trời, thường dùng trong ngữ cảnh khoa học hoặc văn viết.",
-      },
-    ],
-    keyTakeaways: ["Mặt trời, thường dùng trong ngữ cảnh khoa học hoặc văn viết."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "태양이 밝게 빛납니다. — Mặt trời chiếu sáng rực rỡ.",
-      },
-    ],
-    searchKeywords: ["태양", "mặt trời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mặt trời",
-        explanation: "Mặt trời, thường dùng trong ngữ cảnh khoa học hoặc văn viết.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "해",
-        meaning: "mặt trời",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-035",
-    lesson: 11,
-    lessons: [11],
-    order: 35,
-    level: "beginner-1",
-    word: "태풍",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bão nhiệt đới (typhoon)"],
-    summary: "Bão nhiệt đới mạnh; không phải mọi loại mưa bão đều là 태풍.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["태풍"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 43,
-        meaning: "bão",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bão nhiệt đới mạnh; không phải mọi loại mưa bão đều là 태풍."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "태풍이 옵니다.",
-        vietnamese: "Bão đang đến.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "태풍 때문에 비가 많이 옵니다.",
-        vietnamese: "Vì bão nên mưa nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "태풍이 오다",
-        vietnamese: "bão đến",
-      },
-      {
-        korean: "태풍 피해",
-        vietnamese: "thiệt hại do bão",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bão nhiệt đới mạnh; không phải mọi loại mưa bão đều là 태풍.",
-      },
-    ],
-    keyTakeaways: ["Bão nhiệt đới mạnh; không phải mọi loại mưa bão đều là 태풍."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "태풍이 옵니다. — Bão đang đến.",
-      },
-    ],
-    searchKeywords: ["태풍", "bão nhiệt đới (typhoon)"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bão nhiệt đới (typhoon)",
-        explanation: "Bão nhiệt đới mạnh; không phải mọi loại mưa bão đều là 태풍.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-036",
-    lesson: 11,
-    lessons: [11, 14],
-    order: 36,
-    level: "beginner-1",
-    word: "하늘",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bầu trời"],
-    summary: "Bầu trời.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["하늘"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 44,
-        meaning: "bầu trời",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 59,
-        meaning: "bầu trời",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bầu trời."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "하늘이 맑습니다.",
-        vietnamese: "Bầu trời quang đãng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "하늘에 구름이 있습니다.",
-        vietnamese: "Trên trời có mây.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "파란 하늘",
-        vietnamese: "bầu trời xanh",
-      },
-      {
-        korean: "하늘을 보다",
-        vietnamese: "nhìn bầu trời",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bầu trời.",
-      },
-    ],
-    keyTakeaways: ["Bầu trời."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "하늘이 맑습니다. — Bầu trời quang đãng.",
-      },
-    ],
-    searchKeywords: ["하늘", "bầu trời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bầu trời",
-        explanation: "Bầu trời.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-037",
-    lesson: 11,
-    lessons: [11],
-    order: 37,
-    level: "beginner-1",
-    word: "하얀 눈",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tuyết trắng"],
-    summary: "Tuyết trắng; 하얀 là dạng định ngữ của 하얗다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["하얀 눈"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 45,
-        meaning: "tuyết trắng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tuyết trắng; 하얀 là dạng định ngữ của 하얗다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "하얀 눈이 내립니다.",
-        vietnamese: "Tuyết trắng rơi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "산에 하얀 눈이 쌓였습니다.",
-        vietnamese: "Tuyết trắng đã phủ trên núi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "하얀 눈이 내리다",
-        vietnamese: "tuyết trắng rơi",
-      },
-      {
-        korean: "하얀 눈을 보다",
-        vietnamese: "nhìn tuyết trắng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tuyết trắng; 하얀 là dạng định ngữ của 하얗다.",
-      },
-    ],
-    keyTakeaways: ["Tuyết trắng; 하얀 là dạng định ngữ của 하얗다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "하얀 눈이 내립니다. — Tuyết trắng rơi.",
-      },
-    ],
-    searchKeywords: ["하얀 눈", "tuyết trắng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuyết trắng",
-        explanation: "Tuyết trắng; 하얀 là dạng định ngữ của 하얗다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-038",
-    lesson: 11,
-    lessons: [11],
-    order: 38,
-    level: "beginner-1",
-    word: "해",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mặt trời"],
-    summary: "Mặt trời trong cách nói hằng ngày; còn có nghĩa năm trong ngữ cảnh khác.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["해"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 46,
-        meaning: "mặt trời",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mặt trời trong cách nói hằng ngày; còn có nghĩa năm trong ngữ cảnh khác."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 해가 뜹니다.",
-        vietnamese: "Buổi sáng mặt trời mọc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "저녁에 해가 집니다.",
-        vietnamese: "Buổi tối mặt trời lặn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "해가 뜨다",
-        vietnamese: "mặt trời mọc",
-      },
-      {
-        korean: "해가 지다",
-        vietnamese: "mặt trời lặn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mặt trời trong cách nói hằng ngày; còn có nghĩa năm trong ngữ cảnh khác.",
-      },
-    ],
-    keyTakeaways: ["Mặt trời trong cách nói hằng ngày; còn có nghĩa năm trong ngữ cảnh khác."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 해가 뜹니다. — Buổi sáng mặt trời mọc.",
-      },
-    ],
-    searchKeywords: ["해", "mặt trời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mặt trời",
-        explanation: "Mặt trời trong cách nói hằng ngày; còn có nghĩa năm trong ngữ cảnh khác.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "태양",
-        meaning: "mặt trời",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-039",
-    lesson: 11,
-    lessons: [11],
-    order: 39,
-    level: "beginner-1",
-    word: "해수욕장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bãi tắm biển"],
-    summary: "Bãi biển được dùng làm nơi tắm biển.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["해수욕장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 47,
-        meaning: "bãi tắm biển",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Bãi biển được dùng làm nơi tắm biển."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여름에 해수욕장에 갑니다.",
-        vietnamese: "Mùa hè tôi đi bãi tắm biển.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "해수욕장에서 수영합니다.",
-        vietnamese: "Tôi bơi ở bãi tắm biển.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "해수욕장에 가다",
-        vietnamese: "đi bãi tắm biển",
-      },
-      {
-        korean: "해수욕장 이용",
-        vietnamese: "sử dụng bãi tắm biển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Bãi biển được dùng làm nơi tắm biển.",
-      },
-    ],
-    keyTakeaways: ["Bãi biển được dùng làm nơi tắm biển."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여름에 해수욕장에 갑니다. — Mùa hè tôi đi bãi tắm biển.",
-      },
-    ],
-    searchKeywords: ["해수욕장", "bãi tắm biển"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bãi tắm biển",
-        explanation: "Bãi biển được dùng làm nơi tắm biển.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-040",
-    lesson: 11,
-    lessons: [11],
-    order: 40,
-    level: "beginner-1",
-    word: "호수",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hồ"],
-    summary: "Hồ nước; khác 바다 là biển.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["호수"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 48,
-        meaning: "hồ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hồ nước; khác 바다 là biển."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "호수 옆에 공원이 있습니다.",
-        vietnamese: "Bên hồ có công viên.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "호수에서 사진을 찍습니다.",
-        vietnamese: "Tôi chụp ảnh ở hồ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "큰 호수",
-        vietnamese: "hồ lớn",
-      },
-      {
-        korean: "호수 주변",
-        vietnamese: "khu vực quanh hồ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hồ nước; khác 바다 là biển.",
-      },
-    ],
-    keyTakeaways: ["Hồ nước; khác 바다 là biển."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "호수 옆에 공원이 있습니다. — Bên hồ có công viên.",
-      },
-    ],
-    searchKeywords: ["호수", "hồ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hồ",
-        explanation: "Hồ nước; khác 바다 là biển.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-041",
-    lesson: 11,
-    lessons: [11],
-    order: 41,
-    level: "beginner-1",
-    word: "도",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["độ"],
-    summary: "Đơn vị đo độ, trong bài này dùng số Hán Hàn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["도"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 49,
-        meaning: "độ",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đơn vị đo độ, trong bài này dùng số Hán Hàn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 삼십 도입니다.",
-        vietnamese: "Hôm nay là 30 độ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "기온이 오 도 내려갔습니다.",
-        vietnamese: "Nhiệt độ đã giảm 5 độ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "이십 도",
-        vietnamese: "20 độ",
-      },
-      {
-        korean: "영하 오 도",
-        vietnamese: "âm 5 độ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đơn vị đo độ, trong bài này dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: ["Đơn vị đo độ, trong bài này dùng số Hán Hàn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 삼십 도입니다. — Hôm nay là 30 độ.",
-      },
-    ],
-    searchKeywords: ["도", "độ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "độ",
-        explanation: "Đơn vị đo độ, trong bài này dùng số Hán Hàn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-042",
-    lesson: 11,
-    lessons: [11],
-    order: 42,
-    level: "beginner-1",
-    word: "도와주다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["giúp đỡ"],
-    summary: "Giúp ai làm việc gì; có thể viết 도와 주다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["도와주다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 50,
-        meaning: "giúp đỡ",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Giúp ai làm việc gì; có thể viết 도와 주다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구를 도와줍니다.",
-        vietnamese: "Tôi giúp bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어머니를 도와주었습니다.",
-        vietnamese: "Tôi đã giúp mẹ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "친구를 도와주다",
-        vietnamese: "giúp bạn",
-      },
-      {
-        korean: "일을 도와주다",
-        vietnamese: "giúp công việc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Giúp ai làm việc gì; có thể viết 도와 주다.",
-      },
-    ],
-    keyTakeaways: ["Giúp ai làm việc gì; có thể viết 도와 주다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구를 도와줍니다. — Tôi giúp bạn.",
-      },
-    ],
-    searchKeywords: ["도와주다", "giúp đỡ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giúp đỡ",
-        explanation: "Giúp ai làm việc gì; có thể viết 도와 주다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "도와줍니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "도와줘요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "도와줬습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "도와주는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "도와줄",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "도와주지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "돕다",
-        meaning: "giúp",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "도와주",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-043",
-    lesson: 11,
-    lessons: [11],
-    order: 43,
-    level: "beginner-1",
-    word: "돌아가다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["quay về"],
-    summary: "Quay về hoặc trở lại một nơi xa mốc quy chiếu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["돌아가다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 51,
-        meaning: "quay về",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Quay về hoặc trở lại một nơi xa mốc quy chiếu."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "고향으로 돌아갑니다.",
-        vietnamese: "Tôi quay về quê.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "저녁에 집으로 돌아갑니다.",
-        vietnamese: "Tôi về nhà vào buổi tối.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "고향으로 돌아가다",
-        vietnamese: "quay về quê",
-      },
-      {
-        korean: "집에 돌아가다",
-        vietnamese: "về nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Quay về hoặc trở lại một nơi xa mốc quy chiếu.",
-      },
-    ],
-    keyTakeaways: ["Quay về hoặc trở lại một nơi xa mốc quy chiếu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "고향으로 돌아갑니다. — Tôi quay về quê.",
-      },
-    ],
-    searchKeywords: ["돌아가다", "quay về"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quay về",
-        explanation: "Quay về hoặc trở lại một nơi xa mốc quy chiếu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "돌아갑니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "돌아가요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "돌아갔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "돌아가는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "돌아갈",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "돌아가지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "돌아가",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-044",
-    lesson: 11,
-    lessons: [11],
-    order: 44,
-    level: "beginner-1",
-    word: "돕다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["giúp"],
-    summary: "Giúp đỡ; bất quy tắc ㅂ, đặc biệt 도와요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["돕다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 52,
-        meaning: "giúp",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Giúp đỡ; bất quy tắc ㅂ, đặc biệt 도와요."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구를 돕습니다.",
-        vietnamese: "Tôi giúp bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "부모님을 도왔습니다.",
-        vietnamese: "Tôi đã giúp bố mẹ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "친구를 돕다",
-        vietnamese: "giúp bạn",
-      },
-      {
-        korean: "어려운 사람을 돕다",
-        vietnamese: "giúp người gặp khó khăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Giúp đỡ; bất quy tắc ㅂ, đặc biệt 도와요.",
-      },
-    ],
-    keyTakeaways: ["Giúp đỡ; bất quy tắc ㅂ, đặc biệt 도와요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구를 돕습니다. — Tôi giúp bạn.",
-      },
-    ],
-    searchKeywords: ["돕다", "giúp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giúp",
-        explanation: "Giúp đỡ; bất quy tắc ㅂ, đặc biệt 도와요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "돕습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "도와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "도왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "돕는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "도울",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "돕지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "도와주다",
-        meaning: "giúp đỡ",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "돕아요",
-        correct: "도와요",
-        reason: "Ngoại lệ ㅂ → 오 trước -아/어.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "돕",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-045",
-    lesson: 11,
-    lessons: [11],
-    order: 45,
-    level: "beginner-1",
-    word: "이용하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["sử dụng"],
-    summary: "Sử dụng dịch vụ, phương tiện hoặc cơ sở vật chất.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["이용하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 53,
-        meaning: "sử dụng",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sử dụng dịch vụ, phương tiện hoặc cơ sở vật chất."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "버스를 이용합니다.",
-        vietnamese: "Tôi sử dụng xe buýt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "도서관을 이용합니다.",
-        vietnamese: "Tôi sử dụng thư viện.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "교통수단을 이용하다",
-        vietnamese: "sử dụng phương tiện giao thông",
-      },
-      {
-        korean: "시설을 이용하다",
-        vietnamese: "sử dụng cơ sở vật chất",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sử dụng dịch vụ, phương tiện hoặc cơ sở vật chất.",
-      },
-    ],
-    keyTakeaways: ["Sử dụng dịch vụ, phương tiện hoặc cơ sở vật chất."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "버스를 이용합니다. — Tôi sử dụng xe buýt.",
-      },
-    ],
-    searchKeywords: ["이용하다", "sử dụng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sử dụng",
-        explanation: "Sử dụng dịch vụ, phương tiện hoặc cơ sở vật chất.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "이용합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "이용해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "이용했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "이용하는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "이용할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "이용하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "이용하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-046",
-    lesson: 11,
-    lessons: [11],
-    order: 46,
-    level: "beginner-1",
-    word: "입다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["mặc"],
-    summary: "Mặc quần áo; không dùng chung cho mọi phụ kiện.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["입다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 54,
-        meaning: "mặc",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mặc quần áo; không dùng chung cho mọi phụ kiện."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "겨울에는 두꺼운 옷을 입습니다.",
-        vietnamese: "Mùa đông tôi mặc áo quần dày.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오늘 코트를 입었습니다.",
-        vietnamese: "Hôm nay tôi đã mặc áo khoác.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "옷을 입다",
-        vietnamese: "mặc quần áo",
-      },
-      {
-        korean: "코트를 입다",
-        vietnamese: "mặc áo khoác",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mặc quần áo; không dùng chung cho mọi phụ kiện.",
-      },
-    ],
-    keyTakeaways: ["Mặc quần áo; không dùng chung cho mọi phụ kiện."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "겨울에는 두꺼운 옷을 입습니다. — Mùa đông tôi mặc áo quần dày.",
-      },
-    ],
-    searchKeywords: ["입다", "mặc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mặc",
-        explanation: "Mặc quần áo; không dùng chung cho mọi phụ kiện.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "입습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "입어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "입었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "입는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "입을",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "입지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "이워요",
-        correct: "입어요",
-        reason: "입다 giữ ㅂ, không bất quy tắc.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "입",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-047",
-    lesson: 11,
-    lessons: [11],
-    order: 47,
-    level: "beginner-1",
-    word: "곱다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["đẹp"],
-    summary: "Đẹp, thanh nhã; bất quy tắc ㅂ với 고와요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["곱다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 55,
-        meaning: "đẹp",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đẹp, thanh nhã; bất quy tắc ㅂ với 고와요."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한복의 색이 곱습니다.",
-        vietnamese: "Màu hanbok đẹp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "꽃의 빛깔이 곱습니다.",
-        vietnamese: "Sắc hoa đẹp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "고운 색",
-        vietnamese: "màu đẹp",
-      },
-      {
-        korean: "고운 얼굴",
-        vietnamese: "gương mặt thanh tú",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đẹp, thanh nhã; bất quy tắc ㅂ với 고와요.",
-      },
-    ],
-    keyTakeaways: ["Đẹp, thanh nhã; bất quy tắc ㅂ với 고와요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한복의 색이 곱습니다. — Màu hanbok đẹp.",
-      },
-    ],
-    searchKeywords: ["곱다", "đẹp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đẹp",
-        explanation: "Đẹp, thanh nhã; bất quy tắc ㅂ với 고와요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "곱습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "고와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "고왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "고운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "고울",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "곱지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "곱아요",
-        correct: "고와요",
-        reason: "Ngoại lệ ㅂ → 오 trước -아/어.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "곱",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-048",
-    lesson: 11,
-    lessons: [11],
-    order: 48,
-    level: "beginner-1",
-    word: "깨끗하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["sạch"],
-    summary: "Sạch sẽ; dùng cho vật, nơi chốn hoặc trạng thái.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["깨끗하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 56,
-        meaning: "sạch",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-09-064"],
-    description: ["Sạch sẽ; dùng cho vật, nơi chốn hoặc trạng thái."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "방이 깨끗합니다.",
-        vietnamese: "Phòng sạch sẽ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "하늘이 깨끗합니다.",
-        vietnamese: "Bầu trời trong trẻo.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "깨끗한 방",
-        vietnamese: "phòng sạch",
-      },
-      {
-        korean: "깨끗한 물",
-        vietnamese: "nước sạch",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sạch sẽ; dùng cho vật, nơi chốn hoặc trạng thái.",
-      },
-    ],
-    keyTakeaways: ["Sạch sẽ; dùng cho vật, nơi chốn hoặc trạng thái."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "방이 깨끗합니다. — Phòng sạch sẽ.",
-      },
-    ],
-    searchKeywords: ["깨끗하다", "sạch"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sạch",
-        explanation: "Sạch sẽ; dùng cho vật, nơi chốn hoặc trạng thái.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "깨끗합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "깨끗해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "깨끗했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "깨끗한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "깨끗할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "깨끗하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "깨끗하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-049",
-    lesson: 11,
-    lessons: [11],
-    order: 49,
-    level: "beginner-1",
-    word: "덥다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["nóng"],
-    summary: "Nóng do thời tiết hoặc cảm giác nóng; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["덥다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 57,
-        meaning: "nóng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nóng do thời tiết hoặc cảm giác nóng; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 날씨가 덥습니다.",
-        vietnamese: "Hôm nay trời nóng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "여름에는 많이 덥습니다.",
-        vietnamese: "Mùa hè rất nóng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "더운 날",
-        vietnamese: "ngày nóng",
-      },
-      {
-        korean: "날씨가 덥다",
-        vietnamese: "thời tiết nóng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nóng do thời tiết hoặc cảm giác nóng; bất quy tắc ㅂ.",
-      },
-    ],
-    keyTakeaways: ["Nóng do thời tiết hoặc cảm giác nóng; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 날씨가 덥습니다. — Hôm nay trời nóng.",
-      },
-    ],
-    searchKeywords: ["덥다", "nóng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nóng",
-        explanation: "Nóng do thời tiết hoặc cảm giác nóng; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "덥습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "더워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "더웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "더운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "더울",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "덥지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "춥다",
-        meaning: "lạnh",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "덥어요",
-        correct: "더워요",
-        reason: "Bất quy tắc ㅂ: 더우 + 어요 → 더워요.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "덥",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-050",
-    lesson: 11,
-    lessons: [11],
-    order: 50,
-    level: "beginner-1",
-    word: "따뜻하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ấm áp"],
-    summary: "Ấm áp, thường dùng với thời tiết hoặc vật có độ ấm dễ chịu.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["따뜻하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 58,
-        meaning: "ấm áp",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ấm áp, thường dùng với thời tiết hoặc vật có độ ấm dễ chịu."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "봄에는 따뜻합니다.",
-        vietnamese: "Mùa xuân trời ấm.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "따뜻한 차를 마십니다.",
-        vietnamese: "Tôi uống trà ấm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "따뜻한 날씨",
-        vietnamese: "thời tiết ấm áp",
-      },
-      {
-        korean: "따뜻한 물",
-        vietnamese: "nước ấm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ấm áp, thường dùng với thời tiết hoặc vật có độ ấm dễ chịu.",
-      },
-    ],
-    keyTakeaways: ["Ấm áp, thường dùng với thời tiết hoặc vật có độ ấm dễ chịu."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "봄에는 따뜻합니다. — Mùa xuân trời ấm.",
-      },
-    ],
-    searchKeywords: ["따뜻하다", "ấm áp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ấm áp",
-        explanation: "Ấm áp, thường dùng với thời tiết hoặc vật có độ ấm dễ chịu.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "따뜻합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "따뜻해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "따뜻했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "따뜻한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "따뜻할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "따뜻하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "따뜻하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-051",
-    lesson: 11,
-    lessons: [11],
-    order: 51,
-    level: "beginner-1",
-    word: "맑다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["quang đãng"],
-    summary: "Trong, quang đãng; với thời tiết dùng 날씨가 맑다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["맑다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 59,
-        meaning: "quang đãng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trong, quang đãng; với thời tiết dùng 날씨가 맑다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 하늘이 맑습니다.",
-        vietnamese: "Hôm nay trời quang.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "맑은 물을 마십니다.",
-        vietnamese: "Tôi uống nước trong.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "맑은 하늘",
-        vietnamese: "trời quang",
-      },
-      {
-        korean: "날씨가 맑다",
-        vietnamese: "thời tiết quang đãng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trong, quang đãng; với thời tiết dùng 날씨가 맑다.",
-      },
-    ],
-    keyTakeaways: ["Trong, quang đãng; với thời tiết dùng 날씨가 맑다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 하늘이 맑습니다. — Hôm nay trời quang.",
-      },
-    ],
-    searchKeywords: ["맑다", "quang đãng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quang đãng",
-        explanation: "Trong, quang đãng; với thời tiết dùng 날씨가 맑다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "맑습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "맑아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "맑았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "맑은",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "맑을",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "맑지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "흐리다",
-        meaning: "âm u",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "맑",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-052",
-    lesson: 11,
-    lessons: [11],
-    order: 52,
-    level: "beginner-1",
-    word: "비슷하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["tương tự"],
-    summary: "Tương tự; dùng N와/과 비슷하다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["비슷하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 60,
-        meaning: "tương tự",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tương tự; dùng N와/과 비슷하다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "두 도시의 날씨가 비슷합니다.",
-        vietnamese: "Thời tiết hai thành phố tương tự nhau.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "이 옷은 저 옷과 비슷합니다.",
-        vietnamese: "Áo này giống áo kia.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "색이 비슷하다",
-        vietnamese: "màu tương tự",
-      },
-      {
-        korean: "비슷한 날씨",
-        vietnamese: "thời tiết tương tự",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tương tự; dùng N와/과 비슷하다.",
-      },
-    ],
-    keyTakeaways: ["Tương tự; dùng N와/과 비슷하다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "두 도시의 날씨가 비슷합니다. — Thời tiết hai thành phố tương tự nhau.",
-      },
-    ],
-    searchKeywords: ["비슷하다", "tương tự"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tương tự",
-        explanation: "Tương tự; dùng N와/과 비슷하다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "비슷합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "비슷해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "비슷했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "비슷한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "비슷할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "비슷하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "비슷하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-053",
-    lesson: 11,
-    lessons: [11],
-    order: 53,
-    level: "beginner-1",
-    word: "습하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ẩm"],
-    summary: "Ẩm, có độ ẩm cao.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["습하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 61,
-        meaning: "ẩm",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ẩm, có độ ẩm cao."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 덥고 습합니다.",
-        vietnamese: "Hôm nay nóng và ẩm.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "여름에는 공기가 습합니다.",
-        vietnamese: "Mùa hè không khí ẩm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "습한 날씨",
-        vietnamese: "thời tiết ẩm",
-      },
-      {
-        korean: "공기가 습하다",
-        vietnamese: "không khí ẩm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ẩm, có độ ẩm cao.",
-      },
-    ],
-    keyTakeaways: ["Ẩm, có độ ẩm cao."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 덥고 습합니다. — Hôm nay nóng và ẩm.",
-      },
-    ],
-    searchKeywords: ["습하다", "ẩm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ẩm",
-        explanation: "Ẩm, có độ ẩm cao.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "습합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "습해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "습했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "습한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "습할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "습하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "습하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-054",
-    lesson: 11,
-    lessons: [11],
-    order: 54,
-    level: "beginner-1",
-    word: "시원하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["mát mẻ"],
-    summary: "Mát mẻ, dễ chịu; cũng diễn tả cảm giác sảng khoái.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["시원하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 63,
-        meaning: "mát mẻ",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mát mẻ, dễ chịu; cũng diễn tả cảm giác sảng khoái."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가을에는 시원합니다.",
-        vietnamese: "Mùa thu trời mát.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "시원한 물을 마십니다.",
-        vietnamese: "Tôi uống nước mát.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시원한 바람",
-        vietnamese: "gió mát",
-      },
-      {
-        korean: "시원한 물",
-        vietnamese: "nước mát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mát mẻ, dễ chịu; cũng diễn tả cảm giác sảng khoái.",
-      },
-    ],
-    keyTakeaways: ["Mát mẻ, dễ chịu; cũng diễn tả cảm giác sảng khoái."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가을에는 시원합니다. — Mùa thu trời mát.",
-      },
-    ],
-    searchKeywords: ["시원하다", "mát mẻ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mát mẻ",
-        explanation: "Mát mẻ, dễ chịu; cũng diễn tả cảm giác sảng khoái.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "시원합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "시원해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "시원했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "시원한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "시원할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "시원하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "시원하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-055",
-    lesson: 11,
-    lessons: [11],
-    order: 55,
-    level: "beginner-1",
-    word: "쌀쌀하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["se lạnh"],
-    summary: "Se lạnh, hơi lạnh đến mức cảm thấy lạnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["쌀쌀하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 64,
-        meaning: "se lạnh",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Se lạnh, hơi lạnh đến mức cảm thấy lạnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에는 쌀쌀합니다.",
-        vietnamese: "Buổi sáng trời se lạnh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "쌀쌀한 날에는 코트를 입습니다.",
-        vietnamese: "Ngày se lạnh tôi mặc áo khoác.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "쌀쌀한 날씨",
-        vietnamese: "thời tiết se lạnh",
-      },
-      {
-        korean: "아침이 쌀쌀하다",
-        vietnamese: "buổi sáng se lạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Se lạnh, hơi lạnh đến mức cảm thấy lạnh.",
-      },
-    ],
-    keyTakeaways: ["Se lạnh, hơi lạnh đến mức cảm thấy lạnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에는 쌀쌀합니다. — Buổi sáng trời se lạnh.",
-      },
-    ],
-    searchKeywords: ["쌀쌀하다", "se lạnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "se lạnh",
-        explanation: "Se lạnh, hơi lạnh đến mức cảm thấy lạnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "쌀쌀합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "쌀쌀해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "쌀쌀했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "쌀쌀한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "쌀쌀할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "쌀쌀하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "쌀쌀하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-056",
-    lesson: 11,
-    lessons: [11],
-    order: 56,
-    level: "beginner-1",
-    word: "졸리다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["buồn ngủ"],
-    summary: "Buồn ngủ; khác 자다 là ngủ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["졸리다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 66,
-        meaning: "buồn ngủ",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Buồn ngủ; khác 자다 là ngủ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "밤에 졸립니다.",
-        vietnamese: "Buổi tối tôi buồn ngủ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "수업 시간에 졸렸습니다.",
-        vietnamese: "Tôi đã buồn ngủ trong giờ học.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "너무 졸리다",
-        vietnamese: "rất buồn ngủ",
-      },
-      {
-        korean: "졸린 눈",
-        vietnamese: "đôi mắt buồn ngủ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Buồn ngủ; khác 자다 là ngủ.",
-      },
-    ],
-    keyTakeaways: ["Buồn ngủ; khác 자다 là ngủ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "밤에 졸립니다. — Buổi tối tôi buồn ngủ.",
-      },
-    ],
-    searchKeywords: ["졸리다", "buồn ngủ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "buồn ngủ",
-        explanation: "Buồn ngủ; khác 자다 là ngủ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "졸립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "졸려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "졸렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "졸린",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "졸릴",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "졸리지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "졸리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-057",
-    lesson: 11,
-    lessons: [11],
-    order: 57,
-    level: "beginner-1",
-    word: "즐겁다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["vui vẻ"],
-    summary: "Vui vẻ, thú vị; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["즐겁다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 68,
-        meaning: "vui vẻ",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Vui vẻ, thú vị; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여행이 즐겁습니다.",
-        vietnamese: "Chuyến du lịch rất vui.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 즐거운 시간을 보냅니다.",
-        vietnamese: "Tôi trải qua thời gian vui vẻ cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "즐거운 여행",
-        vietnamese: "chuyến đi vui vẻ",
-      },
-      {
-        korean: "즐거운 시간",
-        vietnamese: "thời gian vui vẻ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Vui vẻ, thú vị; bất quy tắc ㅂ.",
-      },
-    ],
-    keyTakeaways: ["Vui vẻ, thú vị; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여행이 즐겁습니다. — Chuyến du lịch rất vui.",
-      },
-    ],
-    searchKeywords: ["즐겁다", "vui vẻ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vui vẻ",
-        explanation: "Vui vẻ, thú vị; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "즐겁습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "즐거워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "즐거웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "즐거운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "즐거울",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "즐겁지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "즐겁어요",
-        correct: "즐거워요",
-        reason: "Bất quy tắc ㅂ.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "즐겁",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-058",
-    lesson: 11,
-    lessons: [11, 13],
-    order: 58,
-    level: "beginner-1",
-    word: "짧다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["ngắn"],
-    summary: "Ngắn về độ dài hoặc thời gian.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["짧다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 69,
-        meaning: "ngắn",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 67,
-        meaning: "ngắn",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ngắn về độ dài hoặc thời gian."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "겨울에는 낮이 짧습니다.",
-        vietnamese: "Mùa đông ban ngày ngắn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "머리가 짧습니다.",
-        vietnamese: "Tóc ngắn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "짧은 머리",
-        vietnamese: "tóc ngắn",
-      },
-      {
-        korean: "짧은 시간",
-        vietnamese: "thời gian ngắn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ngắn về độ dài hoặc thời gian.",
-      },
-    ],
-    keyTakeaways: ["Ngắn về độ dài hoặc thời gian."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "겨울에는 낮이 짧습니다. — Mùa đông ban ngày ngắn.",
-      },
-    ],
-    searchKeywords: ["짧다", "ngắn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngắn",
-        explanation: "Ngắn về độ dài hoặc thời gian.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "짧습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "짧아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "짧았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "짧은",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "짧을",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "짧지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "짧",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-059",
-    lesson: 11,
-    lessons: [11],
-    order: 59,
-    level: "beginner-1",
-    word: "춥다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["lạnh"],
-    summary: "Lạnh về thời tiết hoặc cảm giác của người; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["춥다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 70,
-        meaning: "lạnh",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lạnh về thời tiết hoặc cảm giác của người; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 매우 춥습니다.",
-        vietnamese: "Hôm nay rất lạnh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "겨울에는 날씨가 춥습니다.",
-        vietnamese: "Mùa đông trời lạnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "추운 날",
-        vietnamese: "ngày lạnh",
-      },
-      {
-        korean: "날씨가 춥다",
-        vietnamese: "trời lạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lạnh về thời tiết hoặc cảm giác của người; bất quy tắc ㅂ.",
-      },
-    ],
-    keyTakeaways: ["Lạnh về thời tiết hoặc cảm giác của người; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 매우 춥습니다. — Hôm nay rất lạnh.",
-      },
-    ],
-    searchKeywords: ["춥다", "lạnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lạnh",
-        explanation: "Lạnh về thời tiết hoặc cảm giác của người; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "춥습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "추워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "추웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "추운",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "추울",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "춥지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "덥다",
-        meaning: "nóng",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "춥어요",
-        correct: "추워요",
-        reason: "Bất quy tắc ㅂ: 추우 + 어요 → 추워요.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "춥",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-060",
-    lesson: 11,
-    lessons: [11],
-    order: 60,
-    level: "beginner-1",
-    word: "필요하다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["cần thiết"],
-    summary: "Cần thiết; mẫu N이/가 필요하다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["필요하다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 71,
-        meaning: "cần thiết",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cần thiết; mẫu N이/가 필요하다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "우산이 필요합니다.",
-        vietnamese: "Tôi cần ô.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "따뜻한 옷이 필요합니다.",
-        vietnamese: "Tôi cần áo quần ấm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시간이 필요하다",
-        vietnamese: "cần thời gian",
-      },
-      {
-        korean: "도움이 필요하다",
-        vietnamese: "cần giúp đỡ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cần thiết; mẫu N이/가 필요하다.",
-      },
-    ],
-    keyTakeaways: ["Cần thiết; mẫu N이/가 필요하다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "우산이 필요합니다. — Tôi cần ô.",
-      },
-    ],
-    searchKeywords: ["필요하다", "cần thiết"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cần thiết",
-        explanation: "Cần thiết; mẫu N이/가 필요하다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "필요합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "필요해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "필요했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "필요한",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "필요할",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "필요하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "필요하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-061",
-    lesson: 11,
-    lessons: [11],
-    order: 61,
-    level: "beginner-1",
-    word: "흐리다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["âm u"],
-    summary: "Âm u, không quang đãng; cũng chỉ trạng thái không rõ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["흐리다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 72,
-        meaning: "âm u",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Âm u, không quang đãng; cũng chỉ trạng thái không rõ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 날씨가 흐립니다.",
-        vietnamese: "Hôm nay trời âm u.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "내일도 하늘이 흐립니다.",
-        vietnamese: "Ngày mai trời cũng âm u.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "흐린 날씨",
-        vietnamese: "thời tiết âm u",
-      },
-      {
-        korean: "하늘이 흐리다",
-        vietnamese: "trời âm u",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Âm u, không quang đãng; cũng chỉ trạng thái không rõ.",
-      },
-    ],
-    keyTakeaways: ["Âm u, không quang đãng; cũng chỉ trạng thái không rõ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 날씨가 흐립니다. — Hôm nay trời âm u.",
-      },
-    ],
-    searchKeywords: ["흐리다", "âm u"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "âm u",
-        explanation: "Âm u, không quang đãng; cũng chỉ trạng thái không rõ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "흐립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "흐려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "흐렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-(으)ㄴ",
-        result: "흐린",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "흐릴",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "흐리지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [
-      {
-        word: "맑다",
-        meaning: "quang đãng",
-      },
-    ],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "흐리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-062",
-    lesson: 11,
-    lessons: [11],
-    order: 62,
-    level: "beginner-1",
-    word: "가장",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["nhất"],
-    summary: "Trạng từ chỉ mức độ cao nhất; gần nghĩa 제일.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["가장"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 73,
-        meaning: "nhất",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trạng từ chỉ mức độ cao nhất; gần nghĩa 제일."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저는 봄을 가장 좋아합니다.",
-        vietnamese: "Tôi thích mùa xuân nhất.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "여름이 가장 덥습니다.",
-        vietnamese: "Mùa hè nóng nhất.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가장 좋다",
-        vietnamese: "tốt nhất",
-      },
-      {
-        korean: "가장 춥다",
-        vietnamese: "lạnh nhất",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trạng từ chỉ mức độ cao nhất; gần nghĩa 제일.",
-      },
-    ],
-    keyTakeaways: ["Trạng từ chỉ mức độ cao nhất; gần nghĩa 제일."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저는 봄을 가장 좋아합니다. — Tôi thích mùa xuân nhất.",
-      },
-    ],
-    searchKeywords: ["가장", "nhất"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhất",
-        explanation: "Trạng từ chỉ mức độ cao nhất; gần nghĩa 제일.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-063",
-    lesson: 11,
-    lessons: [11],
-    order: 63,
-    level: "beginner-1",
-    word: "쯤",
-    type: "suffix",
-    typeLabel: "Hậu tố",
-    meaning: ["khoảng chừng"],
-    summary: "Hậu tố chỉ khoảng chừng; viết liền với từ đứng trước.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["쯤"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 74,
-        meaning: "khoảng chừng",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    koreanType: "접사",
-    description: ["Hậu tố chỉ khoảng chừng; viết liền với từ đứng trước."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오후 세 시쯤 만납니다.",
-        vietnamese: "Tôi gặp vào khoảng 3 giờ chiều.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "십 분쯤 기다립니다.",
-        vietnamese: "Tôi chờ khoảng 10 phút.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "세 시쯤",
-        vietnamese: "khoảng 3 giờ",
-      },
-      {
-        korean: "십 분쯤",
-        vietnamese: "khoảng 10 phút",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hậu tố chỉ khoảng chừng; viết liền với từ đứng trước.",
-      },
-    ],
-    keyTakeaways: ["Hậu tố chỉ khoảng chừng; viết liền với từ đứng trước."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오후 세 시쯤 만납니다. — Tôi gặp vào khoảng 3 giờ chiều.",
-      },
-    ],
-    searchKeywords: ["쯤", "khoảng chừng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khoảng chừng",
-        explanation: "Hậu tố chỉ khoảng chừng; viết liền với từ đứng trước.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "세 시 쯤",
-        correct: "세 시쯤",
-        reason: "Hậu tố 쯤 viết liền với từ trước.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-064",
-    lesson: 11,
-    lessons: [11],
-    order: 64,
-    level: "beginner-1",
-    word: "함께",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["cùng nhau"],
-    summary: "Cùng nhau; gần nghĩa 같이.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["함께"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 75,
-        meaning: "cùng nhau",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-06-044"],
-    description: ["Cùng nhau; gần nghĩa 같이."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구와 함께 여행합니다.",
-        vietnamese: "Tôi đi du lịch cùng bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가족과 함께 저녁을 먹습니다.",
-        vietnamese: "Tôi ăn tối cùng gia đình.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "함께 가다",
-        vietnamese: "đi cùng",
-      },
-      {
-        korean: "함께 공부하다",
-        vietnamese: "học cùng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cùng nhau; gần nghĩa 같이.",
-      },
-    ],
-    keyTakeaways: ["Cùng nhau; gần nghĩa 같이."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구와 함께 여행합니다. — Tôi đi du lịch cùng bạn.",
-      },
-    ],
-    searchKeywords: ["함께", "cùng nhau"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cùng nhau",
-        explanation: "Cùng nhau; gần nghĩa 같이.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-065",
-    lesson: 11,
-    lessons: [11],
-    order: 65,
-    level: "beginner-1",
-    word: "구름이 끼다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["trời nhiều mây"],
-    summary: "Mây xuất hiện hoặc bao phủ bầu trời; chia động từ 끼다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["구름이 끼다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 76,
-        meaning: "trời nhiều mây",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mây xuất hiện hoặc bao phủ bầu trời; chia động từ 끼다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 구름이 많이 낍니다.",
-        vietnamese: "Hôm nay trời nhiều mây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 구름이 끼었습니다.",
-        vietnamese: "Hôm qua trời có mây.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "구름이 많이 끼다",
-        vietnamese: "trời nhiều mây",
-      },
-      {
-        korean: "구름이 조금 끼다",
-        vietnamese: "trời có ít mây",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mây xuất hiện hoặc bao phủ bầu trời; chia động từ 끼다.",
-      },
-    ],
-    keyTakeaways: ["Mây xuất hiện hoặc bao phủ bầu trời; chia động từ 끼다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 구름이 많이 낍니다. — Hôm nay trời nhiều mây.",
-      },
-    ],
-    searchKeywords: ["구름이 끼다", "trời nhiều mây"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trời nhiều mây",
-        explanation: "Mây xuất hiện hoặc bao phủ bầu trời; chia động từ 끼다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "구름이 낍니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "구름이 껴요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "구름이 꼈습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "구름이 끼는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "구름이 낄",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "구름이 끼지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "끼",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-066",
-    lesson: 11,
-    lessons: [11],
-    order: 66,
-    level: "beginner-1",
-    word: "눈이 그치다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["tuyết ngừng rơi"],
-    summary: "Tuyết ngừng rơi; 눈이 là chủ ngữ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["눈이 그치다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 77,
-        meaning: "tuyết ngừng rơi",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tuyết ngừng rơi; 눈이 là chủ ngữ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 눈이 그쳤습니다.",
-        vietnamese: "Buổi sáng tuyết đã ngừng rơi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "눈이 그치면 밖에 나갑니다.",
-        vietnamese: "Khi tuyết ngừng rơi tôi ra ngoài.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "눈이 그친 후",
-        vietnamese: "sau khi tuyết ngừng",
-      },
-      {
-        korean: "눈이 그칠 때",
-        vietnamese: "khi tuyết ngừng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tuyết ngừng rơi; 눈이 là chủ ngữ.",
-      },
-    ],
-    keyTakeaways: ["Tuyết ngừng rơi; 눈이 là chủ ngữ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 눈이 그쳤습니다. — Buổi sáng tuyết đã ngừng rơi.",
-      },
-    ],
-    searchKeywords: ["눈이 그치다", "tuyết ngừng rơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuyết ngừng rơi",
-        explanation: "Tuyết ngừng rơi; 눈이 là chủ ngữ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "눈이 그칩니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "눈이 그쳐요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "눈이 그쳤습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "눈이 그치는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "눈이 그칠",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "눈이 그치지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "그치",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-067",
-    lesson: 11,
-    lessons: [11],
-    order: 67,
-    level: "beginner-1",
-    word: "눈이 내리다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["tuyết rơi"],
-    summary: "Tuyết rơi; 내리다 nhấn mạnh sự rơi xuống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["눈이 내리다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 78,
-        meaning: "tuyết rơi",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tuyết rơi; 내리다 nhấn mạnh sự rơi xuống."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "산에 눈이 내립니다.",
-        vietnamese: "Tuyết rơi trên núi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어젯밤에 눈이 많이 내렸습니다.",
-        vietnamese: "Đêm qua tuyết rơi nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "눈이 많이 내리다",
-        vietnamese: "tuyết rơi nhiều",
-      },
-      {
-        korean: "눈이 계속 내리다",
-        vietnamese: "tuyết tiếp tục rơi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tuyết rơi; 내리다 nhấn mạnh sự rơi xuống.",
-      },
-    ],
-    keyTakeaways: ["Tuyết rơi; 내리다 nhấn mạnh sự rơi xuống."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "산에 눈이 내립니다. — Tuyết rơi trên núi.",
-      },
-    ],
-    searchKeywords: ["눈이 내리다", "tuyết rơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuyết rơi",
-        explanation: "Tuyết rơi; 내리다 nhấn mạnh sự rơi xuống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "눈이 내립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "눈이 내려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "눈이 내렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "눈이 내리는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "눈이 내릴",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "눈이 내리지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "눈이 오다",
-        meaning: "tuyết rơi",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "내리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-068",
-    lesson: 11,
-    lessons: [11],
-    order: 68,
-    level: "beginner-1",
-    word: "눈이 오다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["tuyết rơi"],
-    summary: "Trời có tuyết; cách diễn đạt thông dụng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["눈이 오다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 79,
-        meaning: "tuyết rơi",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trời có tuyết; cách diễn đạt thông dụng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "지금 눈이 옵니다.",
-        vietnamese: "Bây giờ tuyết đang rơi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 눈이 왔습니다.",
-        vietnamese: "Hôm qua tuyết rơi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "눈이 많이 오다",
-        vietnamese: "tuyết rơi nhiều",
-      },
-      {
-        korean: "눈이 오는 날",
-        vietnamese: "ngày tuyết rơi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trời có tuyết; cách diễn đạt thông dụng.",
-      },
-    ],
-    keyTakeaways: ["Trời có tuyết; cách diễn đạt thông dụng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지금 눈이 옵니다. — Bây giờ tuyết đang rơi.",
-      },
-    ],
-    searchKeywords: ["눈이 오다", "tuyết rơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tuyết rơi",
-        explanation: "Trời có tuyết; cách diễn đạt thông dụng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "눈이 옵니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "눈이 와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "눈이 왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "눈이 오는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "눈이 올",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "눈이 오지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "눈이 내리다",
-        meaning: "tuyết rơi",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "오",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-069",
-    lesson: 11,
-    lessons: [11],
-    order: 69,
-    level: "beginner-1",
-    word: "바람이 불다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["gió thổi"],
-    summary: "Gió thổi; 불다 lược ㄹ trước ㅂ니다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["바람이 불다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 80,
-        meaning: "gió thổi",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gió thổi; 불다 lược ㄹ trước ㅂ니다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "밖에 바람이 붑니다.",
-        vietnamese: "Bên ngoài gió thổi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 바람이 많이 불었습니다.",
-        vietnamese: "Hôm qua gió thổi nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "바람이 세게 불다",
-        vietnamese: "gió thổi mạnh",
-      },
-      {
-        korean: "바람이 부는 날",
-        vietnamese: "ngày có gió",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gió thổi; 불다 lược ㄹ trước ㅂ니다.",
-      },
-    ],
-    keyTakeaways: ["Gió thổi; 불다 lược ㄹ trước ㅂ니다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "밖에 바람이 붑니다. — Bên ngoài gió thổi.",
-      },
-    ],
-    searchKeywords: ["바람이 불다", "gió thổi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gió thổi",
-        explanation: "Gió thổi; 불다 lược ㄹ trước ㅂ니다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "바람이 붑니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "바람이 불어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "바람이 불었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "바람이 부는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "바람이 불",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "바람이 불지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "바람이 불습니다",
-        correct: "바람이 붑니다",
-        reason: "Lược ㄹ trước ㅂ.",
-        errorType: "usage",
-      },
-    ],
-    grammarProperties: {
-      stem: "불",
-      batchim: true,
-      irregularType: "ㄹ-elision",
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-070",
-    lesson: 11,
-    lessons: [11],
-    order: 70,
-    level: "beginner-1",
-    word: "비가 그치다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["mưa tạnh"],
-    summary: "Mưa ngừng rơi, mưa tạnh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["비가 그치다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 81,
-        meaning: "mưa tạnh",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mưa ngừng rơi, mưa tạnh."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오후에 비가 그쳤습니다.",
-        vietnamese: "Buổi chiều mưa đã tạnh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "비가 그치면 산책합니다.",
-        vietnamese: "Khi mưa tạnh tôi đi dạo.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "비가 그친 후",
-        vietnamese: "sau khi mưa tạnh",
-      },
-      {
-        korean: "비가 그칠 때",
-        vietnamese: "khi mưa tạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mưa ngừng rơi, mưa tạnh.",
-      },
-    ],
-    keyTakeaways: ["Mưa ngừng rơi, mưa tạnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오후에 비가 그쳤습니다. — Buổi chiều mưa đã tạnh.",
-      },
-    ],
-    searchKeywords: ["비가 그치다", "mưa tạnh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mưa tạnh",
-        explanation: "Mưa ngừng rơi, mưa tạnh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "비가 그칩니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "비가 그쳐요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "비가 그쳤습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "비가 그치는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "비가 그칠",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "비가 그치지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "그치",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-11-071",
-    lesson: 11,
-    lessons: [11],
-    order: 71,
-    level: "beginner-1",
-    word: "비가 내리다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["mưa rơi"],
-    summary: "Mưa rơi; tương tự 비가 오다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["비가 내리다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 82,
-        meaning: "mưa rơi",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mưa rơi; tương tự 비가 오다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "지금 비가 내립니다.",
-        vietnamese: "Bây giờ mưa đang rơi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 비가 많이 내렸습니다.",
-        vietnamese: "Hôm qua mưa rơi nhiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "비가 계속 내리다",
-        vietnamese: "mưa liên tục",
-      },
-      {
-        korean: "비가 많이 내리다",
-        vietnamese: "mưa nhiều",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mưa rơi; tương tự 비가 오다.",
-      },
-    ],
-    keyTakeaways: ["Mưa rơi; tương tự 비가 오다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지금 비가 내립니다. — Bây giờ mưa đang rơi.",
-      },
-    ],
-    searchKeywords: ["비가 내리다", "mưa rơi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mưa rơi",
-        explanation: "Mưa rơi; tương tự 비가 오다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "비가 내립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "비가 내려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "비가 내렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "비가 내리는",
-      },
-      {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "비가 내릴",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "비가 내리지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "비가 오다",
-        meaning: "trời mưa",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "내리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "id": "VL-11-001",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 1,
+    "word": "가을",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mùa thu"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가을에 단풍을 봅니다.",
+        "vietnamese": "Tôi ngắm lá thu vào mùa thu."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가을에는 날씨가 시원합니다.",
+        "vietnamese": "Mùa thu thời tiết mát mẻ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-002",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 2,
+    "word": "계절",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mùa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국에는 네 계절이 있습니다.",
+        "vietnamese": "Hàn Quốc có bốn mùa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어느 계절을 좋아합니까?",
+        "vietnamese": "Bạn thích mùa nào?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-003",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 3,
+    "word": "구름",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mây"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "하늘에 구름이 많습니다.",
+        "vietnamese": "Trên trời có nhiều mây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "구름이 태양을 가립니다.",
+        "vietnamese": "Mây che mặt trời."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
   {
-    id: "VL-11-072",
-    lesson: 11,
-    lessons: [11],
-    order: 72,
-    level: "beginner-1",
-    word: "비가 오다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["trời mưa"],
-    summary: "Trời mưa; cách nói thông dụng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        scope: "Địa chỉ tra cứu; chưa xác minh trực tiếp mục từ",
-        lookup: ["비가 오다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "11 Thời tiết",
-        row: 83,
-        meaning: "trời mưa",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát nội dung vòng đầu, danh mục và cấu trúc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trời mưa; cách nói thông dụng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침부터 비가 옵니다.",
-        vietnamese: "Trời mưa từ sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "비가 와서 집에 있습니다.",
-        vietnamese: "Vì trời mưa nên tôi ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "비가 많이 오다",
-        vietnamese: "mưa nhiều",
-      },
-      {
-        korean: "비가 오는 날",
-        vietnamese: "ngày mưa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trời mưa; cách nói thông dụng.",
-      },
-    ],
-    keyTakeaways: ["Trời mưa; cách nói thông dụng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침부터 비가 옵니다. — Trời mưa từ sáng.",
-      },
-    ],
-    searchKeywords: ["비가 오다", "trời mưa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trời mưa",
-        explanation: "Trời mưa; cách nói thông dụng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "비가 옵니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "비가 와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "비가 왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "비가 오는",
-      },
+    "id": "VL-11-004",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 4,
+    "word": "기온",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhiệt độ không khí"
+    ],
+    "examples": [
       {
-        type: "Định ngữ tương lai",
-        formula: "-(으)ㄹ",
-        result: "비가 올",
-      },
+        "id": "EX-01",
+        "korean": "오늘 기온은 이십 도입니다.",
+        "vietnamese": "Nhiệt độ không khí hôm nay là 20 độ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "내일은 기온이 올라갑니다.",
+        "vietnamese": "Ngày mai nhiệt độ tăng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
       {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "비가 오지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        word: "비가 내리다",
-        meaning: "mưa rơi",
-      },
-    ],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "오",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["thời tiết"],
-    practiceRefs: {
-      lesson: 11,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+        "word": "온도",
+        "meaning": "nhiệt độ"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-005",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 5,
+    "word": "긴팔 옷",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "áo dài tay"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가을에는 긴팔 옷을 입습니다.",
+        "vietnamese": "Mùa thu tôi mặc áo dài tay."
+      },
+      {
+        "id": "EX-02",
+        "korean": "긴팔 옷을 샀습니다.",
+        "vietnamese": "Tôi đã mua áo dài tay."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-006",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 6,
+    "word": "날씨",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thời tiết"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 날씨가 좋습니다.",
+        "vietnamese": "Hôm nay thời tiết đẹp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "한국의 날씨는 어떻습니까?",
+        "vietnamese": "Thời tiết Hàn Quốc thế nào?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-007",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 7,
+    "word": "노란색",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "màu vàng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "노란색 우산을 샀습니다.",
+        "vietnamese": "Tôi mua ô màu vàng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "저는 노란색을 좋아합니다.",
+        "vietnamese": "Tôi thích màu vàng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-008",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 8,
+    "word": "눈",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tuyết"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "어제 눈이 많이 왔습니다.",
+        "vietnamese": "Hôm qua tuyết rơi nhiều."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아이들이 눈을 봅니다.",
+        "vietnamese": "Các em nhỏ nhìn tuyết."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-009",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 9,
+    "word": "단풍",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lá đổi màu mùa thu",
+      "hiện tượng lá đổi màu mùa thu"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "산에 단풍이 들었습니다.",
+        "vietnamese": "Lá trên núi đã đổi màu."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 단풍을 구경합니다.",
+        "vietnamese": "Tôi ngắm lá thu cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-010",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 10,
+    "word": "답장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thư hồi âm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 답장을 보냈습니다.",
+        "vietnamese": "Tôi đã gửi thư hồi âm cho bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아직 답장이 없습니다.",
+        "vietnamese": "Vẫn chưa có hồi âm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-12-007"
+    ]
+  },
+  {
+    "id": "VL-11-011",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 11,
+    "word": "머리",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "đầu, tóc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "머리가 아픕니다.",
+        "vietnamese": "Tôi đau đầu."
+      },
+      {
+        "id": "EX-02",
+        "korean": "머리를 짧게 잘랐습니다.",
+        "vietnamese": "Tôi đã cắt tóc ngắn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-012",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 12,
+    "word": "목도리",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "khăn quàng cổ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "목도리를 하고 나갑니다.",
+        "vietnamese": "Tôi quàng khăn rồi ra ngoài."
+      },
+      {
+        "id": "EX-02",
+        "korean": "따뜻한 목도리를 샀습니다.",
+        "vietnamese": "Tôi mua khăn quàng ấm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-013",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 13,
+    "word": "바람",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "gió"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 바람이 많이 붑니다.",
+        "vietnamese": "Hôm nay gió thổi nhiều."
+      },
+      {
+        "id": "EX-02",
+        "korean": "시원한 바람이 붑니다.",
+        "vietnamese": "Gió mát thổi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-014",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 14,
+    "word": "반바지",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "quần soóc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여름에는 반바지를 입습니다.",
+        "vietnamese": "Mùa hè tôi mặc quần soóc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "반바지 한 벌을 샀습니다.",
+        "vietnamese": "Tôi mua một chiếc quần soóc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-015",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 15,
+    "word": "반팔 옷",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "áo ngắn tay"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "날씨가 더워서 반팔 옷을 입습니다.",
+        "vietnamese": "Vì trời nóng nên tôi mặc áo ngắn tay."
+      },
+      {
+        "id": "EX-02",
+        "korean": "반팔 옷이 필요합니다.",
+        "vietnamese": "Tôi cần áo ngắn tay."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-016",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 16,
+    "word": "봄",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mùa xuân"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "봄에 꽃이 핍니다.",
+        "vietnamese": "Hoa nở vào mùa xuân."
+      },
+      {
+        "id": "EX-02",
+        "korean": "봄에는 날씨가 따뜻합니다.",
+        "vietnamese": "Mùa xuân thời tiết ấm áp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-017",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 17,
+    "word": "부츠",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "giày bốt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "겨울에 부츠를 신습니다.",
+        "vietnamese": "Mùa đông tôi mang bốt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "검은색 부츠를 샀습니다.",
+        "vietnamese": "Tôi mua bốt màu đen."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-018",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 18,
+    "word": "비",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 비가 옵니다.",
+        "vietnamese": "Hôm nay trời mưa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "비가 많이 내립니다.",
+        "vietnamese": "Mưa rơi nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-019",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 19,
+    "word": "빨간색",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "màu đỏ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "빨간색 모자를 씁니다.",
+        "vietnamese": "Tôi đội mũ màu đỏ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "빨간색 가방이 있습니다.",
+        "vietnamese": "Có một chiếc túi màu đỏ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-020",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 20,
+    "word": "스노보드",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ván trượt tuyết",
+      "môn trượt ván tuyết"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "겨울에 스노보드를 탑니다.",
+        "vietnamese": "Mùa đông tôi trượt ván tuyết."
+      },
+      {
+        "id": "EX-02",
+        "korean": "스노보드를 배우고 싶습니다.",
+        "vietnamese": "Tôi muốn học trượt ván tuyết."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-021",
+    "lesson": 11,
+    "lessons": [
+      11,
+      14
+    ],
+    "order": 21,
+    "word": "스키",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "trượt tuyết",
+      "ván trượt tuyết (ski)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 스키를 좋아합니다.",
+        "vietnamese": "Tôi thích trượt tuyết."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 스키를 탑니다.",
+        "vietnamese": "Tôi trượt tuyết cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-022",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 22,
+    "word": "스키장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "khu trượt tuyết"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "주말에 스키장에 갑니다.",
+        "vietnamese": "Cuối tuần tôi đi khu trượt tuyết."
+      },
+      {
+        "id": "EX-02",
+        "korean": "스키장에 사람이 많습니다.",
+        "vietnamese": "Khu trượt tuyết có nhiều người."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-023",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 23,
+    "word": "안개",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sương mù"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 안개가 끼었습니다.",
+        "vietnamese": "Buổi sáng có sương mù."
+      },
+      {
+        "id": "EX-02",
+        "korean": "안개가 짙습니다.",
+        "vietnamese": "Sương mù dày đặc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-024",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 24,
+    "word": "얼굴",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "khuôn mặt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "추워서 얼굴이 빨갛습니다.",
+        "vietnamese": "Vì lạnh nên mặt đỏ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아침에 얼굴을 씻습니다.",
+        "vietnamese": "Buổi sáng tôi rửa mặt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-025",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 25,
+    "word": "여름",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mùa hè"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여름에는 날씨가 덥습니다.",
+        "vietnamese": "Mùa hè thời tiết nóng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "여름에 바다에 갑니다.",
+        "vietnamese": "Tôi đi biển vào mùa hè."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-026",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 26,
+    "word": "영상",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "trên 0 độ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 영상 오 도입니다.",
+        "vietnamese": "Hôm nay là 5 độ trên 0."
+      },
+      {
+        "id": "EX-02",
+        "korean": "낮 기온은 영상 십 도입니다.",
+        "vietnamese": "Nhiệt độ ban ngày là 10 độ trên 0."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-027",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 27,
+    "word": "영하",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "dưới 0 độ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 영하 삼 도입니다.",
+        "vietnamese": "Hôm nay âm 3 độ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밤에는 기온이 영하로 내려갑니다.",
+        "vietnamese": "Ban đêm nhiệt độ giảm xuống dưới 0."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-028",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 28,
+    "word": "온도",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhiệt độ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "물의 온도가 높습니다.",
+        "vietnamese": "Nhiệt độ nước cao."
+      },
+      {
+        "id": "EX-02",
+        "korean": "방의 온도를 확인합니다.",
+        "vietnamese": "Tôi kiểm tra nhiệt độ phòng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "기온",
+        "meaning": "nhiệt độ không khí"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-029",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 29,
+    "word": "우산",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ô, dù"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "비가 와서 우산을 씁니다.",
+        "vietnamese": "Vì trời mưa nên tôi che ô."
+      },
+      {
+        "id": "EX-02",
+        "korean": "우산을 가져갑니다.",
+        "vietnamese": "Tôi mang ô đi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-030",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 30,
+    "word": "일기예보",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "dự báo thời tiết"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 일기예보를 봅니다.",
+        "vietnamese": "Buổi sáng tôi xem dự báo thời tiết."
+      },
+      {
+        "id": "EX-02",
+        "korean": "일기예보를 듣습니다.",
+        "vietnamese": "Tôi nghe dự báo thời tiết."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-031",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 31,
+    "word": "장갑",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "găng tay"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "추워서 장갑을 낍니다.",
+        "vietnamese": "Vì lạnh nên tôi đeo găng tay."
+      },
+      {
+        "id": "EX-02",
+        "korean": "장갑 한 켤레를 샀습니다.",
+        "vietnamese": "Tôi mua một đôi găng tay."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-032",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 32,
+    "word": "장마",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mùa mưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "장마가 시작되었습니다.",
+        "vietnamese": "Mùa mưa kéo dài đã bắt đầu."
+      },
+      {
+        "id": "EX-02",
+        "korean": "장마 때 비가 많이 옵니다.",
+        "vietnamese": "Trong mùa mưa kéo dài, mưa rất nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-033",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 33,
+    "word": "추억",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "kỷ niệm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "좋은 추억이 많습니다.",
+        "vietnamese": "Tôi có nhiều kỷ niệm đẹp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 추억을 만들었습니다.",
+        "vietnamese": "Tôi đã tạo kỷ niệm cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-034",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 34,
+    "word": "태양",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mặt trời"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "태양이 밝게 빛납니다.",
+        "vietnamese": "Mặt trời chiếu sáng rực rỡ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "태양은 지구보다 큽니다.",
+        "vietnamese": "Mặt trời lớn hơn Trái Đất."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "해",
+        "meaning": "mặt trời"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-035",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 35,
+    "word": "태풍",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bão nhiệt đới (typhoon)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "태풍이 옵니다.",
+        "vietnamese": "Bão đang đến."
+      },
+      {
+        "id": "EX-02",
+        "korean": "태풍 때문에 비가 많이 옵니다.",
+        "vietnamese": "Vì bão nên mưa nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-036",
+    "lesson": 11,
+    "lessons": [
+      11,
+      14
+    ],
+    "order": 36,
+    "word": "하늘",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bầu trời"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "하늘이 맑습니다.",
+        "vietnamese": "Bầu trời quang đãng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "하늘에 구름이 있습니다.",
+        "vietnamese": "Trên trời có mây."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-037",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 37,
+    "word": "하얀 눈",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tuyết trắng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "하얀 눈이 내립니다.",
+        "vietnamese": "Tuyết trắng rơi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "산에 하얀 눈이 쌓였습니다.",
+        "vietnamese": "Tuyết trắng đã phủ trên núi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-038",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 38,
+    "word": "해",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mặt trời"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 해가 뜹니다.",
+        "vietnamese": "Buổi sáng mặt trời mọc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "저녁에 해가 집니다.",
+        "vietnamese": "Buổi tối mặt trời lặn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "태양",
+        "meaning": "mặt trời"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-039",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 39,
+    "word": "해수욕장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bãi tắm biển"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여름에 해수욕장에 갑니다.",
+        "vietnamese": "Mùa hè tôi đi bãi tắm biển."
+      },
+      {
+        "id": "EX-02",
+        "korean": "해수욕장에서 수영합니다.",
+        "vietnamese": "Tôi bơi ở bãi tắm biển."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-040",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 40,
+    "word": "호수",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hồ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "호수 옆에 공원이 있습니다.",
+        "vietnamese": "Bên hồ có công viên."
+      },
+      {
+        "id": "EX-02",
+        "korean": "호수에서 사진을 찍습니다.",
+        "vietnamese": "Tôi chụp ảnh ở hồ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-041",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 41,
+    "word": "도",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "độ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 삼십 도입니다.",
+        "vietnamese": "Hôm nay là 30 độ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "기온이 오 도 내려갔습니다.",
+        "vietnamese": "Nhiệt độ đã giảm 5 độ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-042",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 42,
+    "word": "도와주다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "giúp đỡ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구를 도와줍니다.",
+        "vietnamese": "Tôi giúp bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어머니를 도와주었습니다.",
+        "vietnamese": "Tôi đã giúp mẹ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "돕다",
+        "meaning": "giúp"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-043",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 43,
+    "word": "돌아가다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "quay về"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "고향으로 돌아갑니다.",
+        "vietnamese": "Tôi quay về quê."
+      },
+      {
+        "id": "EX-02",
+        "korean": "저녁에 집으로 돌아갑니다.",
+        "vietnamese": "Tôi về nhà vào buổi tối."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-044",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 44,
+    "word": "돕다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "giúp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구를 돕습니다.",
+        "vietnamese": "Tôi giúp bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "부모님을 도왔습니다.",
+        "vietnamese": "Tôi đã giúp bố mẹ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "도와주다",
+        "meaning": "giúp đỡ"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-045",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 45,
+    "word": "이용하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "sử dụng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "버스를 이용합니다.",
+        "vietnamese": "Tôi sử dụng xe buýt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "도서관을 이용합니다.",
+        "vietnamese": "Tôi sử dụng thư viện."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-046",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 46,
+    "word": "입다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "mặc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "겨울에는 두꺼운 옷을 입습니다.",
+        "vietnamese": "Mùa đông tôi mặc áo quần dày."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오늘 코트를 입었습니다.",
+        "vietnamese": "Hôm nay tôi đã mặc áo khoác."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-047",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 47,
+    "word": "곱다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "đẹp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한복의 색이 곱습니다.",
+        "vietnamese": "Màu hanbok đẹp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "꽃의 빛깔이 곱습니다.",
+        "vietnamese": "Sắc hoa đẹp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-048",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 48,
+    "word": "깨끗하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "sạch"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "방이 깨끗합니다.",
+        "vietnamese": "Phòng sạch sẽ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "하늘이 깨끗합니다.",
+        "vietnamese": "Bầu trời trong trẻo."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-09-064"
+    ]
+  },
+  {
+    "id": "VL-11-049",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 49,
+    "word": "덥다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "nóng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 날씨가 덥습니다.",
+        "vietnamese": "Hôm nay trời nóng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "여름에는 많이 덥습니다.",
+        "vietnamese": "Mùa hè rất nóng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-050",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 50,
+    "word": "따뜻하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ấm áp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "봄에는 따뜻합니다.",
+        "vietnamese": "Mùa xuân trời ấm."
+      },
+      {
+        "id": "EX-02",
+        "korean": "따뜻한 차를 마십니다.",
+        "vietnamese": "Tôi uống trà ấm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-051",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 51,
+    "word": "맑다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "quang đãng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 하늘이 맑습니다.",
+        "vietnamese": "Hôm nay trời quang."
+      },
+      {
+        "id": "EX-02",
+        "korean": "맑은 물을 마십니다.",
+        "vietnamese": "Tôi uống nước trong."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-052",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 52,
+    "word": "비슷하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "tương tự"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "두 도시의 날씨가 비슷합니다.",
+        "vietnamese": "Thời tiết hai thành phố tương tự nhau."
+      },
+      {
+        "id": "EX-02",
+        "korean": "이 옷은 저 옷과 비슷합니다.",
+        "vietnamese": "Áo này giống áo kia."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-053",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 53,
+    "word": "습하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ẩm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 덥고 습합니다.",
+        "vietnamese": "Hôm nay nóng và ẩm."
+      },
+      {
+        "id": "EX-02",
+        "korean": "여름에는 공기가 습합니다.",
+        "vietnamese": "Mùa hè không khí ẩm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-054",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 54,
+    "word": "시원하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "mát mẻ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가을에는 시원합니다.",
+        "vietnamese": "Mùa thu trời mát."
+      },
+      {
+        "id": "EX-02",
+        "korean": "시원한 물을 마십니다.",
+        "vietnamese": "Tôi uống nước mát."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-055",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 55,
+    "word": "쌀쌀하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "se lạnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에는 쌀쌀합니다.",
+        "vietnamese": "Buổi sáng trời se lạnh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "쌀쌀한 날에는 코트를 입습니다.",
+        "vietnamese": "Ngày se lạnh tôi mặc áo khoác."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-056",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 56,
+    "word": "졸리다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "buồn ngủ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "밤에 졸립니다.",
+        "vietnamese": "Buổi tối tôi buồn ngủ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "수업 시간에 졸렸습니다.",
+        "vietnamese": "Tôi đã buồn ngủ trong giờ học."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-057",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 57,
+    "word": "즐겁다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "vui vẻ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여행이 즐겁습니다.",
+        "vietnamese": "Chuyến du lịch rất vui."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 즐거운 시간을 보냅니다.",
+        "vietnamese": "Tôi trải qua thời gian vui vẻ cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-058",
+    "lesson": 11,
+    "lessons": [
+      11,
+      13
+    ],
+    "order": 58,
+    "word": "짧다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "ngắn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "겨울에는 낮이 짧습니다.",
+        "vietnamese": "Mùa đông ban ngày ngắn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "머리가 짧습니다.",
+        "vietnamese": "Tóc ngắn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-059",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 59,
+    "word": "춥다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "lạnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 매우 춥습니다.",
+        "vietnamese": "Hôm nay rất lạnh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "겨울에는 날씨가 춥습니다.",
+        "vietnamese": "Mùa đông trời lạnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-060",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 60,
+    "word": "필요하다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "cần thiết"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "우산이 필요합니다.",
+        "vietnamese": "Tôi cần ô."
+      },
+      {
+        "id": "EX-02",
+        "korean": "따뜻한 옷이 필요합니다.",
+        "vietnamese": "Tôi cần áo quần ấm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-061",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 61,
+    "word": "흐리다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "âm u"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 날씨가 흐립니다.",
+        "vietnamese": "Hôm nay trời âm u."
+      },
+      {
+        "id": "EX-02",
+        "korean": "내일도 하늘이 흐립니다.",
+        "vietnamese": "Ngày mai trời cũng âm u."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-062",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 62,
+    "word": "가장",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "nhất"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저는 봄을 가장 좋아합니다.",
+        "vietnamese": "Tôi thích mùa xuân nhất."
+      },
+      {
+        "id": "EX-02",
+        "korean": "여름이 가장 덥습니다.",
+        "vietnamese": "Mùa hè nóng nhất."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-063",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 63,
+    "word": "쯤",
+    "type": "suffix",
+    "typeLabel": "Hậu tố",
+    "meaning": [
+      "khoảng chừng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오후 세 시쯤 만납니다.",
+        "vietnamese": "Tôi gặp vào khoảng 3 giờ chiều."
+      },
+      {
+        "id": "EX-02",
+        "korean": "십 분쯤 기다립니다.",
+        "vietnamese": "Tôi chờ khoảng 10 phút."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-064",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 64,
+    "word": "함께",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "cùng nhau"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구와 함께 여행합니다.",
+        "vietnamese": "Tôi đi du lịch cùng bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가족과 함께 저녁을 먹습니다.",
+        "vietnamese": "Tôi ăn tối cùng gia đình."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-06-044"
+    ]
+  },
+  {
+    "id": "VL-11-065",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 65,
+    "word": "구름이 끼다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "trời nhiều mây"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 구름이 많이 낍니다.",
+        "vietnamese": "Hôm nay trời nhiều mây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어제 구름이 끼었습니다.",
+        "vietnamese": "Hôm qua trời có mây."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-066",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 66,
+    "word": "눈이 그치다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "tuyết ngừng rơi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 눈이 그쳤습니다.",
+        "vietnamese": "Buổi sáng tuyết đã ngừng rơi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "눈이 그치면 밖에 나갑니다.",
+        "vietnamese": "Khi tuyết ngừng rơi tôi ra ngoài."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-067",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 67,
+    "word": "눈이 내리다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "tuyết rơi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "산에 눈이 내립니다.",
+        "vietnamese": "Tuyết rơi trên núi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어젯밤에 눈이 많이 내렸습니다.",
+        "vietnamese": "Đêm qua tuyết rơi nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "눈이 오다",
+        "meaning": "tuyết rơi"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-068",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 68,
+    "word": "눈이 오다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "tuyết rơi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "지금 눈이 옵니다.",
+        "vietnamese": "Bây giờ tuyết đang rơi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어제 눈이 왔습니다.",
+        "vietnamese": "Hôm qua tuyết rơi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "눈이 내리다",
+        "meaning": "tuyết rơi"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-069",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 69,
+    "word": "바람이 불다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "gió thổi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "밖에 바람이 붑니다.",
+        "vietnamese": "Bên ngoài gió thổi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어제 바람이 많이 불었습니다.",
+        "vietnamese": "Hôm qua gió thổi nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-070",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 70,
+    "word": "비가 그치다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "mưa tạnh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오후에 비가 그쳤습니다.",
+        "vietnamese": "Buổi chiều mưa đã tạnh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "비가 그치면 산책합니다.",
+        "vietnamese": "Khi mưa tạnh tôi đi dạo."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-11-071",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 71,
+    "word": "비가 내리다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "mưa rơi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "지금 비가 내립니다.",
+        "vietnamese": "Bây giờ mưa đang rơi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어제 비가 많이 내렸습니다.",
+        "vietnamese": "Hôm qua mưa rơi nhiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "비가 오다",
+        "meaning": "trời mưa"
+      }
+    ]
+  },
+  {
+    "id": "VL-11-072",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "order": 72,
+    "word": "비가 오다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "trời mưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침부터 비가 옵니다.",
+        "vietnamese": "Trời mưa từ sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "비가 와서 집에 있습니다.",
+        "vietnamese": "Vì trời mưa nên tôi ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 11,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "word": "비가 내리다",
+        "meaning": "mưa rơi"
+      }
+    ]
+  }
 ];

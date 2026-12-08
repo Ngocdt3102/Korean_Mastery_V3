@@ -1,11255 +1,3040 @@
-// Bài 05 – 하루 일과; 83 object gốc, 88 mục nguồn kể cả dùng chung.
-// Rà soát vòng đầu; chưa kiểm chứng trực tiếp từng mục từ.
+// Korean Mastery V3 | Compact Vocabulary | Bài 05
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_05 = [
   {
-    id: "VL-05-001",
-    lesson: 5,
-    lessons: [5],
-    order: 1,
-    level: "beginner-1",
-    word: "PC방",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["quán internet"],
-    summary: "quán internet",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["PC방"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 7,
-        meaning: "quán internet",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Cơ sở cung cấp máy tính và Internet cho khách sử dụng tính phí.",
-      "Không đồng nhất với quán cà phê thông thường; 방 viết liền với PC.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quán internet",
-        explanation: "Cơ sở cung cấp máy tính và Internet cho khách sử dụng tính phí.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구와 PC방에 갑니다.",
-        vietnamese: "Tôi đến quán Internet cùng bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "PC방에서 게임을 합니다.",
-        vietnamese: "Tôi chơi trò chơi tại quán Internet.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "PC방에 가다",
-        vietnamese: "đến quán Internet",
-      },
-      {
-        korean: "PC방에서 게임하다",
-        vietnamese: "chơi game tại quán Internet",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không đồng nhất với quán cà phê thông thường; 방 viết liền với PC.",
-      },
-    ],
-    keyTakeaways: [
-      "Cơ sở cung cấp máy tính và Internet cho khách sử dụng tính phí.",
-      "Không đồng nhất với quán cà phê thông thường; 방 viết liền với PC.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구와 PC방에 갑니다.",
-      },
-    ],
-    searchKeywords: ["PC방", "quán internet"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-002",
-    lesson: 5,
-    lessons: [5, 11],
-    order: 2,
-    level: "beginner-1",
-    word: "겨울",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mùa đông"],
-    summary: "mùa đông",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["겨울"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 8,
-        meaning: "mùa đông",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "11 Thời tiết",
-        row: 8,
-        meaning: "mùa đông",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/11",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mùa lạnh trong năm.", "겨울에 chỉ thời điểm; mùa đông năm nay là 이번 겨울."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mùa đông",
-        explanation: "Mùa lạnh trong năm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "겨울에 눈이 옵니다.",
-        vietnamese: "Mùa đông có tuyết rơi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "겨울은 춥습니다.",
-        vietnamese: "Mùa đông lạnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "겨울 방학",
-        vietnamese: "kỳ nghỉ đông",
-      },
-      {
-        korean: "겨울에 여행하다",
-        vietnamese: "du lịch vào mùa đông",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "겨울에 chỉ thời điểm; mùa đông năm nay là 이번 겨울.",
-      },
-    ],
-    keyTakeaways: ["Mùa lạnh trong năm.", "겨울에 chỉ thời điểm; mùa đông năm nay là 이번 겨울."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "겨울에 눈이 옵니다.",
-      },
-    ],
-    searchKeywords: ["겨울", "mùa đông"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-003",
-    lesson: 5,
-    lessons: [5],
-    order: 3,
-    level: "beginner-1",
-    word: "고향",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["quê hương"],
-    summary: "quê hương",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["고향"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 9,
-        meaning: "quê hương",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Nơi quê quán hoặc nơi gắn bó từ thời thơ ấu.",
-      "고향에 가다 chỉ đích đến; 고향에서 살다 chỉ nơi sống.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quê hương",
-        explanation: "Nơi quê quán hoặc nơi gắn bó từ thời thơ ấu.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "고향은 다낭입니다.",
-        vietnamese: "Quê tôi là Đà Nẵng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "주말에 고향에 갑니다.",
-        vietnamese: "Cuối tuần tôi về quê.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "고향에 가다",
-        vietnamese: "về quê",
-      },
-      {
-        korean: "고향 친구",
-        vietnamese: "bạn ở quê",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "고향에 가다 chỉ đích đến; 고향에서 살다 chỉ nơi sống.",
-      },
-    ],
-    keyTakeaways: [
-      "Nơi quê quán hoặc nơi gắn bó từ thời thơ ấu.",
-      "고향에 가다 chỉ đích đến; 고향에서 살다 chỉ nơi sống.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "고향은 다낭입니다.",
-      },
-    ],
-    searchKeywords: ["고향", "quê hương"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-004",
-    lesson: 5,
-    lessons: [5, 10, 15],
-    order: 4,
-    level: "beginner-1",
-    word: "공항",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sân bay"],
-    summary: "sân bay",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["공항"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 10,
-        meaning: "sân bay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "10 Gia đình",
-        row: 14,
-        meaning: "sân bay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/10",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 11,
-        meaning: "sân bay",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Nơi máy bay cất cánh, hạ cánh và phục vụ hành khách.",
-      "Phân biệt 공항 với 항구 (cảng biển).",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sân bay",
-        explanation: "Nơi máy bay cất cánh, hạ cánh và phục vụ hành khách.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "공항에 갑니다.",
-        vietnamese: "Tôi đi đến sân bay.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "공항에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn ở sân bay.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국제공항",
-        vietnamese: "sân bay quốc tế",
-      },
-      {
-        korean: "공항에 도착하다",
-        vietnamese: "đến sân bay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 공항 với 항구 (cảng biển).",
-      },
-    ],
-    keyTakeaways: [
-      "Nơi máy bay cất cánh, hạ cánh và phục vụ hành khách.",
-      "Phân biệt 공항 với 항구 (cảng biển).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "공항에 갑니다.",
-      },
-    ],
-    searchKeywords: ["공항", "sân bay"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-005",
-    lesson: 5,
-    lessons: [5],
-    order: 5,
-    level: "beginner-1",
-    word: "날",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ngày"],
-    summary: "ngày",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["날"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 11,
-        meaning: "ngày",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngày, thường dùng khi nói về một ngày cụ thể.",
-      "Phân biệt 날 với 일 trong cách ghi ngày tháng; 어느 날 là một ngày nào đó.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngày",
-        explanation: "Ngày, thường dùng khi nói về một ngày cụ thể.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘은 좋은 날입니다.",
-        vietnamese: "Hôm nay là một ngày đẹp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "비가 오는 날에는 집에 있습니다.",
-        vietnamese: "Vào ngày mưa tôi ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "어느 날",
-        vietnamese: "một ngày nào đó",
-      },
-      {
-        korean: "쉬는 날",
-        vietnamese: "ngày nghỉ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 날 với 일 trong cách ghi ngày tháng; 어느 날 là một ngày nào đó.",
-      },
-    ],
-    keyTakeaways: [
-      "Ngày, thường dùng khi nói về một ngày cụ thể.",
-      "Phân biệt 날 với 일 trong cách ghi ngày tháng; 어느 날 là một ngày nào đó.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘은 좋은 날입니다.",
-      },
-    ],
-    searchKeywords: ["날", "ngày"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-006",
-    lesson: 5,
-    lessons: [5],
-    order: 6,
-    level: "beginner-1",
-    word: "남자",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nam giới"],
-    summary: "nam giới",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["남자"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 12,
-        meaning: "nam giới",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Người thuộc giới nam.",
-      "남자 친구 có thể là bạn trai; ngữ cảnh quyết định quan hệ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nam giới",
-        explanation: "Người thuộc giới nam.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저 남자는 제 친구입니다.",
-        vietnamese: "Người đàn ông kia là bạn tôi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "남자가 책을 읽습니다.",
-        vietnamese: "Một người đàn ông đọc sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "남자 학생",
-        vietnamese: "học sinh nam",
-      },
-      {
-        korean: "남자 친구",
-        vietnamese: "bạn trai/bạn nam tùy ngữ cảnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "남자 친구 có thể là bạn trai; ngữ cảnh quyết định quan hệ.",
-      },
-    ],
-    keyTakeaways: [
-      "Người thuộc giới nam.",
-      "남자 친구 có thể là bạn trai; ngữ cảnh quyết định quan hệ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저 남자는 제 친구입니다.",
-      },
-    ],
-    searchKeywords: ["남자", "nam giới"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-007",
-    lesson: 5,
-    lessons: [5],
-    order: 7,
-    level: "beginner-1",
-    word: "낮",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ban ngày"],
-    summary: "ban ngày",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["낮"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 13,
-        meaning: "ban ngày",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng thời gian ban ngày, đối lập với 밤.",
-      "Không nhầm 낮 với 낫다 (khỏi bệnh/tốt hơn).",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ban ngày",
-        explanation: "Khoảng thời gian ban ngày, đối lập với 밤.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "낮에는 일합니다.",
-        vietnamese: "Ban ngày tôi làm việc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "낮에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn ban ngày.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "낮과 밤",
-        vietnamese: "ngày và đêm",
-      },
-      {
-        korean: "낮에 일하다",
-        vietnamese: "làm việc ban ngày",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không nhầm 낮 với 낫다 (khỏi bệnh/tốt hơn).",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng thời gian ban ngày, đối lập với 밤.",
-      "Không nhầm 낮 với 낫다 (khỏi bệnh/tốt hơn).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "낮에는 일합니다.",
-      },
-    ],
-    searchKeywords: ["낮", "ban ngày"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-009",
-        word: "밤",
-        meaning: "ban đêm",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-008",
-    lesson: 5,
-    lessons: [5],
-    order: 8,
-    level: "beginner-1",
-    word: "노래방",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["quán karaoke"],
-    summary: "quán karaoke",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["노래방"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 14,
-        meaning: "quán karaoke",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Địa điểm có phòng để khách hát karaoke.", "노래방에 가다 dùng 에 chỉ đích đến."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quán karaoke",
-        explanation: "Địa điểm có phòng để khách hát karaoke.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구와 노래방에 갑니다.",
-        vietnamese: "Tôi đi karaoke với bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "노래방에서 노래를 부릅니다.",
-        vietnamese: "Tôi hát ở quán karaoke.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "노래방에 가다",
-        vietnamese: "đi karaoke",
-      },
-      {
-        korean: "노래방에서 놀다",
-        vietnamese: "vui chơi ở quán karaoke",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "노래방에 가다 dùng 에 chỉ đích đến.",
-      },
-    ],
-    keyTakeaways: ["Địa điểm có phòng để khách hát karaoke.", "노래방에 가다 dùng 에 chỉ đích đến."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구와 노래방에 갑니다.",
-      },
-    ],
-    searchKeywords: ["노래방", "quán karaoke"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-009",
-    lesson: 5,
-    lessons: [5],
-    order: 9,
-    level: "beginner-1",
-    word: "밤",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ban đêm"],
-    summary: "ban đêm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["밤"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 15,
-        meaning: "ban đêm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng thời gian trời tối, cũng có mục từ đồng âm nghĩa hạt dẻ.",
-      "밤에 chỉ thời điểm; không nhầm với 저녁 là buổi tối/bữa tối.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ban đêm",
-        explanation: "Khoảng thời gian trời tối, cũng có mục từ đồng âm nghĩa hạt dẻ.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "밤에 공부합니다.",
-        vietnamese: "Tôi học vào ban đêm.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밤에는 조용합니다.",
-        vietnamese: "Ban đêm thì yên tĩnh.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "밤에 자다",
-        vietnamese: "ngủ ban đêm",
-      },
-      {
-        korean: "밤늦게",
-        vietnamese: "đến khuya",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "밤에 chỉ thời điểm; không nhầm với 저녁 là buổi tối/bữa tối.",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng thời gian trời tối, cũng có mục từ đồng âm nghĩa hạt dẻ.",
-      "밤에 chỉ thời điểm; không nhầm với 저녁 là buổi tối/bữa tối.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "밤에 공부합니다.",
-      },
-    ],
-    searchKeywords: ["밤", "ban đêm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-007",
-        word: "낮",
-        meaning: "ban ngày",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-010",
-    lesson: 5,
-    lessons: [5],
-    order: 10,
-    level: "beginner-1",
-    word: "밥",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cơm, bữa ăn"],
-    summary: "cơm, bữa ăn",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["밥"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 16,
-        meaning: "cơm, bữa ăn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-08-027"],
-    description: [
-      "Cơm đã nấu hoặc bữa ăn nói chung.",
-      "밥을 먹다 có thể dịch là ăn cơm hoặc dùng bữa.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cơm, bữa ăn",
-        explanation: "Cơm đã nấu hoặc bữa ăn nói chung.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에서 밥을 먹습니다.",
-        vietnamese: "Tôi ăn cơm ở nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밥을 먹고 학교에 갑니다.",
-        vietnamese: "Tôi ăn cơm rồi đi học.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "밥을 먹다",
-        vietnamese: "ăn cơm",
-      },
-      {
-        korean: "밥을 짓다",
-        vietnamese: "nấu cơm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "밥을 먹다 có thể dịch là ăn cơm hoặc dùng bữa.",
-      },
-    ],
-    keyTakeaways: [
-      "Cơm đã nấu hoặc bữa ăn nói chung.",
-      "밥을 먹다 có thể dịch là ăn cơm hoặc dùng bữa.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에서 밥을 먹습니다.",
-      },
-    ],
-    searchKeywords: ["밥", "cơm, bữa ăn"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-011",
-    lesson: 5,
-    lessons: [5],
-    order: 11,
-    level: "beginner-1",
-    word: "부모님",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bố mẹ"],
-    summary: "bố mẹ",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["부모님"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 17,
-        meaning: "bố mẹ",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-10-022"],
-    description: [
-      "Cách gọi kính trọng bố mẹ.",
-      "Có thể dùng 부모님께서 khi kính ngữ chủ thể (bài sau).",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bố mẹ",
-        explanation: "Cách gọi kính trọng bố mẹ.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "부모님과 같이 삽니다.",
-        vietnamese: "Tôi sống cùng bố mẹ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "부모님을 만납니다.",
-        vietnamese: "Tôi gặp bố mẹ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "부모님과 같이",
-        vietnamese: "cùng bố mẹ",
-      },
-      {
-        korean: "부모님께 전화하다",
-        vietnamese: "gọi điện cho bố mẹ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có thể dùng 부모님께서 khi kính ngữ chủ thể (bài sau).",
-      },
-    ],
-    keyTakeaways: [
-      "Cách gọi kính trọng bố mẹ.",
-      "Có thể dùng 부모님께서 khi kính ngữ chủ thể (bài sau).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "부모님과 같이 삽니다.",
-      },
-    ],
-    searchKeywords: ["부모님", "bố mẹ"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-012",
-    lesson: 5,
-    lessons: [5],
-    order: 12,
-    level: "beginner-1",
-    word: "새벽",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["rạng sáng"],
-    summary: "rạng sáng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["새벽"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 18,
-        meaning: "rạng sáng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng thời gian rất sớm trước hoặc quanh lúc trời sáng.",
-      "Không hoàn toàn đồng nghĩa với 아침.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rạng sáng",
-        explanation: "Khoảng thời gian rất sớm trước hoặc quanh lúc trời sáng.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "새벽에 일어납니다.",
-        vietnamese: "Tôi thức dậy lúc rạng sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "새벽 다섯 시에 출발합니다.",
-        vietnamese: "Tôi khởi hành lúc 5 giờ sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "새벽에 일어나다",
-        vietnamese: "dậy lúc rạng sáng",
-      },
-      {
-        korean: "새벽 다섯 시",
-        vietnamese: "5 giờ sáng sớm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không hoàn toàn đồng nghĩa với 아침.",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng thời gian rất sớm trước hoặc quanh lúc trời sáng.",
-      "Không hoàn toàn đồng nghĩa với 아침.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "새벽에 일어납니다.",
-      },
-    ],
-    searchKeywords: ["새벽", "rạng sáng"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-013",
-    lesson: 5,
-    lessons: [5],
-    order: 13,
-    level: "beginner-1",
-    word: "수업",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["buổi học"],
-    summary: "buổi học",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["수업"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 19,
-        meaning: "buổi học",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Hoạt động giảng dạy/học tập hoặc một buổi học.",
-      "수업을 듣다 là tham gia nghe giảng; 수업이 끝나다 là buổi học kết thúc.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "buổi học",
-        explanation: "Hoạt động giảng dạy/học tập hoặc một buổi học.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "수업이 아홉 시에 시작됩니다.",
-        vietnamese: "Buổi học bắt đầu lúc 9 giờ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오전에 수업이 있습니다.",
-        vietnamese: "Buổi sáng tôi có tiết học.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수업을 듣다",
-        vietnamese: "tham gia buổi học",
-      },
-      {
-        korean: "수업이 끝나다",
-        vietnamese: "buổi học kết thúc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "수업을 듣다 là tham gia nghe giảng; 수업이 끝나다 là buổi học kết thúc.",
-      },
-    ],
-    keyTakeaways: [
-      "Hoạt động giảng dạy/học tập hoặc một buổi học.",
-      "수업을 듣다 là tham gia nghe giảng; 수업이 끝나다 là buổi học kết thúc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수업이 아홉 시에 시작됩니다.",
-      },
-    ],
-    searchKeywords: ["수업", "buổi học"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-014",
-    lesson: 5,
-    lessons: [5, 14],
-    order: 14,
-    level: "beginner-1",
-    word: "수영",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["bơi lội"],
-    summary: "bơi lội",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["수영"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 20,
-        meaning: "bơi lội",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 31,
-        meaning: "bơi lội",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hoạt động bơi lội.", "수영하다 và 수영을 하다 đều dùng được."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bơi lội",
-        explanation: "Hoạt động bơi lội.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "주말에 수영을 합니다.",
-        vietnamese: "Cuối tuần tôi bơi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "수영을 좋아합니다.",
-        vietnamese: "Tôi thích bơi lội.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수영을 하다",
-        vietnamese: "bơi",
-      },
-      {
-        korean: "수영을 배우다",
-        vietnamese: "học bơi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "수영하다 và 수영을 하다 đều dùng được.",
-      },
-    ],
-    keyTakeaways: ["Hoạt động bơi lội.", "수영하다 và 수영을 하다 đều dùng được."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 수영을 합니다.",
-      },
-    ],
-    searchKeywords: ["수영", "bơi lội"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-015",
-    lesson: 5,
-    lessons: [5, 6, 15],
-    order: 15,
-    level: "beginner-1",
-    word: "시간",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thời gian"],
-    summary: "thời gian",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시간"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 21,
-        meaning: "thời gian",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "06 Cuối tuần",
-        row: 28,
-        meaning: "thời gian",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-      {
-        sheet: "15 Giao thông",
-        row: 31,
-        meaning: "thời gian",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/15",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Thời gian nói chung hoặc đơn vị giờ khi chỉ độ dài.",
-      "한 시간 là một giờ đồng hồ; 한 시 là lúc một giờ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thời gian",
-        explanation: "Thời gian nói chung hoặc đơn vị giờ khi chỉ độ dài.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "시간이 없습니다.",
-        vietnamese: "Tôi không có thời gian.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "두 시간 공부합니다.",
-        vietnamese: "Tôi học hai tiếng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시간이 있다",
-        vietnamese: "có thời gian",
-      },
-      {
-        korean: "한 시간",
-        vietnamese: "một tiếng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "한 시간 là một giờ đồng hồ; 한 시 là lúc một giờ.",
-      },
-    ],
-    keyTakeaways: [
-      "Thời gian nói chung hoặc đơn vị giờ khi chỉ độ dài.",
-      "한 시간 là một giờ đồng hồ; 한 시 là lúc một giờ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "시간이 없습니다.",
-      },
-    ],
-    searchKeywords: ["시간", "thời gian"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [
-      {
-        word: "시",
-        difference: "한 시 = lúc 1 giờ; 한 시간 = khoảng một tiếng.",
-      },
-    ],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-016",
-    lesson: 5,
-    lessons: [5],
-    order: 16,
-    level: "beginner-1",
-    word: "아침",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["buổi sáng, bữa sáng"],
-    summary: "buổi sáng, bữa sáng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아침"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 22,
-        meaning: "buổi sáng, bữa sáng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-08-040"],
-    description: ["Buổi sáng hoặc bữa ăn sáng.", "아침에 chỉ thời điểm; 아침을 먹다 chỉ ăn sáng."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "buổi sáng, bữa sáng",
-        explanation: "Buổi sáng hoặc bữa ăn sáng.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 운동합니다.",
-        vietnamese: "Tôi tập thể dục buổi sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아침을 먹습니다.",
-        vietnamese: "Tôi ăn sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아침 일찍",
-        vietnamese: "sáng sớm",
-      },
-      {
-        korean: "아침을 먹다",
-        vietnamese: "ăn sáng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "아침에 chỉ thời điểm; 아침을 먹다 chỉ ăn sáng.",
-      },
-    ],
-    keyTakeaways: ["Buổi sáng hoặc bữa ăn sáng.", "아침에 chỉ thời điểm; 아침을 먹다 chỉ ăn sáng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 운동합니다.",
-      },
-    ],
-    searchKeywords: ["아침", "buổi sáng, bữa sáng"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-023",
-        word: "점심",
-        meaning: "buổi trưa, bữa trưa",
-        relation: "related",
-      },
-      {
-        id: "VL-05-022",
-        word: "저녁",
-        meaning: "buổi tối, bữa tối",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-017",
-    lesson: 5,
-    lessons: [5],
-    order: 17,
-    level: "beginner-1",
-    word: "여자",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nữ giới"],
-    summary: "nữ giới",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여자"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 23,
-        meaning: "nữ giới",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Người thuộc giới nữ.", "여자 친구 có thể chỉ bạn gái hoặc bạn nữ tùy ngữ cảnh."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nữ giới",
-        explanation: "Người thuộc giới nữ.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저 여자는 제 친구입니다.",
-        vietnamese: "Người phụ nữ kia là bạn tôi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "여자가 버스를 기다립니다.",
-        vietnamese: "Một người phụ nữ đợi xe buýt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여자 학생",
-        vietnamese: "học sinh nữ",
-      },
-      {
-        korean: "여자 친구",
-        vietnamese: "bạn gái/bạn nữ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "여자 친구 có thể chỉ bạn gái hoặc bạn nữ tùy ngữ cảnh.",
-      },
-    ],
-    keyTakeaways: ["Người thuộc giới nữ.", "여자 친구 có thể chỉ bạn gái hoặc bạn nữ tùy ngữ cảnh."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저 여자는 제 친구입니다.",
-      },
-    ],
-    searchKeywords: ["여자", "nữ giới"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-018",
-    lesson: 5,
-    lessons: [5],
-    order: 18,
-    level: "beginner-1",
-    word: "오전",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["trước trưa"],
-    summary: "trước trưa",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["오전"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 26,
-        meaning: "trước trưa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng thời gian trước chính ngọ, dùng trong cách ghi giờ AM.",
-      "오전 열 시 là 10 giờ sáng; không đồng nhất với mọi nghĩa của 아침.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "trước trưa",
-        explanation: "Khoảng thời gian trước chính ngọ, dùng trong cách ghi giờ AM.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오전 아홉 시에 수업이 있습니다.",
-        vietnamese: "Tôi có tiết học lúc 9 giờ sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오전에 일합니다.",
-        vietnamese: "Tôi làm việc buổi sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오전 일곱 시",
-        vietnamese: "7 giờ sáng",
-      },
-      {
-        korean: "오전 수업",
-        vietnamese: "tiết học buổi sáng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "오전 열 시 là 10 giờ sáng; không đồng nhất với mọi nghĩa của 아침.",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng thời gian trước chính ngọ, dùng trong cách ghi giờ AM.",
-      "오전 열 시 là 10 giờ sáng; không đồng nhất với mọi nghĩa của 아침.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오전 아홉 시에 수업이 있습니다.",
-      },
-    ],
-    searchKeywords: ["오전", "trước trưa"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-019",
-        word: "오후",
-        meaning: "sau trưa",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-019",
-    lesson: 5,
-    lessons: [5],
-    order: 19,
-    level: "beginner-1",
-    word: "오후",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sau trưa"],
-    summary: "sau trưa",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["오후"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 27,
-        meaning: "sau trưa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Khoảng thời gian sau chính ngọ, dùng trong cách ghi giờ PM.",
-      "오후 có thể đi với giờ tối, không chỉ buổi chiều.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sau trưa",
-        explanation: "Khoảng thời gian sau chính ngọ, dùng trong cách ghi giờ PM.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오후 두 시에 만납니다.",
-        vietnamese: "Tôi gặp lúc 2 giờ chiều.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오후 일곱 시에 집에 갑니다.",
-        vietnamese: "Tôi về nhà lúc 7 giờ tối.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오후 세 시",
-        vietnamese: "3 giờ chiều",
-      },
-      {
-        korean: "오후 수업",
-        vietnamese: "tiết học buổi chiều",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "오후 có thể đi với giờ tối, không chỉ buổi chiều.",
-      },
-    ],
-    keyTakeaways: [
-      "Khoảng thời gian sau chính ngọ, dùng trong cách ghi giờ PM.",
-      "오후 có thể đi với giờ tối, không chỉ buổi chiều.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오후 두 시에 만납니다.",
-      },
-    ],
-    searchKeywords: ["오후", "sau trưa"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-018",
-        word: "오전",
-        meaning: "trước trưa",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-020",
-    lesson: 5,
-    lessons: [5, 9],
-    order: 20,
-    level: "beginner-1",
-    word: "인터넷",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["Internet"],
-    summary: "Internet",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["인터넷"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 28,
-        meaning: "Internet",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "09 Nhà cửa",
-        row: 56,
-        meaning: "Internet",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mạng Internet.", "인터넷을 하다 là dùng Internet; 인터넷에서 tìm kiếm thông tin."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "Internet",
-        explanation: "Mạng Internet.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "인터넷을 사용합니다.",
-        vietnamese: "Tôi sử dụng Internet.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "인터넷에서 정보를 찾습니다.",
-        vietnamese: "Tôi tìm thông tin trên Internet.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "인터넷을 사용하다",
-        vietnamese: "sử dụng Internet",
-      },
-      {
-        korean: "인터넷 검색",
-        vietnamese: "tìm kiếm trên Internet",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "인터넷을 하다 là dùng Internet; 인터넷에서 tìm kiếm thông tin.",
-      },
-    ],
-    keyTakeaways: ["Mạng Internet.", "인터넷을 하다 là dùng Internet; 인터넷에서 tìm kiếm thông tin."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "인터넷을 사용합니다.",
-      },
-    ],
-    searchKeywords: ["인터넷", "Internet"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-021",
-    lesson: 5,
-    lessons: [5],
-    order: 21,
-    level: "beginner-1",
-    word: "일기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhật ký"],
-    summary: "nhật ký",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일기"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 29,
-        meaning: "nhật ký",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Bản ghi chép những sự việc hoặc cảm xúc trong ngày.",
-      "일기를 쓰다 là viết nhật ký; phân biệt mục từ đồng âm 일기 (thời tiết).",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhật ký",
-        explanation: "Bản ghi chép những sự việc hoặc cảm xúc trong ngày.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "매일 일기를 씁니다.",
-        vietnamese: "Tôi viết nhật ký mỗi ngày.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밤에 일기를 씁니다.",
-        vietnamese: "Tôi viết nhật ký vào ban đêm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일기를 쓰다",
-        vietnamese: "viết nhật ký",
-      },
-      {
-        korean: "일기장",
-        vietnamese: "sổ nhật ký",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "일기를 쓰다 là viết nhật ký; phân biệt mục từ đồng âm 일기 (thời tiết).",
-      },
-    ],
-    keyTakeaways: [
-      "Bản ghi chép những sự việc hoặc cảm xúc trong ngày.",
-      "일기를 쓰다 là viết nhật ký; phân biệt mục từ đồng âm 일기 (thời tiết).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "매일 일기를 씁니다.",
-      },
-    ],
-    searchKeywords: ["일기", "nhật ký"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-022",
-    lesson: 5,
-    lessons: [5],
-    order: 22,
-    level: "beginner-1",
-    word: "저녁",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["buổi tối, bữa tối"],
-    summary: "buổi tối, bữa tối",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["저녁"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 30,
-        meaning: "buổi tối, bữa tối",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-08-044"],
-    description: ["Buổi tối hoặc bữa ăn tối.", "저녁에 chỉ thời gian, 저녁을 먹다 chỉ bữa ăn."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "buổi tối, bữa tối",
-        explanation: "Buổi tối hoặc bữa ăn tối.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저녁에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn buổi tối.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 저녁을 먹습니다.",
-        vietnamese: "Tôi ăn tối ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "저녁 식사",
-        vietnamese: "bữa tối",
-      },
-      {
-        korean: "저녁에 쉬다",
-        vietnamese: "nghỉ ngơi buổi tối",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "저녁에 chỉ thời gian, 저녁을 먹다 chỉ bữa ăn.",
-      },
-    ],
-    keyTakeaways: ["Buổi tối hoặc bữa ăn tối.", "저녁에 chỉ thời gian, 저녁을 먹다 chỉ bữa ăn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저녁에 친구를 만납니다.",
-      },
-    ],
-    searchKeywords: ["저녁", "buổi tối, bữa tối"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-016",
-        word: "아침",
-        meaning: "buổi sáng, bữa sáng",
-        relation: "related",
-      },
-      {
-        id: "VL-05-023",
-        word: "점심",
-        meaning: "buổi trưa, bữa trưa",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-023",
-    lesson: 5,
-    lessons: [5],
-    order: 23,
-    level: "beginner-1",
-    word: "점심",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["buổi trưa, bữa trưa"],
-    summary: "buổi trưa, bữa trưa",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["점심"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 31,
-        meaning: "buổi trưa, bữa trưa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-08-045"],
-    description: ["Buổi trưa hoặc bữa ăn trưa.", "점심시간 là giờ nghỉ/ăn trưa."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "buổi trưa, bữa trưa",
-        explanation: "Buổi trưa hoặc bữa ăn trưa.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "점심을 먹습니다.",
-        vietnamese: "Tôi ăn trưa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "점심에 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn vào buổi trưa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "점심시간",
-        vietnamese: "giờ ăn trưa",
-      },
-      {
-        korean: "점심을 먹다",
-        vietnamese: "ăn trưa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "점심시간 là giờ nghỉ/ăn trưa.",
-      },
-    ],
-    keyTakeaways: ["Buổi trưa hoặc bữa ăn trưa.", "점심시간 là giờ nghỉ/ăn trưa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "점심을 먹습니다.",
-      },
-    ],
-    searchKeywords: ["점심", "buổi trưa, bữa trưa"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-016",
-        word: "아침",
-        meaning: "buổi sáng, bữa sáng",
-        relation: "related",
-      },
-      {
-        id: "VL-05-022",
-        word: "저녁",
-        meaning: "buổi tối, bữa tối",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-024",
-    lesson: 5,
-    lessons: [5, 9, 12],
-    order: 24,
-    level: "beginner-1",
-    word: "집",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nhà"],
-    summary: "nhà",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["집"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 32,
-        meaning: "nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "09 Nhà cửa",
-        row: 63,
-        meaning: "nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/9",
-      },
-      {
-        sheet: "12 Điện thoại",
-        row: 34,
-        meaning: "nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nơi ở, nhà.", "집에 가다 chỉ đích đến; 집에서 공부하다 chỉ địa điểm hành động."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhà",
-        explanation: "Nơi ở, nhà.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에 갑니다.",
-        vietnamese: "Tôi về nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 쉽니다.",
-        vietnamese: "Tôi nghỉ ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집에 오다",
-        vietnamese: "về nhà",
-      },
-      {
-        korean: "집에서 공부하다",
-        vietnamese: "học ở nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "집에 가다 chỉ đích đến; 집에서 공부하다 chỉ địa điểm hành động.",
-      },
-    ],
-    keyTakeaways: ["Nơi ở, nhà.", "집에 가다 chỉ đích đến; 집에서 공부하다 chỉ địa điểm hành động."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에 갑니다.",
-      },
-    ],
-    searchKeywords: ["집", "nhà"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-025",
-    lesson: 5,
-    lessons: [5],
-    order: 25,
-    level: "beginner-1",
-    word: "출근",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["việc đi làm"],
-    summary: "việc đi làm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["출근"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 33,
-        meaning: "việc đi làm",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Việc đến nơi làm việc để bắt đầu công việc.",
-      "Danh từ 출근 kết hợp 하다 thành 출근하다; đối lập 퇴근.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "việc đi làm",
-        explanation: "Việc đến nơi làm việc để bắt đầu công việc.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "출근 시간이 이릅니다.",
-        vietnamese: "Giờ đi làm sớm.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "출근 전에 아침을 먹습니다.",
-        vietnamese: "Tôi ăn sáng trước khi đi làm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "출근 시간",
-        vietnamese: "giờ đi làm",
-      },
-      {
-        korean: "출근 준비",
-        vietnamese: "chuẩn bị đi làm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Danh từ 출근 kết hợp 하다 thành 출근하다; đối lập 퇴근.",
-      },
-    ],
-    keyTakeaways: [
-      "Việc đến nơi làm việc để bắt đầu công việc.",
-      "Danh từ 출근 kết hợp 하다 thành 출근하다; đối lập 퇴근.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "출근 시간이 이릅니다.",
-      },
-    ],
-    searchKeywords: ["출근", "việc đi làm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-026",
-    lesson: 5,
-    lessons: [5],
-    order: 26,
-    level: "beginner-1",
-    word: "하루",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["một ngày"],
-    summary: "một ngày",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["하루"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 34,
-        meaning: "một ngày",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Một ngày, khoảng thời gian một ngày.",
-      "하루에 chỉ tần suất trong một ngày; không dùng 하나 날.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một ngày",
-        explanation: "Một ngày, khoảng thời gian một ngày.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "하루에 두 번 운동합니다.",
-        vietnamese: "Tôi tập thể dục hai lần mỗi ngày.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "하루 종일 일합니다.",
-        vietnamese: "Tôi làm việc cả ngày.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "하루 종일",
-        vietnamese: "cả ngày",
-      },
-      {
-        korean: "하루에 한 번",
-        vietnamese: "mỗi ngày một lần",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "하루에 chỉ tần suất trong một ngày; không dùng 하나 날.",
-      },
-    ],
-    keyTakeaways: [
-      "Một ngày, khoảng thời gian một ngày.",
-      "하루에 chỉ tần suất trong một ngày; không dùng 하나 날.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "하루에 두 번 운동합니다.",
-      },
-    ],
-    searchKeywords: ["하루", "một ngày"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-027",
-    lesson: 5,
-    lessons: [5],
-    order: 27,
-    level: "beginner-1",
-    word: "회사",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["công ty"],
-    summary: "công ty",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["회사"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 35,
-        meaning: "công ty",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Công ty, nơi làm việc.",
-      "회사에 다니다 là làm việc tại công ty; 회사에서 일하다 chỉ nơi làm việc.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "công ty",
-        explanation: "Công ty, nơi làm việc.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "회사에서 일합니다.",
-        vietnamese: "Tôi làm việc ở công ty.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아침에 회사에 갑니다.",
-        vietnamese: "Tôi đến công ty vào buổi sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "회사에 다니다",
-        vietnamese: "làm việc tại công ty",
-      },
-      {
-        korean: "회사에 가다",
-        vietnamese: "đến công ty",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "회사에 다니다 là làm việc tại công ty; 회사에서 일하다 chỉ nơi làm việc.",
-      },
-    ],
-    keyTakeaways: [
-      "Công ty, nơi làm việc.",
-      "회사에 다니다 là làm việc tại công ty; 회사에서 일하다 chỉ nơi làm việc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "회사에서 일합니다.",
-      },
-    ],
-    searchKeywords: ["회사", "công ty"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-028",
-    lesson: 5,
-    lessons: [5],
-    order: 28,
-    level: "beginner-1",
-    word: "회의",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cuộc họp"],
-    summary: "cuộc họp",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["회의"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 36,
-        meaning: "cuộc họp",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Cuộc họp để trao đổi công việc hoặc vấn đề chung.",
-      "회의를 하다 là họp; 회의에 참석하다 là tham dự cuộc họp.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cuộc họp",
-        explanation: "Cuộc họp để trao đổi công việc hoặc vấn đề chung.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오전에 회의가 있습니다.",
-        vietnamese: "Buổi sáng có cuộc họp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "회의에 참석합니다.",
-        vietnamese: "Tôi tham dự cuộc họp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "회의를 하다",
-        vietnamese: "họp",
-      },
-      {
-        korean: "회의 시간",
-        vietnamese: "giờ họp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "회의를 하다 là họp; 회의에 참석하다 là tham dự cuộc họp.",
-      },
-    ],
-    keyTakeaways: [
-      "Cuộc họp để trao đổi công việc hoặc vấn đề chung.",
-      "회의를 하다 là họp; 회의에 참석하다 là tham dự cuộc họp.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오전에 회의가 있습니다.",
-      },
-    ],
-    searchKeywords: ["회의", "cuộc họp"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-029",
-    lesson: 5,
-    lessons: [5],
-    order: 29,
-    level: "beginner-1",
-    word: "후",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["sau"],
-    summary: "sau",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["후"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 37,
-        meaning: "sau",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Thời điểm sau một sự việc hay khoảng thời gian.",
-      "Danh từ + 후 viết tách: 수업 후; động từ + -(으)ㄴ 후 là kiến thức mở rộng.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sau",
-        explanation: "Thời điểm sau một sự việc hay khoảng thời gian.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "수업 후에 집에 갑니다.",
-        vietnamese: "Sau buổi học tôi về nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "한 시간 후에 만납니다.",
-        vietnamese: "Tôi gặp sau một giờ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수업 후",
-        vietnamese: "sau buổi học",
-      },
-      {
-        korean: "식사 후",
-        vietnamese: "sau bữa ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Danh từ + 후 viết tách: 수업 후; động từ + -(으)ㄴ 후 là kiến thức mở rộng.",
-      },
-    ],
-    keyTakeaways: [
-      "Thời điểm sau một sự việc hay khoảng thời gian.",
-      "Danh từ + 후 viết tách: 수업 후; động từ + -(으)ㄴ 후 là kiến thức mở rộng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수업 후에 집에 갑니다.",
-      },
-    ],
-    searchKeywords: ["후", "sau"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-030",
-    lesson: 5,
-    lessons: [5],
-    order: 30,
-    level: "beginner-1",
-    word: "네",
-    type: "determiner",
-    typeLabel: "Định từ số",
-    meaning: ["bốn (trước đơn vị)"],
-    summary: "bốn (trước đơn vị)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["네"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 38,
-        meaning: "bốn (trước đơn vị)",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-01-053"],
-    description: [
-      "Dạng định từ số 4, đứng trước đơn vị đếm.",
-      "네 đứng trước đơn vị đếm, dạng số độc lập là 넷. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bốn (trước đơn vị)",
-        explanation: "Dạng định từ số 4, đứng trước đơn vị đếm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 네 명 있습니다.",
-        vietnamese: "Có 4 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 네 권 삽니다.",
-        vietnamese: "Tôi mua 4 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "네 명",
-        vietnamese: "4 người",
-      },
-      {
-        korean: "네 권",
-        vietnamese: "4 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "네 đứng trước đơn vị đếm, dạng số độc lập là 넷. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Dạng định từ số 4, đứng trước đơn vị đếm.",
-      "네 đứng trước đơn vị đếm, dạng số độc lập là 넷. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 네 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["네", "bốn (trước đơn vị)"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "관형사",
-  },
-  {
-    id: "VL-05-031",
-    lesson: 5,
-    lessons: [5],
-    order: 31,
-    level: "beginner-1",
-    word: "넷",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["bốn"],
-    summary: "bốn",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["넷"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 39,
-        meaning: "bốn",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 4 trong hệ số thuần Hàn.",
-      "넷 đổi thành 네 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bốn",
-        explanation: "Biểu thị số 4 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 네 명 있습니다.",
-        vietnamese: "Có 4 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 네 권 삽니다.",
-        vietnamese: "Tôi mua 4 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "네 명",
-        vietnamese: "4 người",
-      },
-      {
-        korean: "네 권",
-        vietnamese: "4 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "넷 đổi thành 네 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 4 trong hệ số thuần Hàn.",
-      "넷 đổi thành 네 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 네 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["넷", "bốn"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "넷 명",
-        correct: "네 명",
-        reason: "Dùng dạng định từ số trước đơn vị đếm thông dụng.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-032",
-    lesson: 5,
-    lessons: [5],
-    order: 32,
-    level: "beginner-1",
-    word: "다섯",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["năm"],
-    summary: "năm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["다섯"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 40,
-        meaning: "năm",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 5 trong hệ số thuần Hàn.",
-      "다섯 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm",
-        explanation: "Biểu thị số 5 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 다섯 명 있습니다.",
-        vietnamese: "Có 5 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 다섯 권 삽니다.",
-        vietnamese: "Tôi mua 5 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "다섯 명",
-        vietnamese: "5 người",
-      },
-      {
-        korean: "다섯 권",
-        vietnamese: "5 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "다섯 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 5 trong hệ số thuần Hàn.",
-      "다섯 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 다섯 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["다섯", "năm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-033",
-    lesson: 5,
-    lessons: [5],
-    order: 33,
-    level: "beginner-1",
-    word: "두",
-    type: "determiner",
-    typeLabel: "Định từ số",
-    meaning: ["hai (trước đơn vị)"],
-    summary: "hai (trước đơn vị)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["두"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 41,
-        meaning: "hai (trước đơn vị)",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Dạng định từ số 2, đứng trước đơn vị đếm.",
-      "두 đứng trước đơn vị đếm, dạng số độc lập là 둘. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hai (trước đơn vị)",
-        explanation: "Dạng định từ số 2, đứng trước đơn vị đếm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 두 명 있습니다.",
-        vietnamese: "Có 2 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 두 권 삽니다.",
-        vietnamese: "Tôi mua 2 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "두 명",
-        vietnamese: "2 người",
-      },
-      {
-        korean: "두 권",
-        vietnamese: "2 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "두 đứng trước đơn vị đếm, dạng số độc lập là 둘. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Dạng định từ số 2, đứng trước đơn vị đếm.",
-      "두 đứng trước đơn vị đếm, dạng số độc lập là 둘. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 두 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["두", "hai (trước đơn vị)"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "관형사",
-  },
-  {
-    id: "VL-05-034",
-    lesson: 5,
-    lessons: [5],
-    order: 34,
-    level: "beginner-1",
-    word: "둘",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["hai"],
-    summary: "hai",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["둘"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 42,
-        meaning: "hai",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 2 trong hệ số thuần Hàn.",
-      "둘 đổi thành 두 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hai",
-        explanation: "Biểu thị số 2 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 두 명 있습니다.",
-        vietnamese: "Có 2 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 두 권 삽니다.",
-        vietnamese: "Tôi mua 2 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "두 명",
-        vietnamese: "2 người",
-      },
-      {
-        korean: "두 권",
-        vietnamese: "2 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "둘 đổi thành 두 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 2 trong hệ số thuần Hàn.",
-      "둘 đổi thành 두 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 두 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["둘", "hai"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "둘 명",
-        correct: "두 명",
-        reason: "Dùng dạng định từ số trước đơn vị đếm thông dụng.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-035",
-    lesson: 5,
-    lessons: [5],
-    order: 35,
-    level: "beginner-1",
-    word: "마흔",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["bốn mươi"],
-    summary: "bốn mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["마흔"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 43,
-        meaning: "bốn mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 40 trong hệ số thuần Hàn.",
-      "마흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bốn mươi",
-        explanation: "Biểu thị số 40 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 마흔 명 있습니다.",
-        vietnamese: "Có 40 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 마흔 권 삽니다.",
-        vietnamese: "Tôi mua 40 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "마흔 명",
-        vietnamese: "40 người",
-      },
-      {
-        korean: "마흔 권",
-        vietnamese: "40 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "마흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 40 trong hệ số thuần Hàn.",
-      "마흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 마흔 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["마흔", "bốn mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-036",
-    lesson: 5,
-    lessons: [5],
-    order: 36,
-    level: "beginner-1",
-    word: "서른",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["ba mươi"],
-    summary: "ba mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["서른"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 44,
-        meaning: "ba mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 30 trong hệ số thuần Hàn.",
-      "서른 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ba mươi",
-        explanation: "Biểu thị số 30 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 서른 명 있습니다.",
-        vietnamese: "Có 30 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 서른 권 삽니다.",
-        vietnamese: "Tôi mua 30 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "서른 명",
-        vietnamese: "30 người",
-      },
-      {
-        korean: "서른 권",
-        vietnamese: "30 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "서른 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 30 trong hệ số thuần Hàn.",
-      "서른 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 서른 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["서른", "ba mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-037",
-    lesson: 5,
-    lessons: [5],
-    order: 37,
-    level: "beginner-1",
-    word: "세",
-    type: "determiner",
-    typeLabel: "Định từ số",
-    meaning: ["ba (trước đơn vị)"],
-    summary: "ba (trước đơn vị)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["세"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 45,
-        meaning: "ba (trước đơn vị)",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-10-063"],
-    description: [
-      "Dạng định từ số 3, đứng trước đơn vị đếm.",
-      "세 đứng trước đơn vị đếm, dạng số độc lập là 셋. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ba (trước đơn vị)",
-        explanation: "Dạng định từ số 3, đứng trước đơn vị đếm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 세 명 있습니다.",
-        vietnamese: "Có 3 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 세 권 삽니다.",
-        vietnamese: "Tôi mua 3 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "세 명",
-        vietnamese: "3 người",
-      },
-      {
-        korean: "세 권",
-        vietnamese: "3 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "세 đứng trước đơn vị đếm, dạng số độc lập là 셋. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Dạng định từ số 3, đứng trước đơn vị đếm.",
-      "세 đứng trước đơn vị đếm, dạng số độc lập là 셋. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 세 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["세", "ba (trước đơn vị)"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "관형사",
-  },
-  {
-    id: "VL-05-038",
-    lesson: 5,
-    lessons: [5],
-    order: 38,
-    level: "beginner-1",
-    word: "셋",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["ba"],
-    summary: "ba",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["셋"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 46,
-        meaning: "ba",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 3 trong hệ số thuần Hàn.",
-      "셋 đổi thành 세 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ba",
-        explanation: "Biểu thị số 3 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 세 명 있습니다.",
-        vietnamese: "Có 3 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 세 권 삽니다.",
-        vietnamese: "Tôi mua 3 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "세 명",
-        vietnamese: "3 người",
-      },
-      {
-        korean: "세 권",
-        vietnamese: "3 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "셋 đổi thành 세 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 3 trong hệ số thuần Hàn.",
-      "셋 đổi thành 세 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 세 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["셋", "ba"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "셋 명",
-        correct: "세 명",
-        reason: "Dùng dạng định từ số trước đơn vị đếm thông dụng.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-039",
-    lesson: 5,
-    lessons: [5],
-    order: 39,
-    level: "beginner-1",
-    word: "쉰",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["năm mươi"],
-    summary: "năm mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["쉰"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 47,
-        meaning: "năm mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 50 trong hệ số thuần Hàn.",
-      "쉰 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "năm mươi",
-        explanation: "Biểu thị số 50 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 쉰 명 있습니다.",
-        vietnamese: "Có 50 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 쉰 권 삽니다.",
-        vietnamese: "Tôi mua 50 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "쉰 명",
-        vietnamese: "50 người",
-      },
-      {
-        korean: "쉰 권",
-        vietnamese: "50 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "쉰 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 50 trong hệ số thuần Hàn.",
-      "쉰 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 쉰 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["쉰", "năm mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-040",
-    lesson: 5,
-    lessons: [5],
-    order: 40,
-    level: "beginner-1",
-    word: "스무",
-    type: "determiner",
-    typeLabel: "Định từ số",
-    meaning: ["hai mươi (trước đơn vị)"],
-    summary: "hai mươi (trước đơn vị)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["스무"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 48,
-        meaning: "hai mươi (trước đơn vị)",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Dạng định từ số 20, đứng trước đơn vị đếm.",
-      "스무 đứng trước đơn vị đếm, dạng số độc lập là 스물. Riêng số 20 dùng 스무 trước đơn vị; số 21 dùng 스물한, không dùng 스무한. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hai mươi (trước đơn vị)",
-        explanation: "Dạng định từ số 20, đứng trước đơn vị đếm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 스무 명 있습니다.",
-        vietnamese: "Có 20 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 스무 권 삽니다.",
-        vietnamese: "Tôi mua 20 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "스무 명",
-        vietnamese: "20 người",
-      },
-      {
-        korean: "스무 권",
-        vietnamese: "20 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "스무 đứng trước đơn vị đếm, dạng số độc lập là 스물. Riêng số 20 dùng 스무 trước đơn vị; số 21 dùng 스물한, không dùng 스무한. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-      {
-        type: "important",
-        title: "Số ghép",
-        content: "21 người: 스물한 명; 20 người: 스무 명.",
-      },
-    ],
-    keyTakeaways: [
-      "Dạng định từ số 20, đứng trước đơn vị đếm.",
-      "스무 đứng trước đơn vị đếm, dạng số độc lập là 스물. Riêng số 20 dùng 스무 trước đơn vị; số 21 dùng 스물한, không dùng 스무한. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 스무 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["스무", "hai mươi (trước đơn vị)"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "관형사",
-  },
-  {
-    id: "VL-05-041",
-    lesson: 5,
-    lessons: [5],
-    order: 41,
-    level: "beginner-1",
-    word: "스물",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["hai mươi"],
-    summary: "hai mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["스물"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 49,
-        meaning: "hai mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 20 trong hệ số thuần Hàn.",
-      "스물 đổi thành 스무 trước đơn vị đếm thông dụng. Riêng số 20 dùng 스무 trước đơn vị; số 21 dùng 스물한, không dùng 스무한. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hai mươi",
-        explanation: "Biểu thị số 20 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 스무 명 있습니다.",
-        vietnamese: "Có 20 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 스무 권 삽니다.",
-        vietnamese: "Tôi mua 20 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "스무 명",
-        vietnamese: "20 người",
-      },
-      {
-        korean: "스무 권",
-        vietnamese: "20 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "스물 đổi thành 스무 trước đơn vị đếm thông dụng. Riêng số 20 dùng 스무 trước đơn vị; số 21 dùng 스물한, không dùng 스무한. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-      {
-        type: "important",
-        title: "Số ghép",
-        content: "21 người: 스물한 명; 20 người: 스무 명.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 20 trong hệ số thuần Hàn.",
-      "스물 đổi thành 스무 trước đơn vị đếm thông dụng. Riêng số 20 dùng 스무 trước đơn vị; số 21 dùng 스물한, không dùng 스무한. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 스무 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["스물", "hai mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "스물 명",
-        correct: "스무 명",
-        reason: "Dùng dạng định từ số trước đơn vị đếm thông dụng.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-042",
-    lesson: 5,
-    lessons: [5],
-    order: 42,
-    level: "beginner-1",
-    word: "아홉",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["chín"],
-    summary: "chín",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아홉"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 50,
-        meaning: "chín",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 9 trong hệ số thuần Hàn.",
-      "아홉 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chín",
-        explanation: "Biểu thị số 9 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 아홉 명 있습니다.",
-        vietnamese: "Có 9 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 아홉 권 삽니다.",
-        vietnamese: "Tôi mua 9 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아홉 명",
-        vietnamese: "9 người",
-      },
-      {
-        korean: "아홉 권",
-        vietnamese: "9 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "아홉 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 9 trong hệ số thuần Hàn.",
-      "아홉 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 아홉 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["아홉", "chín"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-043",
-    lesson: 5,
-    lessons: [5],
-    order: 43,
-    level: "beginner-1",
-    word: "아흔",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["chín mươi"],
-    summary: "chín mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아흔"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 51,
-        meaning: "chín mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 90 trong hệ số thuần Hàn.",
-      "아흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chín mươi",
-        explanation: "Biểu thị số 90 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 아흔 명 있습니다.",
-        vietnamese: "Có 90 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 아흔 권 삽니다.",
-        vietnamese: "Tôi mua 90 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아흔 명",
-        vietnamese: "90 người",
-      },
-      {
-        korean: "아흔 권",
-        vietnamese: "90 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "아흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 90 trong hệ số thuần Hàn.",
-      "아흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 아흔 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["아흔", "chín mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-044",
-    lesson: 5,
-    lessons: [5],
-    order: 44,
-    level: "beginner-1",
-    word: "여덟",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["tám"],
-    summary: "tám",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여덟"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 52,
-        meaning: "tám",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 8 trong hệ số thuần Hàn.",
-      "여덟 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tám",
-        explanation: "Biểu thị số 8 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 여덟 명 있습니다.",
-        vietnamese: "Có 8 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 여덟 권 삽니다.",
-        vietnamese: "Tôi mua 8 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여덟 명",
-        vietnamese: "8 người",
-      },
-      {
-        korean: "여덟 권",
-        vietnamese: "8 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "여덟 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 8 trong hệ số thuần Hàn.",
-      "여덟 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 여덟 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["여덟", "tám"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-045",
-    lesson: 5,
-    lessons: [5],
-    order: 45,
-    level: "beginner-1",
-    word: "여든",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["tám mươi"],
-    summary: "tám mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여든"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 53,
-        meaning: "tám mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 80 trong hệ số thuần Hàn.",
-      "여든 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tám mươi",
-        explanation: "Biểu thị số 80 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 여든 명 있습니다.",
-        vietnamese: "Có 80 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 여든 권 삽니다.",
-        vietnamese: "Tôi mua 80 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여든 명",
-        vietnamese: "80 người",
-      },
-      {
-        korean: "여든 권",
-        vietnamese: "80 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "여든 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 80 trong hệ số thuần Hàn.",
-      "여든 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 여든 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["여든", "tám mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-046",
-    lesson: 5,
-    lessons: [5],
-    order: 46,
-    level: "beginner-1",
-    word: "여섯",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["sáu"],
-    summary: "sáu",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["여섯"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 54,
-        meaning: "sáu",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 6 trong hệ số thuần Hàn.",
-      "여섯 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sáu",
-        explanation: "Biểu thị số 6 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 여섯 명 있습니다.",
-        vietnamese: "Có 6 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 여섯 권 삽니다.",
-        vietnamese: "Tôi mua 6 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여섯 명",
-        vietnamese: "6 người",
-      },
-      {
-        korean: "여섯 권",
-        vietnamese: "6 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "여섯 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 6 trong hệ số thuần Hàn.",
-      "여섯 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 여섯 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["여섯", "sáu"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-047",
-    lesson: 5,
-    lessons: [5],
-    order: 47,
-    level: "beginner-1",
-    word: "열",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["mười"],
-    summary: "mười",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["열"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 55,
-        meaning: "mười",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 10 trong hệ số thuần Hàn.",
-      "열 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mười",
-        explanation: "Biểu thị số 10 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 열 명 있습니다.",
-        vietnamese: "Có 10 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 열 권 삽니다.",
-        vietnamese: "Tôi mua 10 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "열 명",
-        vietnamese: "10 người",
-      },
-      {
-        korean: "열 권",
-        vietnamese: "10 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "열 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 10 trong hệ số thuần Hàn.",
-      "열 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 열 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["열", "mười"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-048",
-    lesson: 5,
-    lessons: [5],
-    order: 48,
-    level: "beginner-1",
-    word: "예순",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["sáu mươi"],
-    summary: "sáu mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["예순"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 56,
-        meaning: "sáu mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 60 trong hệ số thuần Hàn.",
-      "예순 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sáu mươi",
-        explanation: "Biểu thị số 60 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 예순 명 있습니다.",
-        vietnamese: "Có 60 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 예순 권 삽니다.",
-        vietnamese: "Tôi mua 60 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "예순 명",
-        vietnamese: "60 người",
-      },
-      {
-        korean: "예순 권",
-        vietnamese: "60 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "예순 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 60 trong hệ số thuần Hàn.",
-      "예순 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 예순 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["예순", "sáu mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-049",
-    lesson: 5,
-    lessons: [5],
-    order: 49,
-    level: "beginner-1",
-    word: "일곱",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["bảy"],
-    summary: "bảy",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일곱"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 57,
-        meaning: "bảy",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 7 trong hệ số thuần Hàn.",
-      "일곱 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bảy",
-        explanation: "Biểu thị số 7 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 일곱 명 있습니다.",
-        vietnamese: "Có 7 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 일곱 권 삽니다.",
-        vietnamese: "Tôi mua 7 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일곱 명",
-        vietnamese: "7 người",
-      },
-      {
-        korean: "일곱 권",
-        vietnamese: "7 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "일곱 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 7 trong hệ số thuần Hàn.",
-      "일곱 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 일곱 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["일곱", "bảy"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-050",
-    lesson: 5,
-    lessons: [5],
-    order: 50,
-    level: "beginner-1",
-    word: "일흔",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["bảy mươi"],
-    summary: "bảy mươi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일흔"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 58,
-        meaning: "bảy mươi",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 70 trong hệ số thuần Hàn.",
-      "일흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bảy mươi",
-        explanation: "Biểu thị số 70 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 일흔 명 있습니다.",
-        vietnamese: "Có 70 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 일흔 권 삽니다.",
-        vietnamese: "Tôi mua 70 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일흔 명",
-        vietnamese: "70 người",
-      },
-      {
-        korean: "일흔 권",
-        vietnamese: "70 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "일흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 70 trong hệ số thuần Hàn.",
-      "일흔 giữ nguyên khi đứng trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 일흔 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["일흔", "bảy mươi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-051",
-    lesson: 5,
-    lessons: [5],
-    order: 51,
-    level: "beginner-1",
-    word: "하나",
-    type: "numeral",
-    typeLabel: "Số từ",
-    meaning: ["một"],
-    summary: "một",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["하나"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 59,
-        meaning: "một",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Biểu thị số 1 trong hệ số thuần Hàn.",
-      "하나 đổi thành 한 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một",
-        explanation: "Biểu thị số 1 trong hệ số thuần Hàn.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 한 명 있습니다.",
-        vietnamese: "Có 1 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 한 권 삽니다.",
-        vietnamese: "Tôi mua 1 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "한 명",
-        vietnamese: "1 người",
-      },
-      {
-        korean: "한 권",
-        vietnamese: "1 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "하나 đổi thành 한 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Biểu thị số 1 trong hệ số thuần Hàn.",
-      "하나 đổi thành 한 trước đơn vị đếm thông dụng. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 한 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["하나", "một"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "하나 명",
-        correct: "한 명",
-        reason: "Dùng dạng định từ số trước đơn vị đếm thông dụng.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-052",
-    lesson: 5,
-    lessons: [5],
-    order: 52,
-    level: "beginner-1",
-    word: "한",
-    type: "determiner",
-    typeLabel: "Định từ số",
-    meaning: ["một (trước đơn vị)"],
-    summary: "một (trước đơn vị)",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["한"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 60,
-        meaning: "một (trước đơn vị)",
-        type: "Số từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Dạng định từ số 1, đứng trước đơn vị đếm.",
-      "한 đứng trước đơn vị đếm, dạng số độc lập là 하나. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một (trước đơn vị)",
-        explanation: "Dạng định từ số 1, đứng trước đơn vị đếm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학생이 한 명 있습니다.",
-        vietnamese: "Có 1 học sinh.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "책을 한 권 삽니다.",
-        vietnamese: "Tôi mua 1 quyển sách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "한 명",
-        vietnamese: "1 người",
-      },
-      {
-        korean: "한 권",
-        vietnamese: "1 quyển",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "한 đứng trước đơn vị đếm, dạng số độc lập là 하나. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Dạng định từ số 1, đứng trước đơn vị đếm.",
-      "한 đứng trước đơn vị đếm, dạng số độc lập là 하나. Dùng số thuần Hàn cho tuổi và số lượng thông thường; phút và giây dùng số Hán Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학생이 한 명 있습니다.",
-      },
-    ],
-    searchKeywords: ["한", "một (trước đơn vị)"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-    koreanType: "관형사",
-  },
-  {
-    id: "VL-05-053",
-    lesson: 5,
-    lessons: [5],
-    order: 53,
-    level: "beginner-1",
-    word: "분",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["phút"],
-    summary: "phút",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=261&pageIndex=1&qna_seq=323476",
-        scope: "Khoảng trắng trong đơn vị thời gian",
-        verification: "Đối chiếu quy tắc chọn lọc, không phải mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 61,
-        meaning: "phút",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-10-024"],
-    description: [
-      "Đơn vị phút, bằng 60 giây.",
-      "Dùng số Hán Hàn trước 분 chỉ phút; phân biệt 분 kính ngữ chỉ người dùng số thuần Hàn.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "phút",
-        explanation: "Đơn vị phút, bằng 60 giây.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "십 분 기다립니다.",
-        vietnamese: "Tôi đợi 10 phút.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "일곱 시 삼십 분에 출발합니다.",
-        vietnamese: "Tôi khởi hành lúc 7 giờ 30 phút.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오 분",
-        vietnamese: "5 phút",
-      },
-      {
-        korean: "삼십 분",
-        vietnamese: "30 phút",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dùng số Hán Hàn trước 분 chỉ phút; phân biệt 분 kính ngữ chỉ người dùng số thuần Hàn.",
-      },
-    ],
-    keyTakeaways: [
-      "Đơn vị phút, bằng 60 giây.",
-      "Dùng số Hán Hàn trước 분 chỉ phút; phân biệt 분 kính ngữ chỉ người dùng số thuần Hàn.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "십 분 기다립니다.",
-      },
-    ],
-    searchKeywords: ["분", "phút"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "다섯 분 (nghĩa 5 phút)",
-        correct: "오 분",
-        reason: "Phút dùng số Hán Hàn; 다섯 분 có thể chỉ năm người theo kính ngữ.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-054",
-    lesson: 5,
-    lessons: [5],
-    order: 54,
-    level: "beginner-1",
-    word: "초",
-    type: "counter",
-    typeLabel: "Đơn vị đếm",
-    meaning: ["giây"],
-    summary: "giây",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        url: "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=335327&searchCondition=&searchKeyword=",
-        scope: "Nguyên tắc viết tách đơn vị; ngoại lệ giờ đồng hồ",
-        verification: "Đối chiếu quy tắc chọn lọc, không phải mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 63,
-        meaning: "giây",
-        type: "Đơn vị đếm",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Đơn vị giây, một phần sáu mươi phút.",
-      "Dùng số Hán Hàn trước 초; viết tách theo nguyên tắc.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giây",
-        explanation: "Đơn vị giây, một phần sáu mươi phút.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "십 초 기다립니다.",
-        vietnamese: "Tôi đợi 10 giây.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "삼십 초 동안 쉽니다.",
-        vietnamese: "Tôi nghỉ trong 30 giây.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "오 초",
-        vietnamese: "5 giây",
-      },
-      {
-        korean: "일 분 삼십 초",
-        vietnamese: "1 phút 30 giây",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Dùng số Hán Hàn trước 초; viết tách theo nguyên tắc.",
-      },
-    ],
-    keyTakeaways: [
-      "Đơn vị giây, một phần sáu mươi phút.",
-      "Dùng số Hán Hàn trước 초; viết tách theo nguyên tắc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "십 초 기다립니다.",
-      },
-    ],
-    searchKeywords: ["초", "giây"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t", "n"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-055",
-    lesson: 5,
-    lessons: [5, 13],
-    order: 55,
-    level: "beginner-1",
-    word: "끝나다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["kết thúc"],
-    summary: "kết thúc",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["끝나다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 64,
-        meaning: "kết thúc",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 53,
-        meaning: "kết thúc",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ kết thúc.",
-      "N이/가 끝나다; phân biệt 끝내다 là chủ động hoàn tất một việc.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "kết thúc",
-        explanation: "Động từ chỉ kết thúc.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "수업이 끝납니다.",
-        vietnamese: "Buổi học kết thúc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "회의가 끝났습니다.",
-        vietnamese: "Cuộc họp đã kết thúc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수업이 끝나다",
-        vietnamese: "buổi học kết thúc",
-      },
-      {
-        korean: "일이 끝나다",
-        vietnamese: "công việc kết thúc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "N이/가 끝나다; phân biệt 끝내다 là chủ động hoàn tất một việc.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ kết thúc.",
-      "N이/가 끝나다; phân biệt 끝내다 là chủ động hoàn tất một việc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수업이 끝납니다.",
-      },
-    ],
-    searchKeywords: ["끝나다", "kết thúc"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "수업이 끝나다",
-        description: "buổi học kết thúc",
-        example: {
-          korean: "수업이 끝납니다.",
-          vietnamese: "Buổi học kết thúc.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "끝납니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "끝나요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "끝났습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "끝나는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "끝나지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-066",
-        word: "시작하다",
-        meaning: "bắt đầu",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "끝나",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-  },
-  {
-    id: "VL-05-056",
-    lesson: 5,
-    lessons: [5],
-    order: 56,
-    level: "beginner-1",
-    word: "다니다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["thường xuyên đi, lui tới"],
-    summary: "thường xuyên đi, lui tới",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["다니다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 65,
-        meaning: "thường xuyên đi, lui tới",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ thường xuyên đi, lui tới.",
-      "Chỉ việc lui tới thường xuyên; khác 가다 chỉ một lần đi hoặc hướng đi.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thường xuyên đi, lui tới",
-        explanation: "Động từ chỉ thường xuyên đi, lui tới.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학교에 다닙니다.",
-        vietnamese: "Tôi đi học tại trường.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "회사에 다닙니다.",
-        vietnamese: "Tôi làm việc tại công ty.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "학교에 다니다",
-        vietnamese: "đi học",
-      },
-      {
-        korean: "회사에 다니다",
-        vietnamese: "đi làm tại công ty",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỉ việc lui tới thường xuyên; khác 가다 chỉ một lần đi hoặc hướng đi.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ thường xuyên đi, lui tới.",
-      "Chỉ việc lui tới thường xuyên; khác 가다 chỉ một lần đi hoặc hướng đi.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학교에 다닙니다.",
-      },
-    ],
-    searchKeywords: ["다니다", "thường xuyên đi, lui tới"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "학교에 다니다",
-        description: "đi học",
-        example: {
-          korean: "학교에 다닙니다.",
-          vietnamese: "Tôi đi học tại trường.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "다닙니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "다녀요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "다녔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "다니는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "다니지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "다니",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-  },
-  {
-    id: "VL-05-057",
-    lesson: 5,
-    lessons: [5],
-    order: 57,
-    level: "beginner-1",
-    word: "목욕하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["tắm"],
-    summary: "tắm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["목욕하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 66,
-        meaning: "tắm",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ tắm.",
-      "목욕하다 có thể chỉ tắm ngâm hoặc tắm nói chung; 샤워하다 nhấn mạnh tắm vòi sen.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tắm",
-        explanation: "Động từ chỉ tắm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저녁에 목욕합니다.",
-        vietnamese: "Tôi tắm buổi tối.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 목욕합니다.",
-        vietnamese: "Tôi tắm ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "목욕을 하다",
-        vietnamese: "tắm",
-      },
-      {
-        korean: "목욕하고 자다",
-        vietnamese: "tắm rồi ngủ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "목욕하다 có thể chỉ tắm ngâm hoặc tắm nói chung; 샤워하다 nhấn mạnh tắm vòi sen.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ tắm.",
-      "목욕하다 có thể chỉ tắm ngâm hoặc tắm nói chung; 샤워하다 nhấn mạnh tắm vòi sen.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저녁에 목욕합니다.",
-      },
-    ],
-    searchKeywords: ["목욕하다", "tắm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "목욕을 하다",
-        description: "tắm",
-        example: {
-          korean: "저녁에 목욕합니다.",
-          vietnamese: "Tôi tắm buổi tối.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "목욕합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "목욕해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "목욕했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "목욕하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "목욕하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-062",
-        word: "샤워하다",
-        meaning: "tắm vòi sen",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "목욕하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-058",
-    lesson: 5,
-    lessons: [5, 6],
-    order: 58,
-    level: "beginner-1",
-    word: "받다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["nhận"],
-    summary: "nhận",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["받다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 67,
-        meaning: "nhận",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "06 Cuối tuần",
-        row: 44,
-        meaning: "nhận",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/6",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ nhận.", "받다 chia đều, không đổi ㄷ thành ㄹ; khác 듣다."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhận",
-        explanation: "Động từ chỉ nhận.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "편지를 받습니다.",
-        vietnamese: "Tôi nhận thư.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구에게 선물을 받았습니다.",
-        vietnamese: "Tôi đã nhận quà từ bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화를 받다",
-        vietnamese: "nghe điện thoại",
-      },
-      {
-        korean: "선물을 받다",
-        vietnamese: "nhận quà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "받다 chia đều, không đổi ㄷ thành ㄹ; khác 듣다.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ nhận.", "받다 chia đều, không đổi ㄷ thành ㄹ; khác 듣다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "편지를 받습니다.",
-      },
-    ],
-    searchKeywords: ["받다", "nhận"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "전화를 받다",
-        description: "nghe điện thoại",
-        example: {
-          korean: "편지를 받습니다.",
-          vietnamese: "Tôi nhận thư.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "받습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "받아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "받았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "받는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "받지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "발아요",
-        correct: "받아요",
-        reason: "받다 không thuộc bất quy tắc ㄷ.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "받",
-      ending: "다",
-      batchim: true,
-      conjugationType: "regular",
-    },
-  },
-  {
-    id: "VL-05-059",
-    lesson: 5,
-    lessons: [5, 14],
-    order: 59,
-    level: "beginner-1",
-    word: "배우다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["học"],
-    summary: "học",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["배우다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 68,
-        meaning: "học",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 70,
-        meaning: "học",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ học.",
-      "배우다 nhấn mạnh tiếp thu kiến thức/kỹ năng; 공부하다 nhấn mạnh hoạt động học.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "học",
-        explanation: "Động từ chỉ học.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국어를 배웁니다.",
-        vietnamese: "Tôi học tiếng Hàn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "학교에서 영어를 배웁니다.",
-        vietnamese: "Tôi học tiếng Anh ở trường.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "한국어를 배우다",
-        vietnamese: "học tiếng Hàn",
-      },
-      {
-        korean: "수영을 배우다",
-        vietnamese: "học bơi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "배우다 nhấn mạnh tiếp thu kiến thức/kỹ năng; 공부하다 nhấn mạnh hoạt động học.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ học.",
-      "배우다 nhấn mạnh tiếp thu kiến thức/kỹ năng; 공부하다 nhấn mạnh hoạt động học.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국어를 배웁니다.",
-      },
-    ],
-    searchKeywords: ["배우다", "học"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "한국어를 배우다",
-        description: "học tiếng Hàn",
-        example: {
-          korean: "한국어를 배웁니다.",
-          vietnamese: "Tôi học tiếng Hàn.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "배웁니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "배워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "배웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "배우는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "배우지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "배우",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-  },
-  {
-    id: "VL-05-060",
-    lesson: 5,
-    lessons: [5],
-    order: 60,
-    level: "beginner-1",
-    word: "보다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["xem"],
-    summary: "xem",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["보다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 69,
-        meaning: "xem",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-03-032"],
-    description: ["Động từ chỉ xem.", "보아요 rút gọn thành 봐요; 시험을 보다 nghĩa là dự thi."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xem",
-        explanation: "Động từ chỉ xem.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "텔레비전을 봅니다.",
-        vietnamese: "Tôi xem tivi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 영화를 봤습니다.",
-        vietnamese: "Tôi đã xem phim với bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "영화를 보다",
-        vietnamese: "xem phim",
-      },
-      {
-        korean: "텔레비전을 보다",
-        vietnamese: "xem tivi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "보아요 rút gọn thành 봐요; 시험을 보다 nghĩa là dự thi.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ xem.", "보아요 rút gọn thành 봐요; 시험을 보다 nghĩa là dự thi."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "텔레비전을 봅니다.",
-      },
-    ],
-    searchKeywords: ["보다", "xem"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "영화를 보다",
-        description: "xem phim",
-        example: {
-          korean: "텔레비전을 봅니다.",
-          vietnamese: "Tôi xem tivi.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "봅니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "봐요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "봤습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "보는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "보지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "보",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-  },
-  {
-    id: "VL-05-061",
-    lesson: 5,
-    lessons: [5],
-    order: 61,
-    level: "beginner-1",
-    word: "빨래하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["giặt quần áo"],
-    summary: "giặt quần áo",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["빨래하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 70,
-        meaning: "giặt quần áo",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ giặt quần áo.", "빨래하다 viết liền; 빨래를 하다 viết tách sau trợ từ."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giặt quần áo",
-        explanation: "Động từ chỉ giặt quần áo.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "주말에 빨래합니다.",
-        vietnamese: "Tôi giặt đồ vào cuối tuần.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아침에 빨래를 합니다.",
-        vietnamese: "Tôi giặt quần áo buổi sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "빨래를 하다",
-        vietnamese: "giặt đồ",
-      },
-      {
-        korean: "손으로 빨래하다",
-        vietnamese: "giặt bằng tay",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "빨래하다 viết liền; 빨래를 하다 viết tách sau trợ từ.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ giặt quần áo.", "빨래하다 viết liền; 빨래를 하다 viết tách sau trợ từ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 빨래합니다.",
-      },
-    ],
-    searchKeywords: ["빨래하다", "giặt quần áo"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "빨래를 하다",
-        description: "giặt đồ",
-        example: {
-          korean: "주말에 빨래합니다.",
-          vietnamese: "Tôi giặt đồ vào cuối tuần.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "빨래합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "빨래해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "빨래했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "빨래하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "빨래하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "빨래하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-062",
-    lesson: 5,
-    lessons: [5],
-    order: 62,
-    level: "beginner-1",
-    word: "샤워하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["tắm vòi sen"],
-    summary: "tắm vòi sen",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["샤워하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 71,
-        meaning: "tắm vòi sen",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ tắm vòi sen.", "Phân biệt 목욕하다 với 샤워하다; 하다 → 해요."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tắm vòi sen",
-        explanation: "Động từ chỉ tắm vòi sen.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 샤워합니다.",
-        vietnamese: "Tôi tắm vòi sen buổi sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "운동 후에 샤워합니다.",
-        vietnamese: "Tôi tắm sau khi tập thể dục.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "샤워를 하다",
-        vietnamese: "tắm vòi sen",
-      },
-      {
-        korean: "샤워하고 자다",
-        vietnamese: "tắm rồi ngủ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Phân biệt 목욕하다 với 샤워하다; 하다 → 해요.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ tắm vòi sen.", "Phân biệt 목욕하다 với 샤워하다; 하다 → 해요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 샤워합니다.",
-      },
-    ],
-    searchKeywords: ["샤워하다", "tắm vòi sen"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "샤워를 하다",
-        description: "tắm vòi sen",
-        example: {
-          korean: "아침에 샤워합니다.",
-          vietnamese: "Tôi tắm vòi sen buổi sáng.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "샤워합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "샤워해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "샤워했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "샤워하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "샤워하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-057",
-        word: "목욕하다",
-        meaning: "tắm",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "샤워하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-063",
-    lesson: 5,
-    lessons: [5],
-    order: 63,
-    level: "beginner-1",
-    word: "설거지하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["rửa bát"],
-    summary: "rửa bát",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["설거지하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 72,
-        meaning: "rửa bát",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ rửa bát.", "Viết 설거지, không viết 설겆이."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rửa bát",
-        explanation: "Động từ chỉ rửa bát.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저녁에 설거지합니다.",
-        vietnamese: "Tôi rửa bát buổi tối.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밥을 먹고 설거지합니다.",
-        vietnamese: "Tôi ăn cơm rồi rửa bát.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "설거지를 하다",
-        vietnamese: "rửa bát",
-      },
-      {
-        korean: "식사 후에 설거지하다",
-        vietnamese: "rửa bát sau bữa ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Viết 설거지, không viết 설겆이.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ rửa bát.", "Viết 설거지, không viết 설겆이."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저녁에 설거지합니다.",
-      },
-    ],
-    searchKeywords: ["설거지하다", "rửa bát"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "설거지를 하다",
-        description: "rửa bát",
-        example: {
-          korean: "저녁에 설거지합니다.",
-          vietnamese: "Tôi rửa bát buổi tối.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "설거지합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "설거지해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "설거지했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "설거지하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "설거지하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "설겆이하다",
-        correct: "설거지하다",
-        reason: "Chính tả chuẩn là 설거지.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "설거지하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-064",
-    lesson: 5,
-    lessons: [5],
-    order: 64,
-    level: "beginner-1",
-    word: "세수하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["rửa mặt"],
-    summary: "rửa mặt",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["세수하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 73,
-        meaning: "rửa mặt",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ rửa mặt.", "세수하다 chỉ rửa mặt, không phải tắm toàn thân."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rửa mặt",
-        explanation: "Động từ chỉ rửa mặt.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 세수합니다.",
-        vietnamese: "Tôi rửa mặt buổi sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "일어나서 세수합니다.",
-        vietnamese: "Tôi thức dậy rồi rửa mặt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "세수를 하다",
-        vietnamese: "rửa mặt",
-      },
-      {
-        korean: "찬물로 세수하다",
-        vietnamese: "rửa mặt bằng nước lạnh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "세수하다 chỉ rửa mặt, không phải tắm toàn thân.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ rửa mặt.", "세수하다 chỉ rửa mặt, không phải tắm toàn thân."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 세수합니다.",
-      },
-    ],
-    searchKeywords: ["세수하다", "rửa mặt"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "세수를 하다",
-        description: "rửa mặt",
-        example: {
-          korean: "아침에 세수합니다.",
-          vietnamese: "Tôi rửa mặt buổi sáng.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "세수합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "세수해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "세수했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "세수하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "세수하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "세수하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-065",
-    lesson: 5,
-    lessons: [5],
-    order: 65,
-    level: "beginner-1",
-    word: "숙제하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["làm bài tập"],
-    summary: "làm bài tập",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["숙제하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 74,
-        meaning: "làm bài tập",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ làm bài tập.",
-      "숙제하다 và 숙제를 하다 là hai cách diễn đạt; 숙제 chỉ bài tập được giao.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "làm bài tập",
-        explanation: "Động từ chỉ làm bài tập.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집에서 숙제합니다.",
-        vietnamese: "Tôi làm bài tập ở nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "저녁에 숙제를 합니다.",
-        vietnamese: "Tôi làm bài tập buổi tối.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "숙제를 하다",
-        vietnamese: "làm bài tập",
-      },
-      {
-        korean: "숙제를 끝내다",
-        vietnamese: "làm xong bài tập",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "숙제하다 và 숙제를 하다 là hai cách diễn đạt; 숙제 chỉ bài tập được giao.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ làm bài tập.",
-      "숙제하다 và 숙제를 하다 là hai cách diễn đạt; 숙제 chỉ bài tập được giao.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집에서 숙제합니다.",
-      },
-    ],
-    searchKeywords: ["숙제하다", "làm bài tập"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "숙제를 하다",
-        description: "làm bài tập",
-        example: {
-          korean: "집에서 숙제합니다.",
-          vietnamese: "Tôi làm bài tập ở nhà.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "숙제합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "숙제해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "숙제했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "숙제하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "숙제하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "숙제하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-066",
-    lesson: 5,
-    lessons: [5],
-    order: 66,
-    level: "beginner-1",
-    word: "시작하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["bắt đầu"],
-    summary: "bắt đầu",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시작하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 75,
-        meaning: "bắt đầu",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ bắt đầu.",
-      "Có thể dùng với tân ngữ chỉ việc bắt đầu; 수업이 시작되다 diễn đạt buổi học bắt đầu.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bắt đầu",
-        explanation: "Động từ chỉ bắt đầu.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "일을 시작합니다.",
-        vietnamese: "Tôi bắt đầu công việc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "수업을 시작합니다.",
-        vietnamese: "Tôi bắt đầu buổi học.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일을 시작하다",
-        vietnamese: "bắt đầu công việc",
-      },
-      {
-        korean: "공부를 시작하다",
-        vietnamese: "bắt đầu học",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có thể dùng với tân ngữ chỉ việc bắt đầu; 수업이 시작되다 diễn đạt buổi học bắt đầu.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ bắt đầu.",
-      "Có thể dùng với tân ngữ chỉ việc bắt đầu; 수업이 시작되다 diễn đạt buổi học bắt đầu.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "일을 시작합니다.",
-      },
-    ],
-    searchKeywords: ["시작하다", "bắt đầu"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "일을 시작하다",
-        description: "bắt đầu công việc",
-        example: {
-          korean: "일을 시작합니다.",
-          vietnamese: "Tôi bắt đầu công việc.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "시작합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "시작해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "시작했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "시작하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "시작하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-055",
-        word: "끝나다",
-        meaning: "kết thúc",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "시작하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-067",
-    lesson: 5,
-    lessons: [5, 14],
-    order: 67,
-    level: "beginner-1",
-    word: "운전하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["lái xe"],
-    summary: "lái xe",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["운전하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 76,
-        meaning: "lái xe",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 72,
-        meaning: "lái xe",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ lái xe.",
-      "Không nhầm với 타다 là đi/đáp phương tiện, không nhất thiết lái.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lái xe",
-        explanation: "Động từ chỉ lái xe.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아버지가 운전합니다.",
-        vietnamese: "Bố lái xe.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "회사까지 운전합니다.",
-        vietnamese: "Tôi lái xe đến công ty.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "차를 운전하다",
-        vietnamese: "lái ô tô",
-      },
-      {
-        korean: "조심해서 운전하다",
-        vietnamese: "lái xe cẩn thận",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Không nhầm với 타다 là đi/đáp phương tiện, không nhất thiết lái.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ lái xe.",
-      "Không nhầm với 타다 là đi/đáp phương tiện, không nhất thiết lái.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아버지가 운전합니다.",
-      },
-    ],
-    searchKeywords: ["운전하다", "lái xe"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "차를 운전하다",
-        description: "lái ô tô",
-        example: {
-          korean: "아버지가 운전합니다.",
-          vietnamese: "Bố lái xe.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "운전합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "운전해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "운전했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "운전하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "운전하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "운전하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-068",
-    lesson: 5,
-    lessons: [5],
-    order: 68,
-    level: "beginner-1",
-    word: "일어나다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["thức dậy, đứng dậy"],
-    summary: "thức dậy, đứng dậy",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일어나다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 77,
-        meaning: "thức dậy, đứng dậy",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ thức dậy, đứng dậy.",
-      "Hai nghĩa theo ngữ cảnh: thức dậy và đứng dậy; cũng có nghĩa xảy ra với sự kiện.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thức dậy, đứng dậy",
-        explanation: "Động từ chỉ thức dậy, đứng dậy.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침 일곱 시에 일어납니다.",
-        vietnamese: "Tôi thức dậy lúc 7 giờ sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "자리에서 일어납니다.",
-        vietnamese: "Tôi đứng dậy khỏi chỗ ngồi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일찍 일어나다",
-        vietnamese: "dậy sớm",
-      },
-      {
-        korean: "자리에서 일어나다",
-        vietnamese: "đứng dậy khỏi chỗ ngồi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hai nghĩa theo ngữ cảnh: thức dậy và đứng dậy; cũng có nghĩa xảy ra với sự kiện.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ thức dậy, đứng dậy.",
-      "Hai nghĩa theo ngữ cảnh: thức dậy và đứng dậy; cũng có nghĩa xảy ra với sự kiện.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침 일곱 시에 일어납니다.",
-      },
-    ],
-    searchKeywords: ["일어나다", "thức dậy, đứng dậy"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "일찍 일어나다",
-        description: "dậy sớm",
-        example: {
-          korean: "아침 일곱 시에 일어납니다.",
-          vietnamese: "Tôi thức dậy lúc 7 giờ sáng.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "일어납니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "일어나요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "일어났습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "일어나는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "일어나지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "일어나",
-      ending: "다",
-      batchim: false,
-      conjugationType: "regular",
-    },
-  },
-  {
-    id: "VL-05-069",
-    lesson: 5,
-    lessons: [5],
-    order: 69,
-    level: "beginner-1",
-    word: "청소하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["dọn vệ sinh"],
-    summary: "dọn vệ sinh",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["청소하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 80,
-        meaning: "dọn vệ sinh",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ dọn vệ sinh.",
-      "을/를 chỉ nơi/vật được dọn; 에서 chỉ địa điểm hành động.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dọn vệ sinh",
-        explanation: "Động từ chỉ dọn vệ sinh.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "방을 청소합니다.",
-        vietnamese: "Tôi dọn phòng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "주말에 집을 청소합니다.",
-        vietnamese: "Tôi dọn nhà vào cuối tuần.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "방을 청소하다",
-        vietnamese: "dọn phòng",
-      },
-      {
-        korean: "청소를 하다",
-        vietnamese: "dọn vệ sinh",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "을/를 chỉ nơi/vật được dọn; 에서 chỉ địa điểm hành động.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ dọn vệ sinh.",
-      "을/를 chỉ nơi/vật được dọn; 에서 chỉ địa điểm hành động.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "방을 청소합니다.",
-      },
-    ],
-    searchKeywords: ["청소하다", "dọn vệ sinh"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "방을 청소하다",
-        description: "dọn phòng",
-        example: {
-          korean: "방을 청소합니다.",
-          vietnamese: "Tôi dọn phòng.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "청소합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "청소해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "청소했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "청소하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "청소하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "청소하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-070",
-    lesson: 5,
-    lessons: [5],
-    order: 70,
-    level: "beginner-1",
-    word: "출근하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi làm"],
-    summary: "đi làm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["출근하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 81,
-        meaning: "đi làm",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Động từ chỉ đi làm.",
-      "Chỉ đi đến nơi làm việc, đối lập 퇴근하다; không đồng nhất với 일하다.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi làm",
-        explanation: "Động từ chỉ đi làm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침 여덟 시에 출근합니다.",
-        vietnamese: "Tôi đi làm lúc 8 giờ sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "버스로 출근합니다.",
-        vietnamese: "Tôi đi làm bằng xe buýt.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일찍 출근하다",
-        vietnamese: "đi làm sớm",
-      },
-      {
-        korean: "버스로 출근하다",
-        vietnamese: "đi làm bằng xe buýt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỉ đi đến nơi làm việc, đối lập 퇴근하다; không đồng nhất với 일하다.",
-      },
-    ],
-    keyTakeaways: [
-      "Động từ chỉ đi làm.",
-      "Chỉ đi đến nơi làm việc, đối lập 퇴근하다; không đồng nhất với 일하다.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침 여덟 시에 출근합니다.",
-      },
-    ],
-    searchKeywords: ["출근하다", "đi làm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "일찍 출근하다",
-        description: "đi làm sớm",
-        example: {
-          korean: "아침 여덟 시에 출근합니다.",
-          vietnamese: "Tôi đi làm lúc 8 giờ sáng.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "출근합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "출근해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "출근했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "출근하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "출근하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-072",
-        word: "퇴근하다",
-        meaning: "tan làm",
-        relation: "related",
-      },
-      {
-        id: "VL-05-025",
-        word: "출근",
-        meaning: "việc đi làm",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "출근하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-071",
-    lesson: 5,
-    lessons: [5, 12],
-    order: 71,
-    level: "beginner-1",
-    word: "출발하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["khởi hành"],
-    summary: "khởi hành",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["출발하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 82,
-        meaning: "khởi hành",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "12 Điện thoại",
-        row: 49,
-        meaning: "khởi hành",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ khởi hành.", "에서 chỉ điểm xuất phát; đối lập 도착하다."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khởi hành",
-        explanation: "Động từ chỉ khởi hành.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "일곱 시에 출발합니다.",
-        vietnamese: "Tôi khởi hành lúc 7 giờ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 출발합니다.",
-        vietnamese: "Tôi xuất phát từ nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일찍 출발하다",
-        vietnamese: "khởi hành sớm",
-      },
-      {
-        korean: "집에서 출발하다",
-        vietnamese: "xuất phát từ nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "에서 chỉ điểm xuất phát; đối lập 도착하다.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ khởi hành.", "에서 chỉ điểm xuất phát; đối lập 도착하다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "일곱 시에 출발합니다.",
-      },
-    ],
-    searchKeywords: ["출발하다", "khởi hành"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "일찍 출발하다",
-        description: "khởi hành sớm",
-        example: {
-          korean: "일곱 시에 출발합니다.",
-          vietnamese: "Tôi khởi hành lúc 7 giờ.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "출발합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "출발해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "출발했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "출발하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "출발하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "출발하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-072",
-    lesson: 5,
-    lessons: [5],
-    order: 72,
-    level: "beginner-1",
-    word: "퇴근하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["tan làm"],
-    summary: "tan làm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["퇴근하다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 83,
-        meaning: "tan làm",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Động từ chỉ tan làm.", "Chỉ rời nơi làm việc sau giờ làm; đối lập 출근하다."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tan làm",
-        explanation: "Động từ chỉ tan làm.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오후 여섯 시에 퇴근합니다.",
-        vietnamese: "Tôi tan làm lúc 6 giờ chiều.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오늘 일찍 퇴근합니다.",
-        vietnamese: "Hôm nay tôi tan làm sớm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일찍 퇴근하다",
-        vietnamese: "tan làm sớm",
-      },
-      {
-        korean: "퇴근하고 쉬다",
-        vietnamese: "tan làm rồi nghỉ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỉ rời nơi làm việc sau giờ làm; đối lập 출근하다.",
-      },
-    ],
-    keyTakeaways: ["Động từ chỉ tan làm.", "Chỉ rời nơi làm việc sau giờ làm; đối lập 출근하다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오후 여섯 시에 퇴근합니다.",
-      },
-    ],
-    searchKeywords: ["퇴근하다", "tan làm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [
-      {
-        formula: "일찍 퇴근하다",
-        description: "tan làm sớm",
-        example: {
-          korean: "오후 여섯 시에 퇴근합니다.",
-          vietnamese: "Tôi tan làm lúc 6 giờ chiều.",
-        },
-      },
-    ],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "퇴근합니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "퇴근해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "퇴근했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는",
-        result: "퇴근하는",
-      },
-      {
-        type: "Phủ định dài",
-        formula: "-지 않습니다",
-        result: "퇴근하지 않습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-070",
-        word: "출근하다",
-        meaning: "đi làm",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: {
-      stem: "퇴근하",
-      ending: "다",
-      batchim: false,
-      conjugationType: "하다",
-    },
-  },
-  {
-    id: "VL-05-073",
-    lesson: 5,
-    lessons: [5, 12],
-    order: 73,
-    level: "beginner-1",
-    word: "늦게",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["muộn"],
-    summary: "muộn",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["늦게"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 84,
-        meaning: "muộn",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-      {
-        sheet: "12 Điện thoại",
-        row: 54,
-        meaning: "muộn",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Muộn, trễ so với thời điểm dự kiến.",
-      "Là dạng trạng từ của 늦다; 늦게 자다 là đi ngủ muộn, khác 늦잠을 자다.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "muộn",
-        explanation: "Muộn, trễ so với thời điểm dự kiến.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 늦게 일어납니다.",
-        vietnamese: "Hôm nay tôi dậy muộn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "밤에 늦게 잡니다.",
-        vietnamese: "Tôi đi ngủ muộn vào ban đêm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "늦게 자다",
-        vietnamese: "ngủ muộn",
-      },
-      {
-        korean: "늦게 일어나다",
-        vietnamese: "dậy muộn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Là dạng trạng từ của 늦다; 늦게 자다 là đi ngủ muộn, khác 늦잠을 자다.",
-      },
-    ],
-    keyTakeaways: [
-      "Muộn, trễ so với thời điểm dự kiến.",
-      "Là dạng trạng từ của 늦다; 늦게 자다 là đi ngủ muộn, khác 늦잠을 자다.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 늦게 일어납니다.",
-      },
-    ],
-    searchKeywords: ["늦게", "muộn"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-076",
-        word: "일찍",
-        meaning: "sớm",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-074",
-    lesson: 5,
-    lessons: [5],
-    order: 74,
-    level: "beginner-1",
-    word: "매일",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["mỗi ngày"],
-    summary: "mỗi ngày",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["매일"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 85,
-        meaning: "mỗi ngày",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Mỗi ngày, ngày nào cũng vậy.",
-      "Có thể là danh từ hoặc trạng từ; khi bổ nghĩa trực tiếp cho động từ thường không cần 에.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mỗi ngày",
-        explanation: "Mỗi ngày, ngày nào cũng vậy.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "매일 운동합니다.",
-        vietnamese: "Tôi tập thể dục mỗi ngày.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "매일 한국어를 공부합니다.",
-        vietnamese: "Tôi học tiếng Hàn mỗi ngày.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "매일 공부하다",
-        vietnamese: "học mỗi ngày",
-      },
-      {
-        korean: "매일 아침",
-        vietnamese: "mỗi buổi sáng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có thể là danh từ hoặc trạng từ; khi bổ nghĩa trực tiếp cho động từ thường không cần 에.",
-      },
-    ],
-    keyTakeaways: [
-      "Mỗi ngày, ngày nào cũng vậy.",
-      "Có thể là danh từ hoặc trạng từ; khi bổ nghĩa trực tiếp cho động từ thường không cần 에.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "매일 운동합니다.",
-      },
-    ],
-    searchKeywords: ["매일", "mỗi ngày"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-075",
-    lesson: 5,
-    lessons: [5],
-    order: 75,
-    level: "beginner-1",
-    word: "안",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["không"],
-    summary: "không",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        url: "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=6553",
-        scope: "Cách viết 공부 안 하다",
-        verification: "Đối chiếu quy tắc chọn lọc, không phải mục từ riêng",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 86,
-        meaning: "không",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-09-033"],
-    description: [
-      "Trạng từ phủ định ngắn, biểu thị không thực hiện hoặc không có tính chất nào đó.",
-      "Đặt trước vị từ; với 공부하다 thường dùng 공부 안 하다, 공부를 안 하다. Viết 안 tách khỏi vị từ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "không",
-        explanation: "Trạng từ phủ định ngắn, biểu thị không thực hiện hoặc không có tính chất nào đó.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 학교에 안 갑니다.",
-        vietnamese: "Hôm nay tôi không đi học.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "저는 커피를 안 마십니다.",
-        vietnamese: "Tôi không uống cà phê.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "안 가다",
-        vietnamese: "không đi",
-      },
-      {
-        korean: "안 먹다",
-        vietnamese: "không ăn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đặt trước vị từ; với 공부하다 thường dùng 공부 안 하다, 공부를 안 하다. Viết 안 tách khỏi vị từ.",
-      },
-    ],
-    keyTakeaways: [
-      "Trạng từ phủ định ngắn, biểu thị không thực hiện hoặc không có tính chất nào đó.",
-      "Đặt trước vị từ; với 공부하다 thường dùng 공부 안 하다, 공부를 안 하다. Viết 안 tách khỏi vị từ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 학교에 안 갑니다.",
-      },
-    ],
-    searchKeywords: ["안", "không"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [
-      {
-        wrong: "안갑니다.",
-        correct: "안 갑니다.",
-        reason: "안 là trạng từ viết tách.",
-      },
-      {
-        wrong: "공부 안합니다.",
-        correct: "공부 안 합니다.",
-        reason: "Viết tách 안 và 하다 trong cách phủ định này.",
-      },
-    ],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-076",
-    lesson: 5,
-    lessons: [5],
-    order: 76,
-    level: "beginner-1",
-    word: "일찍",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["sớm"],
-    summary: "sớm",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["일찍"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 87,
-        meaning: "sớm",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Sớm hơn thời điểm thông thường hoặc dự kiến.",
-      "Đối lập 늦게; không đồng nhất với 빨리 là nhanh.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sớm",
-        explanation: "Sớm hơn thời điểm thông thường hoặc dự kiến.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 일찍 일어납니다.",
-        vietnamese: "Tôi dậy sớm vào buổi sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오늘 일찍 잡니다.",
-        vietnamese: "Hôm nay tôi đi ngủ sớm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "일찍 자다",
-        vietnamese: "ngủ sớm",
-      },
-      {
-        korean: "일찍 출발하다",
-        vietnamese: "khởi hành sớm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đối lập 늦게; không đồng nhất với 빨리 là nhanh.",
-      },
-    ],
-    keyTakeaways: [
-      "Sớm hơn thời điểm thông thường hoặc dự kiến.",
-      "Đối lập 늦게; không đồng nhất với 빨리 là nhanh.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 일찍 일어납니다.",
-      },
-    ],
-    searchKeywords: ["일찍", "sớm"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [
-      {
-        id: "VL-05-073",
-        word: "늦게",
-        meaning: "muộn",
-        relation: "related",
-      },
-    ],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-077",
-    lesson: 5,
-    lessons: [5],
-    order: 77,
-    level: "beginner-1",
-    word: "늦잠을 자다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["ngủ nướng"],
-    summary: "ngủ nướng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["늦잠을 자다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 88,
-        meaning: "ngủ nướng",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Ngủ đến muộn hơn giờ thường lệ, ngủ nướng.",
-      "늦잠 là danh từ viết liền; không nhầm với 늦게 자다 (đi ngủ muộn).",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ngủ nướng",
-        explanation: "Ngủ đến muộn hơn giờ thường lệ, ngủ nướng.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "주말에 늦잠을 잡니다.",
-        vietnamese: "Cuối tuần tôi ngủ nướng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 늦잠을 잤습니다.",
-        vietnamese: "Hôm qua tôi ngủ nướng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "늦잠을 자다",
-        vietnamese: "ngủ nướng",
-      },
-      {
-        korean: "늦잠을 자지 않다",
-        vietnamese: "không ngủ nướng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "늦잠 là danh từ viết liền; không nhầm với 늦게 자다 (đi ngủ muộn).",
-      },
-    ],
-    keyTakeaways: [
-      "Ngủ đến muộn hơn giờ thường lệ, ngủ nướng.",
-      "늦잠 là danh từ viết liền; không nhầm với 늦게 자다 (đi ngủ muộn).",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "주말에 늦잠을 잡니다.",
-      },
-    ],
-    searchKeywords: ["늦잠을 자다", "ngủ nướng"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "늦잠을 잡니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "늦잠을 자요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "늦잠을 잤습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-078",
-    lesson: 5,
-    lessons: [5],
-    order: 78,
-    level: "beginner-1",
-    word: "손을 씻다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["rửa tay"],
-    summary: "rửa tay",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["손을 씻다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 89,
-        meaning: "rửa tay",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Rửa tay bằng nước hoặc xà phòng.",
-      "손 có 받침 ㄴ nên dùng 을; 씻다 giữ ㅅ khi chia 씻어요.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "rửa tay",
-        explanation: "Rửa tay bằng nước hoặc xà phòng.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "밥을 먹기 전에 손을 씻습니다.",
-        vietnamese: "Tôi rửa tay trước khi ăn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "비누로 손을 씻습니다.",
-        vietnamese: "Tôi rửa tay bằng xà phòng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "손을 씻다",
-        vietnamese: "rửa tay",
-      },
-      {
-        korean: "깨끗이 씻다",
-        vietnamese: "rửa sạch",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "손 có 받침 ㄴ nên dùng 을; 씻다 giữ ㅅ khi chia 씻어요.",
-      },
-    ],
-    keyTakeaways: [
-      "Rửa tay bằng nước hoặc xà phòng.",
-      "손 có 받침 ㄴ nên dùng 을; 씻다 giữ ㅅ khi chia 씻어요.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "밥을 먹기 전에 손을 씻습니다.",
-      },
-    ],
-    searchKeywords: ["손을 씻다", "rửa tay"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "손을 씻습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "손을 씻어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "손을 씻었습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-079",
-    lesson: 5,
-    lessons: [5],
-    order: 79,
-    level: "beginner-1",
-    word: "시험을 보다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["dự thi"],
-    summary: "dự thi",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["시험을 보다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 90,
-        meaning: "dự thi",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Tham gia một kỳ thi, làm bài thi.",
-      "보다 trong cụm này không dịch là nhìn; 시험을 치르다 cũng dùng được.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "dự thi",
-        explanation: "Tham gia một kỳ thi, làm bài thi.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 시험을 봅니다.",
-        vietnamese: "Hôm nay tôi thi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어제 한국어 시험을 봤습니다.",
-        vietnamese: "Hôm qua tôi thi tiếng Hàn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시험을 보다",
-        vietnamese: "dự thi",
-      },
-      {
-        korean: "한국어 시험을 보다",
-        vietnamese: "thi tiếng Hàn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "보다 trong cụm này không dịch là nhìn; 시험을 치르다 cũng dùng được.",
-      },
-    ],
-    keyTakeaways: [
-      "Tham gia một kỳ thi, làm bài thi.",
-      "보다 trong cụm này không dịch là nhìn; 시험을 치르다 cũng dùng được.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 시험을 봅니다.",
-      },
-    ],
-    searchKeywords: ["시험을 보다", "dự thi"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "시험을 봅니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "시험을 봐요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "시험을 봤습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-080",
-    lesson: 5,
-    lessons: [5],
-    order: 80,
-    level: "beginner-1",
-    word: "아침을 먹다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["ăn sáng"],
-    summary: "ăn sáng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["아침을 먹다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 91,
-        meaning: "ăn sáng",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ăn bữa sáng.", "아침 có 받침 ㅁ nên dùng 을; 아침에 먹다 là ăn vào buổi sáng."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ăn sáng",
-        explanation: "Ăn bữa sáng.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "일곱 시에 아침을 먹습니다.",
-        vietnamese: "Tôi ăn sáng lúc 7 giờ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 아침을 먹습니다.",
-        vietnamese: "Tôi ăn sáng ở nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아침을 먹다",
-        vietnamese: "ăn sáng",
-      },
-      {
-        korean: "아침 식사",
-        vietnamese: "bữa sáng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "아침 có 받침 ㅁ nên dùng 을; 아침에 먹다 là ăn vào buổi sáng.",
-      },
-    ],
-    keyTakeaways: ["Ăn bữa sáng.", "아침 có 받침 ㅁ nên dùng 을; 아침에 먹다 là ăn vào buổi sáng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "일곱 시에 아침을 먹습니다.",
-      },
-    ],
-    searchKeywords: ["아침을 먹다", "ăn sáng"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "아침을 먹습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "아침을 먹어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "아침을 먹었습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-081",
-    lesson: 5,
-    lessons: [5],
-    order: 81,
-    level: "beginner-1",
-    word: "이를 닦다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["đánh răng"],
-    summary: "đánh răng",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["이를 닦다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 92,
-        meaning: "đánh răng",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Đánh răng, làm sạch răng.",
-      "이 chỉ răng trong cụm này; không nhầm 이 với trợ từ chủ ngữ.",
-    ],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đánh răng",
-        explanation: "Đánh răng, làm sạch răng.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 이를 닦습니다.",
-        vietnamese: "Tôi đánh răng buổi sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "자기 전에 이를 닦습니다.",
-        vietnamese: "Tôi đánh răng trước khi ngủ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "이를 닦다",
-        vietnamese: "đánh răng",
-      },
-      {
-        korean: "양치질을 하다",
-        vietnamese: "đánh răng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "이 chỉ răng trong cụm này; không nhầm 이 với trợ từ chủ ngữ.",
-      },
-    ],
-    keyTakeaways: [
-      "Đánh răng, làm sạch răng.",
-      "이 chỉ răng trong cụm này; không nhầm 이 với trợ từ chủ ngữ.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 이를 닦습니다.",
-      },
-    ],
-    searchKeywords: ["이를 닦다", "đánh răng"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "이를 닦습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "이를 닦아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "이를 닦았습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-082",
-    lesson: 5,
-    lessons: [5],
-    order: 82,
-    level: "beginner-1",
-    word: "저녁을 먹다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["ăn tối"],
-    summary: "ăn tối",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["저녁을 먹다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 93,
-        meaning: "ăn tối",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ăn bữa tối.", "저녁 có 받침 ㄱ nên dùng 을; 저녁에 chỉ thời điểm."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ăn tối",
-        explanation: "Ăn bữa tối.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "일곱 시에 저녁을 먹습니다.",
-        vietnamese: "Tôi ăn tối lúc 7 giờ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가족과 저녁을 먹습니다.",
-        vietnamese: "Tôi ăn tối cùng gia đình.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "저녁을 먹다",
-        vietnamese: "ăn tối",
-      },
-      {
-        korean: "저녁 식사",
-        vietnamese: "bữa tối",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "저녁 có 받침 ㄱ nên dùng 을; 저녁에 chỉ thời điểm.",
-      },
-    ],
-    keyTakeaways: ["Ăn bữa tối.", "저녁 có 받침 ㄱ nên dùng 을; 저녁에 chỉ thời điểm."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "일곱 시에 저녁을 먹습니다.",
-      },
-    ],
-    searchKeywords: ["저녁을 먹다", "ăn tối"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "저녁을 먹습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "저녁을 먹어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "저녁을 먹었습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
-  {
-    id: "VL-05-083",
-    lesson: 5,
-    lessons: [5],
-    order: 83,
-    level: "beginner-1",
-    word: "점심을 먹다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["ăn trưa"],
-    summary: "ăn trưa",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/",
-        lookup: ["점심을 먹다"],
-        verification: "Địa chỉ tra cứu; chưa kiểm chứng trực tiếp mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "05 Công việc trong ngày",
-        row: 94,
-        meaning: "ăn trưa",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/5",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Biên soạn và rà soát nội dung; đối chiếu danh mục, kiểm tra cấu trúc; nguồn quy tắc chọn lọc",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ăn bữa trưa.", "점심 có 받침 ㅁ nên dùng 을; 점심시간 là giờ ăn trưa."],
-    pronunciationRules: [],
-    etymology: null,
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ăn trưa",
-        explanation: "Ăn bữa trưa.",
-      },
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "열두 시에 점심을 먹습니다.",
-        vietnamese: "Tôi ăn trưa lúc 12 giờ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구와 점심을 먹습니다.",
-        vietnamese: "Tôi ăn trưa cùng bạn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "점심을 먹다",
-        vietnamese: "ăn trưa",
-      },
-      {
-        korean: "점심 식사",
-        vietnamese: "bữa trưa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "점심 có 받침 ㅁ nên dùng 을; 점심시간 là giờ ăn trưa.",
-      },
-    ],
-    keyTakeaways: ["Ăn bữa trưa.", "점심 có 받침 ㅁ nên dùng 을; 점심시간 là giờ ăn trưa."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "열두 시에 점심을 먹습니다.",
-      },
-    ],
-    searchKeywords: ["점심을 먹다", "ăn trưa"],
-    audio: null,
-    practiceRefs: {
-      lesson: 5,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-    tags: ["công việc trong ngày"],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Trang trọng",
-        formula: "-ㅂ/습니다",
-        result: "점심을 먹습니다",
-      },
-      {
-        type: "Lịch sự",
-        formula: "-아/어요",
-        result: "점심을 먹어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "점심을 먹었습니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    commonMistakes: [],
-    grammarRefs: [],
-    grammarProperties: null,
-  },
+    "id": "VL-05-001",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 1,
+    "word": "PC방",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "quán internet"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구와 PC방에 갑니다.",
+        "vietnamese": "Tôi đến quán Internet cùng bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "PC방에서 게임을 합니다.",
+        "vietnamese": "Tôi chơi trò chơi tại quán Internet."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-002",
+    "lesson": 5,
+    "lessons": [
+      5,
+      11
+    ],
+    "order": 2,
+    "word": "겨울",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mùa đông"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "겨울에 눈이 옵니다.",
+        "vietnamese": "Mùa đông có tuyết rơi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "겨울은 춥습니다.",
+        "vietnamese": "Mùa đông lạnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-003",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 3,
+    "word": "고향",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "quê hương"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "고향은 다낭입니다.",
+        "vietnamese": "Quê tôi là Đà Nẵng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "주말에 고향에 갑니다.",
+        "vietnamese": "Cuối tuần tôi về quê."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-004",
+    "lesson": 5,
+    "lessons": [
+      5,
+      10,
+      15
+    ],
+    "order": 4,
+    "word": "공항",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sân bay"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "공항에 갑니다.",
+        "vietnamese": "Tôi đi đến sân bay."
+      },
+      {
+        "id": "EX-02",
+        "korean": "공항에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn ở sân bay."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-005",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 5,
+    "word": "날",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ngày"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘은 좋은 날입니다.",
+        "vietnamese": "Hôm nay là một ngày đẹp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "비가 오는 날에는 집에 있습니다.",
+        "vietnamese": "Vào ngày mưa tôi ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-006",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 6,
+    "word": "남자",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nam giới"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저 남자는 제 친구입니다.",
+        "vietnamese": "Người đàn ông kia là bạn tôi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "남자가 책을 읽습니다.",
+        "vietnamese": "Một người đàn ông đọc sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-007",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 7,
+    "word": "낮",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ban ngày"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "낮에는 일합니다.",
+        "vietnamese": "Ban ngày tôi làm việc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "낮에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn ban ngày."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-009",
+        "word": "밤",
+        "meaning": "ban đêm",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-008",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 8,
+    "word": "노래방",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "quán karaoke"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구와 노래방에 갑니다.",
+        "vietnamese": "Tôi đi karaoke với bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "노래방에서 노래를 부릅니다.",
+        "vietnamese": "Tôi hát ở quán karaoke."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-009",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 9,
+    "word": "밤",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ban đêm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "밤에 공부합니다.",
+        "vietnamese": "Tôi học vào ban đêm."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밤에는 조용합니다.",
+        "vietnamese": "Ban đêm thì yên tĩnh."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-007",
+        "word": "낮",
+        "meaning": "ban ngày",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-010",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 10,
+    "word": "밥",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cơm, bữa ăn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에서 밥을 먹습니다.",
+        "vietnamese": "Tôi ăn cơm ở nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밥을 먹고 학교에 갑니다.",
+        "vietnamese": "Tôi ăn cơm rồi đi học."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-08-027"
+    ]
+  },
+  {
+    "id": "VL-05-011",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 11,
+    "word": "부모님",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bố mẹ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "부모님과 같이 삽니다.",
+        "vietnamese": "Tôi sống cùng bố mẹ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "부모님을 만납니다.",
+        "vietnamese": "Tôi gặp bố mẹ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-10-022"
+    ]
+  },
+  {
+    "id": "VL-05-012",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 12,
+    "word": "새벽",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "rạng sáng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "새벽에 일어납니다.",
+        "vietnamese": "Tôi thức dậy lúc rạng sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "새벽 다섯 시에 출발합니다.",
+        "vietnamese": "Tôi khởi hành lúc 5 giờ sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-013",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 13,
+    "word": "수업",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "buổi học"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "수업이 아홉 시에 시작됩니다.",
+        "vietnamese": "Buổi học bắt đầu lúc 9 giờ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오전에 수업이 있습니다.",
+        "vietnamese": "Buổi sáng tôi có tiết học."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-014",
+    "lesson": 5,
+    "lessons": [
+      5,
+      14
+    ],
+    "order": 14,
+    "word": "수영",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "bơi lội"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "주말에 수영을 합니다.",
+        "vietnamese": "Cuối tuần tôi bơi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "수영을 좋아합니다.",
+        "vietnamese": "Tôi thích bơi lội."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-015",
+    "lesson": 5,
+    "lessons": [
+      5,
+      6,
+      15
+    ],
+    "order": 15,
+    "word": "시간",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thời gian"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "시간이 없습니다.",
+        "vietnamese": "Tôi không có thời gian."
+      },
+      {
+        "id": "EX-02",
+        "korean": "두 시간 공부합니다.",
+        "vietnamese": "Tôi học hai tiếng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-016",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 16,
+    "word": "아침",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "buổi sáng, bữa sáng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 운동합니다.",
+        "vietnamese": "Tôi tập thể dục buổi sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아침을 먹습니다.",
+        "vietnamese": "Tôi ăn sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-08-040"
+    ],
+    "relatedWords": [
+      {
+        "id": "VL-05-023",
+        "word": "점심",
+        "meaning": "buổi trưa, bữa trưa",
+        "relation": "related"
+      },
+      {
+        "id": "VL-05-022",
+        "word": "저녁",
+        "meaning": "buổi tối, bữa tối",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-017",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 17,
+    "word": "여자",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nữ giới"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저 여자는 제 친구입니다.",
+        "vietnamese": "Người phụ nữ kia là bạn tôi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "여자가 버스를 기다립니다.",
+        "vietnamese": "Một người phụ nữ đợi xe buýt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-018",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 18,
+    "word": "오전",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "trước trưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오전 아홉 시에 수업이 있습니다.",
+        "vietnamese": "Tôi có tiết học lúc 9 giờ sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오전에 일합니다.",
+        "vietnamese": "Tôi làm việc buổi sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-019",
+        "word": "오후",
+        "meaning": "sau trưa",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-019",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 19,
+    "word": "오후",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sau trưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오후 두 시에 만납니다.",
+        "vietnamese": "Tôi gặp lúc 2 giờ chiều."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오후 일곱 시에 집에 갑니다.",
+        "vietnamese": "Tôi về nhà lúc 7 giờ tối."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-018",
+        "word": "오전",
+        "meaning": "trước trưa",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-020",
+    "lesson": 5,
+    "lessons": [
+      5,
+      9
+    ],
+    "order": 20,
+    "word": "인터넷",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "Internet"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "인터넷을 사용합니다.",
+        "vietnamese": "Tôi sử dụng Internet."
+      },
+      {
+        "id": "EX-02",
+        "korean": "인터넷에서 정보를 찾습니다.",
+        "vietnamese": "Tôi tìm thông tin trên Internet."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-021",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 21,
+    "word": "일기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhật ký"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "매일 일기를 씁니다.",
+        "vietnamese": "Tôi viết nhật ký mỗi ngày."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밤에 일기를 씁니다.",
+        "vietnamese": "Tôi viết nhật ký vào ban đêm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-022",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 22,
+    "word": "저녁",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "buổi tối, bữa tối"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저녁에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn buổi tối."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 저녁을 먹습니다.",
+        "vietnamese": "Tôi ăn tối ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-08-044"
+    ],
+    "relatedWords": [
+      {
+        "id": "VL-05-016",
+        "word": "아침",
+        "meaning": "buổi sáng, bữa sáng",
+        "relation": "related"
+      },
+      {
+        "id": "VL-05-023",
+        "word": "점심",
+        "meaning": "buổi trưa, bữa trưa",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-023",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 23,
+    "word": "점심",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "buổi trưa, bữa trưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "점심을 먹습니다.",
+        "vietnamese": "Tôi ăn trưa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "점심에 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn vào buổi trưa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-08-045"
+    ],
+    "relatedWords": [
+      {
+        "id": "VL-05-016",
+        "word": "아침",
+        "meaning": "buổi sáng, bữa sáng",
+        "relation": "related"
+      },
+      {
+        "id": "VL-05-022",
+        "word": "저녁",
+        "meaning": "buổi tối, bữa tối",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-024",
+    "lesson": 5,
+    "lessons": [
+      5,
+      9,
+      12
+    ],
+    "order": 24,
+    "word": "집",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nhà"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에 갑니다.",
+        "vietnamese": "Tôi về nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 쉽니다.",
+        "vietnamese": "Tôi nghỉ ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-025",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 25,
+    "word": "출근",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "việc đi làm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "출근 시간이 이릅니다.",
+        "vietnamese": "Giờ đi làm sớm."
+      },
+      {
+        "id": "EX-02",
+        "korean": "출근 전에 아침을 먹습니다.",
+        "vietnamese": "Tôi ăn sáng trước khi đi làm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-026",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 26,
+    "word": "하루",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "một ngày"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "하루에 두 번 운동합니다.",
+        "vietnamese": "Tôi tập thể dục hai lần mỗi ngày."
+      },
+      {
+        "id": "EX-02",
+        "korean": "하루 종일 일합니다.",
+        "vietnamese": "Tôi làm việc cả ngày."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-027",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 27,
+    "word": "회사",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "công ty"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "회사에서 일합니다.",
+        "vietnamese": "Tôi làm việc ở công ty."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아침에 회사에 갑니다.",
+        "vietnamese": "Tôi đến công ty vào buổi sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-028",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 28,
+    "word": "회의",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cuộc họp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오전에 회의가 있습니다.",
+        "vietnamese": "Buổi sáng có cuộc họp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "회의에 참석합니다.",
+        "vietnamese": "Tôi tham dự cuộc họp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-029",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 29,
+    "word": "후",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "sau"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "수업 후에 집에 갑니다.",
+        "vietnamese": "Sau buổi học tôi về nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "한 시간 후에 만납니다.",
+        "vietnamese": "Tôi gặp sau một giờ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-030",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 30,
+    "word": "네",
+    "type": "determiner",
+    "typeLabel": "Định từ số",
+    "meaning": [
+      "bốn (trước đơn vị)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 네 명 있습니다.",
+        "vietnamese": "Có 4 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 네 권 삽니다.",
+        "vietnamese": "Tôi mua 4 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-01-053"
+    ]
+  },
+  {
+    "id": "VL-05-031",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 31,
+    "word": "넷",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "bốn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 네 명 있습니다.",
+        "vietnamese": "Có 4 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 네 권 삽니다.",
+        "vietnamese": "Tôi mua 4 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-032",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 32,
+    "word": "다섯",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "năm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 다섯 명 있습니다.",
+        "vietnamese": "Có 5 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 다섯 권 삽니다.",
+        "vietnamese": "Tôi mua 5 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-033",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 33,
+    "word": "두",
+    "type": "determiner",
+    "typeLabel": "Định từ số",
+    "meaning": [
+      "hai (trước đơn vị)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 두 명 있습니다.",
+        "vietnamese": "Có 2 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 두 권 삽니다.",
+        "vietnamese": "Tôi mua 2 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-034",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 34,
+    "word": "둘",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "hai"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 두 명 있습니다.",
+        "vietnamese": "Có 2 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 두 권 삽니다.",
+        "vietnamese": "Tôi mua 2 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-035",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 35,
+    "word": "마흔",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "bốn mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 마흔 명 있습니다.",
+        "vietnamese": "Có 40 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 마흔 권 삽니다.",
+        "vietnamese": "Tôi mua 40 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-036",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 36,
+    "word": "서른",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "ba mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 서른 명 있습니다.",
+        "vietnamese": "Có 30 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 서른 권 삽니다.",
+        "vietnamese": "Tôi mua 30 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-037",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 37,
+    "word": "세",
+    "type": "determiner",
+    "typeLabel": "Định từ số",
+    "meaning": [
+      "ba (trước đơn vị)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 세 명 있습니다.",
+        "vietnamese": "Có 3 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 세 권 삽니다.",
+        "vietnamese": "Tôi mua 3 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-10-063"
+    ]
+  },
+  {
+    "id": "VL-05-038",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 38,
+    "word": "셋",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "ba"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 세 명 있습니다.",
+        "vietnamese": "Có 3 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 세 권 삽니다.",
+        "vietnamese": "Tôi mua 3 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-039",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 39,
+    "word": "쉰",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "năm mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 쉰 명 있습니다.",
+        "vietnamese": "Có 50 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 쉰 권 삽니다.",
+        "vietnamese": "Tôi mua 50 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-040",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 40,
+    "word": "스무",
+    "type": "determiner",
+    "typeLabel": "Định từ số",
+    "meaning": [
+      "hai mươi (trước đơn vị)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 스무 명 있습니다.",
+        "vietnamese": "Có 20 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 스무 권 삽니다.",
+        "vietnamese": "Tôi mua 20 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-041",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 41,
+    "word": "스물",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "hai mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 스무 명 있습니다.",
+        "vietnamese": "Có 20 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 스무 권 삽니다.",
+        "vietnamese": "Tôi mua 20 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-042",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 42,
+    "word": "아홉",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "chín"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 아홉 명 있습니다.",
+        "vietnamese": "Có 9 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 아홉 권 삽니다.",
+        "vietnamese": "Tôi mua 9 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-043",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 43,
+    "word": "아흔",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "chín mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 아흔 명 있습니다.",
+        "vietnamese": "Có 90 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 아흔 권 삽니다.",
+        "vietnamese": "Tôi mua 90 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-044",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 44,
+    "word": "여덟",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "tám"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 여덟 명 있습니다.",
+        "vietnamese": "Có 8 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 여덟 권 삽니다.",
+        "vietnamese": "Tôi mua 8 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-045",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 45,
+    "word": "여든",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "tám mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 여든 명 있습니다.",
+        "vietnamese": "Có 80 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 여든 권 삽니다.",
+        "vietnamese": "Tôi mua 80 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-046",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 46,
+    "word": "여섯",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "sáu"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 여섯 명 있습니다.",
+        "vietnamese": "Có 6 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 여섯 권 삽니다.",
+        "vietnamese": "Tôi mua 6 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-047",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 47,
+    "word": "열",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "mười"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 열 명 있습니다.",
+        "vietnamese": "Có 10 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 열 권 삽니다.",
+        "vietnamese": "Tôi mua 10 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-048",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 48,
+    "word": "예순",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "sáu mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 예순 명 있습니다.",
+        "vietnamese": "Có 60 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 예순 권 삽니다.",
+        "vietnamese": "Tôi mua 60 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-049",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 49,
+    "word": "일곱",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "bảy"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 일곱 명 있습니다.",
+        "vietnamese": "Có 7 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 일곱 권 삽니다.",
+        "vietnamese": "Tôi mua 7 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-050",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 50,
+    "word": "일흔",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "bảy mươi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 일흔 명 있습니다.",
+        "vietnamese": "Có 70 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 일흔 권 삽니다.",
+        "vietnamese": "Tôi mua 70 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-051",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 51,
+    "word": "하나",
+    "type": "numeral",
+    "typeLabel": "Số từ",
+    "meaning": [
+      "một"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 한 명 있습니다.",
+        "vietnamese": "Có 1 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 한 권 삽니다.",
+        "vietnamese": "Tôi mua 1 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-052",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 52,
+    "word": "한",
+    "type": "determiner",
+    "typeLabel": "Định từ số",
+    "meaning": [
+      "một (trước đơn vị)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학생이 한 명 있습니다.",
+        "vietnamese": "Có 1 học sinh."
+      },
+      {
+        "id": "EX-02",
+        "korean": "책을 한 권 삽니다.",
+        "vietnamese": "Tôi mua 1 quyển sách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-053",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 53,
+    "word": "분",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "phút"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "십 분 기다립니다.",
+        "vietnamese": "Tôi đợi 10 phút."
+      },
+      {
+        "id": "EX-02",
+        "korean": "일곱 시 삼십 분에 출발합니다.",
+        "vietnamese": "Tôi khởi hành lúc 7 giờ 30 phút."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-10-024"
+    ]
+  },
+  {
+    "id": "VL-05-054",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 54,
+    "word": "초",
+    "type": "counter",
+    "typeLabel": "Đơn vị đếm",
+    "meaning": [
+      "giây"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "십 초 기다립니다.",
+        "vietnamese": "Tôi đợi 10 giây."
+      },
+      {
+        "id": "EX-02",
+        "korean": "삼십 초 동안 쉽니다.",
+        "vietnamese": "Tôi nghỉ trong 30 giây."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t",
+        "n"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-055",
+    "lesson": 5,
+    "lessons": [
+      5,
+      13
+    ],
+    "order": 55,
+    "word": "끝나다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "kết thúc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "수업이 끝납니다.",
+        "vietnamese": "Buổi học kết thúc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "회의가 끝났습니다.",
+        "vietnamese": "Cuộc họp đã kết thúc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-066",
+        "word": "시작하다",
+        "meaning": "bắt đầu",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-056",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 56,
+    "word": "다니다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "thường xuyên đi, lui tới"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학교에 다닙니다.",
+        "vietnamese": "Tôi đi học tại trường."
+      },
+      {
+        "id": "EX-02",
+        "korean": "회사에 다닙니다.",
+        "vietnamese": "Tôi làm việc tại công ty."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-057",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 57,
+    "word": "목욕하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "tắm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저녁에 목욕합니다.",
+        "vietnamese": "Tôi tắm buổi tối."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 목욕합니다.",
+        "vietnamese": "Tôi tắm ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-062",
+        "word": "샤워하다",
+        "meaning": "tắm vòi sen",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-058",
+    "lesson": 5,
+    "lessons": [
+      5,
+      6
+    ],
+    "order": 58,
+    "word": "받다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "nhận"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "편지를 받습니다.",
+        "vietnamese": "Tôi nhận thư."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구에게 선물을 받았습니다.",
+        "vietnamese": "Tôi đã nhận quà từ bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-059",
+    "lesson": 5,
+    "lessons": [
+      5,
+      14
+    ],
+    "order": 59,
+    "word": "배우다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "học"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국어를 배웁니다.",
+        "vietnamese": "Tôi học tiếng Hàn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "학교에서 영어를 배웁니다.",
+        "vietnamese": "Tôi học tiếng Anh ở trường."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-060",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 60,
+    "word": "보다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "xem"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "텔레비전을 봅니다.",
+        "vietnamese": "Tôi xem tivi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 영화를 봤습니다.",
+        "vietnamese": "Tôi đã xem phim với bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-03-032"
+    ]
+  },
+  {
+    "id": "VL-05-061",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 61,
+    "word": "빨래하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "giặt quần áo"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "주말에 빨래합니다.",
+        "vietnamese": "Tôi giặt đồ vào cuối tuần."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아침에 빨래를 합니다.",
+        "vietnamese": "Tôi giặt quần áo buổi sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-062",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 62,
+    "word": "샤워하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "tắm vòi sen"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 샤워합니다.",
+        "vietnamese": "Tôi tắm vòi sen buổi sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "운동 후에 샤워합니다.",
+        "vietnamese": "Tôi tắm sau khi tập thể dục."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-057",
+        "word": "목욕하다",
+        "meaning": "tắm",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-063",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 63,
+    "word": "설거지하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "rửa bát"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저녁에 설거지합니다.",
+        "vietnamese": "Tôi rửa bát buổi tối."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밥을 먹고 설거지합니다.",
+        "vietnamese": "Tôi ăn cơm rồi rửa bát."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-064",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 64,
+    "word": "세수하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "rửa mặt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 세수합니다.",
+        "vietnamese": "Tôi rửa mặt buổi sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "일어나서 세수합니다.",
+        "vietnamese": "Tôi thức dậy rồi rửa mặt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-065",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 65,
+    "word": "숙제하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "làm bài tập"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집에서 숙제합니다.",
+        "vietnamese": "Tôi làm bài tập ở nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "저녁에 숙제를 합니다.",
+        "vietnamese": "Tôi làm bài tập buổi tối."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-066",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 66,
+    "word": "시작하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "bắt đầu"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "일을 시작합니다.",
+        "vietnamese": "Tôi bắt đầu công việc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "수업을 시작합니다.",
+        "vietnamese": "Tôi bắt đầu buổi học."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-055",
+        "word": "끝나다",
+        "meaning": "kết thúc",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-067",
+    "lesson": 5,
+    "lessons": [
+      5,
+      14
+    ],
+    "order": 67,
+    "word": "운전하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "lái xe"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아버지가 운전합니다.",
+        "vietnamese": "Bố lái xe."
+      },
+      {
+        "id": "EX-02",
+        "korean": "회사까지 운전합니다.",
+        "vietnamese": "Tôi lái xe đến công ty."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-068",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 68,
+    "word": "일어나다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "thức dậy, đứng dậy"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침 일곱 시에 일어납니다.",
+        "vietnamese": "Tôi thức dậy lúc 7 giờ sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "자리에서 일어납니다.",
+        "vietnamese": "Tôi đứng dậy khỏi chỗ ngồi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-069",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 69,
+    "word": "청소하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "dọn vệ sinh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "방을 청소합니다.",
+        "vietnamese": "Tôi dọn phòng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "주말에 집을 청소합니다.",
+        "vietnamese": "Tôi dọn nhà vào cuối tuần."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-070",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 70,
+    "word": "출근하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi làm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침 여덟 시에 출근합니다.",
+        "vietnamese": "Tôi đi làm lúc 8 giờ sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "버스로 출근합니다.",
+        "vietnamese": "Tôi đi làm bằng xe buýt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-072",
+        "word": "퇴근하다",
+        "meaning": "tan làm",
+        "relation": "related"
+      },
+      {
+        "id": "VL-05-025",
+        "word": "출근",
+        "meaning": "việc đi làm",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-071",
+    "lesson": 5,
+    "lessons": [
+      5,
+      12
+    ],
+    "order": 71,
+    "word": "출발하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "khởi hành"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "일곱 시에 출발합니다.",
+        "vietnamese": "Tôi khởi hành lúc 7 giờ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 출발합니다.",
+        "vietnamese": "Tôi xuất phát từ nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-072",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 72,
+    "word": "퇴근하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "tan làm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오후 여섯 시에 퇴근합니다.",
+        "vietnamese": "Tôi tan làm lúc 6 giờ chiều."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오늘 일찍 퇴근합니다.",
+        "vietnamese": "Hôm nay tôi tan làm sớm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-070",
+        "word": "출근하다",
+        "meaning": "đi làm",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-073",
+    "lesson": 5,
+    "lessons": [
+      5,
+      12
+    ],
+    "order": 73,
+    "word": "늦게",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "muộn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 늦게 일어납니다.",
+        "vietnamese": "Hôm nay tôi dậy muộn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "밤에 늦게 잡니다.",
+        "vietnamese": "Tôi đi ngủ muộn vào ban đêm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-076",
+        "word": "일찍",
+        "meaning": "sớm",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-074",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 74,
+    "word": "매일",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "mỗi ngày"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "매일 운동합니다.",
+        "vietnamese": "Tôi tập thể dục mỗi ngày."
+      },
+      {
+        "id": "EX-02",
+        "korean": "매일 한국어를 공부합니다.",
+        "vietnamese": "Tôi học tiếng Hàn mỗi ngày."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-075",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 75,
+    "word": "안",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "không"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 학교에 안 갑니다.",
+        "vietnamese": "Hôm nay tôi không đi học."
+      },
+      {
+        "id": "EX-02",
+        "korean": "저는 커피를 안 마십니다.",
+        "vietnamese": "Tôi không uống cà phê."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-09-033"
+    ]
+  },
+  {
+    "id": "VL-05-076",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 76,
+    "word": "일찍",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "sớm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 일찍 일어납니다.",
+        "vietnamese": "Tôi dậy sớm vào buổi sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오늘 일찍 잡니다.",
+        "vietnamese": "Hôm nay tôi đi ngủ sớm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "relatedWords": [
+      {
+        "id": "VL-05-073",
+        "word": "늦게",
+        "meaning": "muộn",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "VL-05-077",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 77,
+    "word": "늦잠을 자다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "ngủ nướng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "주말에 늦잠을 잡니다.",
+        "vietnamese": "Cuối tuần tôi ngủ nướng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어제 늦잠을 잤습니다.",
+        "vietnamese": "Hôm qua tôi ngủ nướng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-078",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 78,
+    "word": "손을 씻다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "rửa tay"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "밥을 먹기 전에 손을 씻습니다.",
+        "vietnamese": "Tôi rửa tay trước khi ăn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "비누로 손을 씻습니다.",
+        "vietnamese": "Tôi rửa tay bằng xà phòng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-079",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 79,
+    "word": "시험을 보다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "dự thi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 시험을 봅니다.",
+        "vietnamese": "Hôm nay tôi thi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어제 한국어 시험을 봤습니다.",
+        "vietnamese": "Hôm qua tôi thi tiếng Hàn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-080",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 80,
+    "word": "아침을 먹다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "ăn sáng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "일곱 시에 아침을 먹습니다.",
+        "vietnamese": "Tôi ăn sáng lúc 7 giờ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 아침을 먹습니다.",
+        "vietnamese": "Tôi ăn sáng ở nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-081",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 81,
+    "word": "이를 닦다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "đánh răng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 이를 닦습니다.",
+        "vietnamese": "Tôi đánh răng buổi sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "자기 전에 이를 닦습니다.",
+        "vietnamese": "Tôi đánh răng trước khi ngủ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-082",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 82,
+    "word": "저녁을 먹다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "ăn tối"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "일곱 시에 저녁을 먹습니다.",
+        "vietnamese": "Tôi ăn tối lúc 7 giờ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가족과 저녁을 먹습니다.",
+        "vietnamese": "Tôi ăn tối cùng gia đình."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-05-083",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "order": 83,
+    "word": "점심을 먹다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "ăn trưa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "열두 시에 점심을 먹습니다.",
+        "vietnamese": "Tôi ăn trưa lúc 12 giờ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구와 점심을 먹습니다.",
+        "vietnamese": "Tôi ăn trưa cùng bạn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 5,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  }
 ];

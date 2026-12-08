@@ -556,7 +556,7 @@
         (x) =>
           (!+select.value || lessonNumbers(x).includes(+select.value)) &&
           (!cat.value || categoryOf(kind, x) === cat.value) &&
-          norm(JSON.stringify(x)).includes(term),
+          norm(kind === "vocab" ? x.word : JSON.stringify(x)).includes(term),
       );
       const pages = Math.max(1, Math.ceil(s.rows.length / pageSize));
       s.page = Math.max(0, Math.min(s.page, pages - 1));
@@ -572,17 +572,86 @@
         s.page * pageSize,
         (s.page + 1) * pageSize,
       )) {
+        // FLASHCARD TỪ VỰNG
+        if (kind === "vocab") {
+          const card = el(
+            "article",
+            null,
+            "study-card knowledge-card vocab-card",
+          );
+
+          card.id = `vocab-card-${item.id}`;
+          card.tabIndex = -1;
+
+          // HEADER: Từ tiếng Hàn + Loại từ
+          const head = el("div", null, "vocab-card-head");
+
+          head.append(
+            el("h2", item.word),
+
+            el(
+              "span",
+              item.typeLabel || label(categoryOf(kind, item)),
+              "vocab-type",
+            ),
+          );
+
+          card.append(head);
+
+          // Nghĩa tiếng Việt
+          paragraph(card, arr(item.meaning).join("; "), "card-meaning");
+
+          // Tìm câu ví dụ hợp lệ đầu tiên
+          const ex = arr(item.examples).find(
+            (x) => x && typeof x.korean === "string" && x.korean.trim(),
+          );
+
+          // Khu vực câu ví dụ
+          if (ex) {
+            const box = el("div", null, "card-example");
+
+            box.append(el("div", ex.korean, "card-ko"));
+
+            paragraph(box, ex.vietnamese, "card-vi");
+
+            card.append(box);
+          }
+
+          target.append(card);
+
+          continue;
+        }
+
+        // CARD NGỮ PHÁP - GIỮ NGUYÊN
         const card = link("", url(kind, item.id), "study-card knowledge-card");
         card.onclick = () => {
           s.scroll = window.scrollY;
         };
         card.append(el("h2", item.formula || item.word || item.title));
-        paragraph(card, item.word ? arr(item.meaning).join("; ") : item.title, "card-meaning");
-        const candidates = [...arr(item.examples), ...arr(item.usages).flatMap(x => arr(x?.examples)), ...arr(item.rules).flatMap(x => arr(x?.examples))];
-        const ex = candidates.find(x => x && typeof x === "object" && typeof x.korean === "string" && x.korean.trim()) || candidates.find(x => typeof x === "string" && /[가-힣]/.test(x));
+        paragraph(
+          card,
+          item.word ? arr(item.meaning).join("; ") : item.title,
+          "card-meaning",
+        );
+        const candidates = [
+          ...arr(item.examples),
+          ...arr(item.usages).flatMap((x) => arr(x?.examples)),
+          ...arr(item.rules).flatMap((x) => arr(x?.examples)),
+        ];
+        const ex =
+          candidates.find(
+            (x) =>
+              x &&
+              typeof x === "object" &&
+              typeof x.korean === "string" &&
+              x.korean.trim(),
+          ) ||
+          candidates.find((x) => typeof x === "string" && /[가-힣]/.test(x));
         if (ex) {
           const box = el("div", null, "card-example");
-          box.append(el("div", typeof ex === "string" ? ex : ex.korean, "card-ko"));
+          box.append(
+            el("div", typeof ex === "string" ? ex : ex.korean, "card-ko"),
+          );
           if (ex.vietnamese) paragraph(box, ex.vietnamese, "card-vi");
           card.append(box);
         }
@@ -622,10 +691,34 @@
       s.page++;
       render();
     };
+
+    // Tìm đúng flashcard theo ID
+    if (kind === "vocab") {
+      s.focusItem = (id) => {
+        const index = items.findIndex((x) => x.id === id);
+
+        if (index < 0) return null;
+
+        // Bỏ bộ lọc để đảm bảo tìm thấy từ
+        select.value = "0";
+        search.value = "";
+        cat.value = "";
+
+        // Xác định trang chứa từ
+        s.page = Math.floor(index / pageSize);
+
+        render();
+
+        return document.getElementById(`vocab-card-${id}`);
+      };
+    }
+
     render();
   }
   if (matchMedia("(max-width: 760px)").matches)
-    document.querySelectorAll(".lesson-picker").forEach(x => { x.open = false; });
+    document.querySelectorAll(".lesson-picker").forEach((x) => {
+      x.open = false;
+    });
   setup("vocab");
   setup("grammar");
   let previous = { kind: "", id: "" };
@@ -641,22 +734,55 @@
       if (a.dataset.view === kind) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     }
-    if (state[kind]) {
+    let focusedCard = null;
+
+    // TỪ VỰNG: chỉ sử dụng danh sách flashcard
+    if (kind === "vocab") {
+      $("vocab-list").hidden = false;
+
+      if (id) {
+        focusedCard = state.vocab.focusItem(id);
+
+        const item = registries.vocab?.getById(id);
+
+        if (focusedCard && item) {
+          window.KMStudyProgress?.markViewed?.("vocab", item);
+        }
+      }
+    }
+
+    // NGỮ PHÁP: giữ nguyên trang chi tiết
+    else if (kind === "grammar") {
       const item = id ? registries[kind]?.getById(id) : null;
+
       $(`${kind}-list`).hidden = !!id;
       $(`${kind}-detail`).hidden = !id;
-      if (item) detail(kind, item);
-      else if (id) {
+
+      if (item) {
+        detail(kind, item);
+      } else if (id) {
         const root = $(`${kind}-detail`);
+
         root.replaceChildren(
           link("← Quay lại danh sách", `#${kind}`, "launch"),
+
           el("p", "Không tìm thấy nội dung kiến thức này.", "empty-state"),
         );
       }
     }
     if (kind === "progress-view" && typeof mastery === "function") mastery();
     const restore = state[kind] && !id && previous.kind === kind && previous.id;
-    window.scrollTo(0, restore ? state[kind].scroll : 0);
+    if (focusedCard) {
+      focusedCard.focus({
+        preventScroll: true,
+      });
+
+      focusedCard.scrollIntoView({
+        block: "center",
+      });
+    } else {
+      window.scrollTo(0, restore ? state[kind].scroll : 0);
+    }
     previous = { kind, id };
   }
   window.addEventListener("hashchange", route);

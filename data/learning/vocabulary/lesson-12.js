@@ -1,8477 +1,2369 @@
-// Bài 12 – 전화 (Điện thoại); rà soát vòng đầu
+// Korean Mastery V3 | Compact Vocabulary | Bài 12
+// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
 const VOCABULARY_LESSON_12 = [
   {
-    id: "VL-12-001",
-    lesson: 12,
-    lessons: [12],
-    order: 1,
-    level: "beginner-1",
-    word: "공중",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["công cộng"],
-    summary: "Công chúng, cộng đồng; trong 공중전화 chỉ tính công cộng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 7,
-        meaning: "công cộng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Công chúng, cộng đồng; trong 공중전화 chỉ tính công cộng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "공중전화가 있습니다.",
-        vietnamese: "Có điện thoại công cộng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "공중화장실을 이용합니다.",
-        vietnamese: "Tôi sử dụng nhà vệ sinh công cộng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "공중전화",
-        vietnamese: "điện thoại công cộng",
-      },
-      {
-        korean: "공중화장실",
-        vietnamese: "nhà vệ sinh công cộng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Công chúng, cộng đồng; trong 공중전화 chỉ tính công cộng.",
-      },
-    ],
-    keyTakeaways: ["Công chúng, cộng đồng; trong 공중전화 chỉ tính công cộng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "공중전화가 있습니다. — Có điện thoại công cộng.",
-      },
-    ],
-    searchKeywords: ["공중", "công cộng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "công cộng",
-        explanation: "Công chúng, cộng đồng; trong 공중전화 chỉ tính công cộng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-002",
-    lesson: 12,
-    lessons: [12],
-    order: 2,
-    level: "beginner-1",
-    word: "공중전화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điện thoại công cộng"],
-    summary: "Điện thoại đặt ở nơi công cộng, không phải điện thoại cá nhân.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 8,
-        meaning: "điện thoại công cộng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Điện thoại đặt ở nơi công cộng, không phải điện thoại cá nhân."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "공중전화로 집에 전화합니다.",
-        vietnamese: "Tôi gọi về nhà bằng điện thoại công cộng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "근처에 공중전화가 있습니까?",
-        vietnamese: "Gần đây có điện thoại công cộng không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "공중전화를 이용하다",
-        vietnamese: "sử dụng điện thoại công cộng",
-      },
-      {
-        korean: "공중전화로 전화하다",
-        vietnamese: "gọi bằng điện thoại công cộng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Điện thoại đặt ở nơi công cộng, không phải điện thoại cá nhân.",
-      },
-    ],
-    keyTakeaways: ["Điện thoại đặt ở nơi công cộng, không phải điện thoại cá nhân."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "공중전화로 집에 전화합니다. — Tôi gọi về nhà bằng điện thoại công cộng.",
-      },
-    ],
-    searchKeywords: ["공중전화", "điện thoại công cộng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điện thoại công cộng",
-        explanation: "Điện thoại đặt ở nơi công cộng, không phải điện thoại cá nhân.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-003",
-    lesson: 12,
-    lessons: [12],
-    order: 3,
-    level: "beginner-1",
-    word: "국가 번호",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mã quốc gia"],
-    summary: "Mã điện thoại quốc gia, khác 지역 번호 là mã vùng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 9,
-        meaning: "mã quốc gia",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mã điện thoại quốc gia, khác 지역 번호 là mã vùng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국의 국가 번호는 82입니다.",
-        vietnamese: "Mã quốc gia của Hàn Quốc là 82.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "국가 번호를 먼저 누릅니다.",
-        vietnamese: "Tôi bấm mã quốc gia trước.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국가 번호를 누르다",
-        vietnamese: "bấm mã quốc gia",
-      },
-      {
-        korean: "국가 번호를 확인하다",
-        vietnamese: "kiểm tra mã quốc gia",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mã điện thoại quốc gia, khác 지역 번호 là mã vùng.",
-      },
-    ],
-    keyTakeaways: ["Mã điện thoại quốc gia, khác 지역 번호 là mã vùng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국의 국가 번호는 82입니다. — Mã quốc gia của Hàn Quốc là 82.",
-      },
-    ],
-    searchKeywords: ["국가 번호", "mã quốc gia"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mã quốc gia",
-        explanation: "Mã điện thoại quốc gia, khác 지역 번호 là mã vùng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-004",
-    lesson: 12,
-    lessons: [12],
-    order: 4,
-    level: "beginner-1",
-    word: "국내전화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điện thoại nội địa"],
-    summary: "Cuộc gọi trong phạm vi một quốc gia.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 10,
-        meaning: "điện thoại nội địa",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cuộc gọi trong phạm vi một quốc gia."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "국내전화를 겁니다.",
-        vietnamese: "Tôi thực hiện cuộc gọi nội địa.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "국내전화 요금을 확인합니다.",
-        vietnamese: "Tôi kiểm tra cước gọi nội địa.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국내전화를 걸다",
-        vietnamese: "gọi nội địa",
-      },
-      {
-        korean: "국내전화 요금",
-        vietnamese: "cước gọi nội địa",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cuộc gọi trong phạm vi một quốc gia.",
-      },
-    ],
-    keyTakeaways: ["Cuộc gọi trong phạm vi một quốc gia."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "국내전화를 겁니다. — Tôi thực hiện cuộc gọi nội địa.",
-      },
-    ],
-    searchKeywords: ["국내전화", "điện thoại nội địa"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điện thoại nội địa",
-        explanation: "Cuộc gọi trong phạm vi một quốc gia.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-005",
-    lesson: 12,
-    lessons: [12],
-    order: 5,
-    level: "beginner-1",
-    word: "국제전화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điện thoại quốc tế"],
-    summary: "Cuộc gọi giữa các quốc gia; thường đi với 걸다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 11,
-        meaning: "điện thoại quốc tế",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cuộc gọi giữa các quốc gia; thường đi với 걸다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "국제전화로 부모님께 연락합니다.",
-        vietnamese: "Tôi liên lạc với bố mẹ bằng cuộc gọi quốc tế.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "국제전화 요금이 얼마입니까?",
-        vietnamese: "Cước gọi quốc tế là bao nhiêu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국제전화를 걸다",
-        vietnamese: "gọi quốc tế",
-      },
-      {
-        korean: "국제전화 요금",
-        vietnamese: "cước gọi quốc tế",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cuộc gọi giữa các quốc gia; thường đi với 걸다.",
-      },
-    ],
-    keyTakeaways: ["Cuộc gọi giữa các quốc gia; thường đi với 걸다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "국제전화로 부모님께 연락합니다. — Tôi liên lạc với bố mẹ bằng cuộc gọi quốc tế.",
-      },
-    ],
-    searchKeywords: ["국제전화", "điện thoại quốc tế"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điện thoại quốc tế",
-        explanation: "Cuộc gọi giữa các quốc gia; thường đi với 걸다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-006",
-    lesson: 12,
-    lessons: [12],
-    order: 6,
-    level: "beginner-1",
-    word: "근처",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["khu vực gần, vùng lân cận"],
-    summary: "Danh từ chỉ khu vực gần một địa điểm; dùng N 근처에.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 12,
-        meaning: "gần",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-10-010"],
-    description: ["Danh từ chỉ khu vực gần một địa điểm; dùng N 근처에."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "학교 근처에 은행이 있습니다.",
-        vietnamese: "Gần trường có ngân hàng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집 근처에서 친구를 만납니다.",
-        vietnamese: "Tôi gặp bạn gần nhà.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "학교 근처",
-        vietnamese: "gần trường",
-      },
-      {
-        korean: "근처에 있다",
-        vietnamese: "ở gần đây",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Danh từ chỉ khu vực gần một địa điểm; dùng N 근처에.",
-      },
-    ],
-    keyTakeaways: ["Danh từ chỉ khu vực gần một địa điểm; dùng N 근처에."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "학교 근처에 은행이 있습니다. — Gần trường có ngân hàng.",
-      },
-    ],
-    searchKeywords: ["근처", "khu vực gần, vùng lân cận"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "khu vực gần, vùng lân cận",
-        explanation: "Danh từ chỉ khu vực gần một địa điểm; dùng N 근처에.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-007",
-    lesson: 12,
-    lessons: [12],
-    order: 7,
-    level: "beginner-1",
-    word: "답장",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lời hồi đáp"],
-    summary: "Lời hồi đáp bằng thư hoặc tin nhắn; khác 대답 là câu trả lời nói chung.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 13,
-        meaning: "lời hồi đáp",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-11-010"],
-    description: ["Lời hồi đáp bằng thư hoặc tin nhắn; khác 대답 là câu trả lời nói chung."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 답장을 보냅니다.",
-        vietnamese: "Tôi gửi hồi đáp cho bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아직 답장을 받지 못했습니다.",
-        vietnamese: "Tôi vẫn chưa nhận được hồi đáp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "답장을 보내다",
-        vietnamese: "gửi hồi đáp",
-      },
-      {
-        korean: "답장을 받다",
-        vietnamese: "nhận hồi đáp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời hồi đáp bằng thư hoặc tin nhắn; khác 대답 là câu trả lời nói chung.",
-      },
-    ],
-    keyTakeaways: ["Lời hồi đáp bằng thư hoặc tin nhắn; khác 대답 là câu trả lời nói chung."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 답장을 보냅니다. — Tôi gửi hồi đáp cho bạn.",
-      },
-    ],
-    searchKeywords: ["답장", "lời hồi đáp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lời hồi đáp",
-        explanation: "Lời hồi đáp bằng thư hoặc tin nhắn; khác 대답 là câu trả lời nói chung.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-008",
-    lesson: 12,
-    lessons: [12],
-    order: 8,
-    level: "beginner-1",
-    word: "대사관",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["đại sứ quán"],
-    summary: "Cơ quan đại diện ngoại giao; dùng N 대사관.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 14,
-        meaning: "đại sứ quán",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cơ quan đại diện ngoại giao; dùng N 대사관."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "대사관에 전화합니다.",
-        vietnamese: "Tôi gọi điện cho đại sứ quán.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "대사관이 어디에 있습니까?",
-        vietnamese: "Đại sứ quán ở đâu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "대사관에 연락하다",
-        vietnamese: "liên lạc với đại sứ quán",
-      },
-      {
-        korean: "대사관에 가다",
-        vietnamese: "đến đại sứ quán",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cơ quan đại diện ngoại giao; dùng N 대사관.",
-      },
-    ],
-    keyTakeaways: ["Cơ quan đại diện ngoại giao; dùng N 대사관."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "대사관에 전화합니다. — Tôi gọi điện cho đại sứ quán.",
-      },
-    ],
-    searchKeywords: ["대사관", "đại sứ quán"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đại sứ quán",
-        explanation: "Cơ quan đại diện ngoại giao; dùng N 대사관.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-009",
-    lesson: 12,
-    lessons: [12],
-    order: 9,
-    level: "beginner-1",
-    word: "메모",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["ghi chú, lời nhắn"],
-    summary: "Ghi chú ngắn hoặc lời nhắn; 메모를 남기다 là để lại lời nhắn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 15,
-        meaning: "ghi chú, lời nhắn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ghi chú ngắn hoặc lời nhắn; 메모를 남기다 là để lại lời nhắn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "메모를 남깁니다.",
-        vietnamese: "Tôi để lại lời nhắn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화번호를 메모에 적습니다.",
-        vietnamese: "Tôi ghi số điện thoại vào ghi chú.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "메모를 남기다",
-        vietnamese: "để lại lời nhắn",
-      },
-      {
-        korean: "메모를 전하다",
-        vietnamese: "chuyển lời nhắn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ghi chú ngắn hoặc lời nhắn; 메모를 남기다 là để lại lời nhắn.",
-      },
-    ],
-    keyTakeaways: ["Ghi chú ngắn hoặc lời nhắn; 메모를 남기다 là để lại lời nhắn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "메모를 남깁니다. — Tôi để lại lời nhắn.",
-      },
-    ],
-    searchKeywords: ["메모", "ghi chú, lời nhắn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ghi chú, lời nhắn",
-        explanation: "Ghi chú ngắn hoặc lời nhắn; 메모를 남기다 là để lại lời nhắn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-010",
-    lesson: 12,
-    lessons: [12],
-    order: 10,
-    level: "beginner-1",
-    word: "문자 메시지",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["tin nhắn"],
-    summary: "Tin nhắn văn bản; thường gọi ngắn là 문자 trong hội thoại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 16,
-        meaning: "tin nhắn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Tin nhắn văn bản; thường gọi ngắn là 문자 trong hội thoại."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 문자 메시지를 보냅니다.",
-        vietnamese: "Tôi gửi tin nhắn cho bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "문자 메시지를 읽습니다.",
-        vietnamese: "Tôi đọc tin nhắn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "문자 메시지를 보내다",
-        vietnamese: "gửi tin nhắn",
-      },
-      {
-        korean: "문자 메시지를 받다",
-        vietnamese: "nhận tin nhắn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Tin nhắn văn bản; thường gọi ngắn là 문자 trong hội thoại.",
-      },
-    ],
-    keyTakeaways: ["Tin nhắn văn bản; thường gọi ngắn là 문자 trong hội thoại."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 문자 메시지를 보냅니다. — Tôi gửi tin nhắn cho bạn.",
-      },
-    ],
-    searchKeywords: ["문자 메시지", "tin nhắn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tin nhắn",
-        explanation: "Tin nhắn văn bản; thường gọi ngắn là 문자 trong hội thoại.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-011",
-    lesson: 12,
-    lessons: [12],
-    order: 11,
-    level: "beginner-1",
-    word: "사장님",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["giám đốc"],
-    summary: "Cách gọi kính trọng chủ doanh nghiệp hoặc người đứng đầu công ty; không đồng nhất với mọi chức danh giám đốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 17,
-        meaning: "giám đốc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Cách gọi kính trọng chủ doanh nghiệp hoặc người đứng đầu công ty; không đồng nhất với mọi chức danh giám đốc.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "사장님께서 외출하셨습니다.",
-        vietnamese: "Giám đốc đã ra ngoài.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "사장님께 말씀드립니다.",
-        vietnamese: "Tôi trình bày với giám đốc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "사장님께 전화하다",
-        vietnamese: "gọi cho giám đốc",
-      },
-      {
-        korean: "사장님을 뵙다",
-        vietnamese: "gặp giám đốc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cách gọi kính trọng chủ doanh nghiệp hoặc người đứng đầu công ty; không đồng nhất với mọi chức danh giám đốc.",
-      },
-    ],
-    keyTakeaways: [
-      "Cách gọi kính trọng chủ doanh nghiệp hoặc người đứng đầu công ty; không đồng nhất với mọi chức danh giám đốc.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "사장님께서 외출하셨습니다. — Giám đốc đã ra ngoài.",
-      },
-    ],
-    searchKeywords: ["사장님", "giám đốc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "giám đốc",
-        explanation: "Cách gọi kính trọng chủ doanh nghiệp hoặc người đứng đầu công ty; không đồng nhất với mọi chức danh giám đốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-012",
-    lesson: 12,
-    lessons: [12],
-    order: 12,
-    level: "beginner-1",
-    word: "소리",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["âm thanh"],
-    summary: "Âm thanh, tiếng động hoặc tiếng nói; 소리가 나다 là phát ra tiếng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 18,
-        meaning: "âm thanh",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Âm thanh, tiếng động hoặc tiếng nói; 소리가 나다 là phát ra tiếng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "전화기에서 소리가 납니다.",
-        vietnamese: "Điện thoại phát ra tiếng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "소리가 너무 큽니다.",
-        vietnamese: "Âm thanh quá lớn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "큰 소리",
-        vietnamese: "tiếng lớn",
-      },
-      {
-        korean: "소리가 나다",
-        vietnamese: "phát ra tiếng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Âm thanh, tiếng động hoặc tiếng nói; 소리가 나다 là phát ra tiếng.",
-      },
-    ],
-    keyTakeaways: ["Âm thanh, tiếng động hoặc tiếng nói; 소리가 나다 là phát ra tiếng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화기에서 소리가 납니다. — Điện thoại phát ra tiếng.",
-      },
-    ],
-    searchKeywords: ["소리", "âm thanh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "âm thanh",
-        explanation: "Âm thanh, tiếng động hoặc tiếng nói; 소리가 나다 là phát ra tiếng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-013",
-    lesson: 12,
-    lessons: [12],
-    order: 13,
-    level: "beginner-1",
-    word: "수신자 부담",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["người nhận chịu phí"],
-    summary: "Hình thức người nhận chịu chi phí, thường trong cụm 수신자 부담 전화.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 19,
-        meaning: "người nhận chịu phí",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hình thức người nhận chịu chi phí, thường trong cụm 수신자 부담 전화."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "수신자 부담 전화를 겁니다.",
-        vietnamese: "Tôi thực hiện cuộc gọi do người nhận trả phí.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "수신자 부담 전화입니까?",
-        vietnamese: "Đây là cuộc gọi người nhận trả phí phải không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "수신자 부담 전화",
-        vietnamese: "cuộc gọi người nhận trả phí",
-      },
-      {
-        korean: "수신자 부담 서비스",
-        vietnamese: "dịch vụ người nhận trả phí",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hình thức người nhận chịu chi phí, thường trong cụm 수신자 부담 전화.",
-      },
-    ],
-    keyTakeaways: ["Hình thức người nhận chịu chi phí, thường trong cụm 수신자 부담 전화."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "수신자 부담 전화를 겁니다. — Tôi thực hiện cuộc gọi do người nhận trả phí.",
-      },
-    ],
-    searchKeywords: ["수신자 부담", "người nhận chịu phí"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "người nhận chịu phí",
-        explanation: "Hình thức người nhận chịu chi phí, thường trong cụm 수신자 부담 전화.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-014",
-    lesson: 12,
-    lessons: [12],
-    order: 14,
-    level: "beginner-1",
-    word: "알람",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["báo thức"],
-    summary: "Chuông báo hoặc thông báo nhắc giờ; không nhất thiết là đồng hồ báo thức.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 20,
-        meaning: "báo thức",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chuông báo hoặc thông báo nhắc giờ; không nhất thiết là đồng hồ báo thức."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "일곱 시에 알람을 맞춥니다.",
-        vietnamese: "Tôi đặt báo thức lúc 7 giờ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아침에 알람이 울립니다.",
-        vietnamese: "Chuông báo thức reo vào buổi sáng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "알람을 맞추다",
-        vietnamese: "đặt báo thức",
-      },
-      {
-        korean: "알람이 울리다",
-        vietnamese: "chuông báo reo",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chuông báo hoặc thông báo nhắc giờ; không nhất thiết là đồng hồ báo thức.",
-      },
-    ],
-    keyTakeaways: ["Chuông báo hoặc thông báo nhắc giờ; không nhất thiết là đồng hồ báo thức."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "일곱 시에 알람을 맞춥니다. — Tôi đặt báo thức lúc 7 giờ.",
-      },
-    ],
-    searchKeywords: ["알람", "báo thức"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "báo thức",
-        explanation: "Chuông báo hoặc thông báo nhắc giờ; không nhất thiết là đồng hồ báo thức.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-015",
-    lesson: 12,
-    lessons: [12],
-    order: 15,
-    level: "beginner-1",
-    word: "약속",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cuộc hẹn"],
-    summary: "Cuộc hẹn hoặc lời hứa; 약속을 지키다 là giữ lời hứa hoặc đúng hẹn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 21,
-        meaning: "cuộc hẹn",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-06-020"],
-    description: ["Cuộc hẹn hoặc lời hứa; 약속을 지키다 là giữ lời hứa hoặc đúng hẹn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "오늘 친구와 약속이 있습니다.",
-        vietnamese: "Hôm nay tôi có hẹn với bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "약속 시간을 정합니다.",
-        vietnamese: "Tôi quyết định giờ hẹn.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "약속을 지키다",
-        vietnamese: "giữ lời hứa, đúng hẹn",
-      },
-      {
-        korean: "약속 시간",
-        vietnamese: "giờ hẹn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cuộc hẹn hoặc lời hứa; 약속을 지키다 là giữ lời hứa hoặc đúng hẹn.",
-      },
-    ],
-    keyTakeaways: ["Cuộc hẹn hoặc lời hứa; 약속을 지키다 là giữ lời hứa hoặc đúng hẹn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "오늘 친구와 약속이 있습니다. — Hôm nay tôi có hẹn với bạn.",
-      },
-    ],
-    searchKeywords: ["약속", "cuộc hẹn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cuộc hẹn",
-        explanation: "Cuộc hẹn hoặc lời hứa; 약속을 지키다 là giữ lời hứa hoặc đúng hẹn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-016",
-    lesson: 12,
-    lessons: [12],
-    order: 16,
-    level: "beginner-1",
-    word: "역사",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lịch sử"],
-    summary: "Lịch sử; trong nghĩa bài học dùng 歷史, không nhầm với từ đồng âm chỉ nhà ga.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 22,
-        meaning: "lịch sử",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lịch sử; trong nghĩa bài học dùng 歷史, không nhầm với từ đồng âm chỉ nhà ga."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "한국 역사를 공부합니다.",
-        vietnamese: "Tôi học lịch sử Hàn Quốc.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "역사에 관심이 있습니다.",
-        vietnamese: "Tôi quan tâm đến lịch sử.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "한국 역사",
-        vietnamese: "lịch sử Hàn Quốc",
-      },
-      {
-        korean: "역사를 배우다",
-        vietnamese: "học lịch sử",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lịch sử; trong nghĩa bài học dùng 歷史, không nhầm với từ đồng âm chỉ nhà ga.",
-      },
-    ],
-    keyTakeaways: ["Lịch sử; trong nghĩa bài học dùng 歷史, không nhầm với từ đồng âm chỉ nhà ga."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "한국 역사를 공부합니다. — Tôi học lịch sử Hàn Quốc.",
-      },
-    ],
-    searchKeywords: ["역사", "lịch sử"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lịch sử",
-        explanation: "Lịch sử; trong nghĩa bài học dùng 歷史, không nhầm với từ đồng âm chỉ nhà ga.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-017",
-    lesson: 12,
-    lessons: [12],
-    order: 17,
-    level: "beginner-1",
-    word: "연락",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["liên lạc"],
-    summary: "Sự liên lạc; 연락이 오다 là có người liên lạc đến.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 23,
-        meaning: "liên lạc",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sự liên lạc; 연락이 오다 là có người liên lạc đến."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 연락이 왔습니다.",
-        vietnamese: "Bạn đã liên lạc với tôi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "연락을 기다립니다.",
-        vietnamese: "Tôi chờ tin liên lạc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "연락을 받다",
-        vietnamese: "nhận tin liên lạc",
-      },
-      {
-        korean: "연락을 하다",
-        vietnamese: "liên lạc",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sự liên lạc; 연락이 오다 là có người liên lạc đến.",
-      },
-    ],
-    keyTakeaways: ["Sự liên lạc; 연락이 오다 là có người liên lạc đến."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 연락이 왔습니다. — Bạn đã liên lạc với tôi.",
-      },
-    ],
-    searchKeywords: ["연락", "liên lạc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "liên lạc",
-        explanation: "Sự liên lạc; 연락이 오다 là có người liên lạc đến.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-018",
-    lesson: 12,
-    lessons: [12],
-    order: 18,
-    level: "beginner-1",
-    word: "외국",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["nước ngoài"],
-    summary: "Nước ngoài, xét từ quốc gia làm mốc.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 24,
-        meaning: "nước ngoài",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nước ngoài, xét từ quốc gia làm mốc."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "외국에 친구가 있습니다.",
-        vietnamese: "Tôi có bạn ở nước ngoài.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "외국에서 전화가 왔습니다.",
-        vietnamese: "Có cuộc gọi từ nước ngoài.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "외국에 가다",
-        vietnamese: "đi nước ngoài",
-      },
-      {
-        korean: "외국 생활",
-        vietnamese: "cuộc sống ở nước ngoài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nước ngoài, xét từ quốc gia làm mốc.",
-      },
-    ],
-    keyTakeaways: ["Nước ngoài, xét từ quốc gia làm mốc."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "외국에 친구가 있습니다. — Tôi có bạn ở nước ngoài.",
-      },
-    ],
-    searchKeywords: ["외국", "nước ngoài"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nước ngoài",
-        explanation: "Nước ngoài, xét từ quốc gia làm mốc.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-019",
-    lesson: 12,
-    lessons: [12],
-    order: 19,
-    level: "beginner-1",
-    word: "인터넷 전화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điện thoại Internet"],
-    summary: "Điện thoại hoặc dịch vụ gọi qua Internet.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 25,
-        meaning: "điện thoại Internet",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Điện thoại hoặc dịch vụ gọi qua Internet."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "인터넷 전화로 통화합니다.",
-        vietnamese: "Tôi gọi qua điện thoại Internet.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "인터넷 전화를 이용합니다.",
-        vietnamese: "Tôi sử dụng dịch vụ điện thoại Internet.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "인터넷 전화를 이용하다",
-        vietnamese: "sử dụng điện thoại Internet",
-      },
-      {
-        korean: "인터넷 전화 서비스",
-        vietnamese: "dịch vụ điện thoại Internet",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Điện thoại hoặc dịch vụ gọi qua Internet.",
-      },
-    ],
-    keyTakeaways: ["Điện thoại hoặc dịch vụ gọi qua Internet."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "인터넷 전화로 통화합니다. — Tôi gọi qua điện thoại Internet.",
-      },
-    ],
-    searchKeywords: ["인터넷 전화", "điện thoại Internet"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điện thoại Internet",
-        explanation: "Điện thoại hoặc dịch vụ gọi qua Internet.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-020",
-    lesson: 12,
-    lessons: [12],
-    order: 20,
-    level: "beginner-1",
-    word: "전화기",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["máy điện thoại"],
-    summary: "Thiết bị điện thoại; 전화 còn chỉ cuộc gọi.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 27,
-        meaning: "máy điện thoại",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thiết bị điện thoại; 전화 còn chỉ cuộc gọi."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "전화기가 책상 위에 있습니다.",
-        vietnamese: "Điện thoại ở trên bàn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화기에서 소리가 납니다.",
-        vietnamese: "Có tiếng phát ra từ điện thoại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화기를 사용하다",
-        vietnamese: "sử dụng máy điện thoại",
-      },
-      {
-        korean: "전화기를 고치다",
-        vietnamese: "sửa điện thoại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thiết bị điện thoại; 전화 còn chỉ cuộc gọi.",
-      },
-    ],
-    keyTakeaways: ["Thiết bị điện thoại; 전화 còn chỉ cuộc gọi."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화기가 책상 위에 있습니다. — Điện thoại ở trên bàn.",
-      },
-    ],
-    searchKeywords: ["전화기", "máy điện thoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "máy điện thoại",
-        explanation: "Thiết bị điện thoại; 전화 còn chỉ cuộc gọi.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-021",
-    lesson: 12,
-    lessons: [12],
-    order: 21,
-    level: "beginner-1",
-    word: "전화요금",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cước điện thoại"],
-    summary: "Cước điện thoại; cũng gặp cách viết 전화 요금.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 29,
-        meaning: "cước điện thoại",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Cước điện thoại; cũng gặp cách viết 전화 요금."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이번 달 전화요금이 비쌉니다.",
-        vietnamese: "Cước điện thoại tháng này đắt.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화요금을 냅니다.",
-        vietnamese: "Tôi trả cước điện thoại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화요금을 내다",
-        vietnamese: "trả cước",
-      },
-      {
-        korean: "전화요금을 확인하다",
-        vietnamese: "kiểm tra cước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cước điện thoại; cũng gặp cách viết 전화 요금.",
-      },
-    ],
-    keyTakeaways: ["Cước điện thoại; cũng gặp cách viết 전화 요금."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이번 달 전화요금이 비쌉니다. — Cước điện thoại tháng này đắt.",
-      },
-    ],
-    searchKeywords: ["전화요금", "cước điện thoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cước điện thoại",
-        explanation: "Cước điện thoại; cũng gặp cách viết 전화 요금.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-022",
-    lesson: 12,
-    lessons: [12],
-    order: 22,
-    level: "beginner-1",
-    word: "전화카드",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["thẻ điện thoại"],
-    summary: "Thẻ dùng để gọi điện, thường gắn với điện thoại công cộng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 30,
-        meaning: "thẻ điện thoại",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thẻ dùng để gọi điện, thường gắn với điện thoại công cộng."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "전화카드를 삽니다.",
-        vietnamese: "Tôi mua thẻ điện thoại.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화카드로 전화를 겁니다.",
-        vietnamese: "Tôi gọi điện bằng thẻ điện thoại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화카드를 사다",
-        vietnamese: "mua thẻ điện thoại",
-      },
-      {
-        korean: "전화카드를 사용하다",
-        vietnamese: "dùng thẻ điện thoại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thẻ dùng để gọi điện, thường gắn với điện thoại công cộng.",
-      },
-    ],
-    keyTakeaways: ["Thẻ dùng để gọi điện, thường gắn với điện thoại công cộng."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화카드를 삽니다. — Tôi mua thẻ điện thoại.",
-      },
-    ],
-    searchKeywords: ["전화카드", "thẻ điện thoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thẻ điện thoại",
-        explanation: "Thẻ dùng để gọi điện, thường gắn với điện thoại công cộng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-023",
-    lesson: 12,
-    lessons: [12],
-    order: 23,
-    level: "beginner-1",
-    word: "졸업식",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["lễ tốt nghiệp"],
-    summary: "Buổi lễ tốt nghiệp, khác 졸업 là việc tốt nghiệp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 31,
-        meaning: "lễ tốt nghiệp",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Buổi lễ tốt nghiệp, khác 졸업 là việc tốt nghiệp."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "내일 졸업식이 있습니다.",
-        vietnamese: "Ngày mai có lễ tốt nghiệp.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "부모님께서 졸업식에 오십니다.",
-        vietnamese: "Bố mẹ đến dự lễ tốt nghiệp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "졸업식에 참석하다",
-        vietnamese: "tham dự lễ tốt nghiệp",
-      },
-      {
-        korean: "졸업식 사진",
-        vietnamese: "ảnh lễ tốt nghiệp",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Buổi lễ tốt nghiệp, khác 졸업 là việc tốt nghiệp.",
-      },
-    ],
-    keyTakeaways: ["Buổi lễ tốt nghiệp, khác 졸업 là việc tốt nghiệp."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "내일 졸업식이 있습니다. — Ngày mai có lễ tốt nghiệp.",
-      },
-    ],
-    searchKeywords: ["졸업식", "lễ tốt nghiệp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lễ tốt nghiệp",
-        explanation: "Buổi lễ tốt nghiệp, khác 졸업 là việc tốt nghiệp.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-024",
-    lesson: 12,
-    lessons: [12],
-    order: 24,
-    level: "beginner-1",
-    word: "지역 번호",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["mã vùng"],
-    summary: "Mã vùng điện thoại; phân biệt với 국가 번호.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 32,
-        meaning: "mã vùng",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mã vùng điện thoại; phân biệt với 국가 번호."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "서울의 지역 번호는 02입니다.",
-        vietnamese: "Mã vùng Seoul là 02.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "지역 번호를 확인합니다.",
-        vietnamese: "Tôi kiểm tra mã vùng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지역 번호를 누르다",
-        vietnamese: "bấm mã vùng",
-      },
-      {
-        korean: "지역 번호를 확인하다",
-        vietnamese: "kiểm tra mã vùng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mã vùng điện thoại; phân biệt với 국가 번호.",
-      },
-    ],
-    keyTakeaways: ["Mã vùng điện thoại; phân biệt với 국가 번호."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "서울의 지역 번호는 02입니다. — Mã vùng Seoul là 02.",
-      },
-    ],
-    searchKeywords: ["지역 번호", "mã vùng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mã vùng",
-        explanation: "Mã vùng điện thoại; phân biệt với 국가 번호.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-025",
-    lesson: 12,
-    lessons: [12],
-    order: 25,
-    level: "beginner-1",
-    word: "짐",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["hành lý"],
-    summary: "Hành lý, đồ đạc mang theo; không chỉ vali.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 33,
-        meaning: "hành lý",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Hành lý, đồ đạc mang theo; không chỉ vali."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "짐이 너무 무겁습니다.",
-        vietnamese: "Hành lý quá nặng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "짐을 방에 놓습니다.",
-        vietnamese: "Tôi đặt hành lý trong phòng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "짐을 싸다",
-        vietnamese: "thu xếp hành lý",
-      },
-      {
-        korean: "짐을 들다",
-        vietnamese: "xách hành lý",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Hành lý, đồ đạc mang theo; không chỉ vali.",
-      },
-    ],
-    keyTakeaways: ["Hành lý, đồ đạc mang theo; không chỉ vali."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "짐이 너무 무겁습니다. — Hành lý quá nặng.",
-      },
-    ],
-    searchKeywords: ["짐", "hành lý"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hành lý",
-        explanation: "Hành lý, đồ đạc mang theo; không chỉ vali.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-026",
-    lesson: 12,
-    lessons: [12],
-    order: 26,
-    level: "beginner-1",
-    word: "집 전화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điện thoại nhà"],
-    summary: "Điện thoại ở nhà, thường đối lập với 휴대폰.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 35,
-        meaning: "điện thoại nhà",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Điện thoại ở nhà, thường đối lập với 휴대폰."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "집 전화로 연락합니다.",
-        vietnamese: "Tôi liên lạc bằng điện thoại nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집 전화 번호를 알려 주세요.",
-        vietnamese: "Xin cho tôi biết số điện thoại nhà.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집 전화로 전화하다",
-        vietnamese: "gọi bằng điện thoại nhà",
-      },
-      {
-        korean: "집 전화 번호",
-        vietnamese: "số điện thoại nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Điện thoại ở nhà, thường đối lập với 휴대폰.",
-      },
-    ],
-    keyTakeaways: ["Điện thoại ở nhà, thường đối lập với 휴대폰."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "집 전화로 연락합니다. — Tôi liên lạc bằng điện thoại nhà.",
-      },
-    ],
-    searchKeywords: ["집 전화", "điện thoại nhà"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điện thoại nhà",
-        explanation: "Điện thoại ở nhà, thường đối lập với 휴대폰.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-027",
-    lesson: 12,
-    lessons: [12],
-    order: 27,
-    level: "beginner-1",
-    word: "통화",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["cuộc gọi"],
-    summary: "Việc nói chuyện qua điện thoại; nghĩa khác là tiền tệ (通貨), không phải nghĩa ở bài này.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 36,
-        meaning: "cuộc gọi",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Việc nói chuyện qua điện thoại; nghĩa khác là tiền tệ (通貨), không phải nghĩa ở bài này.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구와 통화합니다.",
-        vietnamese: "Tôi nói chuyện điện thoại với bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "지금 통화 중입니다.",
-        vietnamese: "Hiện tôi đang nói chuyện điện thoại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "통화 중",
-        vietnamese: "đang gọi",
-      },
-      {
-        korean: "통화 시간",
-        vietnamese: "thời lượng cuộc gọi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Việc nói chuyện qua điện thoại; nghĩa khác là tiền tệ (通貨), không phải nghĩa ở bài này.",
-      },
-    ],
-    keyTakeaways: [
-      "Việc nói chuyện qua điện thoại; nghĩa khác là tiền tệ (通貨), không phải nghĩa ở bài này.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구와 통화합니다. — Tôi nói chuyện điện thoại với bạn.",
-      },
-    ],
-    searchKeywords: ["통화", "cuộc gọi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cuộc gọi",
-        explanation: "Việc nói chuyện qua điện thoại; nghĩa khác là tiền tệ (通貨), không phải nghĩa ở bài này.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-028",
-    lesson: 12,
-    lessons: [12],
-    order: 28,
-    level: "beginner-1",
-    word: "휴대",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["việc mang theo"],
-    summary: "Việc mang theo bên mình; thường trong 휴대하다 hoặc 휴대 전화.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 37,
-        meaning: "việc mang theo",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Việc mang theo bên mình; thường trong 휴대하다 hoặc 휴대 전화."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "휴대 전화를 사용합니다.",
-        vietnamese: "Tôi sử dụng điện thoại di động.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "신분증을 휴대해야 합니다.",
-        vietnamese: "Cần mang theo giấy tờ tùy thân.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "휴대 전화",
-        vietnamese: "điện thoại di động",
-      },
-      {
-        korean: "휴대하다",
-        vietnamese: "mang theo",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Việc mang theo bên mình; thường trong 휴대하다 hoặc 휴대 전화.",
-      },
-    ],
-    keyTakeaways: ["Việc mang theo bên mình; thường trong 휴대하다 hoặc 휴대 전화."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "휴대 전화를 사용합니다. — Tôi sử dụng điện thoại di động.",
-      },
-    ],
-    searchKeywords: ["휴대", "việc mang theo"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "việc mang theo",
-        explanation: "Việc mang theo bên mình; thường trong 휴대하다 hoặc 휴대 전화.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-029",
-    lesson: 12,
-    lessons: [12],
-    order: 29,
-    level: "beginner-1",
-    word: "휴대폰",
-    type: "noun",
-    typeLabel: "Danh từ",
-    meaning: ["điện thoại di động"],
-    summary: "Điện thoại di động; gần nghĩa 휴대 전화, không nhất thiết là điện thoại thông minh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 39,
-        meaning: "điện thoại di động",
-        type: "Danh từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Điện thoại di động; gần nghĩa 휴대 전화, không nhất thiết là điện thoại thông minh.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "휴대폰으로 사진을 찍습니다.",
-        vietnamese: "Tôi chụp ảnh bằng điện thoại di động.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "휴대폰이 어디에 있습니까?",
-        vietnamese: "Điện thoại di động ở đâu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "휴대폰을 사용하다",
-        vietnamese: "dùng điện thoại di động",
-      },
-      {
-        korean: "휴대폰 번호",
-        vietnamese: "số di động",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Điện thoại di động; gần nghĩa 휴대 전화, không nhất thiết là điện thoại thông minh.",
-      },
-    ],
-    keyTakeaways: [
-      "Điện thoại di động; gần nghĩa 휴대 전화, không nhất thiết là điện thoại thông minh.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "휴대폰으로 사진을 찍습니다. — Tôi chụp ảnh bằng điện thoại di động.",
-      },
-    ],
-    searchKeywords: ["휴대폰", "điện thoại di động"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "điện thoại di động",
-        explanation: "Điện thoại di động; gần nghĩa 휴대 전화, không nhất thiết là điện thoại thông minh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-030",
-    lesson: 12,
-    lessons: [12],
-    order: 30,
-    level: "beginner-1",
-    word: "그분",
-    type: "pronoun",
-    typeLabel: "Đại từ",
-    meaning: ["vị ấy (kính ngữ)"],
-    summary: "Đại từ chỉ người ấy với sắc thái kính trọng; chủ ngữ có thể dùng 그분께서.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 40,
-        meaning: "vị ấy (kính ngữ)",
-        type: "Đại từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đại từ chỉ người ấy với sắc thái kính trọng; chủ ngữ có thể dùng 그분께서."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "그분은 우리 선생님입니다.",
-        vietnamese: "Vị ấy là giáo viên của chúng tôi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "그분께서 전화하셨습니다.",
-        vietnamese: "Vị ấy đã gọi điện.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "그분께",
-        vietnamese: "đến vị ấy",
-      },
-      {
-        korean: "그분께서",
-        vietnamese: "vị ấy (chủ ngữ kính ngữ)",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đại từ chỉ người ấy với sắc thái kính trọng; chủ ngữ có thể dùng 그분께서.",
-      },
-    ],
-    keyTakeaways: ["Đại từ chỉ người ấy với sắc thái kính trọng; chủ ngữ có thể dùng 그분께서."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "그분은 우리 선생님입니다. — Vị ấy là giáo viên của chúng tôi.",
-      },
-    ],
-    searchKeywords: ["그분", "vị ấy (kính ngữ)"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "vị ấy (kính ngữ)",
-        explanation: "Đại từ chỉ người ấy với sắc thái kính trọng; chủ ngữ có thể dùng 그분께서.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-031",
-    lesson: 12,
-    lessons: [12],
-    order: 31,
-    level: "beginner-1",
-    word: "깨우다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đánh thức"],
-    summary: "Đánh thức người đang ngủ; khác 깨다 là tỉnh giấc trong ngữ cảnh này.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 41,
-        meaning: "đánh thức",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đánh thức người đang ngủ; khác 깨다 là tỉnh giấc trong ngữ cảnh này."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "어머니께서 저를 깨우십니다.",
-        vietnamese: "Mẹ đánh thức tôi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "동생을 일찍 깨웁니다.",
-        vietnamese: "Tôi đánh thức em sớm.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아이를 깨우다",
-        vietnamese: "đánh thức trẻ",
-      },
-      {
-        korean: "잠에서 깨우다",
-        vietnamese: "đánh thức khỏi giấc ngủ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đánh thức người đang ngủ; khác 깨다 là tỉnh giấc trong ngữ cảnh này.",
-      },
-    ],
-    keyTakeaways: ["Đánh thức người đang ngủ; khác 깨다 là tỉnh giấc trong ngữ cảnh này."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "어머니께서 저를 깨우십니다. — Mẹ đánh thức tôi.",
-      },
-    ],
-    searchKeywords: ["깨우다", "đánh thức"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đánh thức",
-        explanation: "Đánh thức người đang ngủ; khác 깨다 là tỉnh giấc trong ngữ cảnh này.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "깨웁니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "깨워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "깨웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "깨우는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "깨울 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "깨우",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-032",
-    lesson: 12,
-    lessons: [12],
-    order: 32,
-    level: "beginner-1",
-    word: "남기다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["để lại"],
-    summary: "Để lại lời nhắn, đồ vật hoặc phần còn lại; thường có tân ngữ 을/를.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 42,
-        meaning: "để lại",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Để lại lời nhắn, đồ vật hoặc phần còn lại; thường có tân ngữ 을/를."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "메모를 남깁니다.",
-        vietnamese: "Tôi để lại lời nhắn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화번호를 남겨 주세요.",
-        vietnamese: "Xin để lại số điện thoại.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "메모를 남기다",
-        vietnamese: "để lại lời nhắn",
-      },
-      {
-        korean: "이름을 남기다",
-        vietnamese: "để lại tên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Để lại lời nhắn, đồ vật hoặc phần còn lại; thường có tân ngữ 을/를.",
-      },
-    ],
-    keyTakeaways: ["Để lại lời nhắn, đồ vật hoặc phần còn lại; thường có tân ngữ 을/를."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "메모를 남깁니다. — Tôi để lại lời nhắn.",
-      },
-    ],
-    searchKeywords: ["남기다", "để lại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "để lại",
-        explanation: "Để lại lời nhắn, đồ vật hoặc phần còn lại; thường có tân ngữ 을/를.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "남깁니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "남겨요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "남겼습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "남기는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "남길 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "남기",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-033",
-    lesson: 12,
-    lessons: [12],
-    order: 33,
-    level: "beginner-1",
-    word: "내다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đưa ra, nộp"],
-    summary: "Nộp, trả hoặc tạo ra tùy tân ngữ; 전화요금을 내다 là trả cước.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 43,
-        meaning: "đưa ra, nộp",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nộp, trả hoặc tạo ra tùy tân ngữ; 전화요금을 내다 là trả cước."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "전화요금을 냅니다.",
-        vietnamese: "Tôi trả cước điện thoại.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "숙제를 냈습니다.",
-        vietnamese: "Tôi đã nộp bài tập.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "요금을 내다",
-        vietnamese: "trả cước",
-      },
-      {
-        korean: "숙제를 내다",
-        vietnamese: "nộp bài tập (hoặc giao bài tùy chủ ngữ)",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nộp, trả hoặc tạo ra tùy tân ngữ; 전화요금을 내다 là trả cước.",
-      },
-    ],
-    keyTakeaways: ["Nộp, trả hoặc tạo ra tùy tân ngữ; 전화요금을 내다 là trả cước."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화요금을 냅니다. — Tôi trả cước điện thoại.",
-      },
-    ],
-    searchKeywords: ["내다", "đưa ra, nộp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đưa ra, nộp",
-        explanation: "Nộp, trả hoặc tạo ra tùy tân ngữ; 전화요금을 내다 là trả cước.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "냅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "내요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "냈습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "내는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "낼 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "내",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-034",
-    lesson: 12,
-    lessons: [12],
-    order: 34,
-    level: "beginner-1",
-    word: "들어오다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đi vào"],
-    summary: "Đi vào về phía người nói hoặc mốc quy chiếu; đối chiếu 들어가다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 44,
-        meaning: "đi vào",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đi vào về phía người nói hoặc mốc quy chiếu; đối chiếu 들어가다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구가 방에 들어옵니다.",
-        vietnamese: "Bạn đi vào phòng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "어서 들어오십시오.",
-        vietnamese: "Xin mời vào.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "방에 들어오다",
-        vietnamese: "đi vào phòng",
-      },
-      {
-        korean: "집에 들어오다",
-        vietnamese: "về/đi vào nhà",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đi vào về phía người nói hoặc mốc quy chiếu; đối chiếu 들어가다.",
-      },
-    ],
-    keyTakeaways: ["Đi vào về phía người nói hoặc mốc quy chiếu; đối chiếu 들어가다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구가 방에 들어옵니다. — Bạn đi vào phòng.",
-      },
-    ],
-    searchKeywords: ["들어오다", "đi vào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đi vào",
-        explanation: "Đi vào về phía người nói hoặc mốc quy chiếu; đối chiếu 들어가다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "들어옵니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "들어와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "들어왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "들어오는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "들어올 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "들어오",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-035",
-    lesson: 12,
-    lessons: [12],
-    order: 35,
-    level: "beginner-1",
-    word: "연락하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["liên lạc"],
-    summary: "Liên lạc; dùng N에게/께 또는 N와/과 tùy quan hệ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 45,
-        meaning: "liên lạc",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Liên lạc; dùng N에게/께 또는 N와/과 tùy quan hệ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "부모님께 연락합니다.",
-        vietnamese: "Tôi liên lạc với bố mẹ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "내일 다시 연락하겠습니다.",
-        vietnamese: "Ngày mai tôi sẽ liên lạc lại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "친구에게 연락하다",
-        vietnamese: "liên lạc với bạn",
-      },
-      {
-        korean: "다시 연락하다",
-        vietnamese: "liên lạc lại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Liên lạc; dùng N에게/께 또는 N와/과 tùy quan hệ.",
-      },
-    ],
-    keyTakeaways: ["Liên lạc; dùng N에게/께 또는 N와/과 tùy quan hệ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "부모님께 연락합니다. — Tôi liên lạc với bố mẹ.",
-      },
-    ],
-    searchKeywords: ["연락하다", "liên lạc"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "liên lạc",
-        explanation: "Liên lạc; dùng N에게/께 또는 N와/과 tùy quan hệ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "연락합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "연락해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "연락했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "연락하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "연락할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "연락하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-036",
-    lesson: 12,
-    lessons: [12],
-    order: 36,
-    level: "beginner-1",
-    word: "외출하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["ra ngoài"],
-    summary: "Ra ngoài khỏi nhà hoặc nơi đang ở, thường trong một khoảng thời gian.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 46,
-        meaning: "ra ngoài",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ra ngoài khỏi nhà hoặc nơi đang ở, thường trong một khoảng thời gian."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "사장님께서 외출하셨습니다.",
-        vietnamese: "Giám đốc đã ra ngoài.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오후에 외출합니다.",
-        vietnamese: "Tôi ra ngoài vào buổi chiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잠깐 외출하다",
-        vietnamese: "ra ngoài một lát",
-      },
-      {
-        korean: "외출 중이다",
-        vietnamese: "đang ra ngoài",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ra ngoài khỏi nhà hoặc nơi đang ở, thường trong một khoảng thời gian.",
-      },
-    ],
-    keyTakeaways: ["Ra ngoài khỏi nhà hoặc nơi đang ở, thường trong một khoảng thời gian."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "사장님께서 외출하셨습니다. — Giám đốc đã ra ngoài.",
-      },
-    ],
-    searchKeywords: ["외출하다", "ra ngoài"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "ra ngoài",
-        explanation: "Ra ngoài khỏi nhà hoặc nơi đang ở, thường trong một khoảng thời gian.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "외출합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "외출해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "외출했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "외출하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "외출할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "외출하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-037",
-    lesson: 12,
-    lessons: [12],
-    order: 37,
-    level: "beginner-1",
-    word: "전하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["chuyển lời"],
-    summary: "Chuyển lời, truyền đạt tin tức; N에게/께 N을/를 전하다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 47,
-        meaning: "chuyển lời",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Chuyển lời, truyền đạt tin tức; N에게/께 N을/를 전하다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "선생님께 소식을 전합니다.",
-        vietnamese: "Tôi báo tin cho giáo viên.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "친구에게 메모를 전해 주세요.",
-        vietnamese: "Xin chuyển lời nhắn cho bạn tôi.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "소식을 전하다",
-        vietnamese: "truyền tin",
-      },
-      {
-        korean: "말을 전하다",
-        vietnamese: "chuyển lời",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chuyển lời, truyền đạt tin tức; N에게/께 N을/를 전하다.",
-      },
-    ],
-    keyTakeaways: ["Chuyển lời, truyền đạt tin tức; N에게/께 N을/를 전하다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "선생님께 소식을 전합니다. — Tôi báo tin cho giáo viên.",
-      },
-    ],
-    searchKeywords: ["전하다", "chuyển lời"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chuyển lời",
-        explanation: "Chuyển lời, truyền đạt tin tức; N에게/께 N을/를 전하다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "전하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-038",
-    lesson: 12,
-    lessons: [12],
-    order: 38,
-    level: "beginner-1",
-    word: "정하다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["quyết định"],
-    summary: "Quyết định, ấn định một thời gian, địa điểm hay lựa chọn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 48,
-        meaning: "quyết định",
-        type: "Động từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Quyết định, ấn định một thời gian, địa điểm hay lựa chọn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "약속 장소를 정합니다.",
-        vietnamese: "Tôi quyết định địa điểm hẹn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "회의 시간을 정했습니다.",
-        vietnamese: "Tôi đã ấn định giờ họp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "시간을 정하다",
-        vietnamese: "ấn định giờ",
-      },
-      {
-        korean: "장소를 정하다",
-        vietnamese: "chọn địa điểm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Quyết định, ấn định một thời gian, địa điểm hay lựa chọn.",
-      },
-    ],
-    keyTakeaways: ["Quyết định, ấn định một thời gian, địa điểm hay lựa chọn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "약속 장소를 정합니다. — Tôi quyết định địa điểm hẹn.",
-      },
-    ],
-    searchKeywords: ["정하다", "quyết định"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quyết định",
-        explanation: "Quyết định, ấn định một thời gian, địa điểm hay lựa chọn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "정합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "정해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "정했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "정하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "정할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "정하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-039",
-    lesson: 12,
-    lessons: [12, 13],
-    order: 39,
-    level: "beginner-1",
-    word: "가볍다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["nhẹ"],
-    summary: "Nhẹ về trọng lượng hoặc mức độ; bất quy tắc ㅂ trước đuôi nguyên âm thích hợp.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26788",
-        scope: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-        lookup: ["가볍다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 50,
-        meaning: "nhẹ",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 63,
-        meaning: "nhẹ",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhẹ về trọng lượng hoặc mức độ; bất quy tắc ㅂ trước đuôi nguyên âm thích hợp."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "이 짐은 가볍습니다.",
-        vietnamese: "Hành lý này nhẹ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "가벼운 가방을 삽니다.",
-        vietnamese: "Tôi mua túi nhẹ.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "가벼운 짐",
-        vietnamese: "hành lý nhẹ",
-      },
-      {
-        korean: "몸이 가볍다",
-        vietnamese: "cơ thể nhẹ nhõm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhẹ về trọng lượng hoặc mức độ; bất quy tắc ㅂ trước đuôi nguyên âm thích hợp.",
-      },
-    ],
-    keyTakeaways: ["Nhẹ về trọng lượng hoặc mức độ; bất quy tắc ㅂ trước đuôi nguyên âm thích hợp."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "이 짐은 가볍습니다. — Hành lý này nhẹ.",
-      },
-    ],
-    searchKeywords: ["가볍다", "nhẹ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhẹ",
-        explanation: "Nhẹ về trọng lượng hoặc mức độ; bất quy tắc ㅂ trước đuôi nguyên âm thích hợp.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "가볍습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "가벼워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "가벼웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "가벼운",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "가벼울 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: ["무겁다"],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "가볍어요",
-        correct: "가벼워요",
-        reason: "Bất quy tắc ㅂ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "가볍",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-040",
-    lesson: 12,
-    lessons: [12],
-    order: 40,
-    level: "beginner-1",
-    word: "맞다",
-    type: "verb",
-    typeLabel: "Động từ",
-    meaning: ["đúng"],
-    summary: "Đúng, phù hợp; nghĩa đúng là động từ trong từ điển, không nhầm với 맞다 nghĩa bị đánh.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 51,
-        meaning: "đúng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Đúng, phù hợp; nghĩa đúng là động từ trong từ điển, không nhầm với 맞다 nghĩa bị đánh.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "전화번호가 맞습니다.",
-        vietnamese: "Số điện thoại đúng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "답이 맞습니까?",
-        vietnamese: "Đáp án có đúng không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "답이 맞다",
-        vietnamese: "đáp án đúng",
-      },
-      {
-        korean: "번호가 맞다",
-        vietnamese: "số đúng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đúng, phù hợp; nghĩa đúng là động từ trong từ điển, không nhầm với 맞다 nghĩa bị đánh.",
-      },
-    ],
-    keyTakeaways: [
-      "Đúng, phù hợp; nghĩa đúng là động từ trong từ điển, không nhầm với 맞다 nghĩa bị đánh.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화번호가 맞습니다. — Số điện thoại đúng.",
-      },
-    ],
-    searchKeywords: ["맞다", "đúng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đúng",
-        explanation: "Đúng, phù hợp; nghĩa đúng là động từ trong từ điển, không nhầm với 맞다 nghĩa bị đánh.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "맞습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "맞아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "맞았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "맞는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "맞을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "맞",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-041",
-    lesson: 12,
-    lessons: [12, 13],
-    order: 41,
-    level: "beginner-1",
-    word: "무겁다",
-    type: "adjective",
-    typeLabel: "Tính từ",
-    meaning: ["nặng"],
-    summary: "Nặng về trọng lượng hoặc cảm giác; bất quy tắc ㅂ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=58159",
-        scope: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-        lookup: ["무겁다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 52,
-        meaning: "nặng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-      {
-        sheet: "13 Sinh nhật",
-        row: 65,
-        meaning: "nặng",
-        type: "Tính từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/13",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: true,
-        fullVerification: false,
-      },
-    },
-    description: ["Nặng về trọng lượng hoặc cảm giác; bất quy tắc ㅂ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "가방이 무겁습니다.",
-        vietnamese: "Cặp nặng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "무거운 짐을 듭니다.",
-        vietnamese: "Tôi xách hành lý nặng.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "무거운 가방",
-        vietnamese: "túi nặng",
-      },
-      {
-        korean: "짐이 무겁다",
-        vietnamese: "hành lý nặng",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nặng về trọng lượng hoặc cảm giác; bất quy tắc ㅂ.",
-      },
-    ],
-    keyTakeaways: ["Nặng về trọng lượng hoặc cảm giác; bất quy tắc ㅂ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "가방이 무겁습니다. — Cặp nặng.",
-      },
-    ],
-    searchKeywords: ["무겁다", "nặng"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nặng",
-        explanation: "Nặng về trọng lượng hoặc cảm giác; bất quy tắc ㅂ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "무겁습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "무거워요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "무거웠습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "무거운",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "무거울 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: ["가볍다"],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "무겁어요",
-        correct: "무거워요",
-        reason: "Bất quy tắc ㅂ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "무겁",
-      batchim: true,
-      irregularType: "ㅂ",
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-042",
-    lesson: 12,
-    lessons: [12, 14],
-    order: 42,
-    level: "beginner-1",
-    word: "거의",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["hầu như"],
-    summary: "Gần như, hầu như; kết hợp được với cả khẳng định và phủ định.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 53,
-        meaning: "hầu như",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 82,
-        meaning: "hầu như",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gần như, hầu như; kết hợp được với cả khẳng định và phủ định."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "숙제를 거의 다 했습니다.",
-        vietnamese: "Tôi gần làm xong bài tập.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화가 거의 오지 않습니다.",
-        vietnamese: "Hầu như không có cuộc gọi đến.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "거의 다",
-        vietnamese: "gần như hết",
-      },
-      {
-        korean: "거의 없다",
-        vietnamese: "hầu như không có",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gần như, hầu như; kết hợp được với cả khẳng định và phủ định.",
-      },
-    ],
-    keyTakeaways: ["Gần như, hầu như; kết hợp được với cả khẳng định và phủ định."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "숙제를 거의 다 했습니다. — Tôi gần làm xong bài tập.",
-      },
-    ],
-    searchKeywords: ["거의", "hầu như"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "hầu như",
-        explanation: "Gần như, hầu như; kết hợp được với cả khẳng định và phủ định.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-043",
-    lesson: 12,
-    lessons: [12],
-    order: 43,
-    level: "beginner-1",
-    word: "다시",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["lại"],
-    summary: "Lại, một lần nữa; đứng trước hành động được lặp lại.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 55,
-        meaning: "lại",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lại, một lần nữa; đứng trước hành động được lặp lại."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "다시 전화하겠습니다.",
-        vietnamese: "Tôi sẽ gọi lại.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "다시 말씀해 주세요.",
-        vietnamese: "Xin nói lại.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "다시 전화하다",
-        vietnamese: "gọi lại",
-      },
-      {
-        korean: "다시 읽다",
-        vietnamese: "đọc lại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lại, một lần nữa; đứng trước hành động được lặp lại.",
-      },
-    ],
-    keyTakeaways: ["Lại, một lần nữa; đứng trước hành động được lặp lại."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "다시 전화하겠습니다. — Tôi sẽ gọi lại.",
-      },
-    ],
-    searchKeywords: ["다시", "lại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "lại",
-        explanation: "Lại, một lần nữa; đứng trước hành động được lặp lại.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-044",
-    lesson: 12,
-    lessons: [12],
-    order: 44,
-    level: "beginner-1",
-    word: "빨리",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["nhanh"],
-    summary: "Nhanh, sớm; trạng từ bổ nghĩa hành động.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 56,
-        meaning: "nhanh",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhanh, sớm; trạng từ bổ nghĩa hành động."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "빨리 집에 갑니다.",
-        vietnamese: "Tôi nhanh chóng về nhà.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "빨리 답장해 주세요.",
-        vietnamese: "Xin trả lời tin nhắn sớm.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "빨리 가다",
-        vietnamese: "đi nhanh",
-      },
-      {
-        korean: "빨리 연락하다",
-        vietnamese: "liên lạc sớm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhanh, sớm; trạng từ bổ nghĩa hành động.",
-      },
-    ],
-    keyTakeaways: ["Nhanh, sớm; trạng từ bổ nghĩa hành động."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "빨리 집에 갑니다. — Tôi nhanh chóng về nhà.",
-      },
-    ],
-    searchKeywords: ["빨리", "nhanh"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhanh",
-        explanation: "Nhanh, sớm; trạng từ bổ nghĩa hành động.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-045",
-    lesson: 12,
-    lessons: [12, 14],
-    order: 45,
-    level: "beginner-1",
-    word: "얼마나",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["bao nhiêu, mức nào"],
-    summary: "Trạng từ hỏi mức độ, lượng hoặc thời lượng; khác 얼마 thường hỏi số tiền hay lượng.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 57,
-        meaning: "bao nhiêu, mức nào",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-      {
-        sheet: "14 Sở thích",
-        row: 87,
-        meaning: "bao nhiêu, mức nào",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/14",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-15-060"],
-    description: [
-      "Trạng từ hỏi mức độ, lượng hoặc thời lượng; khác 얼마 thường hỏi số tiền hay lượng.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "얼마나 기다려야 합니까?",
-        vietnamese: "Tôi phải đợi bao lâu?",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "집에서 학교까지 얼마나 걸립니까?",
-        vietnamese: "Từ nhà đến trường mất bao lâu?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "얼마나 걸리다",
-        vietnamese: "mất bao lâu",
-      },
-      {
-        korean: "얼마나 크다",
-        vietnamese: "lớn đến mức nào",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trạng từ hỏi mức độ, lượng hoặc thời lượng; khác 얼마 thường hỏi số tiền hay lượng.",
-      },
-    ],
-    keyTakeaways: [
-      "Trạng từ hỏi mức độ, lượng hoặc thời lượng; khác 얼마 thường hỏi số tiền hay lượng.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "얼마나 기다려야 합니까? — Tôi phải đợi bao lâu?",
-      },
-    ],
-    searchKeywords: ["얼마나", "bao nhiêu, mức nào"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bao nhiêu, mức nào",
-        explanation: "Trạng từ hỏi mức độ, lượng hoặc thời lượng; khác 얼마 thường hỏi số tiền hay lượng.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-046",
-    lesson: 12,
-    lessons: [12],
-    order: 46,
-    level: "beginner-1",
-    word: "잘못",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["sai, nhầm"],
-    summary: "Sai, nhầm; 잘못하다 (làm sai) khác 잘 못하다 (không làm tốt).",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 58,
-        meaning: "sai, nhầm",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Sai, nhầm; 잘못하다 (làm sai) khác 잘 못하다 (không làm tốt)."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "전화를 잘못 걸었습니다.",
-        vietnamese: "Tôi đã gọi nhầm số.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "번호를 잘못 눌렀습니다.",
-        vietnamese: "Tôi đã bấm nhầm số.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잘못 걸다",
-        vietnamese: "gọi nhầm",
-      },
-      {
-        korean: "잘못 누르다",
-        vietnamese: "bấm nhầm",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Sai, nhầm; 잘못하다 (làm sai) khác 잘 못하다 (không làm tốt).",
-      },
-    ],
-    keyTakeaways: ["Sai, nhầm; 잘못하다 (làm sai) khác 잘 못하다 (không làm tốt)."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "전화를 잘못 걸었습니다. — Tôi đã gọi nhầm số.",
-      },
-    ],
-    searchKeywords: ["잘못", "sai, nhầm"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "sai, nhầm",
-        explanation: "Sai, nhầm; 잘못하다 (làm sai) khác 잘 못하다 (không làm tốt).",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-047",
-    lesson: 12,
-    lessons: [12],
-    order: 47,
-    level: "beginner-1",
-    word: "잠깐만",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["một lát"],
-    summary: "Chỉ một lát; 잠깐 + trợ từ 만, dùng khi xin người nghe chờ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 59,
-        meaning: "một lát",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      senseReview: "pending",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    possibleRelatedEntryIds: ["VL-08-080"],
-    description: ["Chỉ một lát; 잠깐 + trợ từ 만, dùng khi xin người nghe chờ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "잠깐만 기다려 주세요.",
-        vietnamese: "Xin đợi một lát.",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "잠깐만 이야기합시다.",
-        vietnamese: "Chúng ta nói chuyện một lát thôi.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잠깐만 기다리다",
-        vietnamese: "đợi một lát",
-      },
-      {
-        korean: "잠깐만 보다",
-        vietnamese: "xem một lát",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Chỉ một lát; 잠깐 + trợ từ 만, dùng khi xin người nghe chờ.",
-      },
-    ],
-    keyTakeaways: ["Chỉ một lát; 잠깐 + trợ từ 만, dùng khi xin người nghe chờ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "잠깐만 기다려 주세요. — Xin đợi một lát.",
-      },
-    ],
-    searchKeywords: ["잠깐만", "một lát"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "một lát",
-        explanation: "Chỉ một lát; 잠깐 + trợ từ 만, dùng khi xin người nghe chờ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "잠깐 만",
-        correct: "잠깐만",
-        reason: "Trợ từ 만 viết liền.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-048",
-    lesson: 12,
-    lessons: [12],
-    order: 48,
-    level: "beginner-1",
-    word: "종일",
-    type: "adverb",
-    typeLabel: "Phó từ",
-    meaning: ["suốt ngày"],
-    summary: "Suốt ngày; 하루 종일 nhấn mạnh cả ngày.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 60,
-        meaning: "suốt ngày",
-        type: "Phó từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Suốt ngày; 하루 종일 nhấn mạnh cả ngày."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "하루 종일 공부했습니다.",
-        vietnamese: "Tôi đã học suốt cả ngày.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "종일 비가 내립니다.",
-        vietnamese: "Mưa rơi suốt ngày.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "하루 종일",
-        vietnamese: "suốt cả ngày",
-      },
-      {
-        korean: "종일 일하다",
-        vietnamese: "làm việc cả ngày",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Suốt ngày; 하루 종일 nhấn mạnh cả ngày.",
-      },
-    ],
-    keyTakeaways: ["Suốt ngày; 하루 종일 nhấn mạnh cả ngày."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "하루 종일 공부했습니다. — Tôi đã học suốt cả ngày.",
-      },
-    ],
-    searchKeywords: ["종일", "suốt ngày"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "suốt ngày",
-        explanation: "Suốt ngày; 하루 종일 nhấn mạnh cả ngày.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-049",
-    lesson: 12,
-    lessons: [12],
-    order: 49,
-    level: "beginner-1",
-    word: "눈을 뜨다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["mở mắt"],
-    summary: "Mở mắt; 뜨다 chia 떠요, 떴습니다 trong nghĩa này.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 61,
-        meaning: "mở mắt",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Mở mắt; 뜨다 chia 떠요, 떴습니다 trong nghĩa này."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "아침에 눈을 뜹니다.",
-        vietnamese: "Tôi mở mắt vào buổi sáng.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "눈을 떠 보세요.",
-        vietnamese: "Hãy thử mở mắt.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "아침에 눈을 뜨다",
-        vietnamese: "mở mắt buổi sáng",
-      },
-      {
-        korean: "눈을 크게 뜨다",
-        vietnamese: "mở to mắt",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Mở mắt; 뜨다 chia 떠요, 떴습니다 trong nghĩa này.",
-      },
-    ],
-    keyTakeaways: ["Mở mắt; 뜨다 chia 떠요, 떴습니다 trong nghĩa này."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "아침에 눈을 뜹니다. — Tôi mở mắt vào buổi sáng.",
-      },
-    ],
-    searchKeywords: ["눈을 뜨다", "mở mắt"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "mở mắt",
-        explanation: "Mở mắt; 뜨다 chia 떠요, 떴습니다 trong nghĩa này.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "눈을 뜹니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "눈을 떠요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "눈을 떴습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "눈을 뜨는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "눈을 뜰 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "눈을 뜨어요",
-        correct: "눈을 떠요",
-        reason: "Giản lược ㅡ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "뜨",
-      batchim: false,
-      irregularType: "ㅡ",
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-050",
-    lesson: 12,
-    lessons: [12],
-    order: 50,
-    level: "beginner-1",
-    word: "답장을 받다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["nhận hồi đáp"],
-    summary: "Nhận thư hoặc tin nhắn hồi đáp; 받다 chia 받아요, không bất quy tắc ㄷ.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 62,
-        meaning: "nhận hồi đáp",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhận thư hoặc tin nhắn hồi đáp; 받다 chia 받아요, không bất quy tắc ㄷ."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게서 답장을 받았습니다.",
-        vietnamese: "Tôi đã nhận hồi đáp từ bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "언제 답장을 받습니까?",
-        vietnamese: "Khi nào bạn nhận được hồi đáp?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "바로 답장을 받다",
-        vietnamese: "nhận hồi đáp ngay",
-      },
-      {
-        korean: "친구에게서 답장을 받다",
-        vietnamese: "nhận hồi đáp từ bạn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhận thư hoặc tin nhắn hồi đáp; 받다 chia 받아요, không bất quy tắc ㄷ.",
-      },
-    ],
-    keyTakeaways: ["Nhận thư hoặc tin nhắn hồi đáp; 받다 chia 받아요, không bất quy tắc ㄷ."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게서 답장을 받았습니다. — Tôi đã nhận hồi đáp từ bạn.",
-      },
-    ],
-    searchKeywords: ["답장을 받다", "nhận hồi đáp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhận hồi đáp",
-        explanation: "Nhận thư hoặc tin nhắn hồi đáp; 받다 chia 받아요, không bất quy tắc ㄷ.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "답장을 받습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "답장을 받아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "답장을 받았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "답장을 받는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "답장을 받을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "받",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-051",
-    lesson: 12,
-    lessons: [12],
-    order: 51,
-    level: "beginner-1",
-    word: "답장을 보내다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["gửi hồi đáp"],
-    summary: "Gửi lời hồi đáp; đối tượng nhận dùng 에게/께.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 63,
-        meaning: "gửi hồi đáp",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gửi lời hồi đáp; đối tượng nhận dùng 에게/께."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 답장을 보냅니다.",
-        vietnamese: "Tôi gửi hồi đáp cho bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오늘 답장을 보내겠습니다.",
-        vietnamese: "Hôm nay tôi sẽ gửi hồi đáp.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "빨리 답장을 보내다",
-        vietnamese: "gửi hồi đáp nhanh",
-      },
-      {
-        korean: "선생님께 답장을 보내다",
-        vietnamese: "gửi hồi đáp cho giáo viên",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gửi lời hồi đáp; đối tượng nhận dùng 에게/께.",
-      },
-    ],
-    keyTakeaways: ["Gửi lời hồi đáp; đối tượng nhận dùng 에게/께."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 답장을 보냅니다. — Tôi gửi hồi đáp cho bạn.",
-      },
-    ],
-    searchKeywords: ["답장을 보내다", "gửi hồi đáp"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gửi hồi đáp",
-        explanation: "Gửi lời hồi đáp; đối tượng nhận dùng 에게/께.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "답장을 보냅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "답장을 보내요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "답장을 보냈습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "답장을 보내는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "답장을 보낼 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "보내",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-052",
-    lesson: 12,
-    lessons: [12],
-    order: 52,
-    level: "beginner-1",
-    word: "말씀드리다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["thưa, trình bày (kính ngữ)"],
-    summary: "Thưa, trình bày với người được tôn trọng; cách khiêm nhường của nói với ai.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 64,
-        meaning: "thưa, trình bày (kính ngữ)",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thưa, trình bày với người được tôn trọng; cách khiêm nhường của nói với ai."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "선생님께 말씀드립니다.",
-        vietnamese: "Tôi thưa với giáo viên.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "내일 다시 말씀드리겠습니다.",
-        vietnamese: "Ngày mai tôi sẽ thưa lại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "부모님께 말씀드리다",
-        vietnamese: "thưa với bố mẹ",
-      },
-      {
-        korean: "미리 말씀드리다",
-        vietnamese: "thưa trước",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thưa, trình bày với người được tôn trọng; cách khiêm nhường của nói với ai.",
-      },
-    ],
-    keyTakeaways: ["Thưa, trình bày với người được tôn trọng; cách khiêm nhường của nói với ai."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "선생님께 말씀드립니다. — Tôi thưa với giáo viên.",
-      },
-    ],
-    searchKeywords: ["말씀드리다", "thưa, trình bày (kính ngữ)"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "thưa, trình bày (kính ngữ)",
-        explanation: "Thưa, trình bày với người được tôn trọng; cách khiêm nhường của nói với ai.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "말씀드립니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "말씀드려요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "말씀드렸습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "말씀드리는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "말씀드릴 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "말씀드리",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-053",
-    lesson: 12,
-    lessons: [12],
-    order: 53,
-    level: "beginner-1",
-    word: "문자 메시지를 받다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["nhận tin nhắn"],
-    summary: "Nhận tin nhắn văn bản; nguồn gửi có thể dùng 에게서.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 65,
-        meaning: "nhận tin nhắn",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhận tin nhắn văn bản; nguồn gửi có thể dùng 에게서."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게서 문자 메시지를 받았습니다.",
-        vietnamese: "Tôi nhận được tin nhắn từ bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "문자 메시지를 받으면 읽습니다.",
-        vietnamese: "Khi nhận tin nhắn tôi đọc.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "문자 메시지를 많이 받다",
-        vietnamese: "nhận nhiều tin nhắn",
-      },
-      {
-        korean: "친구에게서 문자 메시지를 받다",
-        vietnamese: "nhận tin nhắn từ bạn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhận tin nhắn văn bản; nguồn gửi có thể dùng 에게서.",
-      },
-    ],
-    keyTakeaways: ["Nhận tin nhắn văn bản; nguồn gửi có thể dùng 에게서."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게서 문자 메시지를 받았습니다. — Tôi nhận được tin nhắn từ bạn.",
-      },
-    ],
-    searchKeywords: ["문자 메시지를 받다", "nhận tin nhắn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhận tin nhắn",
-        explanation: "Nhận tin nhắn văn bản; nguồn gửi có thể dùng 에게서.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "문자 메시지를 받습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "문자 메시지를 받아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "문자 메시지를 받았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "문자 메시지를 받는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "문자 메시지를 받을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "받",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-054",
-    lesson: 12,
-    lessons: [12],
-    order: 54,
-    level: "beginner-1",
-    word: "문자 메시지를 보내다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["gửi tin nhắn"],
-    summary: "Gửi tin nhắn; người nhận dùng 에게/께.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 66,
-        meaning: "gửi tin nhắn",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gửi tin nhắn; người nhận dùng 에게/께."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "동생에게 문자 메시지를 보냅니다.",
-        vietnamese: "Tôi gửi tin nhắn cho em.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화 대신 문자 메시지를 보냈습니다.",
-        vietnamese: "Tôi gửi tin nhắn thay vì gọi điện.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "문자 메시지를 다시 보내다",
-        vietnamese: "gửi lại tin nhắn",
-      },
-      {
-        korean: "친구에게 문자 메시지를 보내다",
-        vietnamese: "gửi tin nhắn cho bạn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gửi tin nhắn; người nhận dùng 에게/께.",
-      },
-    ],
-    keyTakeaways: ["Gửi tin nhắn; người nhận dùng 에게/께."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "동생에게 문자 메시지를 보냅니다. — Tôi gửi tin nhắn cho em.",
-      },
-    ],
-    searchKeywords: ["문자 메시지를 보내다", "gửi tin nhắn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gửi tin nhắn",
-        explanation: "Gửi tin nhắn; người nhận dùng 에게/께.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "문자 메시지를 보냅니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "문자 메시지를 보내요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "문자 메시지를 보냈습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "문자 메시지를 보내는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "문자 메시지를 보낼 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "보내",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-055",
-    lesson: 12,
-    lessons: [12],
-    order: 55,
-    level: "beginner-1",
-    word: "전화가 오다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["có cuộc gọi đến"],
-    summary: "Có cuộc gọi đến; 전화 là chủ ngữ với 가.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 67,
-        meaning: "có cuộc gọi đến",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Có cuộc gọi đến; 전화 là chủ ngữ với 가."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게서 전화가 왔습니다.",
-        vietnamese: "Có cuộc gọi từ bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아침마다 전화가 옵니다.",
-        vietnamese: "Mỗi sáng đều có cuộc gọi đến.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "갑자기 전화가 오다",
-        vietnamese: "đột nhiên có cuộc gọi",
-      },
-      {
-        korean: "회사에서 전화가 오다",
-        vietnamese: "có cuộc gọi từ công ty",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Có cuộc gọi đến; 전화 là chủ ngữ với 가.",
-      },
-    ],
-    keyTakeaways: ["Có cuộc gọi đến; 전화 là chủ ngữ với 가."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게서 전화가 왔습니다. — Có cuộc gọi từ bạn.",
-      },
-    ],
-    searchKeywords: ["전화가 오다", "có cuộc gọi đến"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "có cuộc gọi đến",
-        explanation: "Có cuộc gọi đến; 전화 là chủ ngữ với 가.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전화가 옵니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전화가 와요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전화가 왔습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전화가 오는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전화가 올 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "오",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-056",
-    lesson: 12,
-    lessons: [12],
-    order: 56,
-    level: "beginner-1",
-    word: "전화를 걸다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["gọi điện"],
-    summary: "Thực hiện cuộc gọi; 걸다 lược ㄹ trước ㅂ니다: 겁니다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65528",
-        scope: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-        lookup: ["걸다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 68,
-        meaning: "gọi điện",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thực hiện cuộc gọi; 걸다 lược ㄹ trước ㅂ니다: 겁니다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구에게 전화를 겁니다.",
-        vietnamese: "Tôi gọi điện cho bạn.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화를 잘못 걸었습니다.",
-        vietnamese: "Tôi đã gọi nhầm số.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "국제전화를 걸다",
-        vietnamese: "gọi quốc tế",
-      },
-      {
-        korean: "다시 전화를 걸다",
-        vietnamese: "gọi lại",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thực hiện cuộc gọi; 걸다 lược ㄹ trước ㅂ니다: 겁니다.",
-      },
-    ],
-    keyTakeaways: ["Thực hiện cuộc gọi; 걸다 lược ㄹ trước ㅂ니다: 겁니다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구에게 전화를 겁니다. — Tôi gọi điện cho bạn.",
-      },
-    ],
-    searchKeywords: ["전화를 걸다", "gọi điện"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gọi điện",
-        explanation: "Thực hiện cuộc gọi; 걸다 lược ㄹ trước ㅂ니다: 겁니다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전화를 겁니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전화를 걸어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전화를 걸었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전화를 거는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전화를 걸 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "전화를 걸습니다",
-        correct: "전화를 겁니다",
-        reason: "Giản lược ㄹ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "걸",
-      batchim: true,
-      irregularType: "ㄹ",
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-057",
-    lesson: 12,
-    lessons: [12],
-    order: 57,
-    level: "beginner-1",
-    word: "전화를 끊다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["cúp máy"],
-    summary: "Ngắt cuộc gọi hoặc cúp máy; thường có tân ngữ 전화를.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 69,
-        meaning: "cúp máy",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Ngắt cuộc gọi hoặc cúp máy; thường có tân ngữ 전화를."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "통화가 끝나면 전화를 끊습니다.",
-        vietnamese: "Khi nói chuyện xong tôi cúp máy.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "아직 전화를 끊지 마십시오.",
-        vietnamese: "Xin đừng cúp máy vội.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "먼저 전화를 끊다",
-        vietnamese: "cúp máy trước",
-      },
-      {
-        korean: "전화를 끊지 않다",
-        vietnamese: "không cúp máy",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Ngắt cuộc gọi hoặc cúp máy; thường có tân ngữ 전화를.",
-      },
-    ],
-    keyTakeaways: ["Ngắt cuộc gọi hoặc cúp máy; thường có tân ngữ 전화를."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "통화가 끝나면 전화를 끊습니다. — Khi nói chuyện xong tôi cúp máy.",
-      },
-    ],
-    searchKeywords: ["전화를 끊다", "cúp máy"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "cúp máy",
-        explanation: "Ngắt cuộc gọi hoặc cúp máy; thường có tân ngữ 전화를.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전화를 끊습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전화를 끊어요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전화를 끊었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전화를 끊는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전화를 끊을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "끊",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-058",
-    lesson: 12,
-    lessons: [12],
-    order: 58,
-    level: "beginner-1",
-    word: "전화를 바꾸다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["chuyển máy"],
-    summary: "Trong giao tiếp điện thoại, chuyển máy cho người khác; N을/를 바꿔 주세요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=17198",
-        scope: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-        lookup: ["바꾸다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 70,
-        meaning: "chuyển máy",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Trong giao tiếp điện thoại, chuyển máy cho người khác; N을/를 바꿔 주세요."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "민수 씨 좀 바꿔 주세요.",
-        vietnamese: "Xin chuyển máy cho Minsu.",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "담당자에게 전화를 바꿔 줍니다.",
-        vietnamese: "Tôi chuyển máy cho người phụ trách.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화를 바꿔 주다",
-        vietnamese: "chuyển máy giúp",
-      },
-      {
-        korean: "담당자를 바꿔 달라고 하다",
-        vietnamese: "nhờ chuyển máy cho người phụ trách",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Trong giao tiếp điện thoại, chuyển máy cho người khác; N을/를 바꿔 주세요.",
-      },
-    ],
-    keyTakeaways: ["Trong giao tiếp điện thoại, chuyển máy cho người khác; N을/를 바꿔 주세요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "민수 씨 좀 바꿔 주세요. — Xin chuyển máy cho Minsu.",
-      },
-    ],
-    searchKeywords: ["전화를 바꾸다", "chuyển máy"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "chuyển máy",
-        explanation: "Trong giao tiếp điện thoại, chuyển máy cho người khác; N을/를 바꿔 주세요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전화를 바꿉니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전화를 바꿔요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전화를 바꿨습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전화를 바꾸는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전화를 바꿀 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "바꾸",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-059",
-    lesson: 12,
-    lessons: [12],
-    order: 59,
-    level: "beginner-1",
-    word: "전화를 받다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["nhận điện thoại"],
-    summary: "Nhấc máy, nhận cuộc gọi; 받다 giữ ㄷ khi chia 받아요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 71,
-        meaning: "nhận điện thoại",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Nhấc máy, nhận cuộc gọi; 받다 giữ ㄷ khi chia 받아요."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "친구가 전화를 받습니다.",
-        vietnamese: "Bạn nhấc máy.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "회의 중이라 전화를 받지 못했습니다.",
-        vietnamese: "Vì đang họp nên tôi không thể nghe máy.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화를 바로 받다",
-        vietnamese: "nhấc máy ngay",
-      },
-      {
-        korean: "전화를 받지 못하다",
-        vietnamese: "không thể nghe máy",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Nhấc máy, nhận cuộc gọi; 받다 giữ ㄷ khi chia 받아요.",
-      },
-    ],
-    keyTakeaways: ["Nhấc máy, nhận cuộc gọi; 받다 giữ ㄷ khi chia 받아요."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "친구가 전화를 받습니다. — Bạn nhấc máy.",
-      },
-    ],
-    searchKeywords: ["전화를 받다", "nhận điện thoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "nhận điện thoại",
-        explanation: "Nhấc máy, nhận cuộc gọi; 받다 giữ ㄷ khi chia 받아요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전화를 받습니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전화를 받아요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전화를 받았습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전화를 받는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전화를 받을 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "전화를 발아요",
-        correct: "전화를 받아요",
-        reason: "받다 giữ ㄷ.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "받",
-      batchim: true,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-060",
-    lesson: 12,
-    lessons: [12],
-    order: 60,
-    level: "beginner-1",
-    word: "전화를 하다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["gọi điện"],
-    summary: "Gọi điện; gần nghĩa 전화를 걸다 nhưng 걸다 nhấn mạnh khởi tạo cuộc gọi.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 72,
-        meaning: "gọi điện",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Gọi điện; gần nghĩa 전화를 걸다 nhưng 걸다 nhấn mạnh khởi tạo cuộc gọi."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "저녁에 부모님께 전화를 합니다.",
-        vietnamese: "Buổi tối tôi gọi điện cho bố mẹ.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "내일 다시 전화하겠습니다.",
-        vietnamese: "Ngày mai tôi sẽ gọi lại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "집에 전화를 하다",
-        vietnamese: "gọi về nhà",
-      },
-      {
-        korean: "친구에게 전화하다",
-        vietnamese: "gọi cho bạn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Gọi điện; gần nghĩa 전화를 걸다 nhưng 걸다 nhấn mạnh khởi tạo cuộc gọi.",
-      },
-    ],
-    keyTakeaways: ["Gọi điện; gần nghĩa 전화를 걸다 nhưng 걸다 nhấn mạnh khởi tạo cuộc gọi."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "저녁에 부모님께 전화를 합니다. — Buổi tối tôi gọi điện cho bố mẹ.",
-      },
-    ],
-    searchKeywords: ["전화를 하다", "gọi điện"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "gọi điện",
-        explanation: "Gọi điện; gần nghĩa 전화를 걸다 nhưng 걸다 nhấn mạnh khởi tạo cuộc gọi.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "전화를 합니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "전화를 해요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "전화를 했습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "전화를 하는",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "전화를 할 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: {
-      stem: "하",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-061",
-    lesson: 12,
-    lessons: [12],
-    order: 61,
-    level: "beginner-1",
-    word: "통화 중이다",
-    type: "phrase",
-    typeLabel: "Cụm từ",
-    meaning: ["đang nói chuyện điện thoại"],
-    summary: "Đang trong cuộc gọi; N 중이다 viết tách N và 중.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 73,
-        meaning: "đang nói chuyện điện thoại",
-        type: "Cụm từ",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Đang trong cuộc gọi; N 중이다 viết tách N và 중."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "지금 통화 중입니다.",
-        vietnamese: "Hiện đang nói chuyện điện thoại.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "사장님은 통화 중입니다.",
-        vietnamese: "Giám đốc đang nói chuyện điện thoại.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지금 통화 중이다",
-        vietnamese: "hiện đang gọi",
-      },
-      {
-        korean: "통화 중이어서",
-        vietnamese: "vì đang gọi",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Đang trong cuộc gọi; N 중이다 viết tách N và 중.",
-      },
-    ],
-    keyTakeaways: ["Đang trong cuộc gọi; N 중이다 viết tách N và 중."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지금 통화 중입니다. — Hiện đang nói chuyện điện thoại.",
-      },
-    ],
-    searchKeywords: ["통화 중이다", "đang nói chuyện điện thoại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "đang nói chuyện điện thoại",
-        explanation: "Đang trong cuộc gọi; N 중이다 viết tách N và 중.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [
-      {
-        type: "Hiện tại trang trọng",
-        formula: "-ㅂ니다/습니다",
-        result: "통화 중입니다",
-      },
-      {
-        type: "Hiện tại lịch sự",
-        formula: "-아/어요",
-        result: "통화 중이에요",
-      },
-      {
-        type: "Quá khứ trang trọng",
-        formula: "-았/었습니다",
-        result: "통화 중이었습니다",
-      },
-      {
-        type: "Định ngữ hiện tại",
-        formula: "-는/(으)ㄴ",
-        result: "통화 중인",
-      },
-      {
-        type: "Tương lai",
-        formula: "-(으)ㄹ 것입니다",
-        result: "통화 중일 것입니다",
-      },
-    ],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "통화중입니다",
-        correct: "통화 중입니다",
-        reason: "Viết tách danh từ và 중.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: {
-      stem: "이",
-      batchim: false,
-      irregularType: null,
-    },
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-062",
-    lesson: 12,
-    lessons: [12],
-    order: 62,
-    level: "beginner-1",
-    word: "다시 전화하겠습니다",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["tôi sẽ gọi lại"],
-    summary: "Lời thông báo sẽ gọi lại; -겠습니다 thể hiện ý định của người nói.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 74,
-        meaning: "tôi sẽ gọi lại",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời thông báo sẽ gọi lại; -겠습니다 thể hiện ý định của người nói."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "지금 바쁩니다. 다시 전화하겠습니다.",
-        vietnamese: "Bây giờ tôi bận. Tôi sẽ gọi lại.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "오후에 다시 전화하겠습니다.",
-        vietnamese: "Tôi sẽ gọi lại vào buổi chiều.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "나중에 다시 전화하겠습니다",
-        vietnamese: "tôi sẽ gọi lại sau",
-      },
-      {
-        korean: "내일 다시 전화하겠습니다",
-        vietnamese: "tôi sẽ gọi lại ngày mai",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời thông báo sẽ gọi lại; -겠습니다 thể hiện ý định của người nói.",
-      },
-    ],
-    keyTakeaways: ["Lời thông báo sẽ gọi lại; -겠습니다 thể hiện ý định của người nói."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "지금 바쁩니다. 다시 전화하겠습니다. — Bây giờ tôi bận. Tôi sẽ gọi lại.",
-      },
-    ],
-    searchKeywords: ["다시 전화하겠습니다", "tôi sẽ gọi lại"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "tôi sẽ gọi lại",
-        explanation: "Lời thông báo sẽ gọi lại; -겠습니다 thể hiện ý định của người nói.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-063",
-    lesson: 12,
-    lessons: [12],
-    order: 63,
-    level: "beginner-1",
-    word: "메모 좀 전해 주세요",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["xin chuyển giúp lời nhắn"],
-    summary: "Lời nhờ chuyển lời nhắn; 좀 làm yêu cầu mềm hơn.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 75,
-        meaning: "xin chuyển giúp lời nhắn",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời nhờ chuyển lời nhắn; 좀 làm yêu cầu mềm hơn."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "민수 씨에게 메모 좀 전해 주세요.",
-        vietnamese: "Xin chuyển lời nhắn cho Minsu.",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "사장님께 메모 좀 전해 주세요.",
-        vietnamese: "Xin chuyển lời nhắn cho giám đốc.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "메모를 전해 주다",
-        vietnamese: "chuyển lời nhắn giúp",
-      },
-      {
-        korean: "메모 좀 남겨 주세요",
-        vietnamese: "xin để lại lời nhắn",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời nhờ chuyển lời nhắn; 좀 làm yêu cầu mềm hơn.",
-      },
-    ],
-    keyTakeaways: ["Lời nhờ chuyển lời nhắn; 좀 làm yêu cầu mềm hơn."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "민수 씨에게 메모 좀 전해 주세요. — Xin chuyển lời nhắn cho Minsu.",
-      },
-    ],
-    searchKeywords: ["메모 좀 전해 주세요", "xin chuyển giúp lời nhắn"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xin chuyển giúp lời nhắn",
-        explanation: "Lời nhờ chuyển lời nhắn; 좀 làm yêu cầu mềm hơn.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-064",
-    lesson: 12,
-    lessons: [12],
-    order: 64,
-    level: "beginner-1",
-    word: "바꿔 주시겠어요?",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["có thể chuyển máy giúp tôi không?"],
-    summary: "Yêu cầu lịch sự chuyển máy; dạng trang trọng tương ứng 바꿔 주시겠습니까?",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=17198",
-        scope: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-        lookup: ["바꾸다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 76,
-        meaning: "có thể chuyển máy giúp tôi không?",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Yêu cầu lịch sự chuyển máy; dạng trang trọng tương ứng 바꿔 주시겠습니까?"],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "민수 씨 좀 바꿔 주시겠어요?",
-        vietnamese: "Có thể chuyển máy cho Minsu giúp tôi không?",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "담당자 좀 바꿔 주시겠습니까?",
-        vietnamese: "Xin chuyển máy cho người phụ trách được không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "바꿔 주세요",
-        vietnamese: "xin chuyển máy",
-      },
-      {
-        korean: "바꿔 주시겠습니까?",
-        vietnamese: "xin chuyển máy được không",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Yêu cầu lịch sự chuyển máy; dạng trang trọng tương ứng 바꿔 주시겠습니까?",
-      },
-    ],
-    keyTakeaways: ["Yêu cầu lịch sự chuyển máy; dạng trang trọng tương ứng 바꿔 주시겠습니까?"],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "민수 씨 좀 바꿔 주시겠어요? — Có thể chuyển máy cho Minsu giúp tôi không?",
-      },
-    ],
-    searchKeywords: ["바꿔 주시겠어요?", "có thể chuyển máy giúp tôi không?"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "có thể chuyển máy giúp tôi không?",
-        explanation: "Yêu cầu lịch sự chuyển máy; dạng trang trọng tương ứng 바꿔 주시겠습니까?",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-065",
-    lesson: 12,
-    lessons: [12],
-    order: 65,
-    level: "beginner-1",
-    word: "실례지만 누구세요?",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["xin lỗi, ai đấy ạ?"],
-    summary: "Câu hỏi danh tính lịch sự khi gọi điện; 누구세요 là dạng kính ngữ lịch sự.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 77,
-        meaning: "xin lỗi, ai đấy ạ?",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Câu hỏi danh tính lịch sự khi gọi điện; 누구세요 là dạng kính ngữ lịch sự."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여보세요? 실례지만 누구세요?",
-        vietnamese: "A lô? Xin lỗi, ai đấy ạ?",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "실례지만 누구십니까?",
-        vietnamese: "Xin lỗi, quý vị là ai?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "실례지만",
-        vietnamese: "xin lỗi nhưng",
-      },
-      {
-        korean: "누구십니까?",
-        vietnamese: "quý vị là ai?",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Câu hỏi danh tính lịch sự khi gọi điện; 누구세요 là dạng kính ngữ lịch sự.",
-      },
-    ],
-    keyTakeaways: ["Câu hỏi danh tính lịch sự khi gọi điện; 누구세요 là dạng kính ngữ lịch sự."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여보세요? 실례지만 누구세요? — A lô? Xin lỗi, ai đấy ạ?",
-      },
-    ],
-    searchKeywords: ["실례지만 누구세요?", "xin lỗi, ai đấy ạ?"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xin lỗi, ai đấy ạ?",
-        explanation: "Câu hỏi danh tính lịch sự khi gọi điện; 누구세요 là dạng kính ngữ lịch sự.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-066",
-    lesson: 12,
-    lessons: [12],
-    order: 66,
-    level: "beginner-1",
-    word: "여보세요?",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["a lô?"],
-    summary: "Thán từ dùng để mở đầu hoặc kiểm tra kết nối cuộc gọi; không dùng như lời chào chung trong mọi tình huống.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 78,
-        meaning: "a lô?",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Thán từ dùng để mở đầu hoặc kiểm tra kết nối cuộc gọi; không dùng như lời chào chung trong mọi tình huống.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "여보세요? 민수 씨입니까?",
-        vietnamese: "A lô? Có phải Minsu không?",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "여보세요? 잘 들립니까?",
-        vietnamese: "A lô? Có nghe rõ không?",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "여보세요, 안녕하세요?",
-        vietnamese: "a lô, xin chào",
-      },
-      {
-        korean: "여보세요, 잘 들리세요?",
-        vietnamese: "a lô, nghe rõ không ạ?",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thán từ dùng để mở đầu hoặc kiểm tra kết nối cuộc gọi; không dùng như lời chào chung trong mọi tình huống.",
-      },
-    ],
-    keyTakeaways: [
-      "Thán từ dùng để mở đầu hoặc kiểm tra kết nối cuộc gọi; không dùng như lời chào chung trong mọi tình huống.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "여보세요? 민수 씨입니까? — A lô? Có phải Minsu không?",
-      },
-    ],
-    searchKeywords: ["여보세요?", "a lô?"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "a lô?",
-        explanation: "Thán từ dùng để mở đầu hoặc kiểm tra kết nối cuộc gọi; không dùng như lời chào chung trong mọi tình huống.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-067",
-    lesson: 12,
-    lessons: [12],
-    order: 67,
-    level: "beginner-1",
-    word: "잠깐만 기다려 주세요",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["xin chờ một lát"],
-    summary: "Lời đề nghị chờ một lát; 기다리다 + -어 주다 → 기다려 주다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 79,
-        meaning: "xin chờ một lát",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Lời đề nghị chờ một lát; 기다리다 + -어 주다 → 기다려 주다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "잠깐만 기다려 주세요. 확인하겠습니다.",
-        vietnamese: "Xin chờ một lát. Tôi sẽ kiểm tra.",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "잠깐만 기다려 주시겠습니까?",
-        vietnamese: "Quý vị có thể chờ một lát được không?",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "잠깐만 기다리다",
-        vietnamese: "đợi một lát",
-      },
-      {
-        korean: "조금만 기다려 주세요",
-        vietnamese: "xin chờ thêm chút",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Lời đề nghị chờ một lát; 기다리다 + -어 주다 → 기다려 주다.",
-      },
-    ],
-    keyTakeaways: ["Lời đề nghị chờ một lát; 기다리다 + -어 주다 → 기다려 주다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "잠깐만 기다려 주세요. 확인하겠습니다. — Xin chờ một lát. Tôi sẽ kiểm tra.",
-      },
-    ],
-    searchKeywords: ["잠깐만 기다려 주세요", "xin chờ một lát"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "xin chờ một lát",
-        explanation: "Lời đề nghị chờ một lát; 기다리다 + -어 주다 → 기다려 주다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
-  {
-    id: "VL-12-068",
-    lesson: 12,
-    lessons: [12],
-    order: 68,
-    level: "beginner-1",
-    word: "전화 잘못 거셨습니다",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["quý khách gọi nhầm số rồi"],
-    summary: "Thông báo người nghe gọi nhầm; 거셨습니다 là quá khứ kính ngữ của 걸다.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-      {
-        organization: "국립국어원",
-        resource: "한국어기초사전",
-        url: "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65528",
-        scope: "Đối chiếu chọn lọc mục từ hoặc động từ thành phần",
-        lookup: ["걸다"],
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 80,
-        meaning: "quý khách gọi nhầm số rồi",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "partial",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: ["Thông báo người nghe gọi nhầm; 거셨습니다 là quá khứ kính ngữ của 걸다."],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "죄송합니다. 전화 잘못 거셨습니다.",
-        vietnamese: "Xin lỗi. Quý vị gọi nhầm số rồi.",
-        speechStyle: "formal",
-      },
-      {
-        id: "EX-02",
-        korean: "전화를 잘못 거신 것 같습니다.",
-        vietnamese: "Có vẻ quý vị đã gọi nhầm số.",
-        speechStyle: "formal",
-      },
-    ],
-    collocations: [
-      {
-        korean: "전화를 잘못 걸다",
-        vietnamese: "gọi nhầm",
-      },
-      {
-        korean: "번호를 잘못 누르다",
-        vietnamese: "bấm nhầm số",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Thông báo người nghe gọi nhầm; 거셨습니다 là quá khứ kính ngữ của 걸다.",
-      },
-    ],
-    keyTakeaways: ["Thông báo người nghe gọi nhầm; 거셨습니다 là quá khứ kính ngữ của 걸다."],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "죄송합니다. 전화 잘못 거셨습니다. — Xin lỗi. Quý vị gọi nhầm số rồi.",
-      },
-    ],
-    searchKeywords: ["전화 잘못 거셨습니다", "quý khách gọi nhầm số rồi"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "quý khách gọi nhầm số rồi",
-        explanation: "Thông báo người nghe gọi nhầm; 거셨습니다 là quá khứ kính ngữ của 걸다.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [
-      {
-        wrong: "전화 잘못 걸으셨습니다",
-        correct: "전화 잘못 거셨습니다",
-        reason: "걸다 lược ㄹ trước -시-.",
-        errorType: "grammar",
-      },
-    ],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
-  },
+    "id": "VL-12-001",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 1,
+    "word": "공중",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "công cộng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "공중전화가 있습니다.",
+        "vietnamese": "Có điện thoại công cộng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "공중화장실을 이용합니다.",
+        "vietnamese": "Tôi sử dụng nhà vệ sinh công cộng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-002",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 2,
+    "word": "공중전화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điện thoại công cộng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "공중전화로 집에 전화합니다.",
+        "vietnamese": "Tôi gọi về nhà bằng điện thoại công cộng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "근처에 공중전화가 있습니까?",
+        "vietnamese": "Gần đây có điện thoại công cộng không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-003",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 3,
+    "word": "국가 번호",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mã quốc gia"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국의 국가 번호는 82입니다.",
+        "vietnamese": "Mã quốc gia của Hàn Quốc là 82."
+      },
+      {
+        "id": "EX-02",
+        "korean": "국가 번호를 먼저 누릅니다.",
+        "vietnamese": "Tôi bấm mã quốc gia trước."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
   {
-    id: "VL-12-069",
-    lesson: 12,
-    lessons: [12],
-    order: 69,
-    level: "beginner-1",
-    word: "지금 없는데요",
-    type: "expression",
-    typeLabel: "Biểu hiện giao tiếp",
-    meaning: ["bây giờ không có ở đây ạ"],
-    summary: "Cách đáp nhẹ nhàng rằng người cần gặp hiện không có mặt; với người cần kính trọng dùng 안 계시는데요.",
-    pronunciation: null,
-    images: [],
-    sources: [
-      {
-        provider: "Workbook",
-        resource: "Tu_vung_Tieng_Han_Tong_hop_So_cap_1(1).xlsx",
-        scope: "Danh mục theo chủ đề; chưa đối chiếu từng mục từ",
-      },
-    ],
-    sourceRows: [
-      {
-        sheet: "12 Điện thoại",
-        row: 81,
-        meaning: "bây giờ không có ở đây ạ",
-        type: "Biểu hiện giao tiếp",
-        topicUrl: "https://hitopik.app/vi/learn/topik1/1/12",
-      },
-    ],
-    metadata: {
-      version: "1.3.0",
-      status: "draft",
-      reviewed: false,
-      sourceReview: "pending",
-      textbookStatus: "unverified",
-      lastReviewed: null,
-      audit: {
-        date: "2026-12-06",
-        scope: "Rà soát vòng đầu, danh mục và cú pháp",
-        dictionaryEntryChecked: false,
-        fullVerification: false,
-      },
-    },
-    description: [
-      "Cách đáp nhẹ nhàng rằng người cần gặp hiện không có mặt; với người cần kính trọng dùng 안 계시는데요.",
-    ],
-    examples: [
-      {
-        id: "EX-01",
-        korean: "민수 씨는 지금 없는데요.",
-        vietnamese: "Minsu hiện không có ở đây ạ.",
-        speechStyle: "polite",
-      },
-      {
-        id: "EX-02",
-        korean: "사장님은 지금 안 계시는데요.",
-        vietnamese: "Giám đốc hiện không có mặt ạ.",
-        speechStyle: "polite",
-      },
-    ],
-    collocations: [
-      {
-        korean: "지금 안 계시는데요",
-        vietnamese: "hiện không có mặt (kính ngữ)",
-      },
-      {
-        korean: "지금 자리에 없습니다",
-        vietnamese: "hiện không có mặt tại chỗ",
-      },
-    ],
-    notes: [
-      {
-        type: "important",
-        title: "Cách sử dụng",
-        content: "Cách đáp nhẹ nhàng rằng người cần gặp hiện không có mặt; với người cần kính trọng dùng 안 계시는데요.",
-      },
-    ],
-    keyTakeaways: [
-      "Cách đáp nhẹ nhàng rằng người cần gặp hiện không có mặt; với người cần kính trọng dùng 안 계시는데요.",
-    ],
-    memoryTips: [
-      {
-        type: "sentence",
-        content: "민수 씨는 지금 없는데요. — Minsu hiện không có ở đây ạ.",
-      },
-    ],
-    searchKeywords: ["지금 없는데요", "bây giờ không có ở đây ạ"],
-    audio: null,
-    etymology: null,
-    pronunciationRules: [],
-    senses: [
-      {
-        id: "SENSE-01",
-        meaning: "bây giờ không có ở đây ạ",
-        explanation: "Cách đáp nhẹ nhàng rằng người cần gặp hiện không có mặt; với người cần kính trọng dùng 안 계시는데요.",
-      },
-    ],
-    sentencePatterns: [],
-    conjugations: [],
-    synonyms: [],
-    antonyms: [],
-    comparisons: [],
-    derivatives: [],
-    relatedWords: [],
-    grammarRefs: [],
-    commonMistakes: [],
-    grammarProperties: null,
-    tags: ["điện thoại"],
-    practiceRefs: {
-      lesson: 12,
-      sections: ["v", "t"],
-      questionIds: [],
-    },
+    "id": "VL-12-004",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 4,
+    "word": "국내전화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điện thoại nội địa"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "국내전화를 겁니다.",
+        "vietnamese": "Tôi thực hiện cuộc gọi nội địa."
+      },
+      {
+        "id": "EX-02",
+        "korean": "국내전화 요금을 확인합니다.",
+        "vietnamese": "Tôi kiểm tra cước gọi nội địa."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-005",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 5,
+    "word": "국제전화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điện thoại quốc tế"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "국제전화로 부모님께 연락합니다.",
+        "vietnamese": "Tôi liên lạc với bố mẹ bằng cuộc gọi quốc tế."
+      },
+      {
+        "id": "EX-02",
+        "korean": "국제전화 요금이 얼마입니까?",
+        "vietnamese": "Cước gọi quốc tế là bao nhiêu?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
   },
+  {
+    "id": "VL-12-006",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 6,
+    "word": "근처",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "khu vực gần, vùng lân cận"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "학교 근처에 은행이 있습니다.",
+        "vietnamese": "Gần trường có ngân hàng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집 근처에서 친구를 만납니다.",
+        "vietnamese": "Tôi gặp bạn gần nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-10-010"
+    ]
+  },
+  {
+    "id": "VL-12-007",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 7,
+    "word": "답장",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lời hồi đáp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 답장을 보냅니다.",
+        "vietnamese": "Tôi gửi hồi đáp cho bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아직 답장을 받지 못했습니다.",
+        "vietnamese": "Tôi vẫn chưa nhận được hồi đáp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-11-010"
+    ]
+  },
+  {
+    "id": "VL-12-008",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 8,
+    "word": "대사관",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "đại sứ quán"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "대사관에 전화합니다.",
+        "vietnamese": "Tôi gọi điện cho đại sứ quán."
+      },
+      {
+        "id": "EX-02",
+        "korean": "대사관이 어디에 있습니까?",
+        "vietnamese": "Đại sứ quán ở đâu?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-009",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 9,
+    "word": "메모",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "ghi chú, lời nhắn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "메모를 남깁니다.",
+        "vietnamese": "Tôi để lại lời nhắn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화번호를 메모에 적습니다.",
+        "vietnamese": "Tôi ghi số điện thoại vào ghi chú."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-010",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 10,
+    "word": "문자 메시지",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "tin nhắn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 문자 메시지를 보냅니다.",
+        "vietnamese": "Tôi gửi tin nhắn cho bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "문자 메시지를 읽습니다.",
+        "vietnamese": "Tôi đọc tin nhắn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-011",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 11,
+    "word": "사장님",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "giám đốc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "사장님께서 외출하셨습니다.",
+        "vietnamese": "Giám đốc đã ra ngoài."
+      },
+      {
+        "id": "EX-02",
+        "korean": "사장님께 말씀드립니다.",
+        "vietnamese": "Tôi trình bày với giám đốc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-012",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 12,
+    "word": "소리",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "âm thanh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "전화기에서 소리가 납니다.",
+        "vietnamese": "Điện thoại phát ra tiếng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "소리가 너무 큽니다.",
+        "vietnamese": "Âm thanh quá lớn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-013",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 13,
+    "word": "수신자 부담",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "người nhận chịu phí"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "수신자 부담 전화를 겁니다.",
+        "vietnamese": "Tôi thực hiện cuộc gọi do người nhận trả phí."
+      },
+      {
+        "id": "EX-02",
+        "korean": "수신자 부담 전화입니까?",
+        "vietnamese": "Đây là cuộc gọi người nhận trả phí phải không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-014",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 14,
+    "word": "알람",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "báo thức"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "일곱 시에 알람을 맞춥니다.",
+        "vietnamese": "Tôi đặt báo thức lúc 7 giờ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아침에 알람이 울립니다.",
+        "vietnamese": "Chuông báo thức reo vào buổi sáng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-015",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 15,
+    "word": "약속",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cuộc hẹn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "오늘 친구와 약속이 있습니다.",
+        "vietnamese": "Hôm nay tôi có hẹn với bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "약속 시간을 정합니다.",
+        "vietnamese": "Tôi quyết định giờ hẹn."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-06-020"
+    ]
+  },
+  {
+    "id": "VL-12-016",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 16,
+    "word": "역사",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lịch sử"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "한국 역사를 공부합니다.",
+        "vietnamese": "Tôi học lịch sử Hàn Quốc."
+      },
+      {
+        "id": "EX-02",
+        "korean": "역사에 관심이 있습니다.",
+        "vietnamese": "Tôi quan tâm đến lịch sử."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-017",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 17,
+    "word": "연락",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "liên lạc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 연락이 왔습니다.",
+        "vietnamese": "Bạn đã liên lạc với tôi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "연락을 기다립니다.",
+        "vietnamese": "Tôi chờ tin liên lạc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-018",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 18,
+    "word": "외국",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "nước ngoài"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "외국에 친구가 있습니다.",
+        "vietnamese": "Tôi có bạn ở nước ngoài."
+      },
+      {
+        "id": "EX-02",
+        "korean": "외국에서 전화가 왔습니다.",
+        "vietnamese": "Có cuộc gọi từ nước ngoài."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-019",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 19,
+    "word": "인터넷 전화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điện thoại Internet"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "인터넷 전화로 통화합니다.",
+        "vietnamese": "Tôi gọi qua điện thoại Internet."
+      },
+      {
+        "id": "EX-02",
+        "korean": "인터넷 전화를 이용합니다.",
+        "vietnamese": "Tôi sử dụng dịch vụ điện thoại Internet."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-020",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 20,
+    "word": "전화기",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "máy điện thoại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "전화기가 책상 위에 있습니다.",
+        "vietnamese": "Điện thoại ở trên bàn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화기에서 소리가 납니다.",
+        "vietnamese": "Có tiếng phát ra từ điện thoại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-021",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 21,
+    "word": "전화요금",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cước điện thoại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이번 달 전화요금이 비쌉니다.",
+        "vietnamese": "Cước điện thoại tháng này đắt."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화요금을 냅니다.",
+        "vietnamese": "Tôi trả cước điện thoại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-022",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 22,
+    "word": "전화카드",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "thẻ điện thoại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "전화카드를 삽니다.",
+        "vietnamese": "Tôi mua thẻ điện thoại."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화카드로 전화를 겁니다.",
+        "vietnamese": "Tôi gọi điện bằng thẻ điện thoại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-023",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 23,
+    "word": "졸업식",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "lễ tốt nghiệp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "내일 졸업식이 있습니다.",
+        "vietnamese": "Ngày mai có lễ tốt nghiệp."
+      },
+      {
+        "id": "EX-02",
+        "korean": "부모님께서 졸업식에 오십니다.",
+        "vietnamese": "Bố mẹ đến dự lễ tốt nghiệp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-024",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 24,
+    "word": "지역 번호",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "mã vùng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "서울의 지역 번호는 02입니다.",
+        "vietnamese": "Mã vùng Seoul là 02."
+      },
+      {
+        "id": "EX-02",
+        "korean": "지역 번호를 확인합니다.",
+        "vietnamese": "Tôi kiểm tra mã vùng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-025",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 25,
+    "word": "짐",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "hành lý"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "짐이 너무 무겁습니다.",
+        "vietnamese": "Hành lý quá nặng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "짐을 방에 놓습니다.",
+        "vietnamese": "Tôi đặt hành lý trong phòng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-026",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 26,
+    "word": "집 전화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điện thoại nhà"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "집 전화로 연락합니다.",
+        "vietnamese": "Tôi liên lạc bằng điện thoại nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "집 전화 번호를 알려 주세요.",
+        "vietnamese": "Xin cho tôi biết số điện thoại nhà."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-027",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 27,
+    "word": "통화",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "cuộc gọi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구와 통화합니다.",
+        "vietnamese": "Tôi nói chuyện điện thoại với bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "지금 통화 중입니다.",
+        "vietnamese": "Hiện tôi đang nói chuyện điện thoại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-028",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 28,
+    "word": "휴대",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "việc mang theo"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "휴대 전화를 사용합니다.",
+        "vietnamese": "Tôi sử dụng điện thoại di động."
+      },
+      {
+        "id": "EX-02",
+        "korean": "신분증을 휴대해야 합니다.",
+        "vietnamese": "Cần mang theo giấy tờ tùy thân."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-029",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 29,
+    "word": "휴대폰",
+    "type": "noun",
+    "typeLabel": "Danh từ",
+    "meaning": [
+      "điện thoại di động"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "휴대폰으로 사진을 찍습니다.",
+        "vietnamese": "Tôi chụp ảnh bằng điện thoại di động."
+      },
+      {
+        "id": "EX-02",
+        "korean": "휴대폰이 어디에 있습니까?",
+        "vietnamese": "Điện thoại di động ở đâu?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-030",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 30,
+    "word": "그분",
+    "type": "pronoun",
+    "typeLabel": "Đại từ",
+    "meaning": [
+      "vị ấy (kính ngữ)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "그분은 우리 선생님입니다.",
+        "vietnamese": "Vị ấy là giáo viên của chúng tôi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "그분께서 전화하셨습니다.",
+        "vietnamese": "Vị ấy đã gọi điện."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-031",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 31,
+    "word": "깨우다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đánh thức"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "어머니께서 저를 깨우십니다.",
+        "vietnamese": "Mẹ đánh thức tôi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "동생을 일찍 깨웁니다.",
+        "vietnamese": "Tôi đánh thức em sớm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-032",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 32,
+    "word": "남기다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "để lại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "메모를 남깁니다.",
+        "vietnamese": "Tôi để lại lời nhắn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화번호를 남겨 주세요.",
+        "vietnamese": "Xin để lại số điện thoại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-033",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 33,
+    "word": "내다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đưa ra, nộp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "전화요금을 냅니다.",
+        "vietnamese": "Tôi trả cước điện thoại."
+      },
+      {
+        "id": "EX-02",
+        "korean": "숙제를 냈습니다.",
+        "vietnamese": "Tôi đã nộp bài tập."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-034",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 34,
+    "word": "들어오다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đi vào"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구가 방에 들어옵니다.",
+        "vietnamese": "Bạn đi vào phòng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "어서 들어오십시오.",
+        "vietnamese": "Xin mời vào."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-035",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 35,
+    "word": "연락하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "liên lạc"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "부모님께 연락합니다.",
+        "vietnamese": "Tôi liên lạc với bố mẹ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "내일 다시 연락하겠습니다.",
+        "vietnamese": "Ngày mai tôi sẽ liên lạc lại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-036",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 36,
+    "word": "외출하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "ra ngoài"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "사장님께서 외출하셨습니다.",
+        "vietnamese": "Giám đốc đã ra ngoài."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오후에 외출합니다.",
+        "vietnamese": "Tôi ra ngoài vào buổi chiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-037",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 37,
+    "word": "전하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "chuyển lời"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "선생님께 소식을 전합니다.",
+        "vietnamese": "Tôi báo tin cho giáo viên."
+      },
+      {
+        "id": "EX-02",
+        "korean": "친구에게 메모를 전해 주세요.",
+        "vietnamese": "Xin chuyển lời nhắn cho bạn tôi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-038",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 38,
+    "word": "정하다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "quyết định"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "약속 장소를 정합니다.",
+        "vietnamese": "Tôi quyết định địa điểm hẹn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "회의 시간을 정했습니다.",
+        "vietnamese": "Tôi đã ấn định giờ họp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-039",
+    "lesson": 12,
+    "lessons": [
+      12,
+      13
+    ],
+    "order": 39,
+    "word": "가볍다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "nhẹ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "이 짐은 가볍습니다.",
+        "vietnamese": "Hành lý này nhẹ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "가벼운 가방을 삽니다.",
+        "vietnamese": "Tôi mua túi nhẹ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-040",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 40,
+    "word": "맞다",
+    "type": "verb",
+    "typeLabel": "Động từ",
+    "meaning": [
+      "đúng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "전화번호가 맞습니다.",
+        "vietnamese": "Số điện thoại đúng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "답이 맞습니까?",
+        "vietnamese": "Đáp án có đúng không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-041",
+    "lesson": 12,
+    "lessons": [
+      12,
+      13
+    ],
+    "order": 41,
+    "word": "무겁다",
+    "type": "adjective",
+    "typeLabel": "Tính từ",
+    "meaning": [
+      "nặng"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "가방이 무겁습니다.",
+        "vietnamese": "Cặp nặng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "무거운 짐을 듭니다.",
+        "vietnamese": "Tôi xách hành lý nặng."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-042",
+    "lesson": 12,
+    "lessons": [
+      12,
+      14
+    ],
+    "order": 42,
+    "word": "거의",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "hầu như"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "숙제를 거의 다 했습니다.",
+        "vietnamese": "Tôi gần làm xong bài tập."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화가 거의 오지 않습니다.",
+        "vietnamese": "Hầu như không có cuộc gọi đến."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-043",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 43,
+    "word": "다시",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "lại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "다시 전화하겠습니다.",
+        "vietnamese": "Tôi sẽ gọi lại."
+      },
+      {
+        "id": "EX-02",
+        "korean": "다시 말씀해 주세요.",
+        "vietnamese": "Xin nói lại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-044",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 44,
+    "word": "빨리",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "nhanh"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "빨리 집에 갑니다.",
+        "vietnamese": "Tôi nhanh chóng về nhà."
+      },
+      {
+        "id": "EX-02",
+        "korean": "빨리 답장해 주세요.",
+        "vietnamese": "Xin trả lời tin nhắn sớm."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-045",
+    "lesson": 12,
+    "lessons": [
+      12,
+      14
+    ],
+    "order": 45,
+    "word": "얼마나",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "bao nhiêu, mức nào"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "얼마나 기다려야 합니까?",
+        "vietnamese": "Tôi phải đợi bao lâu?"
+      },
+      {
+        "id": "EX-02",
+        "korean": "집에서 학교까지 얼마나 걸립니까?",
+        "vietnamese": "Từ nhà đến trường mất bao lâu?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-15-060"
+    ]
+  },
+  {
+    "id": "VL-12-046",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 46,
+    "word": "잘못",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "sai, nhầm"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "전화를 잘못 걸었습니다.",
+        "vietnamese": "Tôi đã gọi nhầm số."
+      },
+      {
+        "id": "EX-02",
+        "korean": "번호를 잘못 눌렀습니다.",
+        "vietnamese": "Tôi đã bấm nhầm số."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-047",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 47,
+    "word": "잠깐만",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "một lát"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "잠깐만 기다려 주세요.",
+        "vietnamese": "Xin đợi một lát."
+      },
+      {
+        "id": "EX-02",
+        "korean": "잠깐만 이야기합시다.",
+        "vietnamese": "Chúng ta nói chuyện một lát thôi."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    },
+    "possibleRelatedEntryIds": [
+      "VL-08-080"
+    ]
+  },
+  {
+    "id": "VL-12-048",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 48,
+    "word": "종일",
+    "type": "adverb",
+    "typeLabel": "Phó từ",
+    "meaning": [
+      "suốt ngày"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "하루 종일 공부했습니다.",
+        "vietnamese": "Tôi đã học suốt cả ngày."
+      },
+      {
+        "id": "EX-02",
+        "korean": "종일 비가 내립니다.",
+        "vietnamese": "Mưa rơi suốt ngày."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-049",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 49,
+    "word": "눈을 뜨다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "mở mắt"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "아침에 눈을 뜹니다.",
+        "vietnamese": "Tôi mở mắt vào buổi sáng."
+      },
+      {
+        "id": "EX-02",
+        "korean": "눈을 떠 보세요.",
+        "vietnamese": "Hãy thử mở mắt."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-050",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 50,
+    "word": "답장을 받다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "nhận hồi đáp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게서 답장을 받았습니다.",
+        "vietnamese": "Tôi đã nhận hồi đáp từ bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "언제 답장을 받습니까?",
+        "vietnamese": "Khi nào bạn nhận được hồi đáp?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-051",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 51,
+    "word": "답장을 보내다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "gửi hồi đáp"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 답장을 보냅니다.",
+        "vietnamese": "Tôi gửi hồi đáp cho bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오늘 답장을 보내겠습니다.",
+        "vietnamese": "Hôm nay tôi sẽ gửi hồi đáp."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-052",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 52,
+    "word": "말씀드리다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "thưa, trình bày (kính ngữ)"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "선생님께 말씀드립니다.",
+        "vietnamese": "Tôi thưa với giáo viên."
+      },
+      {
+        "id": "EX-02",
+        "korean": "내일 다시 말씀드리겠습니다.",
+        "vietnamese": "Ngày mai tôi sẽ thưa lại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-053",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 53,
+    "word": "문자 메시지를 받다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "nhận tin nhắn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게서 문자 메시지를 받았습니다.",
+        "vietnamese": "Tôi nhận được tin nhắn từ bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "문자 메시지를 받으면 읽습니다.",
+        "vietnamese": "Khi nhận tin nhắn tôi đọc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-054",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 54,
+    "word": "문자 메시지를 보내다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "gửi tin nhắn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "동생에게 문자 메시지를 보냅니다.",
+        "vietnamese": "Tôi gửi tin nhắn cho em."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화 대신 문자 메시지를 보냈습니다.",
+        "vietnamese": "Tôi gửi tin nhắn thay vì gọi điện."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-055",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 55,
+    "word": "전화가 오다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "có cuộc gọi đến"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게서 전화가 왔습니다.",
+        "vietnamese": "Có cuộc gọi từ bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아침마다 전화가 옵니다.",
+        "vietnamese": "Mỗi sáng đều có cuộc gọi đến."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-056",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 56,
+    "word": "전화를 걸다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "gọi điện"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구에게 전화를 겁니다.",
+        "vietnamese": "Tôi gọi điện cho bạn."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화를 잘못 걸었습니다.",
+        "vietnamese": "Tôi đã gọi nhầm số."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-057",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 57,
+    "word": "전화를 끊다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "cúp máy"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "통화가 끝나면 전화를 끊습니다.",
+        "vietnamese": "Khi nói chuyện xong tôi cúp máy."
+      },
+      {
+        "id": "EX-02",
+        "korean": "아직 전화를 끊지 마십시오.",
+        "vietnamese": "Xin đừng cúp máy vội."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-058",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 58,
+    "word": "전화를 바꾸다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "chuyển máy"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "민수 씨 좀 바꿔 주세요.",
+        "vietnamese": "Xin chuyển máy cho Minsu."
+      },
+      {
+        "id": "EX-02",
+        "korean": "담당자에게 전화를 바꿔 줍니다.",
+        "vietnamese": "Tôi chuyển máy cho người phụ trách."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-059",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 59,
+    "word": "전화를 받다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "nhận điện thoại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "친구가 전화를 받습니다.",
+        "vietnamese": "Bạn nhấc máy."
+      },
+      {
+        "id": "EX-02",
+        "korean": "회의 중이라 전화를 받지 못했습니다.",
+        "vietnamese": "Vì đang họp nên tôi không thể nghe máy."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-060",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 60,
+    "word": "전화를 하다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "gọi điện"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "저녁에 부모님께 전화를 합니다.",
+        "vietnamese": "Buổi tối tôi gọi điện cho bố mẹ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "내일 다시 전화하겠습니다.",
+        "vietnamese": "Ngày mai tôi sẽ gọi lại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-061",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 61,
+    "word": "통화 중이다",
+    "type": "phrase",
+    "typeLabel": "Cụm từ",
+    "meaning": [
+      "đang nói chuyện điện thoại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "지금 통화 중입니다.",
+        "vietnamese": "Hiện đang nói chuyện điện thoại."
+      },
+      {
+        "id": "EX-02",
+        "korean": "사장님은 통화 중입니다.",
+        "vietnamese": "Giám đốc đang nói chuyện điện thoại."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-062",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 62,
+    "word": "다시 전화하겠습니다",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "tôi sẽ gọi lại"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "지금 바쁩니다. 다시 전화하겠습니다.",
+        "vietnamese": "Bây giờ tôi bận. Tôi sẽ gọi lại."
+      },
+      {
+        "id": "EX-02",
+        "korean": "오후에 다시 전화하겠습니다.",
+        "vietnamese": "Tôi sẽ gọi lại vào buổi chiều."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-063",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 63,
+    "word": "메모 좀 전해 주세요",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "xin chuyển giúp lời nhắn"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "민수 씨에게 메모 좀 전해 주세요.",
+        "vietnamese": "Xin chuyển lời nhắn cho Minsu."
+      },
+      {
+        "id": "EX-02",
+        "korean": "사장님께 메모 좀 전해 주세요.",
+        "vietnamese": "Xin chuyển lời nhắn cho giám đốc."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-064",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 64,
+    "word": "바꿔 주시겠어요?",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "có thể chuyển máy giúp tôi không?"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "민수 씨 좀 바꿔 주시겠어요?",
+        "vietnamese": "Có thể chuyển máy cho Minsu giúp tôi không?"
+      },
+      {
+        "id": "EX-02",
+        "korean": "담당자 좀 바꿔 주시겠습니까?",
+        "vietnamese": "Xin chuyển máy cho người phụ trách được không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-065",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 65,
+    "word": "실례지만 누구세요?",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "xin lỗi, ai đấy ạ?"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여보세요? 실례지만 누구세요?",
+        "vietnamese": "A lô? Xin lỗi, ai đấy ạ?"
+      },
+      {
+        "id": "EX-02",
+        "korean": "실례지만 누구십니까?",
+        "vietnamese": "Xin lỗi, quý vị là ai?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-066",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 66,
+    "word": "여보세요?",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "a lô?"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "여보세요? 민수 씨입니까?",
+        "vietnamese": "A lô? Có phải Minsu không?"
+      },
+      {
+        "id": "EX-02",
+        "korean": "여보세요? 잘 들립니까?",
+        "vietnamese": "A lô? Có nghe rõ không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-067",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 67,
+    "word": "잠깐만 기다려 주세요",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "xin chờ một lát"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "잠깐만 기다려 주세요. 확인하겠습니다.",
+        "vietnamese": "Xin chờ một lát. Tôi sẽ kiểm tra."
+      },
+      {
+        "id": "EX-02",
+        "korean": "잠깐만 기다려 주시겠습니까?",
+        "vietnamese": "Quý vị có thể chờ một lát được không?"
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-068",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 68,
+    "word": "전화 잘못 거셨습니다",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "quý khách gọi nhầm số rồi"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "죄송합니다. 전화 잘못 거셨습니다.",
+        "vietnamese": "Xin lỗi. Quý vị gọi nhầm số rồi."
+      },
+      {
+        "id": "EX-02",
+        "korean": "전화를 잘못 거신 것 같습니다.",
+        "vietnamese": "Có vẻ quý vị đã gọi nhầm số."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  },
+  {
+    "id": "VL-12-069",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "order": 69,
+    "word": "지금 없는데요",
+    "type": "expression",
+    "typeLabel": "Biểu hiện giao tiếp",
+    "meaning": [
+      "bây giờ không có ở đây ạ"
+    ],
+    "examples": [
+      {
+        "id": "EX-01",
+        "korean": "민수 씨는 지금 없는데요.",
+        "vietnamese": "Minsu hiện không có ở đây ạ."
+      },
+      {
+        "id": "EX-02",
+        "korean": "사장님은 지금 안 계시는데요.",
+        "vietnamese": "Giám đốc hiện không có mặt ạ."
+      }
+    ],
+    "practiceRefs": {
+      "lesson": 12,
+      "sections": [
+        "v",
+        "t"
+      ],
+      "questionIds": []
+    }
+  }
 ];
