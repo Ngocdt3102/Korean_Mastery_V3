@@ -1,0 +1,116 @@
+{
+  "source": "Bài 01: upload hiện tại; bài 02–15: Structural Audit archive",
+  "report": [
+    {
+      "lesson": 1,
+      "words": 60,
+      "examples": 180,
+      "beforeBytes": 322106,
+      "afterBytes": 53156
+    },
+    {
+      "lesson": 2,
+      "words": 60,
+      "examples": 161,
+      "beforeBytes": 288018,
+      "afterBytes": 50126
+    },
+    {
+      "lesson": 3,
+      "words": 59,
+      "examples": 122,
+      "beforeBytes": 242192,
+      "afterBytes": 40466
+    },
+    {
+      "lesson": 4,
+      "words": 86,
+      "examples": 173,
+      "beforeBytes": 416636,
+      "afterBytes": 122145
+    },
+    {
+      "lesson": 5,
+      "words": 83,
+      "examples": 166,
+      "beforeBytes": 332783,
+      "afterBytes": 58730
+    },
+    {
+      "lesson": 6,
+      "words": 52,
+      "examples": 104,
+      "beforeBytes": 220343,
+      "afterBytes": 35427
+    },
+    {
+      "lesson": 7,
+      "words": 68,
+      "examples": 136,
+      "beforeBytes": 249498,
+      "afterBytes": 44926
+    },
+    {
+      "lesson": 8,
+      "words": 87,
+      "examples": 87,
+      "beforeBytes": 298529,
+      "afterBytes": 45523
+    },
+    {
+      "lesson": 9,
+      "words": 78,
+      "examples": 156,
+      "beforeBytes": 291986,
+      "afterBytes": 52993
+    },
+    {
+      "lesson": 10,
+      "words": 77,
+      "examples": 154,
+      "beforeBytes": 280397,
+      "afterBytes": 55051
+    },
+    {
+      "lesson": 11,
+      "words": 72,
+      "examples": 144,
+      "beforeBytes": 272360,
+      "afterBytes": 49691
+    },
+    {
+      "lesson": 12,
+      "words": 69,
+      "examples": 138,
+      "beforeBytes": 251622,
+      "afterBytes": 48620
+    },
+    {
+      "lesson": 13,
+      "words": 59,
+      "examples": 118,
+      "beforeBytes": 192643,
+      "afterBytes": 39161
+    },
+    {
+      "lesson": 14,
+      "words": 75,
+      "examples": 150,
+      "beforeBytes": 245255,
+      "afterBytes": 50952
+    },
+    {
+      "lesson": 15,
+      "words": 66,
+      "examples": 132,
+      "beforeBytes": 219707,
+      "afterBytes": 45299
+    }
+  ],
+  "total": {
+    "words": 1051,
+    "examples": 2121,
+    "beforeBytes": 4124075,
+    "afterBytes": 792266
+  }
+}
