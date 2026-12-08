@@ -1,0 +1,291 @@
+[
+  {
+    "id": "LE-01-02-01-B01",
+    "source": [
+      {
+        "type": "text",
+        "text": "남 씨는 학생입니다."
+      }
+    ],
+    "translation": "Nam là học sinh."
+  },
+  {
+    "id": "LE-01-02-01-B02",
+    "source": [
+      {
+        "type": "text",
+        "text": "이지훈 씨는 회사원입니다."
+      }
+    ],
+    "translation": "Lee Ji-hun là nhân viên công ty."
+  },
+  {
+    "id": "LE-01-02-01-B03",
+    "source": [
+      {
+        "type": "text",
+        "text": "조현우 씨는 공무원입니다."
+      }
+    ],
+    "translation": "Jo Hyeon-u là công chức."
+  },
+  {
+    "id": "LE-01-02-01-B04",
+    "source": [
+      {
+        "type": "text",
+        "text": "와완 씨는 의사입니다."
+      }
+    ],
+    "translation": "Wawan là bác sĩ."
+  },
+  {
+    "id": "LE-01-03-01-B01",
+    "source": [
+      {
+        "speaker": "수빈",
+        "parts": [
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R01"
+          },
+          {
+            "type": "text",
+            "text": "? 박수빈입니다."
+          }
+        ]
+      },
+      {
+        "speaker": "화",
+        "parts": [
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R02"
+          },
+          {
+            "type": "text",
+            "text": " 화입니다. 반갑습니다."
+          }
+        ]
+      },
+      {
+        "speaker": "수빈",
+        "parts": [
+          {
+            "type": "text",
+            "text": "화 씨는 "
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R03"
+          },
+          {
+            "type": "text",
+            "text": "입니까?"
+          }
+        ]
+      },
+      {
+        "speaker": "화",
+        "parts": [
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R04"
+          },
+          {
+            "type": "text",
+            "text": ", 의사입니다. 박수빈 씨는 "
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R05"
+          },
+          {
+            "type": "text",
+            "text": "입니까?"
+          }
+        ]
+      },
+      {
+        "speaker": "수빈",
+        "parts": [
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R06"
+          },
+          {
+            "type": "text",
+            "text": ", 한국어 "
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R07"
+          },
+          {
+            "type": "text",
+            "text": "입니다."
+          }
+        ]
+      }
+    ],
+    "translation": "Su-bin: ____? Tôi là Park Su-bin.\nHoa: ____ là Hoa. Rất vui được gặp bạn.\nSu-bin: Hoa có phải là ____ không?\nHoa: ____, tôi là bác sĩ. Park Su-bin có phải là ____ không?\nSu-bin: ____, tôi là ____ tiếng Hàn."
+  },
+  {
+    "id": "LE-01-03-01-B02",
+    "source": [
+      {
+        "speaker": "지훈",
+        "parts": [
+          {
+            "type": "text",
+            "text": "히엔 씨, "
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R08"
+          },
+          {
+            "type": "text",
+            "text": " 박준영 씨입니다."
+          }
+        ]
+      },
+      {
+        "speaker": null,
+        "parts": [
+          {
+            "type": "text",
+            "text": "박준영 씨, "
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R09"
+          },
+          {
+            "type": "text",
+            "text": " 히엔 씨입니다."
+          }
+        ]
+      },
+      {
+        "speaker": "준영",
+        "parts": [
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R10"
+          },
+          {
+            "type": "text",
+            "text": "? 박준영입니다."
+          }
+        ]
+      },
+      {
+        "speaker": "히엔",
+        "parts": [
+          {
+            "type": "text",
+            "text": "안녕하세요? "
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R11"
+          },
+          {
+            "type": "text",
+            "text": " 히엔입니다."
+          }
+        ]
+      },
+      {
+        "speaker": "준영",
+        "parts": [
+          {
+            "type": "text",
+            "text": "히엔 씨는 학생"
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R12"
+          },
+          {
+            "type": "text",
+            "text": "?"
+          }
+        ]
+      },
+      {
+        "speaker": "히엔",
+        "parts": [
+          {
+            "type": "text",
+            "text": "네, 학생"
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R13"
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
+      },
+      {
+        "speaker": null,
+        "parts": [
+          {
+            "type": "text",
+            "text": "박준영 씨는 회사원"
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R14"
+          },
+          {
+            "type": "text",
+            "text": "?"
+          }
+        ]
+      },
+      {
+        "speaker": "준영",
+        "parts": [
+          {
+            "type": "text",
+            "text": "아니요, 학생"
+          },
+          {
+            "type": "response",
+            "responseId": "LE-01-03-01-R15"
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
+      }
+    ],
+    "translation": "Ji-hun: Hiền, ____ là Park Jun-young.\nPark Jun-young, ____ là Hiền.\nJun-young: ____? Tôi là Park Jun-young.\nHiền: Xin chào! ____ là Hiền.\nJun-young: Hiền là học sinh [____]?\nHiền: Vâng, học sinh [____].\nPark Jun-young là nhân viên công ty [____]?\nJun-young: Không, học sinh [____].\n(Các ô trong ngoặc vuông tương ứng với phần đuôi câu cần điền.)"
+  },
+  {
+    "id": "LE-01-03-02-B01",
+    "source": [
+      {
+        "type": "text",
+        "text": "남 씨는 누구를 찾고 있습니까?"
+      }
+    ],
+    "translation": "Nam đang tìm ai?"
+  },
+  {
+    "id": "LE-01-03-02-B02",
+    "source": [
+      {
+        "type": "text",
+        "text": "남 씨의 직업은 무엇입니까?"
+      }
+    ],
+    "translation": "Nghề nghiệp của Nam là gì?"
+  }
+]

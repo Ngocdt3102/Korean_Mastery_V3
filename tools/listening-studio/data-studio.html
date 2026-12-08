@@ -1,0 +1,24 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Listening DATA Studio V2</title><link rel="stylesheet" href="data-studio-v2.css?v=2.2.1"></head><body>
+<header><div class="brand"><div class="logo">한</div><div><b>Listening DATA Studio</b><small>KOREAN MASTERY V3 · STUDIO 2.2.1 · SCHEMA 2.0.0</small></div></div><div class="actions"><a href="image-studio.html">Image Studio ↗</a><button id="connect">Kết nối dự án</button></div></header>
+<div class="statusbar"><span id="rootName">Chưa kết nối · có thể soạn offline</span><span id="status" role="status" aria-live="polite">Đang nạp khung...</span></div>
+<main><aside><h2>Bài học</h2><select id="lesson" aria-label="Bài học"></select><div id="lessonStats" class="stats"></div><div class="bar"><i id="progress"></i></div><label>Tìm Track / dạng bài<input id="search" placeholder="005, hội thoại..." type="search"></label><nav id="nav"></nav><p class="muted">Khung gốc chỉ đọc. Bản nháp được lưu trong trình duyệt; hãy lưu JSON vào dự án để sao lưu.</p><button id="restore" class="wide">Mở bản nháp trên đĩa</button><label class="filebtn">Nhập JSON bản nháp<input id="import" type="file" accept=".json,application/json"></label><button id="reset" class="wide">Khôi phục khung gốc bài này</button></aside>
+<section class="work"><div id="heading"></div><div class="toolbar"><button id="listen">Phát MP3</button><audio id="audio" controls preload="none"></audio><button id="scan">Kiểm tra tài nguyên bài</button></div><div id="assetStatus" class="muted">Kết nối thư mục để kiểm tra ảnh và MP3.</div><div class="tabs"><button id="editTab" class="active">Soạn nội dung</button><button id="previewTab">Xem trước</button><button id="jsonTab">JSON nâng cao</button></div><div id="editor"></div><details id="report"><summary>Kiểm định DATA</summary><div id="reportBody"></div></details></section></main>
+<footer><div><b id="saveState">Bản nháp</b><small>Chỉ xuất chính thức khi đủ đáp án xác minh và tài nguyên.</small></div><div class="actions"><button id="validate">Kiểm định</button><button id="download">Tải JSON</button><button id="save">Lưu nháp JSON</button><button id="draftJS">Tải JS nháp</button><button id="publish" class="primary">Xuất JS chính thức</button></div></footer>
+<script>
+window.studioLoadFailed = false;
+function studioLoadError(file) {
+  window.studioLoadFailed = true;
+  const status = document.getElementById('status');
+  status.textContent = 'Lỗi tải ' + file + ' — kiểm tra thư mục tools/listening-studio và Ctrl+F5.';
+  status.className = 'bad';
+}
+window.addEventListener('error', function(e) {
+  if (!e.message) return;
+  const status = document.getElementById('status');
+  status.textContent = 'Lỗi JS: ' + e.message + ' (dòng ' + (e.lineno || '?') + ')';
+  status.className = 'bad';
+});
+</script>
+<script src="schema-check.js?v=2.2.1" onerror="studioLoadError('schema-check.js')"></script>
+<script src="validate-semantic.js?v=2.2.1" onerror="studioLoadError('validate-semantic.js')"></script>
+<script src="data-studio-v2.js?v=2.2.1" onerror="studioLoadError('data-studio-v2.js')"></script></body></html>

@@ -1,0 +1,7 @@
+Korean Mastery V3 — Listening DATA Studio V2
+PASS: 15/15 JSON template, JSON Schema Draft 2020-12 bằng Python jsonschema.
+PASS: 15/15 template, browser structural checker (tập keyword hiện tại).
+PASS: 15/15 semantic validation, 104 Exercise, 425 Response, 194 ảnh dự kiến, 104 đường dẫn MP3 duy nhất.
+PASS: 15/15 JS draft gốc khớp JSON template; 12/12 test logic cũ cập nhật audio mapping.
+PASS: Chromium render form và preview của 104 exercise; true-false false + verified, cache restore, matching edge authoring, CD2/001 => 085.mp3, chặn ready thiếu dữ liệu, ghi/đọc workspace mô phỏng, responsive 390px, không có pageerror trong các luồng đã chạy.
+LIMIT: Điều hướng HTTP localhost bị chính sách môi trường kiểm thử chặn. Chromium dùng set_content, fetch/localStorage và File System Access giả lập; chưa kiểm chứng cấp quyền Windows thực tế, ghi đĩa thật, phát MP3 qua UI hay xuất thành công bài thật có đủ dữ liệu. Không có câu hỏi/đáp án thật được nhập thêm. Test ready là kiểm tra chặn bản nháp chưa hoàn thiện.

@@ -1,0 +1,15 @@
+Image Studio V2 — kiểm thử
+Nguồn manifest: Korean_Mastery_V3_Listening_DATA_Templates_V2.zip
+194 đường dẫn duy nhất; 35 Track có ảnh; số ảnh mỗi Track khớp manifest tổng 104 bài tập.
+Node --check: PASS
+Chromium (Playwright, HTML nạp trực tiếp, filesystem mô phỏng):
+PASS manifest and physical scan (mock)
+PASS overflow, fixed slots, fill gap
+PASS save WebP and swap
+PASS overwrite explicit confirmation
+PASS partial write recovery
+PASS across-track queue and save all
+PASS responsive 1440/1024/768/390/320, no page horizontal overflow
+PASS manifest mismatch blocks write
+PASS no JS runtime errors
+Chưa kiểm tra thao tác Win+Shift+S/clipboard thực, quyền Windows, lưu handle IndexedDB qua phiên, hoặc thư mục thực trên máy người dùng. Ảnh thử nghiệm là PNG tổng hợp, không phải ảnh giáo trình. Kiểm tra file chỉ xét header và kích thước RIFF, không chứng minh ảnh giải mã hoàn chỉnh.

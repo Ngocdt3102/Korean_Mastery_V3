@@ -1,0 +1,2418 @@
+{
+  "schemaVersion": "2.0.0",
+  "status": "draft",
+  "source": "LISTENING_INVENTORY.md + ảnh render trang đề 39–321 (45 trang nghe)",
+  "lessonCount": 15,
+  "exerciseCount": 104,
+  "responseCount": 425,
+  "imageCount": 194,
+  "lessons": [
+    {
+      "lessonId": 1,
+      "title": "Giới thiệu",
+      "exerciseCount": 6,
+      "responseCount": 34,
+      "imageCount": 23
+    },
+    {
+      "lessonId": 2,
+      "title": "Trường học",
+      "exerciseCount": 7,
+      "responseCount": 34,
+      "imageCount": 14
+    },
+    {
+      "lessonId": 3,
+      "title": "Sinh hoạt hằng ngày",
+      "exerciseCount": 7,
+      "responseCount": 31,
+      "imageCount": 20
+    },
+    {
+      "lessonId": 4,
+      "title": "Ngày và thứ",
+      "exerciseCount": 8,
+      "responseCount": 36,
+      "imageCount": 9
+    },
+    {
+      "lessonId": 5,
+      "title": "Công việc trong ngày",
+      "exerciseCount": 8,
+      "responseCount": 35,
+      "imageCount": 9
+    },
+    {
+      "lessonId": 6,
+      "title": "Cuối tuần",
+      "exerciseCount": 7,
+      "responseCount": 29,
+      "imageCount": 16
+    },
+    {
+      "lessonId": 7,
+      "title": "Mua sắm (1)",
+      "exerciseCount": 7,
+      "responseCount": 24,
+      "imageCount": 18
+    },
+    {
+      "lessonId": 8,
+      "title": "Thức ăn",
+      "exerciseCount": 6,
+      "responseCount": 28,
+      "imageCount": 23
+    },
+    {
+      "lessonId": 9,
+      "title": "Nhà cửa",
+      "exerciseCount": 6,
+      "responseCount": 20,
+      "imageCount": 7
+    },
+    {
+      "lessonId": 10,
+      "title": "Gia đình",
+      "exerciseCount": 7,
+      "responseCount": 26,
+      "imageCount": 7
+    },
+    {
+      "lessonId": 11,
+      "title": "Thời tiết",
+      "exerciseCount": 6,
+      "responseCount": 21,
+      "imageCount": 10
+    },
+    {
+      "lessonId": 12,
+      "title": "Điện thoại (1)",
+      "exerciseCount": 8,
+      "responseCount": 24,
+      "imageCount": 4
+    },
+    {
+      "lessonId": 13,
+      "title": "Sinh nhật",
+      "exerciseCount": 6,
+      "responseCount": 26,
+      "imageCount": 5
+    },
+    {
+      "lessonId": 14,
+      "title": "Sở thích",
+      "exerciseCount": 7,
+      "responseCount": 32,
+      "imageCount": 15
+    },
+    {
+      "lessonId": 15,
+      "title": "Giao thông (1)",
+      "exerciseCount": 8,
+      "responseCount": 25,
+      "imageCount": 14
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseId": "LE-01-01-01",
+      "lessonId": 1,
+      "section": 1,
+      "order": 1,
+      "page": 39,
+      "answerPages": [
+        346,
+        346
+      ],
+      "disc": 1,
+      "track": 5,
+      "audioPath": "assets/audio/listening/beginner-01/005.mp3",
+      "inventoryType": "Đánh số tranh",
+      "inventoryShape": "5 tranh, 5 ô số",
+      "responseCount": 5,
+      "responseKinds": {
+        "text-input": 5
+      },
+      "imageCount": 5,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-01-01-02",
+      "lessonId": 1,
+      "section": 1,
+      "order": 2,
+      "page": 39,
+      "answerPages": [
+        346,
+        346
+      ],
+      "disc": 1,
+      "track": 6,
+      "audioPath": "assets/audio/listening/beginner-01/006.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "6 câu × 2 tranh",
+      "responseCount": 6,
+      "responseKinds": {
+        "single-choice": 6
+      },
+      "imageCount": 12,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-01-02-01",
+      "lessonId": 1,
+      "section": 2,
+      "order": 1,
+      "page": 40,
+      "answerPages": [
+        346,
+        346
+      ],
+      "disc": 1,
+      "track": 7,
+      "audioPath": "assets/audio/listening/beginner-01/007.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-01-02-02",
+      "lessonId": 1,
+      "section": 2,
+      "order": 2,
+      "page": 40,
+      "answerPages": [
+        346,
+        346
+      ],
+      "disc": 1,
+      "track": 8,
+      "audioPath": "assets/audio/listening/beginner-01/008.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "2 nhóm, mỗi nhóm 2 tên và 3 tranh",
+      "responseCount": 2,
+      "responseKinds": {
+        "matching": 2
+      },
+      "imageCount": 6,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-01-03-01",
+      "lessonId": 1,
+      "section": 3,
+      "order": 1,
+      "page": 41,
+      "answerPages": [
+        346,
+        346
+      ],
+      "disc": 1,
+      "track": 9,
+      "audioPath": "assets/audio/listening/beginner-01/009.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "7 + 8 ô trống",
+      "responseCount": 15,
+      "responseKinds": {
+        "text-input": 15
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-01-03-02",
+      "lessonId": 1,
+      "section": 3,
+      "order": 2,
+      "page": 41,
+      "answerPages": [
+        346,
+        346
+      ],
+      "disc": 1,
+      "track": 10,
+      "audioPath": "assets/audio/listening/beginner-01/010.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-01-01",
+      "lessonId": 2,
+      "section": 1,
+      "order": 1,
+      "page": 59,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 14,
+      "audioPath": "assets/audio/listening/beginner-01/014.mp3",
+      "inventoryType": "Đánh số tranh",
+      "inventoryShape": "5 tranh",
+      "responseCount": 5,
+      "responseKinds": {
+        "text-input": 5
+      },
+      "imageCount": 5,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-01-02",
+      "lessonId": 2,
+      "section": 1,
+      "order": 2,
+      "page": 59,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 15,
+      "audioPath": "assets/audio/listening/beginner-01/015.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "6 tranh",
+      "responseCount": 6,
+      "responseKinds": {
+        "true-false": 6
+      },
+      "imageCount": 6,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-01-03",
+      "lessonId": 2,
+      "section": 1,
+      "order": 3,
+      "page": 59,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 16,
+      "audioPath": "assets/audio/listening/beginner-01/016.mp3",
+      "inventoryType": "Chọn trong câu",
+      "inventoryShape": "4 câu × 2 lựa chọn",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-02-01",
+      "lessonId": 2,
+      "section": 2,
+      "order": 1,
+      "page": 60,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 17,
+      "audioPath": "assets/audio/listening/beginner-01/017.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-02-02",
+      "lessonId": 2,
+      "section": 2,
+      "order": 2,
+      "page": 60,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 18,
+      "audioPath": "assets/audio/listening/beginner-01/018.mp3",
+      "inventoryType": "Điền trên tranh",
+      "inventoryShape": "2 tranh lớn × 2 ô",
+      "responseCount": 4,
+      "responseKinds": {
+        "text-input": 4
+      },
+      "imageCount": 2,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-03-01",
+      "lessonId": 2,
+      "section": 3,
+      "order": 1,
+      "page": 61,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 19,
+      "audioPath": "assets/audio/listening/beginner-01/019.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "4 + 6 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-02-03-02",
+      "lessonId": 2,
+      "section": 3,
+      "order": 2,
+      "page": 61,
+      "answerPages": [
+        347,
+        347
+      ],
+      "disc": 1,
+      "track": 20,
+      "audioPath": "assets/audio/listening/beginner-01/020.mp3",
+      "inventoryType": "Chọn nhiều",
+      "inventoryShape": "1 tranh chung, 3 lựa chọn văn bản",
+      "responseCount": 1,
+      "responseKinds": {
+        "multiple-choice": 1
+      },
+      "imageCount": 1,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-01-01",
+      "lessonId": 3,
+      "section": 1,
+      "order": 1,
+      "page": 79,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 24,
+      "audioPath": "assets/audio/listening/beginner-01/024.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "6 câu × 2 tranh",
+      "responseCount": 6,
+      "responseKinds": {
+        "single-choice": 6
+      },
+      "imageCount": 12,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-01-02",
+      "lessonId": 3,
+      "section": 1,
+      "order": 2,
+      "page": 79,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 25,
+      "audioPath": "assets/audio/listening/beginner-01/025.mp3",
+      "inventoryType": "Chọn ảnh",
+      "inventoryShape": "4 câu × 2 ảnh",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 8,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-02-01",
+      "lessonId": 3,
+      "section": 2,
+      "order": 1,
+      "page": 80,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 26,
+      "audioPath": "assets/audio/listening/beginner-01/026.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "5 nhận định",
+      "responseCount": 5,
+      "responseKinds": {
+        "true-false": 5
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-02-02",
+      "lessonId": 3,
+      "section": 2,
+      "order": 2,
+      "page": 80,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 27,
+      "audioPath": "assets/audio/listening/beginner-01/027.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "4 câu × 2 lựa chọn",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-02-03",
+      "lessonId": 3,
+      "section": 2,
+      "order": 3,
+      "page": 80,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 28,
+      "audioPath": "assets/audio/listening/beginner-01/028.mp3",
+      "inventoryType": "Nối ba cột",
+      "inventoryShape": "3 người, 3 đồ vật, 3 hành động",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-03-01",
+      "lessonId": 3,
+      "section": 3,
+      "order": 1,
+      "page": 81,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 29,
+      "audioPath": "assets/audio/listening/beginner-01/029.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "4 + 4 ô trống",
+      "responseCount": 8,
+      "responseKinds": {
+        "text-input": 8
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-03-03-02",
+      "lessonId": 3,
+      "section": 3,
+      "order": 2,
+      "page": 81,
+      "answerPages": [
+        348,
+        349
+      ],
+      "disc": 1,
+      "track": 30,
+      "audioPath": "assets/audio/listening/beginner-01/030.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "3 câu × 3 lựa chọn",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-01-01",
+      "lessonId": 4,
+      "section": 1,
+      "order": 1,
+      "page": 99,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 34,
+      "audioPath": "assets/audio/listening/beginner-01/034.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "5 ngày – 5 sự kiện",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-01-02",
+      "lessonId": 4,
+      "section": 1,
+      "order": 2,
+      "page": 99,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 35,
+      "audioPath": "assets/audio/listening/beginner-01/035.mp3",
+      "inventoryType": "Điền khuyết",
+      "inventoryShape": "4 câu × 2 ô, số và thứ",
+      "responseCount": 8,
+      "responseKinds": {
+        "text-input": 8
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-01-03",
+      "lessonId": 4,
+      "section": 1,
+      "order": 3,
+      "page": 99,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 36,
+      "audioPath": "assets/audio/listening/beginner-01/036.mp3",
+      "inventoryType": "Chọn hình thông tin",
+      "inventoryShape": "1 mẫu, 4 câu × 2 lựa chọn",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 9,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-02-01",
+      "lessonId": 4,
+      "section": 2,
+      "order": 1,
+      "page": 100,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 37,
+      "audioPath": "assets/audio/listening/beginner-01/037.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-02-02",
+      "lessonId": 4,
+      "section": 2,
+      "order": 2,
+      "page": 100,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 38,
+      "audioPath": "assets/audio/listening/beginner-01/038.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "2 trắc nghiệm, 1 trả lời ngắn",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 2,
+        "text-input": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-02-03",
+      "lessonId": 4,
+      "section": 2,
+      "order": 3,
+      "page": 100,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 39,
+      "audioPath": "assets/audio/listening/beginner-01/039.mp3",
+      "inventoryType": "Trả lời ngắn",
+      "inventoryShape": "2 câu, câu đầu có 2 ô",
+      "responseCount": 3,
+      "responseKinds": {
+        "text-input": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-03-01",
+      "lessonId": 4,
+      "section": 3,
+      "order": 1,
+      "page": 101,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 40,
+      "audioPath": "assets/audio/listening/beginner-01/040.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "6 + 5 ô trống",
+      "responseCount": 11,
+      "responseKinds": {
+        "text-input": 11
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-04-03-02",
+      "lessonId": 4,
+      "section": 3,
+      "order": 2,
+      "page": 101,
+      "answerPages": [
+        350,
+        350
+      ],
+      "disc": 1,
+      "track": 41,
+      "audioPath": "assets/audio/listening/beginner-01/041.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-01-01",
+      "lessonId": 5,
+      "section": 1,
+      "order": 1,
+      "page": 119,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 45,
+      "audioPath": "assets/audio/listening/beginner-01/045.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "2 người – 3 thời điểm",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-01-02",
+      "lessonId": 5,
+      "section": 1,
+      "order": 2,
+      "page": 119,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 46,
+      "audioPath": "assets/audio/listening/beginner-01/046.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "3 câu × 3 tranh",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 9,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-01-03",
+      "lessonId": 5,
+      "section": 1,
+      "order": 3,
+      "page": 119,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 47,
+      "audioPath": "assets/audio/listening/beginner-01/047.mp3",
+      "inventoryType": "Điền giờ",
+      "inventoryShape": "5 ô; đề yêu cầu số",
+      "responseCount": 5,
+      "responseKinds": {
+        "text-input": 5
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-02-01",
+      "lessonId": 5,
+      "section": 2,
+      "order": 1,
+      "page": 120,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 48,
+      "audioPath": "assets/audio/listening/beginner-01/048.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-02-02",
+      "lessonId": 5,
+      "section": 2,
+      "order": 2,
+      "page": 120,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 49,
+      "audioPath": "assets/audio/listening/beginner-01/049.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "3 câu × 3 lựa chọn giờ",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-02-03",
+      "lessonId": 5,
+      "section": 2,
+      "order": 3,
+      "page": 120,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 50,
+      "audioPath": "assets/audio/listening/beginner-01/050.mp3",
+      "inventoryType": "Trả lời ngắn",
+      "inventoryShape": "3 câu",
+      "responseCount": 3,
+      "responseKinds": {
+        "text-input": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-03-01",
+      "lessonId": 5,
+      "section": 3,
+      "order": 1,
+      "page": 121,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 51,
+      "audioPath": "assets/audio/listening/beginner-01/051.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "8 + 6 ô trống",
+      "responseCount": 14,
+      "responseKinds": {
+        "text-input": 14
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-05-03-02",
+      "lessonId": 5,
+      "section": 3,
+      "order": 2,
+      "page": 121,
+      "answerPages": [
+        351,
+        351
+      ],
+      "disc": 1,
+      "track": 52,
+      "audioPath": "assets/audio/listening/beginner-01/052.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-01-01",
+      "lessonId": 6,
+      "section": 1,
+      "order": 1,
+      "page": 139,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 56,
+      "audioPath": "assets/audio/listening/beginner-01/056.mp3",
+      "inventoryType": "Nối một–nhiều",
+      "inventoryShape": "2 người – 4 tranh trái cây, mỗi người 2 liên kết đúng",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 4,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-01-02",
+      "lessonId": 6,
+      "section": 1,
+      "order": 2,
+      "page": 139,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 57,
+      "audioPath": "assets/audio/listening/beginner-01/057.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "3 câu × 2 tranh",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 6,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-02-01",
+      "lessonId": 6,
+      "section": 2,
+      "order": 1,
+      "page": 140,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 58,
+      "audioPath": "assets/audio/listening/beginner-01/058.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-02-02",
+      "lessonId": 6,
+      "section": 2,
+      "order": 2,
+      "page": 140,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 59,
+      "audioPath": "assets/audio/listening/beginner-01/059.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "3 câu × 2 tranh",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 6,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-02-03",
+      "lessonId": 6,
+      "section": 2,
+      "order": 3,
+      "page": 140,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 60,
+      "audioPath": "assets/audio/listening/beginner-01/060.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "3 câu × 3 lựa chọn",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-03-01",
+      "lessonId": 6,
+      "section": 3,
+      "order": 1,
+      "page": 141,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 61,
+      "audioPath": "assets/audio/listening/beginner-01/061.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "5 + 8 ô trống",
+      "responseCount": 13,
+      "responseKinds": {
+        "text-input": 13
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-06-03-02",
+      "lessonId": 6,
+      "section": 3,
+      "order": 2,
+      "page": 141,
+      "answerPages": [
+        352,
+        353
+      ],
+      "disc": 1,
+      "track": 62,
+      "audioPath": "assets/audio/listening/beginner-01/062.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-01-01",
+      "lessonId": 7,
+      "section": 1,
+      "order": 1,
+      "page": 159,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 66,
+      "audioPath": "assets/audio/listening/beginner-01/066.mp3",
+      "inventoryType": "Nối ba cột",
+      "inventoryShape": "3 tranh – 3 số – 3 đơn vị đếm",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-01-02",
+      "lessonId": 7,
+      "section": 1,
+      "order": 2,
+      "page": 159,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 67,
+      "audioPath": "assets/audio/listening/beginner-01/067.mp3",
+      "inventoryType": "Chọn ảnh",
+      "inventoryShape": "3 câu × 3 ảnh",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 9,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-01-03",
+      "lessonId": 7,
+      "section": 1,
+      "order": 3,
+      "page": 159,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 68,
+      "audioPath": "assets/audio/listening/beginner-01/068.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "1 câu × 3 nhóm đồ vật",
+      "responseCount": 1,
+      "responseKinds": {
+        "single-choice": 1
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-02-01",
+      "lessonId": 7,
+      "section": 2,
+      "order": 1,
+      "page": 160,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 69,
+      "audioPath": "assets/audio/listening/beginner-01/069.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-02-02",
+      "lessonId": 7,
+      "section": 2,
+      "order": 2,
+      "page": 160,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 70,
+      "audioPath": "assets/audio/listening/beginner-01/070.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "2 trắc nghiệm văn bản, 1 chọn tranh",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-03-01",
+      "lessonId": 7,
+      "section": 3,
+      "order": 1,
+      "page": 161,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 71,
+      "audioPath": "assets/audio/listening/beginner-01/071.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "6 + 4 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-07-03-02",
+      "lessonId": 7,
+      "section": 3,
+      "order": 2,
+      "page": 161,
+      "answerPages": [
+        354,
+        354
+      ],
+      "disc": 1,
+      "track": 72,
+      "audioPath": "assets/audio/listening/beginner-01/072.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 chọn nhiều, 1 chọn một",
+      "responseCount": 2,
+      "responseKinds": {
+        "multiple-choice": 1,
+        "single-choice": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-08-01-01",
+      "lessonId": 8,
+      "section": 1,
+      "order": 1,
+      "page": 179,
+      "answerPages": [
+        355,
+        355
+      ],
+      "disc": 1,
+      "track": 76,
+      "audioPath": "assets/audio/listening/beginner-01/076.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "5 ảnh – 5 từ chỉ vị",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 5,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-08-01-02",
+      "lessonId": 8,
+      "section": 1,
+      "order": 2,
+      "page": 179,
+      "answerPages": [
+        355,
+        355
+      ],
+      "disc": 1,
+      "track": 77,
+      "audioPath": "assets/audio/listening/beginner-01/077.mp3",
+      "inventoryType": "Chọn trong câu",
+      "inventoryShape": "5 câu × 2 lựa chọn",
+      "responseCount": 5,
+      "responseKinds": {
+        "single-choice": 5
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-08-02-01",
+      "lessonId": 8,
+      "section": 2,
+      "order": 1,
+      "page": 180,
+      "answerPages": [
+        355,
+        355
+      ],
+      "disc": 1,
+      "track": 78,
+      "audioPath": "assets/audio/listening/beginner-01/078.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-08-02-02",
+      "lessonId": 8,
+      "section": 2,
+      "order": 2,
+      "page": 180,
+      "answerPages": [
+        355,
+        355
+      ],
+      "disc": 1,
+      "track": 79,
+      "audioPath": "assets/audio/listening/beginner-01/079.mp3",
+      "inventoryType": "Chọn tranh theo nhóm",
+      "inventoryShape": "3 nhóm × 2 người × 2 lựa chọn, có ảnh nhân vật",
+      "responseCount": 6,
+      "responseKinds": {
+        "single-choice": 6
+      },
+      "imageCount": 18,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-08-03-01",
+      "lessonId": 8,
+      "section": 3,
+      "order": 1,
+      "page": 181,
+      "answerPages": [
+        355,
+        355
+      ],
+      "disc": 1,
+      "track": 80,
+      "audioPath": "assets/audio/listening/beginner-01/080.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "5 + 5 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-08-03-02",
+      "lessonId": 8,
+      "section": 3,
+      "order": 2,
+      "page": 181,
+      "answerPages": [
+        355,
+        355
+      ],
+      "disc": 1,
+      "track": 81,
+      "audioPath": "assets/audio/listening/beginner-01/081.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 trả lời ngắn, 1 trắc nghiệm",
+      "responseCount": 2,
+      "responseKinds": {
+        "text-input": 1,
+        "single-choice": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-09-01-01",
+      "lessonId": 9,
+      "section": 1,
+      "order": 1,
+      "page": 199,
+      "answerPages": [
+        356,
+        356
+      ],
+      "disc": 2,
+      "track": 1,
+      "audioPath": "assets/audio/listening/beginner-01/085.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "5 tên có ảnh – 5 địa điểm",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 5,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-09-01-02",
+      "lessonId": 9,
+      "section": 1,
+      "order": 2,
+      "page": 199,
+      "answerPages": [
+        356,
+        356
+      ],
+      "disc": 2,
+      "track": 2,
+      "audioPath": "assets/audio/listening/beginner-01/086.mp3",
+      "inventoryType": "Chọn vị trí",
+      "inventoryShape": "1 bản đồ, 4 vị trí",
+      "responseCount": 1,
+      "responseKinds": {
+        "single-choice": 1
+      },
+      "imageCount": 1,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-09-02-01",
+      "lessonId": 9,
+      "section": 2,
+      "order": 1,
+      "page": 200,
+      "answerPages": [
+        356,
+        356
+      ],
+      "disc": 2,
+      "track": 3,
+      "audioPath": "assets/audio/listening/beginner-01/087.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "1 sơ đồ nhà chung, 3 nhận định",
+      "responseCount": 3,
+      "responseKinds": {
+        "true-false": 3
+      },
+      "imageCount": 1,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-09-02-02",
+      "lessonId": 9,
+      "section": 2,
+      "order": 2,
+      "page": 200,
+      "answerPages": [
+        356,
+        356
+      ],
+      "disc": 2,
+      "track": 4,
+      "audioPath": "assets/audio/listening/beginner-01/088.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-09-03-01",
+      "lessonId": 9,
+      "section": 3,
+      "order": 1,
+      "page": 201,
+      "answerPages": [
+        356,
+        356
+      ],
+      "disc": 2,
+      "track": 5,
+      "audioPath": "assets/audio/listening/beginner-01/089.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "5 + 5 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-09-03-02",
+      "lessonId": 9,
+      "section": 3,
+      "order": 2,
+      "page": 201,
+      "answerPages": [
+        356,
+        356
+      ],
+      "disc": 2,
+      "track": 6,
+      "audioPath": "assets/audio/listening/beginner-01/090.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "2 trả lời ngắn, 1 trắc nghiệm",
+      "responseCount": 3,
+      "responseKinds": {
+        "text-input": 2,
+        "single-choice": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-01-01",
+      "lessonId": 10,
+      "section": 1,
+      "order": 1,
+      "page": 219,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 10,
+      "audioPath": "assets/audio/listening/beginner-01/094.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "4 tên – 4 tranh nghề nghiệp",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 4,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-01-02",
+      "lessonId": 10,
+      "section": 1,
+      "order": 2,
+      "page": 219,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 11,
+      "audioPath": "assets/audio/listening/beginner-01/095.mp3",
+      "inventoryType": "Điền tuổi",
+      "inventoryShape": "5 ô",
+      "responseCount": 5,
+      "responseKinds": {
+        "text-input": 5
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-01-03",
+      "lessonId": 10,
+      "section": 1,
+      "order": 3,
+      "page": 219,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 12,
+      "audioPath": "assets/audio/listening/beginner-01/096.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "3 nhận định",
+      "responseCount": 3,
+      "responseKinds": {
+        "true-false": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-02-01",
+      "lessonId": 10,
+      "section": 2,
+      "order": 1,
+      "page": 220,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 13,
+      "audioPath": "assets/audio/listening/beginner-01/097.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "3 người – 3 tranh",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-02-02",
+      "lessonId": 10,
+      "section": 2,
+      "order": 2,
+      "page": 220,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 14,
+      "audioPath": "assets/audio/listening/beginner-01/098.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "3 câu × 3 lựa chọn",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-03-01",
+      "lessonId": 10,
+      "section": 3,
+      "order": 1,
+      "page": 221,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 15,
+      "audioPath": "assets/audio/listening/beginner-01/099.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "4 + 6 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-10-03-02",
+      "lessonId": 10,
+      "section": 3,
+      "order": 2,
+      "page": 221,
+      "answerPages": [
+        357,
+        358
+      ],
+      "disc": 2,
+      "track": 16,
+      "audioPath": "assets/audio/listening/beginner-01/100.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 trắc nghiệm 4 lựa chọn, 2 điền khuyết",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 1,
+        "text-input": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-11-01-01",
+      "lessonId": 11,
+      "section": 1,
+      "order": 1,
+      "page": 239,
+      "answerPages": [
+        359,
+        359
+      ],
+      "disc": 2,
+      "track": 20,
+      "audioPath": "assets/audio/listening/beginner-01/104.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "4 ngày – 4 biểu tượng thời tiết",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 4,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-11-01-02",
+      "lessonId": 11,
+      "section": 1,
+      "order": 2,
+      "page": 239,
+      "answerPages": [
+        359,
+        359
+      ],
+      "disc": 2,
+      "track": 21,
+      "audioPath": "assets/audio/listening/beginner-01/105.mp3",
+      "inventoryType": "Chọn nhiều",
+      "inventoryShape": "4 thành phố × 4 lựa chọn",
+      "responseCount": 4,
+      "responseKinds": {
+        "multiple-choice": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-11-02-01",
+      "lessonId": 11,
+      "section": 2,
+      "order": 1,
+      "page": 240,
+      "answerPages": [
+        359,
+        359
+      ],
+      "disc": 2,
+      "track": 22,
+      "audioPath": "assets/audio/listening/beginner-01/106.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 chọn tranh, 1 trắc nghiệm văn bản",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-11-02-02",
+      "lessonId": 11,
+      "section": 2,
+      "order": 2,
+      "page": 240,
+      "answerPages": [
+        359,
+        359
+      ],
+      "disc": 2,
+      "track": 23,
+      "audioPath": "assets/audio/listening/beginner-01/107.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-11-03-01",
+      "lessonId": 11,
+      "section": 3,
+      "order": 1,
+      "page": 241,
+      "answerPages": [
+        359,
+        359
+      ],
+      "disc": 2,
+      "track": 24,
+      "audioPath": "assets/audio/listening/beginner-01/108.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "6 + 4 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-11-03-02",
+      "lessonId": 11,
+      "section": 3,
+      "order": 2,
+      "page": 241,
+      "answerPages": [
+        359,
+        359
+      ],
+      "disc": 2,
+      "track": 25,
+      "audioPath": "assets/audio/listening/beginner-01/109.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 chọn văn bản, 1 chọn phiếu ghi chú",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-01-01",
+      "lessonId": 12,
+      "section": 1,
+      "order": 1,
+      "page": 259,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 29,
+      "audioPath": "assets/audio/listening/beginner-01/113.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "5 thời điểm – 5 địa điểm",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-01-02",
+      "lessonId": 12,
+      "section": 1,
+      "order": 2,
+      "page": 259,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 30,
+      "audioPath": "assets/audio/listening/beginner-01/114.mp3",
+      "inventoryType": "Nhập số điện thoại",
+      "inventoryShape": "3 trường",
+      "responseCount": 3,
+      "responseKinds": {
+        "text-input": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-01-03",
+      "lessonId": 12,
+      "section": 1,
+      "order": 3,
+      "page": 259,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 31,
+      "audioPath": "assets/audio/listening/beginner-01/115.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "4 ngày – 4 tranh hoạt động",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 4,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-02-01",
+      "lessonId": 12,
+      "section": 2,
+      "order": 1,
+      "page": 260,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 32,
+      "audioPath": "assets/audio/listening/beginner-01/116.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "3 nhận định",
+      "responseCount": 3,
+      "responseKinds": {
+        "true-false": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-02-02",
+      "lessonId": 12,
+      "section": 2,
+      "order": 2,
+      "page": 260,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 33,
+      "audioPath": "assets/audio/listening/beginner-01/117.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 trắc nghiệm, 1 phiếu 2 trường",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 1,
+        "text-input": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-02-03",
+      "lessonId": 12,
+      "section": 2,
+      "order": 3,
+      "page": 260,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 34,
+      "audioPath": "assets/audio/listening/beginner-01/118.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-03-01",
+      "lessonId": 12,
+      "section": 3,
+      "order": 1,
+      "page": 261,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 35,
+      "audioPath": "assets/audio/listening/beginner-01/119.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "4 + 5 ô trống",
+      "responseCount": 9,
+      "responseKinds": {
+        "text-input": 9
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-12-03-02",
+      "lessonId": 12,
+      "section": 3,
+      "order": 2,
+      "page": 261,
+      "answerPages": [
+        360,
+        360
+      ],
+      "disc": 2,
+      "track": 36,
+      "audioPath": "assets/audio/listening/beginner-01/120.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 trắc nghiệm, 1 số điện thoại",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 1,
+        "text-input": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-13-01-01",
+      "lessonId": 13,
+      "section": 1,
+      "order": 1,
+      "page": 279,
+      "answerPages": [
+        361,
+        362
+      ],
+      "disc": 2,
+      "track": 40,
+      "audioPath": "assets/audio/listening/beginner-01/124.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "5 dịp – 5 ảnh quà",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 5,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-13-01-02",
+      "lessonId": 13,
+      "section": 1,
+      "order": 2,
+      "page": 279,
+      "answerPages": [
+        361,
+        362
+      ],
+      "disc": 2,
+      "track": 41,
+      "audioPath": "assets/audio/listening/beginner-01/125.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "3 câu × 3 lý do",
+      "responseCount": 3,
+      "responseKinds": {
+        "single-choice": 3
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-13-02-01",
+      "lessonId": 13,
+      "section": 2,
+      "order": 1,
+      "page": 280,
+      "answerPages": [
+        361,
+        362
+      ],
+      "disc": 2,
+      "track": 42,
+      "audioPath": "assets/audio/listening/beginner-01/126.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-13-02-02",
+      "lessonId": 13,
+      "section": 2,
+      "order": 2,
+      "page": 280,
+      "answerPages": [
+        361,
+        362
+      ],
+      "disc": 2,
+      "track": 43,
+      "audioPath": "assets/audio/listening/beginner-01/127.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "3 trắc nghiệm, 1 trả lời ngắn",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 3,
+        "text-input": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-13-03-01",
+      "lessonId": 13,
+      "section": 3,
+      "order": 1,
+      "page": 281,
+      "answerPages": [
+        361,
+        362
+      ],
+      "disc": 2,
+      "track": 44,
+      "audioPath": "assets/audio/listening/beginner-01/128.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "6 + 6 ô trống",
+      "responseCount": 12,
+      "responseKinds": {
+        "text-input": 12
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-13-03-02",
+      "lessonId": 13,
+      "section": 3,
+      "order": 2,
+      "page": 281,
+      "answerPages": [
+        361,
+        362
+      ],
+      "disc": 2,
+      "track": 45,
+      "audioPath": "assets/audio/listening/beginner-01/129.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 trắc nghiệm, 1 trả lời ngắn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 1,
+        "text-input": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-01-01",
+      "lessonId": 14,
+      "section": 1,
+      "order": 1,
+      "page": 299,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 49,
+      "audioPath": "assets/audio/listening/beginner-01/133.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "4 câu × 2 tranh",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 8,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-01-02",
+      "lessonId": 14,
+      "section": 1,
+      "order": 2,
+      "page": 299,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 50,
+      "audioPath": "assets/audio/listening/beginner-01/134.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-01-03",
+      "lessonId": 14,
+      "section": 1,
+      "order": 3,
+      "page": 299,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 51,
+      "audioPath": "assets/audio/listening/beginner-01/135.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "4 câu × 4 lựa chọn tần suất",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-02-01",
+      "lessonId": 14,
+      "section": 2,
+      "order": 1,
+      "page": 300,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 52,
+      "audioPath": "assets/audio/listening/beginner-01/136.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 câu 2 ô thời gian, 2 trắc nghiệm",
+      "responseCount": 4,
+      "responseKinds": {
+        "text-input": 2,
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-02-02",
+      "lessonId": 14,
+      "section": 2,
+      "order": 2,
+      "page": 300,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 53,
+      "audioPath": "assets/audio/listening/beginner-01/137.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 chọn 3 tranh, 3 O/X",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 1,
+        "true-false": 3
+      },
+      "imageCount": 3,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-03-01",
+      "lessonId": 14,
+      "section": 3,
+      "order": 1,
+      "page": 301,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 54,
+      "audioPath": "assets/audio/listening/beginner-01/138.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "4 + 6 ô trống",
+      "responseCount": 10,
+      "responseKinds": {
+        "text-input": 10
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-14-03-02",
+      "lessonId": 14,
+      "section": 3,
+      "order": 2,
+      "page": 301,
+      "answerPages": [
+        362,
+        363
+      ],
+      "disc": 2,
+      "track": 55,
+      "audioPath": "assets/audio/listening/beginner-01/139.mp3",
+      "inventoryType": "Hỗn hợp",
+      "inventoryShape": "1 chọn nhiều trong 4 tranh, 1 trắc nghiệm 4 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "multiple-choice": 1,
+        "single-choice": 1
+      },
+      "imageCount": 4,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-01-01",
+      "lessonId": 15,
+      "section": 1,
+      "order": 1,
+      "page": 319,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 59,
+      "audioPath": "assets/audio/listening/beginner-01/143.mp3",
+      "inventoryType": "Nối",
+      "inventoryShape": "5 số – 5 ảnh phương tiện",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 5,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-01-02",
+      "lessonId": 15,
+      "section": 1,
+      "order": 2,
+      "page": 319,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 60,
+      "audioPath": "assets/audio/listening/beginner-01/144.mp3",
+      "inventoryType": "Chọn tranh",
+      "inventoryShape": "1 mẫu, 4 câu × 2 ảnh",
+      "responseCount": 4,
+      "responseKinds": {
+        "single-choice": 4
+      },
+      "imageCount": 9,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-01-03",
+      "lessonId": 15,
+      "section": 1,
+      "order": 3,
+      "page": 319,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 61,
+      "audioPath": "assets/audio/listening/beginner-01/145.mp3",
+      "inventoryType": "Nối ba cột",
+      "inventoryShape": "3 địa điểm, 3 phương thức, 5 thời lượng",
+      "responseCount": 1,
+      "responseKinds": {
+        "matching": 1
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-02-01",
+      "lessonId": 15,
+      "section": 2,
+      "order": 1,
+      "page": 320,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 62,
+      "audioPath": "assets/audio/listening/beginner-01/146.mp3",
+      "inventoryType": "Đúng/Sai",
+      "inventoryShape": "4 nhận định",
+      "responseCount": 4,
+      "responseKinds": {
+        "true-false": 4
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-02-02",
+      "lessonId": 15,
+      "section": 2,
+      "order": 2,
+      "page": 320,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 63,
+      "audioPath": "assets/audio/listening/beginner-01/147.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-02-03",
+      "lessonId": 15,
+      "section": 2,
+      "order": 3,
+      "page": 320,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 64,
+      "audioPath": "assets/audio/listening/beginner-01/148.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-03-01",
+      "lessonId": 15,
+      "section": 3,
+      "order": 1,
+      "page": 321,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 65,
+      "audioPath": "assets/audio/listening/beginner-01/149.mp3",
+      "inventoryType": "Điền hội thoại",
+      "inventoryShape": "6 + 3 ô trống",
+      "responseCount": 9,
+      "responseKinds": {
+        "text-input": 9
+      },
+      "imageCount": 0,
+      "status": "draft"
+    },
+    {
+      "exerciseId": "LE-15-03-02",
+      "lessonId": 15,
+      "section": 3,
+      "order": 2,
+      "page": 321,
+      "answerPages": [
+        364,
+        364
+      ],
+      "disc": 2,
+      "track": 66,
+      "audioPath": "assets/audio/listening/beginner-01/150.mp3",
+      "inventoryType": "Trắc nghiệm",
+      "inventoryShape": "2 câu × 3 lựa chọn",
+      "responseCount": 2,
+      "responseKinds": {
+        "single-choice": 2
+      },
+      "imageCount": 0,
+      "status": "draft"
+    }
+  ]
+}
