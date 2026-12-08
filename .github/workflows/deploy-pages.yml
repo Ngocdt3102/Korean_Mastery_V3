@@ -13,50 +13,88 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
         with:
           persist-credentials: false
 
-      - name: Check JavaScript syntax and prepare site
+      - name: Build and validate the Pages artifact
         run: |
           python3 - <<'PY'
+          import re
           import shutil
           import subprocess
           from html.parser import HTMLParser
           from pathlib import Path
-
-          class SiteAssets(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.scripts = []
-                  self.styles = []
-
-              def handle_starttag(self, tag, attrs):
-                  attrs = dict(attrs)
-                  if tag == 'script' and attrs.get('src', '').startswith('./'):
-                      self.scripts.append(Path(attrs['src']))
-                  if tag == 'link' and 'stylesheet' in attrs.get('rel', '').split():
-                      if attrs.get('href', '').startswith('./'):
-                          self.styles.append(Path(attrs['href']))
-
-          source = Path('index.html')
-          assets = SiteAssets()
-          assets.feed(source.read_text(encoding='utf-8'))
-          assets.close()
-          if not assets.scripts or not assets.styles:
-              raise SystemExit(f'Expected local scripts and styles in {source}')
-          for script in assets.scripts:
-              subprocess.run(['node', '--check', str(script)], check=True)
+          from urllib.parse import unquote, urlsplit
 
           site = Path('_site')
-          for asset in [source, *assets.styles, *assets.scripts]:
-              destination = site / asset
-              destination.parent.mkdir(parents=True, exist_ok=True)
-              shutil.copyfile(asset, destination)
-          shutil.copytree('assets', site / 'assets')
+          site.mkdir()
+          pages = sorted(Path('.').glob('*.html'))
+          for page in pages:
+              shutil.copy2(page, site / page)
+          for directory in ('assets', 'css', 'js', 'data/learning'):
+              shutil.copytree(directory, site / directory)
+          (site / 'data/listening').mkdir()
+          for lesson in sorted(Path('data/listening').glob('lesson-[0-9][0-9].js')):
+              shutil.copy2(lesson, site / lesson)
+          for source in Path('data').glob('*.js'):
+              shutil.copy2(source, site / source)
+
+          def check_reference(source, reference):
+              url = urlsplit(reference)
+              if url.scheme or url.netloc or not url.path:
+                  return
+              path = unquote(url.path)
+              destination = (source.parent / path).resolve()
+              if not destination.is_relative_to(site.resolve()) or not destination.is_file():
+                  raise SystemExit(f'{source}: missing local file {reference}')
+
+          class SiteAssets(HTMLParser):
+              def __init__(self, source):
+                  super().__init__()
+                  self.source = source
+
+              def handle_starttag(self, tag, attrs):
+                  for key, value in attrs:
+                      if key in ('href', 'src') and value:
+                          check_reference(self.source, value)
+
+          for entry in ('index.html', 'listening.html'):
+              if not (site / entry).is_file():
+                  raise SystemExit(f'Missing Pages entry point: {entry}')
+          for page in pages:
+              source = site / page
+              parser = SiteAssets(source)
+              parser.feed(source.read_text(encoding='utf-8'))
+              parser.close()
+          for stylesheet in sorted(site.joinpath('css').rglob('*.css')):
+              for reference in re.findall(r"""@import\s+url\(\s*['"]?([^'")\s]+)""",
+                                          stylesheet.read_text(encoding='utf-8')):
+                  check_reference(stylesheet, reference)
+          for script in sorted(site.rglob('*.js')):
+              subprocess.run(['node', '--check', str(script)], check=True)
           PY
+
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const engine = require('./_site/js/listening/listen-engine.js');
+          const directory = '_site/data/listening';
+          const files = fs.readdirSync(directory);
+          assert(files.includes('lesson-01.js'), 'Missing default listening lesson');
+          for (const file of files) {
+            const number = Number(file.slice(7, 9));
+            const lesson = engine.published(fs.readFileSync(`${directory}/${file}`, 'utf8'), number);
+            for (const asset of engine.assets(lesson)) {
+              assert(fs.statSync(`_site/${asset}`).size > 0, `Empty listening asset: ${asset}`);
+            }
+          }
+          JS
 
       - name: Configure GitHub Pages
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
