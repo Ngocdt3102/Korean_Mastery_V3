@@ -1,0 +1,4 @@
+/* modules/dashboard-grid.css | original style.css rules 65–65. Preserve import order. */
+.stats {
+  grid-template-columns: repeat(4, 1fr);
+}

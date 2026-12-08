@@ -1,0 +1,20 @@
+/* core/layout.css | original style.css rules 3–5. Preserve import order. */
+header {
+  background: white;
+  border-bottom: 1px solid #d9ded4;
+  padding: 16px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+header b {
+  letter-spacing: 0.1em;
+}
+
+main {
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: 0 20px;
+}

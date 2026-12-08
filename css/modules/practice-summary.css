@@ -1,0 +1,10 @@
+/* modules/practice-summary.css | original style.css rules 60–61. Preserve import order. */
+.summary {
+  padding: 12px;
+  background: #f0f5e8;
+  margin-bottom: 16px;
+}
+
+.summary:empty {
+  display: none;
+}

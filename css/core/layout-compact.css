@@ -1,0 +1,8 @@
+/* core/layout-compact.css | original style.css rules 226–229. Preserve import order. */
+#home,#progress-view,#vocab,#grammar {padding:clamp(14px,2.3vw,30px)}
+
+.desk-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+
+.desk-heading h1,#vocab h1,#grammar h1{font-size:clamp(23px,2.6vw,34px);margin:5px 0;line-height:1.25}
+
+.desk-heading p{margin:4px 0}

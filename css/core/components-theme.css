@@ -1,0 +1,8 @@
+/* core/components-theme.css | original style.css rules 132–135. Preserve import order. */
+button,select,textarea,input:not([type=radio]):not([type=file]) { border-radius:7px; max-width:100%; }
+
+button { transition:background .15s,border-color .15s,box-shadow .15s,transform .12s; }
+
+button:not(:disabled):active,.launch:active,.feature:active { transform:translateY(1px); }
+
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #83ae55; outline-offset:2px; }

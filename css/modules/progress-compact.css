@@ -1,0 +1,22 @@
+/* modules/progress-compact.css | original style.css rules 254–264. Preserve import order. */
+.desk-filters{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}
+
+.desk-filters label{display:flex;flex-direction:column;gap:4px;flex:1 1 180px;min-width:0;font-size:12px;font-weight:600}
+
+.desk-filters input{width:100%;padding:8px 10px;border:1px solid #cbd2c7}
+
+.desk-table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:6px;margin:8px 0}
+
+.desk-table{width:100%;border-collapse:collapse;font-size:12px;min-width:520px}
+
+.desk-table th,.desk-table td{padding:8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+
+.desk-table th{background:#f0f5e9;color:var(--green-dark);white-space:nowrap}
+
+.desk-table tbody tr:nth-child(even){background:#f8faf6}
+
+.desk-table .knowledge-ref{margin:0;padding:3px 6px}
+
+.desk-storage summary,#progress-mastery summary{font-weight:650;cursor:pointer;color:var(--green-dark)}
+
+#progress-mastery{margin:12px 0}

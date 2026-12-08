@@ -1,0 +1,4 @@
+/* core/base-theme.css | original style.css rules 97–98. Preserve import order. */
+[hidden] { display:none !important; }
+
+body { background:#f3f5f0; color:var(--ink); }

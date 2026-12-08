@@ -1,0 +1,32 @@
+/* modules/dashboard-foundation.css | original style.css rules 12–16. Preserve import order. */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.stat {
+  background: #f5f8f1;
+  padding: 12px;
+  border: 1px solid #e1e7da;
+}
+
+.stat strong {
+  display: block;
+  font-size: 25px;
+}
+
+.bar {
+  height: 8px;
+  background: #e8ece4;
+  margin: 14px 0;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.bar div {
+  height: 100%;
+  background: #a4d65e;
+  transition: width 0.2s;
+}

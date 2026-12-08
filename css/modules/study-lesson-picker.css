@@ -1,0 +1,8 @@
+/* modules/study-lesson-picker.css | original style.css rules 313–316. Preserve import order. */
+.lesson-picker{margin:10px 0}
+
+.lesson-picker>summary{font-size:13px;font-weight:600;color:var(--green-dark);cursor:pointer;padding:4px 0}
+
+.lesson-picker .lesson-grid{margin:6px 0 0}
+
+.lesson-picker:not([open]){border-bottom:1px solid var(--line);padding-bottom:4px}

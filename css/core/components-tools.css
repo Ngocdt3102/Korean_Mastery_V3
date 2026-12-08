@@ -1,0 +1,11 @@
+/* core/components-tools.css | original style.css rules 66–67. Preserve import order. */
+.tools {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.tools select {
+  max-width: 100%;
+}

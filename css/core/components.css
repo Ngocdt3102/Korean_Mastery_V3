@@ -1,0 +1,37 @@
+/* core/components.css | original style.css rules 19–24. Preserve import order. */
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+select {
+  border: 1px solid #cbd2c7;
+  background: white;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eff5e7;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.primary {
+  background: #a4d65e;
+  border-color: #91bc52;
+  color: #17240d;
+  font-weight: 600;
+}
+
+.danger {
+  color: #a12424;
+}

@@ -1,0 +1,76 @@
+/* listening-progress.css — original declarations in original order. */
+.klp-panel{box-sizing:border-box;min-width:0;margin:22px 0;padding:clamp(12px,2vw,24px);border:1px solid #dce5d8;border-radius:12px;background:#fff;color:#26372a;text-align:left;line-height:1.5}
+
+.klp-panel *{box-sizing:border-box}
+
+.klp-panel h2{margin:4px 0 12px;font-size:clamp(18px,2vw,24px)}
+
+.klp-panel h3{margin:18px 0 10px;font-size:16px}
+
+.klp-kicker{font-size:11px;font-weight:750;color:#527b39;letter-spacing:.08em}
+
+.klp-note{font-size:13px;color:#546653;margin:8px 0}
+
+.klp-warning{color:#a62c2c;font-size:13px}
+
+.klp-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:10px;margin:12px 0}
+
+.klp-metric{min-width:0;background:#f2f6ef;padding:12px;border:1px solid #e0e8dc;border-radius:8px;display:flex;flex-direction:column;gap:6px}
+
+.klp-metric span{font-size:12px;color:#546653}
+
+.klp-metric strong{font-size:24px;color:#365d31}
+
+.klp-panel progress.klp-bar{display:block;appearance:none;width:100%;height:7px;border:0;border-radius:8px;overflow:hidden;background:#e4eae0;accent-color:#4d7b36}
+
+.klp-bar::-webkit-progress-bar{background:#e4eae0}
+
+.klp-bar::-webkit-progress-value{background:#4d7b36}
+
+.klp-bar::-moz-progress-bar{background:#4d7b36}
+
+.klp-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+
+.klp-panel .klp-btn{font:inherit;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;border:1px solid #cbd9c5;border-radius:7px;background:#fff;color:#365d31;padding:8px 11px;text-decoration:none;white-space:normal;text-align:center;line-height:1.4}
+
+.klp-panel .klp-primary{background:#365d31;color:#fff;border-color:#365d31}
+
+.klp-panel .klp-danger{color:#a33232;border-color:#e0b5b5;background:#fff}
+
+.klp-panel .klp-btn:disabled{opacity:.45;cursor:not-allowed}
+
+.klp-panel .klp-btn:hover:not(:disabled){box-shadow:0 0 0 2px #e4ebdf}
+
+.klp-panel .klp-btn:focus-visible,.klp-panel select:focus-visible,.klp-panel input:focus-visible{outline:2px solid #638c4c;outline-offset:2px}
+
+.klp-lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:8px}
+
+.klp-panel .klp-lesson{display:flex;align-items:stretch;flex-direction:column;gap:5px;text-align:left;min-width:0}
+
+.klp-lesson small,.klp-lesson span{font-size:12px;color:#546653}
+
+.klp-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+
+.klp-controls label{display:flex;flex:1 1 160px;min-width:0;flex-direction:column;gap:4px;font-size:12px;color:#546653}
+
+.klp-controls select,.klp-controls input{font:inherit;font-size:13px;width:100%;max-width:100%;padding:8px;border:1px solid #cbd9c5;border-radius:7px;background:#fff;color:#26372a}
+
+.klp-tablewrap{max-width:100%;overflow:auto}
+
+.klp-panel .klp-table{border-collapse:collapse;width:100%;min-width:830px;font-size:13px;text-align:left}
+
+.klp-table th,.klp-table td{padding:9px;border-bottom:1px solid #e1e8de;text-align:left;vertical-align:middle}
+
+.klp-table th{background:#f2f6ef;font-weight:650}
+
+.klp-table td small{display:block;color:#546653}
+
+.klp-table td:last-child{white-space:nowrap}
+
+.klp-table td .klp-btn{margin:2px}
+
+.klp-done{color:#365d31;font-weight:650}
+
+.klp-new{color:#70796c}
+
+@media(max-width:500px){.klp-panel{padding:12px}.klp-panel .klp-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.klp-metric strong{font-size:20px}.klp-panel .klp-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}}

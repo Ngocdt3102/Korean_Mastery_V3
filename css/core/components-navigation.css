@@ -1,0 +1,16 @@
+/* core/components-navigation.css | original style.css rules 57–59. Preserve import order. */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.smallbtn {
+  font-size: 13px;
+}
+
+.notice {
+  color: #626962;
+  font-size: 13px;
+}

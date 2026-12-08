@@ -1,0 +1,383 @@
+/* modules/study-compact.css | original style.css rules 268–307. Preserve import order. */
+#vocab .study-grid,
+#grammar .study-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin: 10px 0 16px;
+    align-items: stretch
+}
+
+#vocab .knowledge-card,
+#grammar .knowledge-card {
+    min-height: 0;
+    padding: 11px;
+    gap: 5px;
+    line-height: 1.45;
+    border-radius: 7px;
+    transform: none
+}
+
+#vocab .knowledge-card h2,
+#grammar .knowledge-card h2 {
+    font-size: clamp(18px, 1.7vw, 21px);
+    line-height: 1.3;
+    margin: 0;
+    color: var(--green-dark)
+}
+
+.knowledge-card .card-meaning {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+    overflow-wrap: anywhere
+}
+
+.card-example {
+    background: #f5f8f1;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 13px;
+    overflow-wrap: anywhere
+}
+
+.card-example .card-ko {
+    color: #33452b
+}
+
+.card-example .card-vi {
+    font-size: 12px;
+    color: #626962;
+    margin: 2px 0 0
+}
+
+.knowledge-card .card-open {
+    display: block;
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 4px 7px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-size: 12px
+}
+
+.knowledge-card:hover .card-open {
+    background: var(--green-soft)
+}
+
+.lesson-grid {
+    gap: 6px;
+    margin: 12px 0;
+    grid-template-columns: repeat(5, minmax(0, 1fr))
+}
+
+.lesson-card {
+    min-height: 66px;
+    padding: 7px 9px;
+    gap: 2px
+}
+
+.lesson-card strong {
+    font-size: 12px
+}
+
+.lesson-card small,
+.lesson-card span {
+    font-size: 10px
+}
+
+.study-controls {
+    gap: 8px;
+    margin: 12px 0
+}
+
+.study-controls label {
+    flex: 1 1 160px
+}
+
+.study-controls input,
+.study-controls select {
+    padding: 7px 9px
+}
+
+.learning-list>p {
+    margin: 5px 0 8px
+}
+
+#vocab-detail .detail-shell,
+#grammar-detail .detail-shell {
+    grid-template-columns: minmax(0, 1fr) 185px;
+    gap: 18px
+}
+
+.learning-detail .knowledge-article {
+    max-width: none;
+    font-size: 14px;
+    line-height: 1.55
+}
+
+.learning-detail .knowledge-title {
+    font-size: clamp(27px, 3vw, 36px) !important;
+    margin: 5px 0
+}
+
+.learning-detail .knowledge-subtitle {
+    font-size: 17px;
+    margin: 4px 0
+}
+
+.learning-detail .knowledge-lead {
+    font-size: 14px;
+    margin: 4px 0
+}
+
+.learning-detail .knowledge-section {
+    display: block;
+    margin: 0;
+    padding: 12px 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0
+}
+
+.learning-detail .knowledge-section h2 {
+    font-size: 17px;
+    line-height: 1.35;
+    margin: 0 0 6px
+}
+
+.learning-detail .knowledge-section h3 {
+    font-size: 14px;
+    margin: 8px 0 4px
+}
+
+.learning-detail .knowledge-section p {
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 4px 0 6px
+}
+
+.learning-detail .knowledge-section .muted {
+    font-size: 12px
+}
+
+.learning-detail .knowledge-list {
+    padding-left: 18px;
+    margin: 5px 0;
+    line-height: 1.55
+}
+
+.learning-detail .knowledge-list li {
+    margin: 2px 0
+}
+
+.learning-detail .knowledge-example,
+.learning-detail .rule-block,
+.learning-detail .note-block,
+.learning-detail .mistake-block,
+.learning-detail .source-block {
+    padding: 8px 10px;
+    margin: 6px 0
+}
+
+.learning-detail .ko-example,
+.learning-detail .formula-line {
+    font-size: 16px;
+    line-height: 1.5
+}
+
+.learning-detail .knowledge-warning {
+    padding: 7px 9px;
+    margin: 8px 0;
+    font-size: 12px
+}
+
+.learning-detail .knowledge-toc {
+    padding: 10px
+}
+
+.learning-detail .knowledge-toc h2 {
+    margin: 0 0 5px;
+    font-size: 14px
+}
+
+.learning-detail .toc-button {
+    padding: 5px 6px;
+    font-size: 12px
+}
+
+.learning-detail .detail-nav {
+    margin-bottom: 10px
+}
+
+.learning-detail .detail-footer {
+    margin-top: 10px;
+    padding-top: 10px
+}
+
+.learning-detail .detail-pagination {
+    margin-top: 12px
+}
+
+.learning-detail .knowledge-table th,
+.learning-detail .knowledge-table td {
+    padding: 7px 9px
+}
+
+.learning-detail .mistake-wrong,
+.learning-detail .mistake-right {
+    padding: 6px 8px;
+    margin-bottom: 5px
+}
+
+
+/* =========================================
+   VOCABULARY FLASHCARD
+   Korean Mastery V3
+   ========================================= */
+
+/* Bố cục card */
+#vocab .vocab-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 11px;
+
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+
+    cursor: default;
+    transform: none;
+}
+
+/* Header: Từ tiếng Hàn + Loại từ */
+#vocab .vocab-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 8px;
+    min-width: 0;
+}
+
+/* Từ tiếng Hàn */
+#vocab .vocab-card-head h2 {
+    flex: 1;
+    min-width: 0;
+
+    margin: 0;
+
+    font-size: clamp(18px, 1.7vw, 21px);
+    font-weight: 700;
+    line-height: 1.35;
+
+    color: var(--green-dark);
+
+    overflow-wrap: anywhere;
+}
+
+/* Nhãn loại từ */
+#vocab .vocab-type {
+    display: inline-flex;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    padding: 3px 7px;
+    border-radius: 4px;
+
+    background: var(--green-soft);
+    color: var(--green-dark);
+
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    white-space: nowrap;
+}
+
+/* Nghĩa tiếng Việt */
+#vocab .vocab-card .card-meaning {
+    margin: 0;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--ink);
+}
+
+/* Khối câu ví dụ */
+#vocab .vocab-card .card-example {
+    padding: 7px 9px;
+    margin: 1px 0 0;
+
+    background: #f5f8f1;
+    border-radius: 4px;
+
+    line-height: 1.5;
+}
+
+/* Ví dụ tiếng Hàn */
+#vocab .vocab-card .card-ko {
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #33452b;
+    overflow-wrap: anywhere;
+}
+
+/* Bản dịch tiếng Việt */
+#vocab .vocab-card .card-vi {
+    margin: 3px 0 0;
+
+    font-size: 12px;
+    font-weight: 400;
+
+    color: #626962;
+    overflow-wrap: anywhere;
+}
+
+/* Không tạo cảm giác card là một nút bấm */
+#vocab .vocab-card:hover {
+    transform: none;
+    border-color: var(--line);
+    box-shadow: none;
+}
+
+/* Làm nổi bật card khi mở qua liên kết ID */
+#vocab .vocab-card:focus {
+    outline: 2px solid var(--green);
+    outline-offset: 3px;
+}
+
+/* Desktop: 3 cột */
+#vocab #vocab-items {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+/* Tablet: 2 cột */
+@media screen and (max-width: 1100px) {
+    #vocab #vocab-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile: 1 cột */
+@media screen and (max-width: 760px) {
+    #vocab #vocab-items {
+        grid-template-columns: 1fr;
+    }
+
+    #vocab .vocab-card {
+        padding: 10px;
+    }
+
+    #vocab .vocab-type {
+        font-size: 11px;
+    }
+}

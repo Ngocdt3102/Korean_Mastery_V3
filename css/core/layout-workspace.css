@@ -1,0 +1,6 @@
+/* core/layout-workspace.css | original style.css rules 129–131. Preserve import order. */
+.layout { grid-template-columns:248px minmax(0,1fr); gap:20px; }
+
+aside { top:90px; }
+
+.panel { padding:clamp(14px,2.5vw,28px); }

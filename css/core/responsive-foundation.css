@@ -1,0 +1,74 @@
+/* core/responsive-foundation.css | original style.css rules 62–63. Preserve import order. */
+@media (max-width: 760px) {
+  .layout {
+    display: block;
+  }
+  aside {
+    position: static;
+    margin-bottom: 12px;
+  }
+  .navgrid {
+    max-height: 120px;
+    grid-template-columns: repeat(10, 1fr);
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .options {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+    font-size: 27px;
+  }
+  .panel,
+  .hero {
+    padding: 16px;
+  }
+}
+
+@media print {
+  header,
+  aside,
+  .toolbar,
+  .bottom,
+  .actions,
+  .bar,
+  button {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  main {
+    margin: 0;
+    padding: 0;
+  }
+  .layout {
+    display: block;
+  }
+  .panel,
+  .hero {
+    border: 0;
+    padding: 0;
+  }
+  .q {
+    break-inside: avoid;
+  }
+  .passage {
+    break-inside: avoid;
+  }
+  .opt {
+    border: 0;
+    padding: 3px;
+  }
+  .stats {
+    display: none;
+  }
+  textarea {
+    min-height: 45px;
+  }
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+}

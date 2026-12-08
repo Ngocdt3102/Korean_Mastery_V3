@@ -1,0 +1,5 @@
+/* modules/practice-reading.css | original style.css rules 64–64. Preserve import order. */
+.passage div {
+  white-space: pre-line;
+  margin-top: 12px;
+}

@@ -1,0 +1,15 @@
+/* core/base.css | original style.css rules 1–2. Preserve import order. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f3;
+  color: #202420;
+  font:
+    15px/1.6 "Segoe UI",
+    "Malgun Gothic",
+    Arial,
+    sans-serif;
+}

@@ -1,0 +1,18 @@
+/* core/responsive-legacy.css | original style.css rules 73–75. Preserve import order. */
+@media (max-width: 760px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media print {
+  .tools,
+  .mastery,
+  details {
+    display: none !important;
+  }
+}
+
+.stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

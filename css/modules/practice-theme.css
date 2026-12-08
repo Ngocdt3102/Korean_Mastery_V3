@@ -1,0 +1,32 @@
+/* modules/practice-theme.css | original style.css rules 136–151. Preserve import order. */
+.tabs .active { background:var(--green-soft); border-color:var(--green); color:var(--green-dark); }
+
+.bar { height:10px; }
+
+.bar div { background:var(--green); }
+
+.feedback { border-radius:8px; border-left:4px solid #9da998; }
+
+.feedback.good { background:var(--green-soft); color:var(--green-dark); border-left-color:var(--green); }
+
+.feedback.bad { background:var(--red-soft); color:#8e2028; border-left-color:var(--red); }
+
+.feedback.review { border-left-color:#b48732; }
+
+.opt.correct,.gramtable input.good,.navgrid .done { background:var(--green-soft); border-color:#6c963e; }
+
+.opt.wrong,.gramtable input.bad,.navgrid .bad { background:var(--red-soft); border-color:#c45158; color:#8e2028; }
+
+.danger { color:var(--red); }
+
+.q { padding:22px 0; }
+
+.prompt { overflow-wrap:anywhere; }
+
+.actions { display:flex; flex-wrap:wrap; gap:8px; }
+
+.sheetwrap,.mastery { max-width:100%; overflow:auto; }
+
+.gramtable { min-width:650px; }
+
+.passage { border-left-color:var(--green); }

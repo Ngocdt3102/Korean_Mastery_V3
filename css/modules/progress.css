@@ -1,0 +1,17 @@
+/* modules/progress.css | original style.css rules 70–72. Preserve import order. */
+.mastery {
+  max-height: 320px;
+  overflow: auto;
+}
+
+.mastery table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mastery td,
+.mastery th {
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}

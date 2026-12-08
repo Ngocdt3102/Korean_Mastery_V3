@@ -1,0 +1,14 @@
+/* core/layout-panels.css | original style.css rules 10–11. Preserve import order. */
+.hero,
+.panel,
+aside {
+  background: white;
+  border: 1px solid #dce1d8;
+  border-radius: 6px;
+  padding: 24px;
+}
+
+.hero {
+  border-top: 5px solid #a4d65e;
+  margin-bottom: 18px;
+}

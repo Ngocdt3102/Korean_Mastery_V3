@@ -1,0 +1,197 @@
+/* modules/practice.css | original style.css rules 25–56. Preserve import order. */
+.tabs button {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 7px;
+}
+
+.tabs .active {
+  background: #e5f3d3;
+  border-color: #a4d65e;
+  font-weight: 600;
+}
+
+.navgrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  max-height: 340px;
+  overflow: auto;
+  margin-top: 12px;
+}
+
+.navgrid button {
+  padding: 5px 0;
+  font-size: 12px;
+}
+
+.navgrid .done {
+  background: #e5f3d3;
+}
+
+.navgrid .current {
+  outline: 2px solid #568a25;
+}
+
+.navgrid .bad {
+  background: #fce4e4;
+  color: #a12424;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.q {
+  border-top: 1px solid #e0e4dc;
+  padding: 24px 0;
+}
+
+.qhead {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.num {
+  color: #50693a;
+  font-weight: 700;
+  min-width: 43px;
+}
+
+.prompt {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.opt {
+  display: flex;
+  gap: 9px;
+  align-items: baseline;
+  border: 1px solid #dce1d8;
+  padding: 11px;
+  border-radius: 4px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.opt:has(input:checked) {
+  background: #edf7df;
+  border-color: #94bf58;
+}
+
+.opt.correct {
+  background: #e5f3d3;
+  border-color: #84b64b;
+}
+
+.opt.wrong {
+  background: #fdeaea;
+  border-color: #d36b6b;
+}
+
+input[type="radio"] {
+  accent-color: #568a25;
+}
+
+textarea {
+  width: 100%;
+  min-height: 65px;
+  border: 1px solid #cbd2c7;
+  border-radius: 4px;
+  padding: 10px;
+  resize: vertical;
+  margin: 12px 0;
+}
+
+.feedback {
+  padding: 10px 12px;
+  background: #f3f6ef;
+  margin: 8px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.feedback.bad {
+  background: #fceaea;
+  color: #992323;
+}
+
+.feedback.good {
+  background: #e7f4d6;
+  color: #31571a;
+}
+
+.feedback.review {
+  background: #fff6df;
+  color: #856404;
+}
+
+.feedback.blank {
+  background: #f3f3f3;
+  color: #666666;
+}
+
+.feedback details {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #00000020;
+}
+
+.feedback summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  user-select: none;
+}
+
+.feedback summary:hover {
+  opacity: 0.75;
+}
+
+.feedback .answer-variants {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: #ffffff80;
+  border: 1px solid #00000015;
+  border-radius: 4px;
+  max-height: 250px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.answer-variants::-webkit-scrollbar {
+  width: 6px;
+}
+
+.answer-variants::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.answer-variants::-webkit-scrollbar-thumb {
+  background: #b8c4af;
+  border-radius: 4px;
+}
+
+.passage {
+  padding: 20px;
+  background: #f4f8ee;
+  border-left: 4px solid #a4d65e;
+  margin: 18px 0;
+  font-size: 19px;
+  line-height: 1.9;
+}

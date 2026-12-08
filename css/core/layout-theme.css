@@ -1,0 +1,30 @@
+/* core/layout-theme.css | original style.css rules 99–113. Preserve import order. */
+header { position:sticky; top:0; z-index:10; padding:14px max(20px,calc((100% - 1440px)/2)); box-shadow:0 2px 10px #24361c08; flex-wrap:wrap; }
+
+.brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--ink); font-size:19px; font-weight:750; line-height:1.25; }
+
+.brand small { display:block; font-size:10px; letter-spacing:.12em; color:#66715f; margin-top:5px; }
+
+.brand-icon { display:grid; place-items:center; background:var(--green-dark); color:white; border-radius:10px; width:44px; height:44px; font-size:24px; }
+
+.mainnav { display:flex; gap:5px; flex-wrap:wrap; }
+
+.mainnav a { text-decoration:none; color:#475344; font-weight:600; padding:9px 13px; border-radius:7px; white-space:nowrap; transition:background .16s,color .16s; }
+
+.mainnav a:hover,.mainnav a[aria-current=page] { background:var(--green-soft); color:var(--green-dark); }
+
+main { max-width:1440px; margin:24px auto; padding:0 24px; }
+
+.hero,.panel,aside,.study-panel { border:1px solid var(--line); border-radius:12px; background:white; box-shadow:var(--shadow); min-width:0; }
+
+.hero,.study-panel { padding:clamp(18px,4vw,48px); }
+
+.hero { border-top:4px solid var(--green); }
+
+.eyebrow { color:var(--green-dark); font-size:12px; font-weight:700; letter-spacing:.12em; }
+
+h1 { font-size:clamp(27px,4vw,44px); letter-spacing:-.035em; }
+
+h2 { letter-spacing:-.015em; }
+
+.hero > p,.study-panel > p { color:#53604f; max-width:75ch; }

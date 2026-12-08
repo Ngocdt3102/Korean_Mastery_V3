@@ -1,0 +1,114 @@
+/* modules/study.css | original style.css rules 169–225. Preserve import order. */
+.lesson-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:24px 0}
+
+.lesson-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:5px;padding:12px;min-height:100px;min-width:0;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line)}
+
+.lesson-card small{font-size:11px;letter-spacing:.08em;color:var(--green-dark);font-weight:700}
+
+.lesson-card strong{font-size:13px;line-height:1.4}
+
+.lesson-card span{margin-top:auto;font-size:11px}
+
+.lesson-card[aria-pressed=true]{background:var(--green-soft);border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+
+.knowledge-card{display:flex;flex-direction:column;gap:5px;text-decoration:none;color:var(--ink);background:#fff;min-height:170px;transition:transform .16s,box-shadow .16s,border-color .16s}
+
+.knowledge-card h2{font-size:clamp(19px,2.3vw,25px);line-height:1.35}
+
+.knowledge-card .card-summary{font-size:14px;color:#53604f}
+
+.card-open{margin-top:auto;padding-top:12px;font-weight:650;font-size:13px;color:var(--green-dark)}
+
+.knowledge-card:active{transform:translateY(1px)}
+
+@media(hover:hover){.knowledge-card:hover{transform:translateY(-3px);border-color:#88a96d;box-shadow:0 8px 24px #28411b16}.lesson-card:hover{border-color:var(--green)}}
+
+.empty-state{grid-column:1/-1;background:#f5f7f3;border:1px dashed var(--line);padding:20px;border-radius:8px;color:#53604f}
+
+.detail-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+
+.detail-shell{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px;align-items:start}
+
+.knowledge-article{min-width:0;overflow-wrap:anywhere;max-width:1000px}
+
+.knowledge-title{color:var(--green-dark);font-size:clamp(30px,4vw,48px);line-height:1.2}
+
+.knowledge-subtitle{font-size:21px;font-weight:650;margin:8px 0}
+
+.knowledge-lead{font-size:17px;color:#465640}
+
+.knowledge-section{border-top:1px solid var(--line);margin-top:26px;padding-top:24px;scroll-margin-top:110px}
+
+.knowledge-section h2{font-size:clamp(19px,2vw,24px);color:var(--green-dark);margin:0 0 16px}
+
+.knowledge-section h3{font-size:16px;margin:16px 0 8px}
+
+.knowledge-section h4{margin:12px 0 4px}
+
+.knowledge-section p{line-height:1.75;margin:7px 0 12px}
+
+.knowledge-list{padding-left:22px;line-height:1.8}
+
+.knowledge-list li{margin:6px 0}
+
+.knowledge-toc{position:sticky;top:100px;padding:16px;max-height:calc(100vh - 125px);overflow:auto;box-shadow:none;background:#f8faf6}
+
+.knowledge-toc h2{font-size:15px}
+
+.toc-button{display:block;width:100%;text-align:left;border:0;background:transparent;font-size:13px;padding:8px;color:#465640}
+
+.knowledge-example,.rule-block,.note-block,.mistake-block,.source-block{padding:14px 16px;border:1px solid var(--line);border-radius:8px;margin:12px 0;min-width:0}
+
+.knowledge-example{background:#f5f8f1;border-left:3px solid var(--green)}
+
+.ko-example,.formula-line{font-size:19px;font-weight:650;color:var(--green-dark);line-height:1.6}
+
+.translation-line{color:#53604f}
+
+.rule-block .knowledge-example{background:white}
+
+.knowledge-table-wrap{max-width:100%;overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px}
+
+.knowledge-table{border-collapse:collapse;width:100%;min-width:340px}
+
+.knowledge-table th,.knowledge-table td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+
+.knowledge-table th{background:#e7f2d9;color:var(--green-dark)}
+
+.knowledge-table tbody tr:nth-child(even){background:#f7f9f5}
+
+.note-block{background:#f5f8f1;border-left:3px solid var(--green)}
+
+.note-warning,.knowledge-warning{background:#fff6df;color:#755310;border-left:3px solid #b48732;padding:12px 14px;border-radius:6px}
+
+.note-block h3,.rule-block h3,.source-block h3{margin-top:0}
+
+.mistake-wrong,.mistake-right{padding:10px 12px;border-radius:5px;font-weight:650;margin-bottom:8px}
+
+.mistake-wrong{background:var(--red-soft);color:var(--red)}
+
+.mistake-right{background:var(--green-soft);color:var(--green-dark)}
+
+.knowledge-ref{display:inline-block;max-width:100%;padding:7px 10px;margin:4px 6px 4px 0;border:1px solid var(--line);border-radius:6px;color:var(--green-dark);text-decoration:none;background:#f5f8f1}
+
+.knowledge-ref:hover{border-color:var(--green)}
+
+.static-ref{color:var(--ink)}
+
+.source-block a{color:var(--green-dark);overflow-wrap:anywhere}
+
+.detail-footer{border-top:1px solid var(--line);margin-top:28px;padding-top:16px}
+
+.detail-pagination{margin-top:24px}
+
+.learning-detail{animation:knowledge-in .16s ease-out}
+
+@keyframes knowledge-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+@media screen and (max-width:1050px){.lesson-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.detail-shell{grid-template-columns:minmax(0,1fr);gap:16px}.knowledge-toc{position:static;order:-1;max-height:none;display:flex;gap:5px;flex-wrap:wrap;padding:10px}.knowledge-toc h2{width:100%;margin:0 0 5px}.toc-button{width:auto;background:white;border:1px solid var(--line)}.knowledge-section{scroll-margin-top:100px}}
+
+@media screen and (max-width:760px){.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-card{min-height:85px}.detail-nav .launch,.detail-pagination .launch{min-height:44px}.knowledge-section{scroll-margin-top:12px}.knowledge-section h2{margin-bottom:12px}.knowledge-table th,.knowledge-table td{padding:9px}.study-controls{gap:10px}.study-controls label{flex-basis:100%}.knowledge-example,.rule-block,.note-block,.mistake-block,.source-block{padding:12px}.knowledge-title{font-size:32px}.knowledge-toc{gap:6px}.toc-button{min-height:38px}}
+
+@media screen and (max-width:400px){.lesson-card{padding:9px}.lesson-card strong{font-size:12px}.knowledge-card{min-height:140px}.detail-nav .muted{font-size:12px}}
+
+@media(prefers-reduced-motion:reduce){.learning-detail{animation:none}.knowledge-card{transition:none}}

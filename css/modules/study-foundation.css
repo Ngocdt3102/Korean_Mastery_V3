@@ -1,0 +1,18 @@
+/* modules/study-foundation.css | original style.css rules 152–160. Preserve import order. */
+.study-controls { display:flex; flex-wrap:wrap; gap:14px; margin:24px 0; }
+
+.study-controls label { display:flex; flex-direction:column; gap:5px; flex:1 1 240px; min-width:0; font-size:13px; font-weight:600; }
+
+.study-controls input { padding:9px 12px; border:1px solid #cbd2c7; width:100%; }
+
+.study-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:18px 0 26px; }
+
+.study-card { min-width:0; padding:18px; border:1px solid var(--line); border-radius:9px; overflow-wrap:anywhere; }
+
+.study-card h2 { margin:8px 0; font-size:23px; color:var(--green-dark); }
+
+.study-card p { margin:5px 0; }
+
+.study-example { background:#f3f6ef; padding:9px; border-radius:5px; font-size:13px; }
+
+#grammar .study-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }

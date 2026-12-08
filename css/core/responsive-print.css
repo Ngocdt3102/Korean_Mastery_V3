@@ -1,0 +1,34 @@
+/* core/responsive-print.css | original style.css rules 93–95. Preserve import order. */
+.stats .stat {
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media print {
+  .sheetwrap {
+    overflow: visible;
+  }
+  .gramtable {
+    min-width: 0;
+    font-size: 10px;
+  }
+  .gramtable th,
+  .gramtable td {
+    padding: 4px;
+  }
+  .gramtable input {
+    min-width: 0;
+  }
+  .sheettools {
+    display: none;
+  }
+  .gramtable td:first-child,
+  .gramtable th:first-child {
+    position: static;
+  }
+}
