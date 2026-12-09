@@ -1,0 +1,10 @@
+Node.js 14/14 PASS (full revised registry: 1062; 15 scopes 60,61,62,86,88,84,77,101,94,86,78,77,75,98,85)
+PASS JavaScript syntax (3 modules)
+PASS installer: actual available index(3).html, repeated invocation unchanged SHA-256
+PASS Chromium inline fixture: lesson scope and cancel
+PASS Chromium inline fixture: random N, correct/wrong, persisted-state restore, finish
+PASS Chromium inline fixture: timed expiry (virtual clock)
+PASS Chromium inline fixture: two dashboard mounts and mode statistics
+PASS Chromium inline fixture: backup object/reset/import and previous storage key untouched
+PASS Chromium inline fixture: 375px responsive, no page errors
+LIMIT: navigation blocked by browser environment; fixture inlines actual source and data, uses mock localStorage, not actual Windows Live Server. File download click, real IME and multi-tab concurrent writes not verified.

@@ -9,6 +9,10 @@
   <link href="./css/style.css" rel="stylesheet" />
 
 <link rel="stylesheet" href="./css/listening-progress.css?v=1.1">
+
+<link rel="stylesheet" href="./css/memory.css?v=1.0">
+<link rel="stylesheet" href="./css/core/section-navigation.css?v=1.0">
+<link rel="stylesheet" href="./css/modules/home-visual.css?v=2.0">
 </head>
 
 <body>
@@ -16,7 +20,7 @@
           1</small></span></a>
     <nav aria-label="Chức năng chính" class="mainnav"><a data-view="home" href="#home">Tổng quan</a><a data-view="vocab"
         href="#vocab">Từ vựng</a><a data-view="grammar" href="#grammar">Ngữ pháp</a><a data-view="practice"
-        href="#practice">Luyện tập</a><a href="./listening.html">Luyện nghe</a><a data-view="progress-view" href="#progress-view">Tiến độ</a></nav>
+        href="#practice">Luyện tập</a><a href="./listening.html">Luyện nghe</a><a href="./memory.html">Luyện viết</a><a data-view="progress-view" href="#progress-view">Tiến độ</a></nav>
   </header>
   <main>
     <section class="hero view" id="home">
@@ -187,7 +191,8 @@
   <script src="./data/learning/vocabulary/lesson-15.js"></script>
   <!-- VOCABULARY DATA REGISTRY -->
   <script src="./data/learning/vocabulary-learning.js"></script>
-  <script src="./js/study-dashboard.js"></script>
+  <script src="./js/dashboard/home-visual.js?v=2.0"></script>
+<script src="./js/study-dashboard.js?v=home-2.0"></script>
   <script src="./js/study-ui.js"></script>
 
 <script src="./js/listening/listen-catalog.js?v=1.0"></script>
@@ -195,6 +200,11 @@
 <script src="./js/listening/listen-engine.js?v=1.1"></script>
 
 <script src="./js/listening/listen-progress.js?v=1.1"></script>
+
+<script src="./js/memory/memory-core.js?v=1.0"></script>
+
+<script src="./js/core/section-navigation.js?v=1.0"></script>
+<script src="./js/memory/memory-dashboard.js?v=1.0"></script>
 </body>
 
 </html>

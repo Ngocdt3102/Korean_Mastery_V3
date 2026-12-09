@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Luyện viết từ vựng | Korean Mastery V3</title><link rel="stylesheet" href="./css/memory.css?v=1.2"></head>
+<body class="km-memory-page"><header class="km-mast"><a href="./index.html#home" class="km-brand"><span>한</span><div>Korean Mastery<small>STUDY DESK · SƠ CẤP 1</small></div></a><nav><a href="./index.html#home">Tổng quan</a><a href="./index.html#vocab">Từ vựng</a><a href="./memory.html" aria-current="page">Luyện viết</a><a href="./index.html#progress-view/km-memory-progress">Tiến độ</a></nav></header>
+<main class="km-memory" id="km-memory-app"><div class="km-top"><div><div class="km-kicker">받아쓰기 · VOCABULARY MEMORY LAB</div><h1>Luyện viết từ vựng</h1><p class="km-muted">Nhìn nghĩa tiếng Việt, nhớ và viết chính xác từ tiếng Hàn. Sau khi chấm, tự chuyển tiếp sau 5 giây.</p></div><a class="km-btn secondary" href="./index.html#progress-view/km-memory-progress">Quản lý tiến độ ↗</a></div>
+<div id="km-error" class="km-alert" role="alert" hidden></div><div id="km-overview" class="km-metrics"></div>
+<section id="km-setup" class="km-panel"><h2>Chọn chế độ luyện tập</h2><div class="km-mode-grid" role="group" aria-label="Chế độ">
+<button type="button" class="km-mode" data-mode="lesson" aria-pressed="true"><small>01 · DỄ</small><strong>Theo từng bài</strong><span>Toàn bộ từ trong một bài học.</span></button>
+<button type="button" class="km-mode" data-mode="random" aria-pressed="false"><small>02 · TRUNG BÌNH</small><strong>Đề ngẫu nhiên</strong><span>N từ trong phạm vi tích lũy.</span></button>
+<button type="button" class="km-mode" data-mode="challenge" aria-pressed="false"><small>03 · KHÓ</small><strong>Thử thách 30s</strong><span>Một từ bất kỳ trong 15 bài.</span></button></div>
+<form id="km-config"><div class="km-fields"><label id="km-lesson-label">Bài học<select id="km-lesson"></select></label><label id="km-count-label" hidden>Số lượng từ (N)<input id="km-count" type="number" min="1" value="20" step="1"></label><div class="km-scope"><small>Ngân hàng phù hợp</small><strong id="km-pool">—</strong></div></div><p class="km-muted" id="km-mode-desc"></p><button class="km-btn" id="km-start" type="submit">Bắt đầu luyện viết →</button></form></section>
+<section id="km-session" class="km-panel" hidden><div class="km-session-head"><div><div id="km-session-mode" class="km-kicker"></div><h2 id="km-position"></h2></div><button class="km-btn secondary" id="km-stop" type="button">Kết thúc phiên</button></div><div class="km-track"><div id="km-bar"></div></div><div class="km-session-stats" id="km-session-stats"></div><div id="km-question" class="km-question"><div class="km-question-meta"><span id="km-word-meta"></span><div id="km-timer" class="km-timer" hidden aria-label="Thời gian còn lại"></div></div><div class="km-prompt"><small>VIẾT TỪ TIẾNG HÀN TƯƠNG ỨNG</small><h2 id="km-meaning"></h2><p class="km-muted">Nhập đúng dạng mục từ trong DATA.</p></div><form id="km-answer-form"><label for="km-answer">Đáp án của bạn</label><input id="km-answer" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="500" placeholder="한국어..." type="text"><div class="km-actions"><button class="km-btn" id="km-check" type="submit">Kiểm tra · Enter</button><button class="km-btn secondary" id="km-forgot" type="button">Không nhớ</button></div></form></div><div id="km-feedback" class="km-feedback" aria-live="polite" hidden></div><div id="km-result" hidden></div></section>
+<p class="km-muted km-foot">Hoạt động offline · Lưu trên trình duyệt · Dùng chung Vocabulary Registry · Không dùng API</p></main>
+<script src="./data/learning/vocabulary/lesson-01.js"></script>
+<script src="./data/learning/vocabulary/lesson-02.js"></script>
+<script src="./data/learning/vocabulary/lesson-03.js"></script>
+<script src="./data/learning/vocabulary/lesson-04.js"></script>
+<script src="./data/learning/vocabulary/lesson-05.js"></script>
+<script src="./data/learning/vocabulary/lesson-06.js"></script>
+<script src="./data/learning/vocabulary/lesson-07.js"></script>
+<script src="./data/learning/vocabulary/lesson-08.js"></script>
+<script src="./data/learning/vocabulary/lesson-09.js"></script>
+<script src="./data/learning/vocabulary/lesson-10.js"></script>
+<script src="./data/learning/vocabulary/lesson-11.js"></script>
+<script src="./data/learning/vocabulary/lesson-12.js"></script>
+<script src="./data/learning/vocabulary/lesson-13.js"></script>
+<script src="./data/learning/vocabulary/lesson-14.js"></script>
+<script src="./data/learning/vocabulary/lesson-15.js"></script>
+<script src="./data/learning/vocabulary-learning.js"></script><script src="./js/memory/memory-core.js?v=1.0"></script><script src="./js/memory/memory-ui.js?v=1.1"></script></body></html>

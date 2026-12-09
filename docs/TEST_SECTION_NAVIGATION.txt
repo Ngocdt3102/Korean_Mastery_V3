@@ -1,0 +1,26 @@
+Shared Navigation 1.0 — Kết quả thực tế
+Chromium inline HTML trên bản sao index cũ đã bổ sung desk-heading/desk-date, Router và dashboard thực tế, CSS style(4), Memory Lab V1.2, Registry 1062, Story Lab production V1, LocalStorage mô phỏng. Listening là fixture class klp-panel xuất hiện trễ. Reduced motion được bật để đo vị trí ổn định.
+PASS 17/17:
+1. Memory deep link initial
+2. Vocabulary kind and all-status filter
+3. Grammar kind filter
+4. Practice anchor
+5. Back/Forward hash history
+6. Story V1 dashboard
+7. Listening class fixture
+8. Home shortcut
+9. Vocabulary local shortcut
+10. Standard route
+11. Collapsed details open
+12. Delayed target
+13. Cancel stale route
+14. Scroll Spy
+15. Same hash repositions
+16. Desktop sticky rail
+17. Mobile 375px: target positioned and document no horizontal overflow
+PASS existing Memory Lab 14/14 with 1062 vocabulary entries
+PASS Node syntax (module, patched study-dashboard, stripped memory-dashboard)
+PASS Python installer syntax
+PASS installer on project snapshot; second apply changedFiles=[]
+PASS listening HTML fixture: dry-run leaves source unchanged, apply href, repeat idempotent
+Not tested: latest actual listening production HTML/JS, actual Live Server cross-document navigation, real browser LocalStorage persistence, full practice question bank/engine, smooth animation timing (tested reduced motion), customized newer Story production UI. User must run manual acceptance on actual installed project.

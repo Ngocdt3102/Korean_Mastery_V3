@@ -324,6 +324,16 @@
     const rows = snapshot(),
       c = counts(rows);
     warning(p);
+    /* KM_HOME_VISUAL_2 */
+    if (window.KMHomeVisual) {
+      try {
+        if (window.KMHomeVisual.render(p, { rows, all, entry, counts, secNames, inLesson, refresh: home })) return;
+      } catch (error) {
+        console.warn("Visual home fallback:", error);
+        p.querySelector("#km-home-visual")?.remove();
+      }
+    }
+
     const v = all.filter((x) => x.kind === "vocab"),
       g = all.filter((x) => x.kind === "grammar");
     metrics(p, [
@@ -380,6 +390,8 @@
     );
     link(d, "Mở khu luyện tập", "#practice");
   }
+  /* KM_SECTION_NAVIGATION_1 */
+  let kmKnowledgeKind = "";
   let lesson = 0,
     sec = "",
     queue = "bad",
@@ -405,7 +417,10 @@
     p.replaceChildren();
     const raw = snapshot();
     warning(p);
-    const filters = add(p, "div", null, "desk-filters");
+    const practiceRoot = add(p, "section");
+    practiceRoot.id = "practice-progress";
+    add(practiceRoot, "h2", "Tiến độ ôn tập – bài tập");
+    const filters = add(practiceRoot, "div", null, "desk-filters");
     const names =
       typeof DATA !== "undefined" ? DATA.meta?.lessonNames || [] : [];
     select(
@@ -446,7 +461,7 @@
         (!sec || x.q.sec === sec),
     );
     const c = counts(r);
-    metrics(p, [
+    metrics(practiceRoot, [
       [
         "Đã làm",
         `${fmt(c.answered)}/${fmt(c.total)}`,
@@ -464,7 +479,7 @@
       ],
       ["Đánh dấu", fmt(c.marked), "Câu đã gắn cờ"],
     ]);
-    const grid = add(p, "div", null, "desk-grid");
+    const grid = add(practiceRoot, "div", null, "desk-grid");
     rowsByType(panel(grid, "Phân tích theo dạng"), r);
     const h = panel(grid, "Lịch sử được ghi nhận");
     metrics(h, [
@@ -497,7 +512,7 @@
       "Các ngày thể hiện lần chấm cuối của từng câu, không phải nhật ký đầy đủ các lượt học.",
       "muted",
     );
-    const lessonP = panel(p, "Chi tiết theo bài học");
+    const lessonP = panel(practiceRoot, "Chi tiết theo bài học");
     const lessonRows = Array.from({ length: 15 }, (_, i) => i + 1)
       .concat(
         raw.some((x) => !(Number(x.q.lesson) >= 1 && Number(x.q.lesson) <= 15))
@@ -540,7 +555,7 @@
       ],
       lessonRows,
     );
-    const qp = panel(p, "Danh sách câu cần xử lý");
+    const qp = panel(practiceRoot, "Danh sách câu cần xử lý");
     const f = add(qp, "div", null, "desk-filters");
     select(
       f,
@@ -620,6 +635,7 @@
     }
     renderQueue();
     const kp = panel(p, "Tiến độ kiến thức");
+    kp.id = "knowledge-progress";
     const filtered = all.filter(
       (x) => lesson !== -1 && inLesson(x.item, lesson),
     );
@@ -644,6 +660,21 @@
     const kf = add(kp, "div", null, "desk-filters");
     select(
       kf,
+      "Loại kiến thức",
+      [
+        ["", "Tất cả loại"],
+        ["vocab", "Từ vựng"],
+        ["grammar", "Ngữ pháp"],
+      ],
+      kmKnowledgeKind,
+      (v) => {
+        kmKnowledgeKind = v;
+        kpage = 0;
+        renderKnowledge();
+      },
+    ).id = "km-knowledge-kind";
+    select(
+      kf,
       "Danh sách kiến thức",
       [
         ["saved", "Đã lưu"],
@@ -658,7 +689,7 @@
         kpage = 0;
         renderKnowledge();
       },
-    );
+    ).id = "km-knowledge-status";
     const kl = add(kf, "label", "Tìm từ / công thức");
     const ki = add(kl, "input");
     ki.type = "search";
@@ -673,6 +704,7 @@
       kr.replaceChildren();
       const m = filtered.filter(
         (x) =>
+          (!kmKnowledgeKind || x.kind === kmKnowledgeKind) &&
           (kfilter === "all" ||
             (kfilter === "unlearned"
               ? !entry(x.key).learned
@@ -768,6 +800,7 @@
     }
     renderKnowledge();
     const data = panel(p, "Sao lưu & quản lý tiến độ kiến thức");
+    data.id = "knowledge-backup";
     add(
       data,
       "p",

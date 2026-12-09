@@ -1,0 +1,25 @@
+/* Scoped layout: no changes to engine panels or global nav. */
+#progress-view.km-nav-layout:not([hidden]){display:grid;grid-template-columns:210px minmax(0,1fr);gap:14px 20px;align-items:start;align-content:start}
+#progress-view.km-nav-layout > :not(.km-nav-rail){grid-column:2;min-width:0}
+#progress-view.km-nav-layout > .km-nav-rail{grid-column:1;align-self:stretch;min-width:0}
+.km-nav-sticky{position:sticky;top:var(--km-nav-top,90px);max-height:calc(100vh - var(--km-nav-top,90px) - 12px);overflow:auto;background:#fff;border:1px solid #dce3d7;border-radius:10px;padding:10px;box-shadow:0 3px 12px #233c1c0a;text-align:left}
+.km-nav-title{font-size:15px!important;font-weight:700;color:#355b1b;margin:0 0 8px!important;line-height:1.4}
+.km-nav-links,.km-nav-quick-links{display:flex;gap:4px;flex-wrap:wrap}
+.km-nav-links{flex-direction:column;align-items:stretch}
+.km-nav-link{display:block;text-decoration:none!important;color:#355b1b!important;background:#fff;border:1px solid transparent;border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.4;text-align:left;white-space:normal}
+.km-nav-link:hover{background:#f3f7ee}.km-nav-link[aria-current=location]{background:#e7f2d9;border-color:#bcd2aa;font-weight:650}
+.km-nav-link:focus-visible{outline:2px solid #4e802b;outline-offset:2px}
+.km-nav-quick{padding:12px;border:1px solid #dce3d7;background:#fff;border-radius:9px;margin:8px 0 14px;text-align:left}
+.km-nav-quick-links .km-nav-link,.km-nav-shortcut{border-color:#dce3d7;display:inline-block}
+.km-nav-local{display:flex;justify-content:flex-end;margin:0 0 10px;gap:6px;flex-wrap:wrap}
+.km-nav-notice{color:#a82b31;font-size:12px;margin:8px 0 0}
+.km-route-target-shared{outline:2px solid #4e802b!important;outline-offset:3px;border-radius:6px}
+.km-route-target-shared:focus{outline:2px solid #4e802b!important}
+@media(max-width:900px){#progress-view.km-nav-layout:not([hidden]){display:block}#progress-view.km-nav-layout > .km-nav-rail{position:sticky;top:var(--km-nav-top,12px);z-index:8;margin:0 0 12px} .km-nav-sticky{position:static;max-height:none;overflow:visible;padding:8px}.km-nav-links{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:3px}.km-nav-links .km-nav-link{flex:0 0 auto;white-space:nowrap;padding:6px 9px}.km-nav-title{font-size:13px!important}.km-nav-quick-links .km-nav-link{padding:6px 9px}}
+@media print{.km-nav-rail,.km-nav-quick,.km-nav-local,.km-nav-shortcut{display:none!important}#progress-view.km-nav-layout:not([hidden]){display:block}}
+/* Keep embedded grids and tables within the narrower content column. */
+#progress-view .km-embedded,#progress-view .km-embedded .km-panel{grid-template-columns:minmax(0,1fr)}
+#progress-view .km-embedded .km-panel > *,#progress-view .km-embedded details,#progress-view .km-embedded .km-table-wrap{min-width:0;max-width:100%}
+#progress-view .km-embedded .km-table-wrap{overflow-x:auto}
+#progress-view .km-embedded .km-pagination{flex-wrap:wrap}
+#progress-view .desk-table-wrap,#progress-view .klp-tablewrap{min-width:0;max-width:100%;overflow-x:auto}

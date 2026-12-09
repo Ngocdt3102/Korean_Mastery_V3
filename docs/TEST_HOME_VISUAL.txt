@@ -1,0 +1,33 @@
+PASS real registry + learned KPI
+PASS synthetic practice status + denominator
+PASS memory history + daily aggregation
+PASS dynamic filters
+PASS listening fixture aggregation
+PASS storage untouched by rendering and filters
+PASS deep link and progress preserved
+PASS 375px responsive
+PASS empty data; no fake accuracy
+PASS corrupt state warning and no overwrite
+Page errors: []
+
+Installer: dry-run, apply, repeated dry-run (changedFiles=[]): PASS
+Node syntax home-visual and patched dashboard: PASS
+Shared Navigation dry-run: changedFiles=[] on fixture
+
+PASS Registry unique IDs, 15 nonempty scopes
+PASS Shared membership
+PASS Cumulative union
+PASS Lesson all words unique
+PASS Random exact N and bounds
+PASS One word and absolute deadline
+PASS NFC and spacing
+PASS Correct recorded once
+PASS Wrong, forgot, blank
+PASS Deadline boundary
+PASS Next and completion
+PASS Statistics and mode filtering
+PASS Backup valid and invalid
+PASS Persistence, corrupt state, quota
+PASS 14/14; registry 1062; scopes 60, 61, 62, 86, 88, 84, 77, 101, 94, 86, 78, 77, 75, 98, 85
+
+Limitations: actual Registry; practice/listening synthetic fixtures; inline Chromium with simulated LocalStorage. No production Live Server.

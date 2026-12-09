@@ -1,2054 +1,1534 @@
 // Korean Mastery V3 | Compact Vocabulary | Bài 03
-// Giữ nguyên nội dung gốc; chưa xác minh lại từ điển.
+// Đã rà soát theo giáo trình và Grammar DATA bài 01–03; giữ nguyên cấu trúc và ID.
 const VOCABULARY_LESSON_03 = [
   {
-    "id": "VL-03-001",
-    "lesson": 3,
-    "lessons": [
-      3,
-      6
-    ],
-    "order": 1,
-    "word": "공원",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "công viên"
-    ],
-    "examples": [
+    id: "VL-03-001",
+    lesson: 3,
+    lessons: [3, 6],
+    order: 1,
+    word: "공원",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["công viên"],
+    examples: [
       {
-        "korean": "공원에서 산책합니다.",
-        "vietnamese": "Tôi đi dạo ở công viên."
+        korean: "공원에서 산책합니다.",
+        vietnamese: "Tôi đi dạo ở công viên.",
       },
       {
-        "korean": "공원에 갑니다.",
-        "vietnamese": "Tôi đi đến công viên."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-002",
-    "lesson": 3,
-    "lessons": [
-      3,
-      7
-    ],
-    "order": 2,
-    "word": "구두",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "giày tây"
-    ],
-    "examples": [
-      {
-        "korean": "구두를 신습니다.",
-        "vietnamese": "Tôi đi giày tây."
+        korean: "공원이 어디에 있습니까?",
+        vietnamese: "Công viên ở đâu?",
       },
-      {
-        "korean": "검은 구두를 삽니다.",
-        "vietnamese": "Tôi mua giày tây màu đen."
-      }
     ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-003",
-    "lesson": 3,
-    "lessons": [
-      3,
-      14
-    ],
-    "order": 3,
-    "word": "노래",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "bài hát"
-    ],
-    "examples": [
-      {
-        "korean": "노래를 듣습니다.",
-        "vietnamese": "Tôi nghe bài hát."
-      },
-      {
-        "korean": "친구가 노래를 부릅니다.",
-        "vietnamese": "Bạn tôi hát."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-004",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 4,
-    "word": "대한빌딩",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "tòa nhà Daehan"
-    ],
-    "examples": [
-      {
-        "korean": "대한빌딩에 갑니다.",
-        "vietnamese": "Tôi đến tòa nhà Daehan."
-      },
-      {
-        "korean": "대한빌딩에서 일합니다.",
-        "vietnamese": "Tôi làm việc tại tòa nhà Daehan."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-005",
-    "lesson": 3,
-    "lessons": [
-      3,
-      9
-    ],
-    "order": 5,
-    "word": "방",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "phòng"
-    ],
-    "examples": [
-      {
-        "korean": "방에서 공부합니다.",
-        "vietnamese": "Tôi học trong phòng."
-      },
-      {
-        "korean": "방이 작습니다.",
-        "vietnamese": "Phòng nhỏ."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-006",
-    "lesson": 3,
-    "lessons": [
-      3,
-      8
-    ],
-    "order": 6,
-    "word": "빵",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "bánh mì",
-      "bánh làm từ bột nướng (tùy loại)"
-    ],
-    "examples": [
-      {
-        "korean": "빵을 먹습니다.",
-        "vietnamese": "Tôi ăn bánh mì."
-      },
-      {
-        "korean": "빵을 삽니다.",
-        "vietnamese": "Tôi mua bánh mì."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-007",
-    "lesson": 3,
-    "lessons": [
-      3,
-      7
-    ],
-    "order": 7,
-    "word": "사과",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "táo"
-    ],
-    "examples": [
-      {
-        "korean": "사과를 먹습니다.",
-        "vietnamese": "Tôi ăn táo."
-      },
-      {
-        "korean": "시장에서 사과를 삽니다.",
-        "vietnamese": "Tôi mua táo ở chợ."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-008",
-    "lesson": 3,
-    "lessons": [
-      3,
-      15
-    ],
-    "order": 8,
-    "word": "시내",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "nội thành",
-      "khu trung tâm thành phố (tùy ngữ cảnh)"
-    ],
-    "examples": [
-      {
-        "korean": "시내에 갑니다.",
-        "vietnamese": "Tôi đi vào nội thành."
-      },
-      {
-        "korean": "시내에서 친구를 만납니다.",
-        "vietnamese": "Tôi gặp bạn ở trung tâm thành phố."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-009",
-    "lesson": 3,
-    "lessons": [
-      3,
-      7
-    ],
-    "order": 9,
-    "word": "시장",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "chợ"
-    ],
-    "examples": [
-      {
-        "korean": "시장에서 과일을 삽니다.",
-        "vietnamese": "Tôi mua trái cây ở chợ."
-      },
-      {
-        "korean": "시장에 갑니다.",
-        "vietnamese": "Tôi đi chợ."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-010",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 10,
-    "word": "신문",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "báo"
-    ],
-    "examples": [
-      {
-        "korean": "신문을 읽습니다.",
-        "vietnamese": "Tôi đọc báo."
-      },
-      {
-        "korean": "아버지가 신문을 봅니다.",
-        "vietnamese": "Bố tôi đọc báo."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-011",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 11,
-    "word": "아이스크림",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "kem"
-    ],
-    "examples": [
-      {
-        "korean": "아이스크림을 먹습니다.",
-        "vietnamese": "Tôi ăn kem."
-      },
-      {
-        "korean": "아이스크림을 좋아합니다.",
-        "vietnamese": "Tôi thích kem."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-012",
-    "lesson": 3,
-    "lessons": [
-      3,
-      6,
-      14
-    ],
-    "order": 12,
-    "word": "여행",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "du lịch"
-    ],
-    "examples": [
-      {
-        "korean": "여행을 좋아합니다.",
-        "vietnamese": "Tôi thích du lịch."
-      },
-      {
-        "korean": "주말에 여행을 갑니다.",
-        "vietnamese": "Cuối tuần tôi đi du lịch."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-013",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 13,
-    "word": "영화",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "phim"
-    ],
-    "examples": [
-      {
-        "korean": "영화를 봅니다.",
-        "vietnamese": "Tôi xem phim."
-      },
-      {
-        "korean": "친구와 영화를 봅니다.",
-        "vietnamese": "Tôi xem phim cùng bạn."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-014",
-    "lesson": 3,
-    "lessons": [
-      3,
-      7
-    ],
-    "order": 14,
-    "word": "옷",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "quần áo"
-    ],
-    "examples": [
-      {
-        "korean": "옷을 삽니다.",
-        "vietnamese": "Tôi mua quần áo."
-      },
-      {
-        "korean": "새 옷을 입습니다.",
-        "vietnamese": "Tôi mặc quần áo mới."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-015",
-    "lesson": 3,
-    "lessons": [
-      3,
-      8
-    ],
-    "order": 15,
-    "word": "우유",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "sữa"
-    ],
-    "examples": [
-      {
-        "korean": "우유를 마십니다.",
-        "vietnamese": "Tôi uống sữa."
-      },
-      {
-        "korean": "아침에 우유를 마십니다.",
-        "vietnamese": "Buổi sáng tôi uống sữa."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-016",
-    "lesson": 3,
-    "lessons": [
-      3,
-      9
-    ],
-    "order": 16,
-    "word": "위",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "phía trên"
-    ],
-    "examples": [
-      {
-        "korean": "책이 책상 위에 있습니다.",
-        "vietnamese": "Sách ở trên bàn."
-      },
-      {
-        "korean": "책상 위에 가방이 있습니다.",
-        "vietnamese": "Có túi trên bàn."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-017",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 17,
-    "word": "음악",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "âm nhạc"
-    ],
-    "examples": [
-      {
-        "korean": "음악을 듣습니다.",
-        "vietnamese": "Tôi nghe nhạc."
-      },
-      {
-        "korean": "음악을 좋아합니다.",
-        "vietnamese": "Tôi thích âm nhạc."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-018",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 18,
-    "word": "차",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "trà"
-    ],
-    "examples": [
-      {
-        "korean": "차를 마십니다.",
-        "vietnamese": "Tôi uống trà."
-      },
-      {
-        "korean": "카페에서 차를 마십니다.",
-        "vietnamese": "Tôi uống trà tại quán cà phê."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-019",
-    "lesson": 3,
-    "lessons": [
-      3,
-      6
-    ],
-    "order": 19,
-    "word": "친구",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "bạn"
-    ],
-    "examples": [
-      {
-        "korean": "친구를 만납니다.",
-        "vietnamese": "Tôi gặp bạn."
-      },
-      {
-        "korean": "친구와 공부합니다.",
-        "vietnamese": "Tôi học cùng bạn."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-020",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 20,
-    "word": "카페",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "quán cà phê"
-    ],
-    "examples": [
-      {
-        "korean": "카페에 갑니다.",
-        "vietnamese": "Tôi đến quán cà phê."
-      },
-      {
-        "korean": "카페에서 공부합니다.",
-        "vietnamese": "Tôi học ở quán cà phê."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-021",
-    "lesson": 3,
-    "lessons": [
-      3,
-      8
-    ],
-    "order": 21,
-    "word": "커피",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "cà phê"
-    ],
-    "examples": [
-      {
-        "korean": "커피를 마십니다.",
-        "vietnamese": "Tôi uống cà phê."
-      },
-      {
-        "korean": "커피를 좋아합니다.",
-        "vietnamese": "Tôi thích cà phê."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-022",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 22,
-    "word": "헬스클럽",
-    "type": "noun",
-    "typeLabel": "Danh từ",
-    "meaning": [
-      "phòng tập thể hình"
-    ],
-    "examples": [
-      {
-        "korean": "헬스클럽에서 운동합니다.",
-        "vietnamese": "Tôi tập thể dục tại phòng gym."
-      },
-      {
-        "korean": "헬스클럽에 갑니다.",
-        "vietnamese": "Tôi đến phòng gym."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-023",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 23,
-    "word": "누구",
-    "type": "pronoun",
-    "typeLabel": "Đại từ",
-    "meaning": [
-      "ai"
-    ],
-    "examples": [
-      {
-        "korean": "누구를 만납니까?",
-        "vietnamese": "Bạn gặp ai?"
-      },
-      {
-        "korean": "누가 공부합니까?",
-        "vietnamese": "Ai học?"
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-024",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 24,
-    "word": "언제",
-    "type": "adverb",
-    "typeLabel": "Trạng từ",
-    "meaning": [
-      "khi nào"
-    ],
-    "examples": [
-      {
-        "korean": "언제 공부합니까?",
-        "vietnamese": "Bạn học khi nào?"
-      },
-      {
-        "korean": "언제 학교에 갑니까?",
-        "vietnamese": "Bạn đi học khi nào?"
-      }
-    ],
-    "alternateTypes": [
-      "pronoun"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-025",
-    "lesson": 3,
-    "lessons": [
-      3,
-      9,
-      15
-    ],
-    "order": 25,
-    "word": "가다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "đi"
-    ],
-    "examples": [
-      {
-        "korean": "학교에 갑니다.",
-        "vietnamese": "Tôi đi đến trường."
-      },
-      {
-        "korean": "친구와 시장에 갑니다.",
-        "vietnamese": "Tôi đi chợ cùng bạn."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-026",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 26,
-    "word": "공부하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "học tập"
-    ],
-    "examples": [
-      {
-        "korean": "한국어를 공부합니다.",
-        "vietnamese": "Tôi học tiếng Hàn."
-      },
-      {
-        "korean": "도서관에서 공부합니다.",
-        "vietnamese": "Tôi học ở thư viện."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-027",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 27,
-    "word": "기다리다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "chờ đợi"
-    ],
-    "examples": [
-      {
-        "korean": "친구를 기다립니다.",
-        "vietnamese": "Tôi chờ bạn."
-      },
-      {
-        "korean": "버스를 기다립니다.",
-        "vietnamese": "Tôi chờ xe buýt."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-08-058"
-    ]
   },
   {
-    "id": "VL-03-028",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 28,
-    "word": "듣다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "nghe"
-    ],
-    "examples": [
+    id: "VL-03-002",
+    lesson: 3,
+    lessons: [3, 7],
+    order: 2,
+    word: "구두",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["giày tây, giày kiểu trang trọng"],
+    examples: [
       {
-        "korean": "음악을 듣습니다.",
-        "vietnamese": "Tôi nghe nhạc."
+        korean: "구두를 삽니다.",
+        vietnamese: "Tôi mua giày tây.",
       },
       {
-        "korean": "선생님 이야기를 듣습니다.",
-        "vietnamese": "Tôi nghe lời giáo viên."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-029",
-    "lesson": 3,
-    "lessons": [
-      3,
-      8
-    ],
-    "order": 29,
-    "word": "마시다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "uống"
-    ],
-    "examples": [
-      {
-        "korean": "물을 마십니다.",
-        "vietnamese": "Tôi uống nước."
+        korean: "이 구두는 작습니까?",
+        vietnamese: "Đôi giày này có nhỏ không?",
       },
-      {
-        "korean": "카페에서 커피를 마십니다.",
-        "vietnamese": "Tôi uống cà phê tại quán."
-      }
     ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-030",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 30,
-    "word": "만나다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "gặp"
-    ],
-    "examples": [
-      {
-        "korean": "친구를 만납니다.",
-        "vietnamese": "Tôi gặp bạn."
-      },
-      {
-        "korean": "학교에서 선생님을 만납니다.",
-        "vietnamese": "Tôi gặp giáo viên ở trường."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-031",
-    "lesson": 3,
-    "lessons": [
-      3,
-      8
-    ],
-    "order": 31,
-    "word": "먹다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "ăn"
-    ],
-    "examples": [
-      {
-        "korean": "빵을 먹습니다.",
-        "vietnamese": "Tôi ăn bánh mì."
-      },
-      {
-        "korean": "아침을 먹습니다.",
-        "vietnamese": "Tôi ăn sáng."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-032",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 32,
-    "word": "보다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "xem, nhìn"
-    ],
-    "examples": [
-      {
-        "korean": "영화를 봅니다.",
-        "vietnamese": "Tôi xem phim."
-      },
-      {
-        "korean": "텔레비전을 봅니다.",
-        "vietnamese": "Tôi xem TV."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-05-060"
-    ]
   },
   {
-    "id": "VL-03-033",
-    "lesson": 3,
-    "lessons": [
-      3,
-      7
-    ],
-    "order": 33,
-    "word": "사다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "mua"
-    ],
-    "examples": [
+    id: "VL-03-003",
+    lesson: 3,
+    lessons: [3, 14],
+    order: 3,
+    word: "노래",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["bài hát, ca khúc"],
+    examples: [
       {
-        "korean": "시장에서 사과를 삽니다.",
-        "vietnamese": "Tôi mua táo ở chợ."
+        korean: "노래를 듣습니다.",
+        vietnamese: "Tôi nghe bài hát.",
       },
       {
-        "korean": "옷을 삽니다.",
-        "vietnamese": "Tôi mua quần áo."
+        korean: "이 노래가 좋습니다.",
+        vietnamese: "Bài hát này hay.",
       },
-      {
-        "korean": "책을 삽니다.",
-        "vietnamese": "Tôi mua sách."
-      }
     ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-034",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 34,
-    "word": "산책하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "tản bộ"
-    ],
-    "examples": [
-      {
-        "korean": "공원에서 산책합니다.",
-        "vietnamese": "Tôi đi dạo ở công viên."
-      },
-      {
-        "korean": "친구와 산책합니다.",
-        "vietnamese": "Tôi đi dạo cùng bạn."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-06-033"
-    ]
   },
   {
-    "id": "VL-03-035",
-    "lesson": 3,
-    "lessons": [
-      3,
-      6
-    ],
-    "order": 35,
-    "word": "쇼핑하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "mua sắm"
-    ],
-    "examples": [
+    id: "VL-03-004",
+    lesson: 3,
+    lessons: [3],
+    order: 4,
+    word: "대한빌딩",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["tòa nhà Daehan"],
+    examples: [
       {
-        "korean": "시내에서 쇼핑합니다.",
-        "vietnamese": "Tôi mua sắm trong thành phố."
+        korean: "대한빌딩이 어디에 있습니까?",
+        vietnamese: "Tòa nhà Daehan ở đâu?",
       },
       {
-        "korean": "친구와 쇼핑합니다.",
-        "vietnamese": "Tôi mua sắm cùng bạn."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-036",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 36,
-    "word": "쉬다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "nghỉ ngơi"
-    ],
-    "examples": [
-      {
-        "korean": "집에서 쉽니다.",
-        "vietnamese": "Tôi nghỉ ở nhà."
+        korean: "대한빌딩에서 일합니다.",
+        vietnamese: "Tôi làm việc tại tòa nhà Daehan.",
       },
-      {
-        "korean": "주말에 쉽니다.",
-        "vietnamese": "Tôi nghỉ cuối tuần."
-      }
     ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-06-036"
-    ]
   },
   {
-    "id": "VL-03-037",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 37,
-    "word": "식사하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "dùng bữa"
-    ],
-    "examples": [
+    id: "VL-03-005",
+    lesson: 3,
+    lessons: [3, 9],
+    order: 5,
+    word: "방",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["phòng, căn phòng"],
+    examples: [
       {
-        "korean": "식당에서 식사합니다.",
-        "vietnamese": "Tôi dùng bữa tại nhà hàng."
+        korean: "방에서 공부합니다.",
+        vietnamese: "Tôi học trong phòng.",
       },
       {
-        "korean": "가족과 식사합니다.",
-        "vietnamese": "Tôi dùng bữa cùng gia đình."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-038",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 38,
-    "word": "쓰다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "viết"
-    ],
-    "examples": [
-      {
-        "korean": "편지를 씁니다.",
-        "vietnamese": "Tôi viết thư."
+        korean: "방이 작습니다.",
+        vietnamese: "Phòng nhỏ.",
       },
-      {
-        "korean": "공책에 이름을 씁니다.",
-        "vietnamese": "Tôi viết tên vào vở."
-      },
-      {
-        "korean": "이름을 씁니다.",
-        "vietnamese": "Tôi viết tên."
-      }
     ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-08-074"
-    ]
   },
   {
-    "id": "VL-03-039",
-    "lesson": 3,
-    "lessons": [
-      3,
-      15
-    ],
-    "order": 39,
-    "word": "오다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "đến"
-    ],
-    "examples": [
+    id: "VL-03-006",
+    lesson: 3,
+    lessons: [3, 8],
+    order: 6,
+    word: "빵",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["bánh mì", "các loại bánh mì, bánh nướng (tùy loại)"],
+    examples: [
       {
-        "korean": "친구가 옵니다.",
-        "vietnamese": "Bạn tôi đến."
+        korean: "빵을 먹습니다.",
+        vietnamese: "Tôi ăn bánh mì.",
       },
       {
-        "korean": "학교에 옵니다.",
-        "vietnamese": "Tôi đến trường."
+        korean: "빵을 삽니다.",
+        vietnamese: "Tôi mua bánh mì.",
       },
-      {
-        "korean": "친구가 집에 옵니다.",
-        "vietnamese": "Bạn đến nhà."
-      }
     ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-040",
-    "lesson": 3,
-    "lessons": [
-      3,
-      6
-    ],
-    "order": 40,
-    "word": "운동하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "tập thể dục"
-    ],
-    "examples": [
-      {
-        "korean": "공원에서 운동합니다.",
-        "vietnamese": "Tôi tập thể dục ở công viên."
-      },
-      {
-        "korean": "매일 운동합니다.",
-        "vietnamese": "Tôi tập thể dục mỗi ngày."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-041",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 41,
-    "word": "이야기하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "trò chuyện"
-    ],
-    "examples": [
-      {
-        "korean": "친구와 이야기합니다.",
-        "vietnamese": "Tôi trò chuyện cùng bạn."
-      },
-      {
-        "korean": "선생님과 이야기합니다.",
-        "vietnamese": "Tôi nói chuyện với giáo viên."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-042",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 42,
-    "word": "일하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "làm việc"
-    ],
-    "examples": [
-      {
-        "korean": "회사에서 일합니다.",
-        "vietnamese": "Tôi làm việc ở công ty."
-      },
-      {
-        "korean": "아버지가 일합니다.",
-        "vietnamese": "Bố tôi làm việc."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-043",
-    "lesson": 3,
-    "lessons": [
-      3,
-      5
-    ],
-    "order": 43,
-    "word": "읽다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "đọc"
-    ],
-    "examples": [
-      {
-        "korean": "책을 읽습니다.",
-        "vietnamese": "Tôi đọc sách."
-      },
-      {
-        "korean": "신문을 읽습니다.",
-        "vietnamese": "Tôi đọc báo."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-044",
-    "lesson": 3,
-    "lessons": [
-      3,
-      5
-    ],
-    "order": 44,
-    "word": "자다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "ngủ"
-    ],
-    "examples": [
-      {
-        "korean": "집에서 잡니다.",
-        "vietnamese": "Tôi ngủ ở nhà."
-      },
-      {
-        "korean": "밤에 잡니다.",
-        "vietnamese": "Tôi ngủ vào ban đêm."
-      },
-      {
-        "korean": "일찍 잡니다.",
-        "vietnamese": "Tôi ngủ sớm."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-045",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 45,
-    "word": "전화하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "gọi điện"
-    ],
-    "examples": [
-      {
-        "korean": "친구에게 전화합니다.",
-        "vietnamese": "Tôi gọi điện cho bạn."
-      },
-      {
-        "korean": "집에 전화합니다.",
-        "vietnamese": "Tôi gọi điện về nhà."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-046",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 46,
-    "word": "좋아하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "thích"
-    ],
-    "examples": [
-      {
-        "korean": "음악을 좋아합니다.",
-        "vietnamese": "Tôi thích âm nhạc."
-      },
-      {
-        "korean": "사과를 좋아합니다.",
-        "vietnamese": "Tôi thích táo."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-047",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 47,
-    "word": "하다",
-    "type": "verb",
-    "typeLabel": "Động từ",
-    "meaning": [
-      "làm"
-    ],
-    "examples": [
-      {
-        "korean": "숙제를 합니다.",
-        "vietnamese": "Tôi làm bài tập."
-      },
-      {
-        "korean": "운동을 합니다.",
-        "vietnamese": "Tôi tập thể dục."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-048",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 48,
-    "word": "나쁘다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "xấu"
-    ],
-    "examples": [
-      {
-        "korean": "날씨가 나쁩니다.",
-        "vietnamese": "Thời tiết xấu."
-      },
-      {
-        "korean": "기분이 나쁩니다.",
-        "vietnamese": "Tâm trạng không tốt."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-049",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 49,
-    "word": "많다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "nhiều"
-    ],
-    "examples": [
-      {
-        "korean": "사람이 많습니다.",
-        "vietnamese": "Có nhiều người."
-      },
-      {
-        "korean": "책이 많습니다.",
-        "vietnamese": "Có nhiều sách."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-050",
-    "lesson": 3,
-    "lessons": [
-      3,
-      7
-    ],
-    "order": 50,
-    "word": "작다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "nhỏ"
-    ],
-    "examples": [
-      {
-        "korean": "방이 작습니다.",
-        "vietnamese": "Phòng nhỏ."
-      },
-      {
-        "korean": "가방이 작습니다.",
-        "vietnamese": "Túi nhỏ."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-051",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 51,
-    "word": "재미없다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "không thú vị"
-    ],
-    "examples": [
-      {
-        "korean": "영화가 재미없습니다.",
-        "vietnamese": "Phim không thú vị."
-      },
-      {
-        "korean": "책이 재미없습니다.",
-        "vietnamese": "Sách không thú vị."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-052",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 52,
-    "word": "재미있다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "thú vị"
-    ],
-    "examples": [
-      {
-        "korean": "영화가 재미있습니다.",
-        "vietnamese": "Phim thú vị."
-      },
-      {
-        "korean": "한국어 공부가 재미있습니다.",
-        "vietnamese": "Việc học tiếng Hàn thú vị."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-053",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 53,
-    "word": "적다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "ít"
-    ],
-    "examples": [
-      {
-        "korean": "사람이 적습니다.",
-        "vietnamese": "Có ít người."
-      },
-      {
-        "korean": "시간이 적습니다.",
-        "vietnamese": "Có ít thời gian."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-054",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 54,
-    "word": "좋다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "tốt"
-    ],
-    "examples": [
-      {
-        "korean": "날씨가 좋습니다.",
-        "vietnamese": "Thời tiết đẹp."
-      },
-      {
-        "korean": "이 책이 좋습니다.",
-        "vietnamese": "Cuốn sách này tốt."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-055",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 55,
-    "word": "크다",
-    "type": "adjective",
-    "typeLabel": "Tính từ",
-    "meaning": [
-      "lớn"
-    ],
-    "examples": [
-      {
-        "korean": "방이 큽니다.",
-        "vietnamese": "Phòng lớn."
-      },
-      {
-        "korean": "가방이 큽니다.",
-        "vietnamese": "Túi lớn."
-      }
-    ],
-    "grammarRefs": [
-      "GL-03-001"
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-07-057"
-    ]
   },
   {
-    "id": "VL-03-056",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 56,
-    "word": "아주",
-    "type": "adverb",
-    "typeLabel": "Phó từ",
-    "meaning": [
-      "rất"
-    ],
-    "examples": [
+    id: "VL-03-007",
+    lesson: 3,
+    lessons: [3, 7],
+    order: 7,
+    word: "사과",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["quả táo"],
+    examples: [
       {
-        "korean": "방이 아주 큽니다.",
-        "vietnamese": "Phòng rất lớn."
+        korean: "사과를 먹습니다.",
+        vietnamese: "Tôi ăn táo.",
       },
       {
-        "korean": "영화가 아주 재미있습니다.",
-        "vietnamese": "Phim rất thú vị."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-057",
-    "lesson": 3,
-    "lessons": [
-      3,
-      14
-    ],
-    "order": 57,
-    "word": "자주",
-    "type": "adverb",
-    "typeLabel": "Phó từ",
-    "meaning": [
-      "thường xuyên"
-    ],
-    "examples": [
-      {
-        "korean": "공원에 자주 갑니다.",
-        "vietnamese": "Tôi thường đi công viên."
+        korean: "시장에서 사과를 삽니다.",
+        vietnamese: "Tôi mua táo ở chợ.",
       },
-      {
-        "korean": "친구를 자주 만납니다.",
-        "vietnamese": "Tôi thường gặp bạn."
-      }
     ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-058",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 58,
-    "word": "지금",
-    "type": "adverb",
-    "typeLabel": "Phó từ",
-    "meaning": [
-      "bây giờ"
-    ],
-    "examples": [
-      {
-        "korean": "지금 공부합니다.",
-        "vietnamese": "Bây giờ tôi học."
-      },
-      {
-        "korean": "지금 어디에 있습니까?",
-        "vietnamese": "Bây giờ bạn ở đâu?"
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
-    }
-  },
-  {
-    "id": "VL-03-059",
-    "lesson": 3,
-    "lessons": [
-      3
-    ],
-    "order": 59,
-    "word": "축구를 하다",
-    "type": "phrase",
-    "typeLabel": "Cụm từ",
-    "meaning": [
-      "chơi bóng đá"
-    ],
-    "examples": [
-      {
-        "korean": "친구와 축구를 합니다.",
-        "vietnamese": "Tôi chơi bóng đá cùng bạn."
-      },
-      {
-        "korean": "운동장에서 축구를 합니다.",
-        "vietnamese": "Tôi chơi bóng đá ở sân thể thao."
-      }
-    ],
-    "practiceRefs": {
-      "lesson": 3,
-      "sections": [
-        "v",
-        "t"
-      ],
-      "questionIds": []
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
     },
-    "possibleRelatedEntryIds": [
-      "VL-06-051"
-    ]
-  }
+  },
+  {
+    id: "VL-03-008",
+    lesson: 3,
+    lessons: [3, 15],
+    order: 8,
+    word: "시내",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["trung tâm thành phố, nội thành"],
+    examples: [
+      {
+        korean: "시내에 백화점이 있습니다.",
+        vietnamese: "Ở trung tâm thành phố có cửa hàng bách hóa.",
+      },
+      {
+        korean: "시내에서 친구를 만납니다.",
+        vietnamese: "Tôi gặp bạn ở trung tâm thành phố.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-009",
+    lesson: 3,
+    lessons: [3, 7],
+    order: 9,
+    word: "시장",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["chợ"],
+    examples: [
+      {
+        korean: "시장에서 옷을 삽니다.",
+        vietnamese: "Tôi mua quần áo ở chợ.",
+      },
+      {
+        korean: "시장은 어디에 있습니까?",
+        vietnamese: "Chợ ở đâu?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-010",
+    lesson: 3,
+    lessons: [3],
+    order: 10,
+    word: "신문",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["báo, báo giấy"],
+    examples: [
+      {
+        korean: "신문을 읽습니다.",
+        vietnamese: "Tôi đọc báo.",
+      },
+      {
+        korean: "신문이 어디에 있습니까?",
+        vietnamese: "Tờ báo ở đâu?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-011",
+    lesson: 3,
+    lessons: [3],
+    order: 11,
+    word: "아이스크림",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["kem"],
+    examples: [
+      {
+        korean: "아이스크림을 먹습니다.",
+        vietnamese: "Tôi ăn kem.",
+      },
+      {
+        korean: "아이스크림을 좋아합니까?",
+        vietnamese: "Bạn có thích kem không?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-012",
+    lesson: 3,
+    lessons: [3, 6, 14],
+    order: 12,
+    word: "여행",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["du lịch, chuyến đi"],
+    examples: [
+      {
+        korean: "여행을 좋아합니다.",
+        vietnamese: "Tôi thích du lịch.",
+      },
+      {
+        korean: "여행이 재미있습니까?",
+        vietnamese: "Du lịch có thú vị không?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-013",
+    lesson: 3,
+    lessons: [3],
+    order: 13,
+    word: "영화",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["phim"],
+    examples: [
+      {
+        korean: "영화를 봅니다.",
+        vietnamese: "Tôi xem phim.",
+      },
+      {
+        korean: "극장에서 영화를 봅니다.",
+        vietnamese: "Tôi xem phim ở rạp.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-014",
+    lesson: 3,
+    lessons: [3, 7],
+    order: 14,
+    word: "옷",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["quần áo, trang phục"],
+    examples: [
+      {
+        korean: "옷을 삽니다.",
+        vietnamese: "Tôi mua quần áo.",
+      },
+      {
+        korean: "이 옷은 큽니까?",
+        vietnamese: "Bộ quần áo này có rộng không?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-015",
+    lesson: 3,
+    lessons: [3, 8],
+    order: 15,
+    word: "우유",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["sữa bò"],
+    examples: [
+      {
+        korean: "우유를 마십니다.",
+        vietnamese: "Tôi uống sữa.",
+      },
+      {
+        korean: "식당에서 우유를 마십니다.",
+        vietnamese: "Tôi uống sữa ở nhà ăn.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-016",
+    lesson: 3,
+    lessons: [3, 9],
+    order: 16,
+    word: "위",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["trên, phía trên"],
+    examples: [
+      {
+        korean: "책이 책상 위에 있습니다.",
+        vietnamese: "Sách ở trên bàn.",
+      },
+      {
+        korean: "책상 위에 가방이 있습니다.",
+        vietnamese: "Có túi trên bàn.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-017",
+    lesson: 3,
+    lessons: [3],
+    order: 17,
+    word: "음악",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["âm nhạc"],
+    examples: [
+      {
+        korean: "음악을 듣습니다.",
+        vietnamese: "Tôi nghe nhạc.",
+      },
+      {
+        korean: "음악을 좋아합니다.",
+        vietnamese: "Tôi thích âm nhạc.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-018",
+    lesson: 3,
+    lessons: [3, 8],
+    order: 18,
+    word: "차",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["trà"],
+    examples: [
+      {
+        korean: "차를 마십니다.",
+        vietnamese: "Tôi uống trà.",
+      },
+      {
+        korean: "카페에서 차를 마십니다.",
+        vietnamese: "Tôi uống trà tại quán cà phê.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-019",
+    lesson: 3,
+    lessons: [3, 6],
+    order: 19,
+    word: "친구",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["bạn, bạn bè"],
+    examples: [
+      {
+        korean: "친구를 만납니다.",
+        vietnamese: "Tôi gặp bạn.",
+      },
+      {
+        korean: "친구는 도서관에서 공부합니다.",
+        vietnamese: "Bạn tôi học ở thư viện.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-020",
+    lesson: 3,
+    lessons: [3],
+    order: 20,
+    word: "카페",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["quán cà phê"],
+    examples: [
+      {
+        korean: "카페에 컴퓨터가 있습니다.",
+        vietnamese: "Trong quán cà phê có máy tính.",
+      },
+      {
+        korean: "카페에서 공부합니다.",
+        vietnamese: "Tôi học ở quán cà phê.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-021",
+    lesson: 3,
+    lessons: [3, 8],
+    order: 21,
+    word: "커피",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["cà phê"],
+    examples: [
+      {
+        korean: "커피를 마십니다.",
+        vietnamese: "Tôi uống cà phê.",
+      },
+      {
+        korean: "커피를 좋아합니다.",
+        vietnamese: "Tôi thích cà phê.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-022",
+    lesson: 3,
+    lessons: [3],
+    order: 22,
+    word: "헬스클럽",
+    type: "noun",
+    typeLabel: "Danh từ",
+    meaning: ["phòng tập thể hình, phòng gym"],
+    examples: [
+      {
+        korean: "헬스클럽에서 운동합니다.",
+        vietnamese: "Tôi tập thể dục tại phòng gym.",
+      },
+      {
+        korean: "헬스클럽이 어디에 있습니까?",
+        vietnamese: "Phòng gym ở đâu?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-023",
+    lesson: 3,
+    lessons: [3],
+    order: 23,
+    word: "누구",
+    type: "pronoun",
+    typeLabel: "Đại từ",
+    meaning: ["ai"],
+    examples: [
+      {
+        korean: "누구를 만납니까?",
+        vietnamese: "Bạn gặp ai?",
+      },
+      {
+        korean: "누가 공부합니까?",
+        vietnamese: "Ai học?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-024",
+    lesson: 3,
+    lessons: [3, 15],
+    order: 24,
+    word: "언제",
+    type: "adverb",
+    typeLabel: "Phó từ",
+    meaning: ["khi nào, bao giờ"],
+    examples: [
+      {
+        korean: "언제 공부합니까?",
+        vietnamese: "Bạn học khi nào?",
+      },
+      {
+        korean: "언제 식사합니까?",
+        vietnamese: "Bạn dùng bữa khi nào?",
+      },
+    ],
+    alternateTypes: ["pronoun"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-025",
+    lesson: 3,
+    lessons: [3, 9, 15],
+    order: 25,
+    word: "가다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["đi"],
+    examples: [
+      {
+        korean: "학교에 갑니다.",
+        vietnamese: "Tôi đi đến trường.",
+      },
+      {
+        korean: "어디에 갑니까?",
+        vietnamese: "Bạn đi đâu?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-026",
+    lesson: 3,
+    lessons: [3],
+    order: 26,
+    word: "공부하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["học tập"],
+    examples: [
+      {
+        korean: "한국어를 공부합니다.",
+        vietnamese: "Tôi học tiếng Hàn.",
+      },
+      {
+        korean: "도서관에서 공부합니다.",
+        vietnamese: "Tôi học ở thư viện.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-027",
+    lesson: 3,
+    lessons: [3],
+    order: 27,
+    word: "기다리다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["chờ, chờ đợi"],
+    examples: [
+      {
+        korean: "친구를 기다립니다.",
+        vietnamese: "Tôi chờ bạn.",
+      },
+      {
+        korean: "누구를 기다립니까?",
+        vietnamese: "Bạn chờ ai?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-08-058"],
+  },
+  {
+    id: "VL-03-028",
+    lesson: 3,
+    lessons: [3],
+    order: 28,
+    word: "듣다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["nghe"],
+    examples: [
+      {
+        korean: "라디오를 듣습니다.",
+        vietnamese: "Tôi nghe đài.",
+      },
+      {
+        korean: "무엇을 듣습니까?",
+        vietnamese: "Bạn nghe gì?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-029",
+    lesson: 3,
+    lessons: [3, 8],
+    order: 29,
+    word: "마시다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["uống"],
+    examples: [
+      {
+        korean: "무엇을 마십니까?",
+        vietnamese: "Bạn uống gì?",
+      },
+      {
+        korean: "카페에서 커피를 마십니다.",
+        vietnamese: "Tôi uống cà phê tại quán cà phê.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-030",
+    lesson: 3,
+    lessons: [3],
+    order: 30,
+    word: "만나다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["gặp, gặp gỡ"],
+    examples: [
+      {
+        korean: "지금 친구를 만납니까?",
+        vietnamese: "Bây giờ bạn gặp bạn mình à?",
+      },
+      {
+        korean: "학교에서 선생님을 만납니다.",
+        vietnamese: "Tôi gặp giáo viên ở trường.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-031",
+    lesson: 3,
+    lessons: [3, 8],
+    order: 31,
+    word: "먹다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["ăn"],
+    examples: [
+      {
+        korean: "사과를 먹습니까?",
+        vietnamese: "Bạn có ăn táo không?",
+      },
+      {
+        korean: "식당에서 빵을 먹습니다.",
+        vietnamese: "Tôi ăn bánh mì ở nhà ăn.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-032",
+    lesson: 3,
+    lessons: [3],
+    order: 32,
+    word: "보다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["nhìn, xem"],
+    examples: [
+      {
+        korean: "극장에서 무엇을 봅니까?",
+        vietnamese: "Bạn xem gì ở rạp?",
+      },
+      {
+        korean: "텔레비전을 봅니다.",
+        vietnamese: "Tôi xem TV.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-05-060"],
+  },
+  {
+    id: "VL-03-033",
+    lesson: 3,
+    lessons: [3, 7],
+    order: 33,
+    word: "사다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["mua"],
+    examples: [
+      {
+        korean: "서점에서 책을 삽니다.",
+        vietnamese: "Tôi mua sách ở hiệu sách.",
+      },
+      {
+        korean: "무엇을 삽니까?",
+        vietnamese: "Bạn mua gì?",
+      },
+      {
+        korean: "백화점에서 옷을 삽니다.",
+        vietnamese: "Tôi mua quần áo ở cửa hàng bách hóa.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-034",
+    lesson: 3,
+    lessons: [3],
+    order: 34,
+    word: "산책하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["đi dạo, tản bộ"],
+    examples: [
+      {
+        korean: "어디에서 산책합니까?",
+        vietnamese: "Bạn đi dạo ở đâu?",
+      },
+      {
+        korean: "저는 시내에서 산책합니다.",
+        vietnamese: "Tôi đi dạo ở trung tâm thành phố.",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-06-033"],
+  },
+  {
+    id: "VL-03-035",
+    lesson: 3,
+    lessons: [3, 6],
+    order: 35,
+    word: "쇼핑하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["mua sắm"],
+    examples: [
+      {
+        korean: "시내에서 쇼핑합니다.",
+        vietnamese: "Tôi mua sắm ở trung tâm thành phố.",
+      },
+      {
+        korean: "어디에서 쇼핑합니까?",
+        vietnamese: "Bạn mua sắm ở đâu?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-036",
+    lesson: 3,
+    lessons: [3],
+    order: 36,
+    word: "쉬다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["nghỉ, nghỉ ngơi"],
+    examples: [
+      {
+        korean: "휴게실에서 쉽니다.",
+        vietnamese: "Tôi nghỉ ngơi ở phòng nghỉ.",
+      },
+      {
+        korean: "지금 쉽니까?",
+        vietnamese: "Bây giờ bạn nghỉ ngơi à?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-06-036"],
+  },
+  {
+    id: "VL-03-037",
+    lesson: 3,
+    lessons: [3],
+    order: 37,
+    word: "식사하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["dùng bữa, ăn cơm"],
+    examples: [
+      {
+        korean: "식당에서 식사합니다.",
+        vietnamese: "Tôi dùng bữa tại nhà hàng.",
+      },
+      {
+        korean: "지금 식사합니까?",
+        vietnamese: "Bây giờ bạn dùng bữa à?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-038",
+    lesson: 3,
+    lessons: [3],
+    order: 38,
+    word: "쓰다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["viết"],
+    examples: [
+      {
+        korean: "이메일을 씁니다.",
+        vietnamese: "Tôi viết email.",
+      },
+      {
+        korean: "교실에서 이름을 씁니다.",
+        vietnamese: "Tôi viết tên trong phòng học.",
+      },
+      {
+        korean: "무엇을 씁니까?",
+        vietnamese: "Bạn viết gì?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-08-074"],
+  },
+  {
+    id: "VL-03-039",
+    lesson: 3,
+    lessons: [3, 15],
+    order: 39,
+    word: "오다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["đến, tới"],
+    examples: [
+      {
+        korean: "친구가 옵니다.",
+        vietnamese: "Bạn tôi đến.",
+      },
+      {
+        korean: "학교에 옵니까?",
+        vietnamese: "Bạn có đến trường không?",
+      },
+      {
+        korean: "학생이 교실에 옵니다.",
+        vietnamese: "Học sinh đến phòng học.",
+      },
+    ],
+    grammarRefs: ["GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-040",
+    lesson: 3,
+    lessons: [3, 6],
+    order: 40,
+    word: "운동하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["tập thể dục, luyện tập thể thao"],
+    examples: [
+      {
+        korean: "공원에서 운동합니다.",
+        vietnamese: "Tôi tập thể dục ở công viên.",
+      },
+      {
+        korean: "자주 운동합니까?",
+        vietnamese: "Bạn có thường tập thể dục không?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-041",
+    lesson: 3,
+    lessons: [3],
+    order: 41,
+    word: "이야기하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["nói chuyện, trò chuyện"],
+    examples: [
+      {
+        korean: "휴게실에서 이야기합니다.",
+        vietnamese: "Tôi trò chuyện ở phòng nghỉ.",
+      },
+      {
+        korean: "어디에서 이야기합니까?",
+        vietnamese: "Bạn trò chuyện ở đâu?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-042",
+    lesson: 3,
+    lessons: [3],
+    order: 42,
+    word: "일하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["làm việc"],
+    examples: [
+      {
+        korean: "은행에서 일합니다.",
+        vietnamese: "Tôi làm việc ở ngân hàng.",
+      },
+      {
+        korean: "어디에서 일합니까?",
+        vietnamese: "Bạn làm việc ở đâu?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-043",
+    lesson: 3,
+    lessons: [3, 5],
+    order: 43,
+    word: "읽다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["đọc"],
+    examples: [
+      {
+        korean: "도서관에서 책을 읽습니다.",
+        vietnamese: "Tôi đọc sách ở thư viện.",
+      },
+      {
+        korean: "무엇을 읽습니까?",
+        vietnamese: "Bạn đọc gì?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-044",
+    lesson: 3,
+    lessons: [3, 5],
+    order: 44,
+    word: "자다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["ngủ"],
+    examples: [
+      {
+        korean: "기숙사에서 잡니다.",
+        vietnamese: "Tôi ngủ ở ký túc xá.",
+      },
+      {
+        korean: "지금 잡니까?",
+        vietnamese: "Bây giờ bạn đi ngủ à?",
+      },
+      {
+        korean: "학생이 방에서 잡니다.",
+        vietnamese: "Học sinh ngủ trong phòng.",
+      },
+    ],
+    grammarRefs: ["GL-02-003", "GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-045",
+    lesson: 3,
+    lessons: [3],
+    order: 45,
+    word: "전화하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["gọi điện thoại"],
+    examples: [
+      {
+        korean: "사무실에서 전화합니다.",
+        vietnamese: "Tôi gọi điện thoại ở văn phòng.",
+      },
+      {
+        korean: "지금 전화합니까?",
+        vietnamese: "Bây giờ bạn gọi điện à?",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-004"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-046",
+    lesson: 3,
+    lessons: [3],
+    order: 46,
+    word: "좋아하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["thích"],
+    examples: [
+      {
+        korean: "저는 한국 영화를 좋아합니다.",
+        vietnamese: "Tôi thích phim Hàn Quốc.",
+      },
+      {
+        korean: "무엇을 좋아합니까?",
+        vietnamese: "Bạn thích gì?",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-03-001", "GL-03-002", "GL-03-003"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-047",
+    lesson: 3,
+    lessons: [3],
+    order: 47,
+    word: "하다",
+    type: "verb",
+    typeLabel: "Động từ",
+    meaning: ["làm"],
+    examples: [
+      {
+        korean: "무엇을 합니까?",
+        vietnamese: "Bạn làm gì?",
+      },
+      {
+        korean: "운동을 합니다.",
+        vietnamese: "Tôi tập thể dục.",
+      },
+    ],
+    grammarRefs: ["GL-03-001", "GL-03-002", "GL-03-003"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-048",
+    lesson: 3,
+    lessons: [3],
+    order: 48,
+    word: "나쁘다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["xấu, tệ, không tốt"],
+    examples: [
+      {
+        korean: "날씨가 나쁩니다.",
+        vietnamese: "Thời tiết xấu.",
+      },
+      {
+        korean: "기분이 나쁩니다.",
+        vietnamese: "Tâm trạng không tốt.",
+      },
+    ],
+    grammarRefs: ["GL-02-003", "GL-03-001"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-049",
+    lesson: 3,
+    lessons: [3],
+    order: 49,
+    word: "많다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["nhiều"],
+    examples: [
+      {
+        korean: "사람이 많습니다.",
+        vietnamese: "Có nhiều người.",
+      },
+      {
+        korean: "책이 많습니까?",
+        vietnamese: "Có nhiều sách không?",
+      },
+    ],
+    grammarRefs: ["GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-050",
+    lesson: 3,
+    lessons: [3, 7],
+    order: 50,
+    word: "작다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["nhỏ"],
+    examples: [
+      {
+        korean: "제 가방은 작습니다.",
+        vietnamese: "Cặp của tôi nhỏ.",
+      },
+      {
+        korean: "이 교실은 작습니까?",
+        vietnamese: "Phòng học này có nhỏ không?",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-051",
+    lesson: 3,
+    lessons: [3],
+    order: 51,
+    word: "재미없다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["không hay, không thú vị, nhàm chán"],
+    examples: [
+      {
+        korean: "영화가 재미없습니다.",
+        vietnamese: "Phim không thú vị.",
+      },
+      {
+        korean: "이 책은 재미없습니까?",
+        vietnamese: "Cuốn sách này không hay à?",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-052",
+    lesson: 3,
+    lessons: [3],
+    order: 52,
+    word: "재미있다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["hay, thú vị"],
+    examples: [
+      {
+        korean: "한국어가 재미있습니다.",
+        vietnamese: "Tiếng Hàn thú vị.",
+      },
+      {
+        korean: "이 영화는 재미있습니까?",
+        vietnamese: "Bộ phim này có hay không?",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-053",
+    lesson: 3,
+    lessons: [3],
+    order: 53,
+    word: "적다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["ít"],
+    examples: [
+      {
+        korean: "사람이 적습니다.",
+        vietnamese: "Có ít người.",
+      },
+      {
+        korean: "이 학교는 학생이 적습니까?",
+        vietnamese: "Trường này có ít học sinh không?",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-054",
+    lesson: 3,
+    lessons: [3],
+    order: 54,
+    word: "좋다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["tốt"],
+    examples: [
+      {
+        korean: "날씨가 좋습니다.",
+        vietnamese: "Thời tiết đẹp.",
+      },
+      {
+        korean: "이 책이 좋습니까?",
+        vietnamese: "Cuốn sách này có hay không?",
+      },
+    ],
+    grammarRefs: ["GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-055",
+    lesson: 3,
+    lessons: [3],
+    order: 55,
+    word: "크다",
+    type: "adjective",
+    typeLabel: "Tính từ",
+    meaning: ["to, lớn"],
+    examples: [
+      {
+        korean: "방이 큽니다.",
+        vietnamese: "Phòng lớn.",
+      },
+      {
+        korean: "이 책상은 큽니까?",
+        vietnamese: "Cái bàn học này có lớn không?",
+      },
+    ],
+    grammarRefs: ["GL-01-003", "GL-02-003", "GL-03-001", "GL-03-002"],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-07-057"],
+  },
+  {
+    id: "VL-03-056",
+    lesson: 3,
+    lessons: [3],
+    order: 56,
+    word: "아주",
+    type: "adverb",
+    typeLabel: "Phó từ",
+    meaning: ["rất"],
+    examples: [
+      {
+        korean: "방이 아주 큽니다.",
+        vietnamese: "Phòng rất lớn.",
+      },
+      {
+        korean: "영화가 아주 재미있습니다.",
+        vietnamese: "Phim rất thú vị.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-057",
+    lesson: 3,
+    lessons: [3, 14],
+    order: 57,
+    word: "자주",
+    type: "adverb",
+    typeLabel: "Phó từ",
+    meaning: ["hay, thường xuyên"],
+    examples: [
+      {
+        korean: "공원에서 자주 산책합니다.",
+        vietnamese: "Tôi thường đi dạo ở công viên.",
+      },
+      {
+        korean: "친구를 자주 만납니다.",
+        vietnamese: "Tôi thường gặp bạn.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-058",
+    lesson: 3,
+    lessons: [3],
+    order: 58,
+    word: "지금",
+    type: "adverb",
+    typeLabel: "Phó từ",
+    meaning: ["bây giờ"],
+    examples: [
+      {
+        korean: "지금 공부합니다.",
+        vietnamese: "Bây giờ tôi đang học.",
+      },
+      {
+        korean: "지금 어디에 있습니까?",
+        vietnamese: "Bây giờ bạn ở đâu?",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+  },
+  {
+    id: "VL-03-059",
+    lesson: 3,
+    lessons: [3],
+    order: 59,
+    word: "축구를 하다",
+    type: "phrase",
+    typeLabel: "Cụm từ",
+    meaning: ["đá bóng, chơi bóng đá"],
+    examples: [
+      {
+        korean: "지금 축구를 합니까?",
+        vietnamese: "Bây giờ bạn chơi bóng đá à?",
+      },
+      {
+        korean: "운동장에서 축구를 합니다.",
+        vietnamese: "Tôi chơi bóng đá ở sân thể thao.",
+      },
+    ],
+    practiceRefs: {
+      lesson: 3,
+      sections: ["v", "t"],
+      questionIds: [],
+    },
+    possibleRelatedEntryIds: ["VL-06-051"],
+  },
 ];
