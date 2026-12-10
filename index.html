@@ -8,11 +8,12 @@
   <title>Korean Mastery 3.0 | Không gian học tiếng Hàn</title>
   <link href="./css/style.css" rel="stylesheet" />
 
-<link rel="stylesheet" href="./css/listening-progress.css?v=1.1">
+  <link rel="stylesheet" href="./css/listening-progress.css?v=1.1">
 
-<link rel="stylesheet" href="./css/memory.css?v=1.0">
-<link rel="stylesheet" href="./css/core/section-navigation.css?v=1.0">
-<link rel="stylesheet" href="./css/modules/home-visual.css?v=2.0">
+  <link rel="stylesheet" href="./css/memory.css?v=1.0">
+  <link rel="stylesheet" href="./css/core/section-navigation.css?v=1.0">
+  <link rel="stylesheet" href="./css/modules/home-visual.css?v=2.0">
+  <link rel="stylesheet" href="./css/modules/practice-session.css?v=1.0">
 </head>
 
 <body>
@@ -20,20 +21,33 @@
           1</small></span></a>
     <nav aria-label="Chức năng chính" class="mainnav"><a data-view="home" href="#home">Tổng quan</a><a data-view="vocab"
         href="#vocab">Từ vựng</a><a data-view="grammar" href="#grammar">Ngữ pháp</a><a data-view="practice"
-        href="#practice">Luyện tập</a><a href="./listening.html">Luyện nghe</a><a href="./memory.html">Luyện viết</a><a data-view="progress-view" href="#progress-view">Tiến độ</a></nav>
+        href="#practice">Luyện tập</a><a href="./listening.html">Luyện nghe</a><a href="./memory.html">Luyện viết</a><a
+        data-view="progress-view" href="#progress-view">Tiến độ</a></nav>
   </header>
   <main>
     <section class="hero view" id="home">
-      <div class="desk-heading"><div><div class="eyebrow">한국어 학습 · STUDY DESK</div><h1>Tổng quan học tập</h1><p class="muted" id="desk-date"></p></div><a class="launch primary" href="#practice">Luyện tập →</a></div>
+      <div class="desk-heading">
+        <div>
+          <div class="eyebrow">한국어 학습 · STUDY DESK</div>
+          <h1>Tổng quan học tập</h1>
+          <p class="muted" id="desk-date"></p>
+        </div><a class="launch primary" href="#practice">Luyện tập →</a>
+      </div>
       <div id="desk-home"></div>
-      <section class="desk-panel"><h2>Ngân hàng luyện tập</h2><div class="stats" id="bank-stats"></div></section>
+      <section class="desk-panel">
+        <h2>Ngân hàng luyện tập</h2>
+        <div class="stats" id="bank-stats"></div>
+      </section>
     </section>
     <section class="view study-panel" hidden="" id="vocab">
       <div class="learning-list" id="vocab-list">
         <div class="eyebrow">THƯ VIỆN KIẾN THỨC · SƠ CẤP 1</div>
         <h1>Học từ vựng</h1>
         <p class="muted">Học từ vựng, loại từ, nghĩa tiếng Việt và câu ví dụ theo từng bài.</p>
-        <details class="lesson-picker" open><summary>Danh sách bài học</summary><div aria-label="Chọn bài học" class="lesson-grid" id="vocab-lessons"></div></details>
+        <details class="lesson-picker" open>
+          <summary>Danh sách bài học</summary>
+          <div aria-label="Chọn bài học" class="lesson-grid" id="vocab-lessons"></div>
+        </details>
         <div class="study-controls"><label>Bài học<select id="vocab-lesson">
               <option value="0">Tất cả bài</option>
             </select></label><label>Tìm kiếm<input id="vocab-search" placeholder="Tìm tiếng Hàn hoặc tiếng Việt"
@@ -51,7 +65,10 @@
         <div class="eyebrow">THƯ VIỆN KIẾN THỨC · SƠ CẤP 1</div>
         <h1>Học ngữ pháp</h1>
         <p class="muted">Đọc công thức, quy tắc, ngoại lệ và ví dụ trước khi luyện tập.</p>
-        <details class="lesson-picker" open><summary>Danh sách bài học</summary><div aria-label="Chọn bài học" class="lesson-grid" id="grammar-lessons"></div></details>
+        <details class="lesson-picker" open>
+          <summary>Danh sách bài học</summary>
+          <div aria-label="Chọn bài học" class="lesson-grid" id="grammar-lessons"></div>
+        </details>
         <div class="study-controls"><label>Bài học<select id="grammar-lesson">
               <option value="0">Tất cả bài</option>
             </select></label><label>Tìm kiếm<input id="grammar-search" placeholder="Tìm tiếng Hàn hoặc tiếng Việt"
@@ -67,18 +84,24 @@
     </section>
     <section class="view study-panel" hidden="" id="progress-view">
       <div class="eyebrow">TIẾN ĐỘ HỌC TẬP</div>
-      <div class="desk-heading"><div><h1>Tiến độ học tập</h1><p class="muted">Kiến thức đã học và kết quả luyện tập được thống kê riêng.</p></div><button id="desk-refresh">Làm mới số liệu</button></div>
-      <div id="desk-progress"></div>
-      <details class="desk-panel desk-storage"><summary>Sao lưu &amp; quản lý dữ liệu luyện tập</summary>
-      <div class="bar">
-        <div id="progress"></div>
+      <div class="desk-heading">
+        <div>
+          <h1>Tiến độ học tập</h1>
+          <p class="muted">Kiến thức đã học và kết quả luyện tập được thống kê riêng.</p>
+        </div><button id="desk-refresh">Làm mới số liệu</button>
       </div>
-      <div class="muted" id="status"></div>
-      <div class="tools" id="progress-tools"><button id="backup">Xuất tiến độ</button><button id="restore">Nhập tiến
-          độ</button><input accept="application/json" hidden="" id="importfile" type="file" /><button
-          class="danger smallbtn" id="reset">
-          Đặt lại tiến độ luyện tập
-        </button></div>
+      <div id="desk-progress"></div>
+      <details class="desk-panel desk-storage">
+        <summary>Sao lưu &amp; quản lý dữ liệu luyện tập</summary>
+        <div class="bar">
+          <div id="progress"></div>
+        </div>
+        <div class="muted" id="status"></div>
+        <div class="tools" id="progress-tools"><button id="backup">Xuất tiến độ</button><button id="restore">Nhập tiến
+            độ</button><input accept="application/json" hidden="" id="importfile" type="file" /><button
+            class="danger smallbtn" id="reset">
+            Đặt lại tiến độ luyện tập
+          </button></div>
       </details>
       <div id="progress-mastery">
         <details>
@@ -92,49 +115,9 @@
         </details>
       </div>
     </section>
-    <div class="layout view" hidden="" id="practice">
-      <aside>
-        <h2>Điều hướng</h2>
-        <div class="tabs" id="tabs"></div>
-        <label class="muted" for="lesson">Lọc bài học (bài đọc cũ: Tất cả)</label><select id="lesson"
-          style="width: 100%">
-          <option value="0">Tất cả bài</option>
-        </select><label class="muted" for="scope">Phạm vi</label><select id="scope" style="width: 100%">
-          <option value="single">Bài riêng</option>
-          <option value="cumulative">Từ bài 1 đến bài đã chọn</option>
-        </select>
-        <div class="navgrid" id="nav"></div>
-        <p class="notice">Xanh: đã trả lời · Đỏ: chưa đúng sau khi chấm.</p>
-      </aside>
-      <section class="panel">
-        <div class="toolbar">
-          <button class="primary" id="grade">Chấm phần đang xem</button><button id="allgrade">Chấm toàn
-            bộ</button><button id="retry">Ôn câu sai / cần tự đối chiếu</button><button id="print">In trang đang
-            xem</button><button id="printall">In toàn đề</button>
-        </div>
-        <div class="tools">
-          <select id="drawsize">
-            <option>50</option>
-            <option>100</option>
-            <option>200</option>
-            <option>500</option>
-          </select><button id="draw">Tạo lượt ngẫu nhiên</button><button id="smart">Ưu tiên câu cần ôn</button><button
-            id="bank">Về toàn ngân hàng</button><button id="marks">Câu đánh dấu</button>
-        </div>
-        <div class="summary" id="summary"></div>
-        <h2 id="heading"></h2>
-        <p class="muted" id="instruction"></p>
-        <div id="questions"></div>
-        <div class="bottom">
-          <button id="prev">← Trang trước</button><span id="pageinfo"></span><button id="next">Trang sau →</button>
-        </div>
-        <p class="notice">
-          Dịch câu: đáp án mẫu không bao quát mọi cách diễn đạt đúng; hãy tự
-          đối chiếu và xác nhận khi cần. Không sử dụng AI hoặc API, hoạt động
-          ngoại tuyến. Tiến độ lưu trong trình duyệt nếu trình duyệt cho phép.
-        </p>
-      </section>
-    </div>
+    <section class="view pw-root" hidden id="practice">
+      <p>Đang nạp Practice Workspace…</p>
+    </section>
     <p class="muted">
       Dữ liệu V3 gồm câu gốc V2 và câu mở rộng; bài đọc cũ giữ nguyên để bảo
       toàn tiến độ. Nguồn: bảng từ vựng/ngữ pháp Excel (15 sheet, có từ mở
@@ -152,7 +135,10 @@
   <script src="./data/inline-tables.js"></script>
   <script src="./data/reading-questions.js"></script>
   <script src="./data/reading-passages.js"></script>
-  <script src="./js/engine.js"></script>
+  <script src="./js/practice/exam-core.js?v=1.0"></script>
+  <script src="./js/practice/exam-print.js?v=1.0"></script>
+  <script src="./js/practice/exam-ui.js?v=1.0"></script>
+  <script src="./js/engine.js?v=practice-1.0"></script>
   <!-- GRAMMAR LEARNING DATA -->
   <script src="./data/learning/grammar/lesson-01.js"></script>
   <script src="./data/learning/grammar/lesson-02.js"></script>
@@ -192,19 +178,19 @@
   <!-- VOCABULARY DATA REGISTRY -->
   <script src="./data/learning/vocabulary-learning.js"></script>
   <script src="./js/dashboard/home-visual.js?v=2.0"></script>
-<script src="./js/study-dashboard.js?v=home-2.0"></script>
+  <script src="./js/study-dashboard.js?v=home-2.0"></script>
   <script src="./js/study-ui.js"></script>
 
-<script src="./js/listening/listen-catalog.js?v=1.0"></script>
+  <script src="./js/listening/listen-catalog.js?v=1.0"></script>
 
-<script src="./js/listening/listen-engine.js?v=1.1"></script>
+  <script src="./js/listening/listen-engine.js?v=1.1"></script>
 
-<script src="./js/listening/listen-progress.js?v=1.1"></script>
+  <script src="./js/listening/listen-progress.js?v=1.1"></script>
 
-<script src="./js/memory/memory-core.js?v=1.0"></script>
+  <script src="./js/memory/memory-core.js?v=1.0"></script>
 
-<script src="./js/core/section-navigation.js?v=1.0"></script>
-<script src="./js/memory/memory-dashboard.js?v=1.0"></script>
+  <script src="./js/core/section-navigation.js?v=1.0"></script>
+  <script src="./js/memory/memory-dashboard.js?v=1.0"></script>
 </body>
 
 </html>

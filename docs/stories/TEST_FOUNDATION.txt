@@ -1,0 +1,17 @@
+PASS synthetic structural gate; not linguistic validation
+PASS core annotation rejected
+PASS missing extension annotation
+PASS concatenation mismatch
+PASS grammar outside scope
+PASS unresolved lexical analysis
+PASS unconfirmed review
+PASS too few paragraphs and words
+PASS missing image
+PASS unknown vocabulary
+PASS stale source
+PASS wrong scope
+PASS unit coverage
+PASS missing required A
+PASS too few extension words
+PASS no review blocks
+PASS stale content fingerprint
